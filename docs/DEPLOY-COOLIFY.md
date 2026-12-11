@@ -101,6 +101,7 @@ npx medusa exec ./src/scripts/setup-payments.js
    NEXT_PUBLIC_DEFAULT_REGION=kw
    NEXT_PUBLIC_DEEMA_WIDGET_KEY=                    # الـ Public key من Deema (مش الـ API key)
    NEXT_PUBLIC_DEEMA_WIDGET_URL=https://widget.deema.me   # في الإنتاج
+   STORE_THEME=laly                                 # فولدر الثيم في src/themes (شوف docs/THEMES.md)
    ```
    ⚠️ أي تغيير في `NEXT_PUBLIC_*` محتاج **Redeploy** (build جديد)، مش Restart بس.
 3. **Deploy.** وبعدها اتأكد إن `https://laly.kw` بيفتح على `/kw`.

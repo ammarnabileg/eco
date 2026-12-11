@@ -4,7 +4,7 @@ import LocalizedClientLink from "@modules/common/components/localized-client-lin
 import CartButton from "@modules/layout/components/cart-button"
 import Search from "@modules/layout/components/search"
 import Icon from "@modules/laly/components/icon"
-import Logo from "@modules/laly/components/logo"
+import Logo from "@theme/components/logo"
 import LocaleSwitch from "@modules/layout/components/locale-switch"
 import MobileBar from "@modules/layout/components/mobile-bar"
 import { getStoreContent } from "@lib/data/content"

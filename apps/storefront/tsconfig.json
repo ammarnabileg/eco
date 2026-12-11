@@ -19,6 +19,7 @@
       "@lib/*": ["lib/*"],
       "@i18n/*": ["i18n/*"],
       "@modules/*": ["modules/*"],
+      "@theme/*": ["themes/laly/*"],
       "@pages/*": ["pages/*"]
     },
     "plugins": [

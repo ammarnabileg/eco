@@ -12,7 +12,8 @@
     "build": "next build",
     "start": "next start -p 8000",
     "lint": "next lint",
-    "analyze": "ANALYZE=true next build"
+    "analyze": "ANALYZE=true next build",
+    "theme": "node scripts/theme.mjs"
   },
   "dependencies": {
     "@fontsource/poppins": "^5.3.0",

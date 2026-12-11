@@ -1,13 +1,11 @@
 import LocalizedClientLink from "@modules/common/components/localized-client-link"
 import { getT } from "@i18n/server"
+import type { LogoProps } from "@lib/theme/contract"
 
 export default async function Logo({
   inverted = false,
   withTagline = true,
-}: {
-  inverted?: boolean
-  withTagline?: boolean
-}) {
+}: LogoProps) {
   const t = await getT()
   return (
     <LocalizedClientLink
@@ -33,7 +31,7 @@ export default async function Logo({
         >
           <path
             d="M2 3c1.6 3.4 8.4 3.4 10 0"
-            stroke="#E9B84C"
+            className="stroke-laly-sand"
             strokeWidth="2.4"
             strokeLinecap="round"
             fill="none"

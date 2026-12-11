@@ -2,9 +2,8 @@ import { getT } from "@i18n/server"
 import { listProductsWithSort } from "@lib/data/products"
 import { getRegion } from "@lib/data/regions"
 import { OptionValueIds } from "@lib/util/product-option-filters"
-import ProductCard, {
-  PRODUCT_CARD_FIELDS,
-} from "@modules/laly/components/product-card"
+import { PRODUCT_CARD_FIELDS } from "@lib/theme/fields"
+import ProductCard from "@theme/components/product-card"
 import { Pagination } from "@modules/store/components/pagination"
 import { SortOptions } from "@modules/store/components/refinement-list/sort-products"
 

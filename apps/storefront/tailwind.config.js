@@ -1,4 +1,8 @@
 const path = require("path")
+const plugin = require("tailwindcss/plugin")
+const { activeTheme } = require("./theme.config")
+
+const { tokens } = activeTheme().manifest
 
 module.exports = {
   darkMode: "class",
@@ -8,6 +12,7 @@ module.exports = {
     "./src/pages/**/*.{js,ts,jsx,tsx}",
     "./src/components/**/*.{js,ts,jsx,tsx}",
     "./src/modules/**/*.{js,ts,jsx,tsx}",
+    "./src/themes/**/*.{js,ts,jsx,tsx}",
   ],
   theme: {
     extend: {
@@ -20,27 +25,9 @@ module.exports = {
         padding: "padding-top padding-right padding-bottom padding-left",
       },
       colors: {
-        // Laly brand tokens (from the approved design)
-        laly: {
-          teal: "#0E7C8A",
-          "teal-d": "#0A616D",
-          "teal-soft": "#E6F2F4",
-          "teal-faint": "#F2F8F9",
-          glow: "#4DD0E1",
-          deep: "#0B333B",
-          "deep-2": "#0E4652",
-          sand: "#E9B84C",
-          "sand-d": "#C9992F",
-          "sand-soft": "#FBF3DE",
-          ink: "#14262C",
-          mut: "#5E6F76",
-          faint: "#93A1A8",
-          line: "#E4EAEC",
-          bg: "#F5F8F9",
-          red: "#E5484D",
-          green: "#1FA669",
-          "green-soft": "#EAF7F0",
-        },
+        // Brand tokens from the active theme's theme.json. The "laly" prefix is
+        // the token namespace for every theme, so class names never change.
+        laly: tokens.colors,
         grey: {
           0: "#FFFFFF",
           5: "#F9FAFB",
@@ -62,8 +49,8 @@ module.exports = {
         rounded: "8px",
         large: "16px",
         circle: "9999px",
-        card: "18px",
-        btn: "11px",
+        card: tokens.radius.card,
+        btn: tokens.radius.btn,
       },
       maxWidth: {
         "8xl": "100rem",
@@ -81,21 +68,11 @@ module.exports = {
         "3xl": "2rem",
       },
       boxShadow: {
-        laly: "0 1px 2px rgba(20,38,44,.05), 0 14px 34px -24px rgba(20,38,44,.35)",
+        laly: tokens.shadow,
       },
       fontFamily: {
-        latin: ["Poppins", "sans-serif"],
-        sans: [
-          "Tajawal",
-          "Inter",
-          "-apple-system",
-          "BlinkMacSystemFont",
-          "Segoe UI",
-          "Roboto",
-          "Helvetica Neue",
-          "Ubuntu",
-          "sans-serif",
-        ],
+        latin: tokens.fonts.latin,
+        sans: tokens.fonts.sans,
       },
       keyframes: {
         ring: {
@@ -185,5 +162,27 @@ module.exports = {
       },
     },
   },
-  plugins: [require("tailwindcss-radix")()],
+  plugins: [
+    require("tailwindcss-radix")(),
+    // Medusa UI colour variables used by the starter pages, from the theme.
+    plugin(({ addBase }) => {
+      const c = tokens.colors
+      addBase({
+        ":root": {
+          "--fg-base": c.ink,
+          "--fg-subtle": c.mut,
+          "--fg-muted": c.faint,
+          "--fg-interactive": c.teal,
+          "--fg-interactive-hover": c["teal-d"],
+          "--bg-interactive": c.teal,
+          "--border-interactive": c.teal,
+          "--border-base": c.line,
+          "--bg-subtle": c.bg,
+          "--button-inverted": c.teal,
+          "--button-inverted-hover": c["teal-d"],
+          "--button-inverted-pressed": c["teal-d"],
+        },
+      })
+    }),
+  ],
 }

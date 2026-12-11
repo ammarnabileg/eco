@@ -1,0 +1,34 @@
+{
+  "name": "laly",
+  "label": "Laly",
+  "version": "1.0.0",
+  "contract": 1,
+  "tokens": {
+    "colors": {
+      "teal": "#0E7C8A",
+      "teal-d": "#0A616D",
+      "teal-soft": "#E6F2F4",
+      "teal-faint": "#F2F8F9",
+      "glow": "#4DD0E1",
+      "deep": "#0B333B",
+      "deep-2": "#0E4652",
+      "sand": "#E9B84C",
+      "sand-d": "#C9992F",
+      "sand-soft": "#FBF3DE",
+      "ink": "#14262C",
+      "mut": "#5E6F76",
+      "faint": "#93A1A8",
+      "line": "#E4EAEC",
+      "bg": "#F5F8F9",
+      "red": "#E5484D",
+      "green": "#1FA669",
+      "green-soft": "#EAF7F0"
+    },
+    "radius": { "card": "18px", "btn": "11px" },
+    "shadow": "0 1px 2px rgba(20,38,44,.05), 0 14px 34px -24px rgba(20,38,44,.35)",
+    "fonts": {
+      "sans": ["Tajawal", "Inter", "-apple-system", "BlinkMacSystemFont", "Segoe UI", "Roboto", "Helvetica Neue", "Ubuntu", "sans-serif"],
+      "latin": ["Poppins", "sans-serif"]
+    }
+  }
+}

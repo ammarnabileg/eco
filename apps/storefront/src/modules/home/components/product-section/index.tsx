@@ -1,9 +1,8 @@
 import { listProducts } from "@lib/data/products"
 import { HttpTypes } from "@medusajs/types"
 import SectionHeading from "@modules/laly/components/section-heading"
-import ProductCard, {
-  PRODUCT_CARD_FIELDS,
-} from "@modules/laly/components/product-card"
+import { PRODUCT_CARD_FIELDS } from "@lib/theme/fields"
+import ProductCard from "@theme/components/product-card"
 
 // A row of products, either as a horizontal rail (scrolls on phones) or as a
 // grid. Products come from a collection or from an explicit id list (offers,

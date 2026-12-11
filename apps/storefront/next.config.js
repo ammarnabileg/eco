@@ -1,6 +1,11 @@
+const path = require("path")
 const checkEnvVariables = require("./check-env-variables")
+const { activeTheme } = require("./theme.config")
 
 checkEnvVariables()
+
+// "@theme/..." points at the theme chosen with STORE_THEME (default "laly").
+const theme = activeTheme()
 
 /**
  * Medusa Cloud-related environment variables
@@ -31,6 +36,22 @@ const securityHeaders = [
 const nextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
+  // tsconfig maps "@theme/*" to themes/laly for the type checker, and Next
+  // resolves tsconfig paths before webpack aliases, so the request is
+  // rewritten before resolution instead.
+  webpack(config, { webpack }) {
+    config.plugins.push(
+      new webpack.NormalModuleReplacementPlugin(/^@theme\//, (resource) => {
+        resource.request = resource.request.replace(/^@theme/, theme.dir)
+      })
+    )
+    return config
+  },
+  turbopack: {
+    resolveAlias: {
+      "@theme/*": `./${path.relative(__dirname, theme.dir)}/*`,
+    },
+  },
   // Self-contained server bundle for the Docker image.
   output: "standalone",
   async headers() {

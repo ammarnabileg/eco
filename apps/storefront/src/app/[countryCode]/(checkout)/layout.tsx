@@ -1,6 +1,6 @@
 import LocalizedClientLink from "@modules/common/components/localized-client-link"
 import ChevronDown from "@modules/common/icons/chevron-down"
-import Logo from "@modules/laly/components/logo"
+import Logo from "@theme/components/logo"
 import { getT } from "@i18n/server"
 
 export default async function CheckoutLayout({

@@ -97,6 +97,14 @@ decimals.
   - Header `apikey`.
 - **Last known problem:** the gateway returned 401, which means the API key saved in the admin is wrong.
 
+### Themes (phase 1, built)
+
+- The owner plans to build stores for other clients by reusing this code. Each client gets its own backend, database and payment accounts; only the storefront code is shared. See docs/THEMES.md.
+- `STORE_THEME` (a build arg) selects `src/themes/<name>`. Slots so far: Logo, ProductCard, Footer, plus colour/radius/shadow/font tokens.
+- The owner wanted WordPress-style uploads of theme code from the admin. Refused: theme code runs on the server. A theme always goes through `pnpm theme install`, review, commit and deploy.
+- Still hard-coding Laly colours: the hero, page-banner and bottom-nav (phase 2).
+- After a dev run against a stub backend, clear `.next/cache` before `next build`: stale fetch cache breaks the sitemap prerender.
+
 ### After-sales and shopping tools (built)
 
 - Guest order tracking (`/track-order`): WhatsApp code to the order's phone, then a signed 30-min cookie. Responses never reveal whether an order exists.

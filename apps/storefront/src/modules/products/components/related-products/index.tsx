@@ -1,7 +1,8 @@
 import { getT } from "@i18n/server"
 import { listProducts } from "@lib/data/products"
 import { HttpTypes } from "@medusajs/types"
-import ProductCard, { PRODUCT_CARD_FIELDS } from "@modules/laly/components/product-card"
+import { PRODUCT_CARD_FIELDS } from "@lib/theme/fields"
+import ProductCard from "@theme/components/product-card"
 import SectionHeading from "@modules/laly/components/section-heading"
 
 // Other products from the same category (falls back to the same collection).

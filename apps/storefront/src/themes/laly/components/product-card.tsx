@@ -6,18 +6,15 @@ import { convertToLocale } from "@lib/util/money"
 import { isPriceOnRequest } from "@lib/util/catalog"
 import { getProductPrice } from "@lib/util/get-product-price"
 import { HttpTypes } from "@medusajs/types"
+import type { ProductCardProps } from "@lib/theme/contract"
 import LocalizedClientLink from "@modules/common/components/localized-client-link"
 import PlaceholderImage from "@modules/common/icons/placeholder-image"
 import AddToCartButton from "@modules/laly/components/add-to-cart-button"
 import Countdown from "@modules/laly/components/countdown"
 import { intlLocale } from "@i18n/config"
-import BnplLine from "./bnpl-line"
+import BnplLine from "@modules/laly/components/product-card/bnpl-line"
 import { getLocale, getT } from "@i18n/server"
 import ProductToolButtons from "@modules/tools/components/product-tools"
-
-// Fields a product query must request for this card to render fully.
-export const PRODUCT_CARD_FIELDS =
-  "*variants.calculated_price,+variants.inventory_quantity,+variants.manage_inventory,+variants.allow_backorder,+metadata,+product_detail.*"
 
 const isInStock = (variant?: HttpTypes.StoreProductVariant) =>
   !!variant &&
@@ -29,12 +26,7 @@ export default async function ProductCard({
   product,
   priority = false,
   offerEndsAt,
-}: {
-  product: HttpTypes.StoreProduct
-  priority?: boolean
-  // End of the sale price list this product is in, for a real countdown.
-  offerEndsAt?: string
-}) {
+}: ProductCardProps) {
   const onRequest = isPriceOnRequest(product)
   const [t, locale, bnpl] = await Promise.all([
     getT(),
