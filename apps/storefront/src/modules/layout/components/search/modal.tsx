@@ -18,7 +18,7 @@ export default function SearchModal({ isOpen, close, children }: { isOpen: boole
           leaveFrom="opacity-100"
           leaveTo="opacity-0"
         >
-          <div className="fixed inset-0 bg-[#0B333B]/55 backdrop-blur-sm" />
+          <div className="fixed inset-0 bg-laly-deep/55 backdrop-blur-sm" />
         </Transition.Child>
         <div className="fixed inset-0 small:flex small:items-start small:justify-center small:px-6 small:pt-[8vh]">
           <Transition.Child

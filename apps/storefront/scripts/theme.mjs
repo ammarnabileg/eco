@@ -19,14 +19,9 @@ const REPO = path.resolve(ROOT, "../..")
 const THEMES = path.join(ROOT, "src", "themes")
 const { CONTRACT_VERSION } = createRequire(import.meta.url)("../theme.config.js")
 const NAME_RE = /^[a-z][a-z0-9-]{1,39}$/
-const REQUIRED = [
-  "theme.json",
-  "index.ts",
-  "fonts.ts",
-  "components/logo.tsx",
-  "components/product-card.tsx",
-  "components/footer.tsx",
-]
+const REQUIRED = ["theme.json", "index.ts", "fonts.ts"]
+// One per slot in src/lib/theme/contract.ts, as <slot>.tsx or <slot>/index.tsx.
+const SLOTS = ["logo", "product-card", "header", "hero", "footer"]
 const ALLOWED_EXT = new Set([
   ".ts", ".tsx", ".json", ".css", ".md", ".svg", ".png", ".jpg", ".jpeg", ".webp", ".avif", ".woff2",
 ])
@@ -65,6 +60,10 @@ function validate(dir, name) {
   const errors = []
   for (const f of REQUIRED) {
     if (!fs.existsSync(path.join(dir, f))) errors.push(`missing ${f}`)
+  }
+  for (const slot of SLOTS) {
+    const found = [`components/${slot}.tsx`, `components/${slot}/index.tsx`].some((f) => fs.existsSync(path.join(dir, f)))
+    if (!found) errors.push(`missing components/${slot}.tsx (or components/${slot}/index.tsx)`)
   }
   let manifest
   try {

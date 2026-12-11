@@ -1,7 +1,7 @@
 # Themes
 
 A theme is the look of a storefront: colours, radius, shadow, fonts, and a few
-components (logo, product card, footer). Everything else — cart, checkout,
+components (header, logo, home hero, product card, footer). Everything else — cart, checkout,
 payments, instalments, search, translations, order tracking, data loading — is
 the **core** and is the same for every store. A theme draws; it does not decide
 what a customer can buy, pay or see about an order.
@@ -20,7 +20,9 @@ src/themes/<name>/
 ├── index.ts                # type-checks the components against the contract
 ├── fonts.ts                # font CSS imports (bundled, no Google requests)
 └── components/
+    ├── header.tsx          # no props — the whole header, desktop and mobile
     ├── logo.tsx            # LogoProps
+    ├── hero/index.tsx      # HeroProps — home page hero (a slot may be a file or a folder)
     ├── product-card.tsx    # ProductCardProps
     └── footer.tsx          # no props
 ```
@@ -34,11 +36,19 @@ imports them as `@theme/components/<slot>`.
 |---|---|
 | `name` | Must equal the folder name. Lowercase letters, digits, dashes. |
 | `version` | `1.0.0` style. Bump it on every release you hand over. |
-| `contract` | Contract version the theme targets. Currently `1`. |
+| `contract` | Contract version the theme targets. Currently `2`. |
 | `tokens.colors` | Every key of the `laly` theme, as `#RRGGBB`. Used as Tailwind classes `bg-laly-teal`, `text-laly-ink`, … The `laly-` prefix is the token namespace for every theme, so class names never change between themes. |
 | `tokens.radius` | `card` and `btn` → `rounded-card`, `rounded-btn`. |
 | `tokens.shadow` | `shadow-laly`. |
 | `tokens.fonts` | `sans` (Arabic + UI) and `latin` (`font-latin`). Load the files in `fonts.ts`. |
+
+Two gradients are built from the colour tokens: `bg-laly-deep-grad` (dark
+surfaces: mobile header, page banners) and `bg-laly-hero` (home hero). The
+on-dark text colour is `text-laly-on-deep`, text on the sand accent is
+`text-laly-on-sand`, long-form body text is `text-laly-body`.
+
+Colours that belong to other brands stay fixed whatever the theme: WhatsApp
+green, the KNET / Taly / Deema marks.
 
 Colour tokens also feed the Medusa UI variables used by the older starter
 pages (account, checkout), so those follow the theme too.
@@ -105,3 +115,7 @@ theme under `src/themes/`, and note the change here.
 ### Contract history
 
 - **1** — Logo, ProductCard, Footer; colour/radius/shadow/font tokens.
+- **2** — adds the Header and Hero slots and the colour tokens `deep-0`,
+  `deep-glow`, `on-deep`, `on-sand`, `body`. To upgrade a v1 theme, copy
+  `components/header.tsx` and `components/hero/` from `laly`, add the five
+  colours to `theme.json`, and set `"contract": 2`.

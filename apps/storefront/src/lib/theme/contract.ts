@@ -1,3 +1,4 @@
+import type { HeroSlide } from "@lib/data/content"
 import type { HttpTypes } from "@medusajs/types"
 
 /**
@@ -8,7 +9,7 @@ import type { HttpTypes } from "@medusajs/types"
  * Bump THEME_CONTRACT_VERSION when a slot is added or a prop changes, and say
  * what changed in docs/THEMES.md: every theme declares the version it targets.
  */
-export const THEME_CONTRACT_VERSION = 1
+export const THEME_CONTRACT_VERSION = 2
 
 export type LogoProps = {
   // White wordmark for dark backgrounds (mobile header).
@@ -23,10 +24,19 @@ export type ProductCardProps = {
   offerEndsAt?: string
 }
 
+export type HeroProps = {
+  // Hero slides from the admin's store content.
+  slides: HeroSlide[]
+}
+
 type Slot<P> = (props: P) => React.ReactNode | Promise<React.ReactNode>
 
 export type ThemeSlots = {
   Logo: Slot<LogoProps>
   ProductCard: Slot<ProductCardProps>
+  // The whole site header, desktop and mobile. Search, cart, language
+  // switch and mobile bar are core components the header places.
+  Header: Slot<Record<string, never>>
+  Hero: Slot<HeroProps>
   Footer: Slot<Record<string, never>>
 }

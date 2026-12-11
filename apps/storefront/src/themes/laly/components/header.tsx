@@ -4,7 +4,7 @@ import LocalizedClientLink from "@modules/common/components/localized-client-lin
 import CartButton from "@modules/layout/components/cart-button"
 import Search from "@modules/layout/components/search"
 import Icon from "@modules/laly/components/icon"
-import Logo from "@theme/components/logo"
+import Logo from "./logo"
 import LocaleSwitch from "@modules/layout/components/locale-switch"
 import MobileBar from "@modules/layout/components/mobile-bar"
 import { getStoreContent } from "@lib/data/content"
@@ -25,7 +25,7 @@ const NAV_LINKS = [
   { href: "/collections/best-sellers", label: "layout.nav_best_sellers" },
 ]
 
-export default async function Nav() {
+export default async function Header() {
   const [{ settings }, t, locale, allCategories, allBrands] = await Promise.all([
     getStoreContent(),
     getT(),
@@ -46,7 +46,7 @@ export default async function Nav() {
 
   return (
     <>
-      <div className="hidden small:block bg-laly-deep text-[#BFD8DD] text-xs">
+      <div className="hidden small:block bg-laly-deep text-laly-on-deep text-xs">
         <div className="content-container flex items-center justify-between h-[38px]">
           <div className="flex items-center gap-5">
             <span className="flex items-center gap-1.5">
@@ -77,7 +77,7 @@ export default async function Nav() {
 
       <div className="sticky top-0 inset-x-0 z-50">
         {/* Phones: dark app bar (logo on the tab screens, back + title elsewhere). Desktop: white bar. */}
-        <header className="bg-[linear-gradient(160deg,#0A2A31_0%,#0B333B_55%,#0E4652_100%)] text-white small:bg-none small:bg-white small:text-laly-ink small:border-b small:border-laly-line">
+        <header className="bg-laly-deep-grad text-white small:bg-none small:bg-white small:text-laly-ink small:border-b small:border-laly-line">
           <nav className="content-container flex items-center gap-2 small:gap-7 h-14 small:h-[82px]">
             <div className="small:hidden flex flex-1 min-w-0 items-center gap-2">
               <MobileBar

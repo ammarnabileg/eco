@@ -21,10 +21,10 @@ export default async function PageBanner({
   const t = await getT()
   return (
     <>
-      <section className="hidden small:block bg-[linear-gradient(160deg,#0A2A31_0%,#0B333B_46%,#0E4652_100%)] text-white">
+      <section className="hidden small:block bg-laly-deep-grad text-white">
         <div className="content-container py-10 flex items-center gap-8">
           <div className="flex-1 min-w-0">
-            <nav aria-label={t("layout.breadcrumb")} className="text-[12.5px] text-[#B9D3D8]">
+            <nav aria-label={t("layout.breadcrumb")} className="text-[12.5px] text-laly-on-deep">
               <ol className="flex items-center gap-2">
                 {[{ href: "/", label: t("layout.home") }, ...trail].map((item) => (
                   <li key={item.href} className="flex items-center gap-2">
@@ -40,7 +40,7 @@ export default async function PageBanner({
               </ol>
             </nav>
             <h1 className="mt-3 text-[36px] font-extrabold leading-tight">{title}</h1>
-            {intro && <p className="mt-3 max-w-2xl text-[15.5px] leading-7 text-[#B9D3D8]">{intro}</p>}
+            {intro && <p className="mt-3 max-w-2xl text-[15.5px] leading-7 text-laly-on-deep">{intro}</p>}
           </div>
           {aside}
         </div>

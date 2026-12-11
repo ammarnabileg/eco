@@ -140,7 +140,7 @@ export function contentPageRoute(slug: string) {
                 </div>
                 <LocalizedClientLink
                   href="/contact"
-                  className="inline-flex items-center gap-2 rounded-btn bg-laly-sand hover:bg-laly-sand-d text-[#26200D] font-bold text-sm px-5 py-3 transition-colors"
+                  className="inline-flex items-center gap-2 rounded-btn bg-laly-sand hover:bg-laly-sand-d text-laly-on-sand font-bold text-sm px-5 py-3 transition-colors"
                 >
                   {t("pages.contact_title")}
                 </LocalizedClientLink>

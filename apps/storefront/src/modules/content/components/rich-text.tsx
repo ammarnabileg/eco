@@ -29,7 +29,7 @@ function Parts({ parts }: { parts: Inline[] }) {
 
 export default function RichText({ blocks }: { blocks: Block[] }) {
   return (
-    <div className="text-[15px] small:text-base leading-8 text-[#3B5158]">
+    <div className="text-[15px] small:text-base leading-8 text-laly-body">
       {blocks.map((b, i) => {
         switch (b.type) {
           case "h2":

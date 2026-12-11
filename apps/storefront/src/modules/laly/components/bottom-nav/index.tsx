@@ -52,7 +52,7 @@ export default function BottomNav({ cartCount }: { cartCount: number }) {
                 <span className="relative">
                   <Icon name={item.icon} size={22} />
                   {item.href === "/cart" && cartCount > 0 && (
-                    <span className="absolute -top-1.5 -end-2 min-w-[17px] h-[17px] px-1 rounded-full bg-laly-sand text-[#26200D] text-[10px] font-extrabold flex items-center justify-center">
+                    <span className="absolute -top-1.5 -end-2 min-w-[17px] h-[17px] px-1 rounded-full bg-laly-sand text-laly-on-sand text-[10px] font-extrabold flex items-center justify-center">
                       {cartCount}
                     </span>
                   )}

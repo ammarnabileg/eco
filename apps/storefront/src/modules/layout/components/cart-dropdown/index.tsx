@@ -96,7 +96,7 @@ const CartDropdown = ({
           >
             <Icon name="cart" size={22} />
             {totalItems > 0 && (
-              <span className="absolute top-0 -end-0.5 min-w-[18px] h-[18px] px-1 rounded-full bg-laly-sand text-[#26200D] text-[10.5px] font-extrabold flex items-center justify-center border-2 border-white">
+              <span className="absolute top-0 -end-0.5 min-w-[18px] h-[18px] px-1 rounded-full bg-laly-sand text-laly-on-sand text-[10.5px] font-extrabold flex items-center justify-center border-2 border-white">
                 {totalItems}
               </span>
             )}

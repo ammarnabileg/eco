@@ -41,7 +41,7 @@ export default function HeroCarousel({
   const ctaLabel = localize(slide, "cta_label", locale) || t("home.hero_cta_default")
   const ctaUrl = slide.cta_url || "/store"
   const ctaClass =
-    "inline-flex items-center gap-2 rounded-btn bg-laly-sand hover:bg-laly-sand-d text-[#26200D] font-bold text-sm px-5 py-3 transition-colors"
+    "inline-flex items-center gap-2 rounded-btn bg-laly-sand hover:bg-laly-sand-d text-laly-on-sand font-bold text-sm px-5 py-3 transition-colors"
 
   // `onLight`: the dots sit on the page background on phones (banner slides).
   const dots = (onLight = false) =>
@@ -92,7 +92,7 @@ export default function HeroCarousel({
         onMouseLeave={() => setPaused(false)}
         onFocus={() => setPaused(true)}
         onBlur={() => setPaused(false)}
-        className="small:bg-[linear-gradient(160deg,#0A2A31_0%,#0B333B_46%,#0E4652_100%)] px-4 pt-4 small:px-0 small:pt-10 small:pb-12"
+        className="small:bg-laly-deep-grad px-4 pt-4 small:px-0 small:pt-10 small:pb-12"
       >
         <div className="content-container !px-0 small:!px-6 flex flex-col items-center">
           {ctaUrl.startsWith("/") ? (
@@ -118,9 +118,9 @@ export default function HeroCarousel({
       onMouseLeave={() => setPaused(false)}
       onFocus={() => setPaused(true)}
       onBlur={() => setPaused(false)}
-      className="small:relative small:bg-[radial-gradient(1100px_520px_at_18%_-10%,#12525F_0%,transparent_55%),linear-gradient(160deg,#0A2A31_0%,#0B333B_46%,#0E4652_100%)] small:pt-16 small:pb-24 px-4 pt-4 small:px-0"
+      className="small:relative small:bg-laly-hero small:pt-16 small:pb-24 px-4 pt-4 small:px-0"
     >
-      <div className="content-container !px-0 small:!px-6 grid small:grid-cols-[1fr_1.08fr] gap-8 items-center rounded-[18px] small:rounded-none overflow-hidden bg-[linear-gradient(160deg,#0A2A31_0%,#0B333B_46%,#0E4652_100%)] small:bg-none p-5 small:p-0 text-white">
+      <div className="content-container !px-0 small:!px-6 grid small:grid-cols-[1fr_1.08fr] gap-8 items-center rounded-[18px] small:rounded-none overflow-hidden bg-laly-deep-grad small:bg-none p-5 small:p-0 text-white">
         <div key={slide.id} className="animate-fade-in-top" aria-live="polite">
           {eyebrow && (
             <span className="inline-flex items-center gap-2 rounded-full border border-laly-sand/40 bg-laly-sand/10 text-laly-sand text-[11.5px] small:text-xs font-bold px-3 py-1.5">
@@ -133,7 +133,7 @@ export default function HeroCarousel({
             {highlight && <span className="text-laly-sand">{highlight}</span>}
           </h1>
           {subtitle && (
-            <p className="mt-3 text-[13.5px] small:text-[15.5px] text-[#B9D3D8] max-w-[430px] leading-7">
+            <p className="mt-3 text-[13.5px] small:text-[15.5px] text-laly-on-deep max-w-[430px] leading-7">
               {subtitle}
             </p>
           )}

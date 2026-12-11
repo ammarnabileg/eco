@@ -41,7 +41,7 @@ export default async function Footer() {
 
   // Phones get these links on the account tab instead, like the app design.
   return (
-    <footer className="hidden small:block bg-laly-deep text-[#B9D3D8] mt-16">
+    <footer className="hidden small:block bg-laly-deep text-laly-on-deep mt-16">
       <div className="content-container grid gap-10 py-12 small:py-14 small:grid-cols-[1.4fr_1fr_1fr_1.2fr]">
         <div>
           <Logo inverted withTagline={false} />

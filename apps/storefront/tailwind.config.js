@@ -52,6 +52,11 @@ module.exports = {
         card: tokens.radius.card,
         btn: tokens.radius.btn,
       },
+      // Dark brand surfaces (hero, page banners, mobile header), from tokens.
+      backgroundImage: {
+        "laly-deep-grad": `linear-gradient(160deg,${tokens.colors["deep-0"]} 0%,${tokens.colors.deep} 46%,${tokens.colors["deep-2"]} 100%)`,
+        "laly-hero": `radial-gradient(1100px 520px at 18% -10%,${tokens.colors["deep-glow"]} 0%,transparent 55%),linear-gradient(160deg,${tokens.colors["deep-0"]} 0%,${tokens.colors.deep} 46%,${tokens.colors["deep-2"]} 100%)`,
+      },
       maxWidth: {
         "8xl": "100rem",
       },

@@ -9,7 +9,7 @@ import { getT } from "@i18n/server"
 import Brands from "@modules/home/components/brands"
 import CategoryTiles from "@modules/home/components/category-tiles"
 import ForYou from "@modules/home/components/for-you"
-import Hero from "@modules/home/components/hero"
+import Hero from "@theme/components/hero"
 import InstallCta from "@modules/home/components/install-cta"
 import ProductSection from "@modules/home/components/product-section"
 import TrustStrip from "@modules/home/components/trust-strip"
@@ -46,7 +46,7 @@ export default async function Home(props: {
 
   return (
     <div className="pb-4">
-      <Hero slides={content.hero_slides} whatsapp={content.settings.whatsapp} />
+      <Hero slides={content.hero_slides} />
       <TrustStrip badges={content.trust_badges} />
       <ForYou region={region} offerEnds={offerEnds} />
       <CategoryTiles categories={categories} />
