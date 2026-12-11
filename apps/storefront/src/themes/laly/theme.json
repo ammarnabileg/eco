@@ -1,8 +1,12 @@
 {
   "name": "laly",
   "label": "Laly",
+  "store": {
+    "ar": "Laly",
+    "en": "Laly"
+  },
   "version": "1.0.0",
-  "contract": 2,
+  "contract": 3,
   "tokens": {
     "colors": {
       "teal": "#0E7C8A",

@@ -19,7 +19,7 @@ const REPO = path.resolve(ROOT, "../..")
 const THEMES = path.join(ROOT, "src", "themes")
 const { CONTRACT_VERSION } = createRequire(import.meta.url)("../theme.config.js")
 const NAME_RE = /^[a-z][a-z0-9-]{1,39}$/
-const REQUIRED = ["theme.json", "index.ts", "fonts.ts"]
+const REQUIRED = ["theme.json", "index.ts", "fonts.ts", "messages.ts"]
 // One per slot in src/lib/theme/contract.ts, as <slot>.tsx or <slot>/index.tsx.
 const SLOTS = ["logo", "product-card", "header", "hero", "footer"]
 const ALLOWED_EXT = new Set([
@@ -77,6 +77,12 @@ function validate(dir, name) {
       errors.push(`targets contract ${manifest.contract}, this storefront provides ${CONTRACT_VERSION}`)
     }
     if (!/^\d+\.\d+\.\d+$/.test(manifest.version ?? "")) errors.push("version must look like 1.0.0")
+    for (const locale of ["ar", "en"]) {
+      const store = manifest.store?.[locale]
+      if (typeof store !== "string" || !store.trim() || store.length > 60) {
+        errors.push(`store.${locale} must be the store's name (1-60 characters)`)
+      }
+    }
     const colors = manifest.tokens?.colors ?? {}
     const laly = JSON.parse(fs.readFileSync(path.join(THEMES, "laly", "theme.json"), "utf8"))
     for (const key of Object.keys(laly.tokens.colors)) {
@@ -145,8 +151,16 @@ function cmdNew(name) {
   fs.cpSync(path.join(THEMES, from), dest, { recursive: true })
   const manifestPath = path.join(dest, "theme.json")
   const manifest = JSON.parse(fs.readFileSync(manifestPath, "utf8"))
-  Object.assign(manifest, { name, label: name, version: "0.1.0" })
+  Object.assign(manifest, { name, label: name, store: { ar: name, en: name }, version: "0.1.0" })
   fs.writeFileSync(manifestPath, JSON.stringify(manifest, null, 2) + "\n")
+  // The copied store's own wording (titles, SEO descriptions) is not this
+  // store's: start from the core text and add overrides deliberately.
+  fs.writeFileSync(
+    path.join(dest, "messages.ts"),
+    'import type { ThemeMessages } from "@lib/theme/contract"\n\n' +
+      "// Store-specific text that replaces core keys, e.g. { ar: { pages: { home_title: \"…\" } } }.\n" +
+      "const messages: ThemeMessages = {}\n\nexport default messages\n"
+  )
   console.log(`✓ created src/themes/${name} from ${from}`)
   console.log(`  run it: STORE_THEME=${name} pnpm dev`)
 }

@@ -60,7 +60,7 @@
   "gateway_redirect_note": "You'll go to the secure payment page, then return to the store to confirm your order.",
   "gateway_start_failed": "Couldn't start payment with this method right now. Try again or choose another payment method.",
   "review_title": "Review order",
-  "review_terms": "By clicking \"Place order\", you confirm that you have read, understood and accepted the Terms of Use, Terms of Sale and Returns Policy, and that you have read Laly's Privacy Policy.",
+  "review_terms": "By clicking \"Place order\", you confirm that you have read, understood and accepted the Terms of Use, Terms of Sale and Returns Policy, and that you have read {store}'s Privacy Policy.",
   "add_discount": "Add a discount code",
   "discount_code": "Discount code",
   "apply": "Apply",

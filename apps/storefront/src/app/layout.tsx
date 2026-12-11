@@ -3,6 +3,7 @@ import { getBaseURL } from "@lib/util/env"
 import { IntegrationsProvider } from "@modules/common/components/integrations/context"
 import IntegrationScripts from "@modules/common/components/integrations/scripts"
 import { Metadata } from "next"
+import { storeName } from "@lib/theme/store"
 
 import { LOCALES } from "@i18n/config"
 import { I18nProvider } from "@i18n/client"
@@ -17,7 +18,7 @@ export async function generateMetadata(): Promise<Metadata> {
     metadataBase: new URL(getBaseURL()),
     title: {
       default: t("layout.site_title"),
-      template: "%s | Laly",
+      template: `%s | ${storeName(await getLocale())}`,
     },
     description: t("layout.store_description"),
     // Canonical and hreflang links for every page; pages may override.

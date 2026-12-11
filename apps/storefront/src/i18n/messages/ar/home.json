@@ -16,7 +16,7 @@
   "greeting": "أهلاً {name}",
   "greeting_no_name": "أهلاً بيك",
   "last_order": "آخر طلب #{number}:",
-  "welcome_back": "نورت Laly تاني.",
+  "welcome_back": "نورت {store} تاني.",
   "track_order": "تتبع الطلب",
   "my_account": "حسابي",
   "continue_title": "كمّل من حيث وقفت",

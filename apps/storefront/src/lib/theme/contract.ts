@@ -9,7 +9,7 @@ import type { HttpTypes } from "@medusajs/types"
  * Bump THEME_CONTRACT_VERSION when a slot is added or a prop changes, and say
  * what changed in docs/THEMES.md: every theme declares the version it targets.
  */
-export const THEME_CONTRACT_VERSION = 2
+export const THEME_CONTRACT_VERSION = 3
 
 export type LogoProps = {
   // White wordmark for dark backgrounds (mobile header).
@@ -28,6 +28,9 @@ export type HeroProps = {
   // Hero slides from the admin's store content.
   slides: HeroSlide[]
 }
+
+// Per-language overrides of core translation keys: { ar: { pages: { key: "…" } } }.
+export type ThemeMessages = Partial<Record<"ar" | "en", Record<string, Record<string, string>>>>
 
 type Slot<P> = (props: P) => React.ReactNode | Promise<React.ReactNode>
 

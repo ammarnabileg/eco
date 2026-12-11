@@ -2,6 +2,7 @@ import { Metadata } from "next"
 import { notFound } from "next/navigation"
 import { localePath, LOCALES, Locale } from "@i18n/config"
 import { getLocale } from "@i18n/server"
+import { storeName } from "@lib/theme/store"
 import { getProductSpecs } from "@lib/data/catalog"
 import { getStoreContent } from "@lib/data/content"
 import { CATALOG_PRODUCT_FIELDS } from "@lib/util/catalog"
@@ -72,7 +73,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
       ),
     },
     openGraph: {
-      title: `${title} | Laly`,
+      title: `${title} | ${storeName(locale)}`,
       description,
       images: product.thumbnail ? [product.thumbnail] : [],
     },

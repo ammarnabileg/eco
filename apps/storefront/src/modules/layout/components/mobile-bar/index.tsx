@@ -5,7 +5,8 @@ import { ReactNode, useEffect, useState } from "react"
 
 import { LOCALES } from "@i18n/config"
 import Icon from "@modules/laly/components/icon"
-import { useT } from "@i18n/client"
+import { useLocale, useT } from "@i18n/client"
+import { storeName } from "@lib/theme/store"
 
 // The tabs of the bottom navigation show the logo; every other screen shows
 // a back arrow and its own title, like the phone design.
@@ -22,6 +23,7 @@ export default function MobileBar({
   searchButton?: ReactNode
 }) {
   const t = useT()
+  const locale = useLocale()
   const pathname = usePathname()
   const router = useRouter()
   const { countryCode } = useParams()
@@ -30,15 +32,19 @@ export default function MobileBar({
   const root = ROOTS.includes(path)
   const [title, setTitle] = useState("")
 
-  // The page title comes from the page's own metadata ("Title | Laly").
+  // The page title comes from the page's own metadata ("Title | Store").
+  const suffix = ` | ${storeName(locale)}`
   useEffect(() => {
-    const read = () => setTitle(document.title.replace(/\s*\|\s*Laly\s*$/, ""))
+    const read = () => {
+      const full = document.title.trim()
+      setTitle(full.endsWith(suffix) ? full.slice(0, -suffix.length) : full)
+    }
     read()
     const el = document.querySelector("title")
     const watcher = new MutationObserver(read)
     if (el) watcher.observe(el, { childList: true, characterData: true, subtree: true })
     return () => watcher.disconnect()
-  }, [pathname])
+  }, [pathname, suffix])
 
   if (root) {
     return (

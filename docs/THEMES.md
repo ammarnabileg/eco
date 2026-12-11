@@ -19,6 +19,7 @@ src/themes/<name>/
 ├── theme.json              # name, label, version, contract, design tokens
 ├── index.ts                # type-checks the components against the contract
 ├── fonts.ts                # font CSS imports (bundled, no Google requests)
+├── messages.ts             # store-specific wording that replaces core text keys
 └── components/
     ├── header.tsx          # no props — the whole header, desktop and mobile
     ├── logo.tsx            # LogoProps
@@ -35,12 +36,31 @@ imports them as `@theme/components/<slot>`.
 | Field | Meaning |
 |---|---|
 | `name` | Must equal the folder name. Lowercase letters, digits, dashes. |
+| `store` | The store's name per language, `{ "ar": "…", "en": "…" }`. Fills `{store}` in every core text (titles, copyright, SEO descriptions) and the browser-tab suffix. |
 | `version` | `1.0.0` style. Bump it on every release you hand over. |
-| `contract` | Contract version the theme targets. Currently `2`. |
+| `contract` | Contract version the theme targets. Currently `3`. |
 | `tokens.colors` | Every key of the `laly` theme, as `#RRGGBB`. Used as Tailwind classes `bg-laly-teal`, `text-laly-ink`, … The `laly-` prefix is the token namespace for every theme, so class names never change between themes. |
 | `tokens.radius` | `card` and `btn` → `rounded-card`, `rounded-btn`. |
 | `tokens.shadow` | `shadow-laly`. |
 | `tokens.fonts` | `sans` (Arabic + UI) and `latin` (`font-latin`). Load the files in `fonts.ts`. |
+
+### messages.ts
+
+Core text lives in `src/i18n/messages/<lang>/<namespace>.json` and says
+`{store}` wherever the store's name goes. A theme replaces individual keys
+with wording that is true for that store only, e.g. an SEO description that
+names its product lines:
+
+```ts
+const messages: ThemeMessages = {
+  ar: { pages: { home_title: "Acme — كل حاجة للمطبخ في الكويت" } },
+  en: { pages: { home_title: "Acme — everything for your kitchen in Kuwait" } },
+}
+```
+
+Never write claims there that the business has not confirmed (warranty,
+delivery times, "authorized dealer", stock). `pnpm theme new` starts a theme
+with no overrides, so a copy of `laly` never inherits Laly's wording.
 
 Two gradients are built from the colour tokens: `bg-laly-deep-grad` (dark
 surfaces: mobile header, page banners) and `bg-laly-hero` (home hero). The
@@ -119,3 +139,5 @@ theme under `src/themes/`, and note the change here.
   `deep-glow`, `on-deep`, `on-sand`, `body`. To upgrade a v1 theme, copy
   `components/header.tsx` and `components/hero/` from `laly`, add the five
   colours to `theme.json`, and set `"contract": 2`.
+- **3** — adds `messages.ts` (required; may export `{}`) and `store` in
+  `theme.json`. Core text now says `{store}` instead of "Laly".

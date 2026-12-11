@@ -5,7 +5,7 @@ const fs = require("fs")
 const path = require("path")
 
 const THEMES_DIR = path.join(__dirname, "src", "themes")
-const CONTRACT_VERSION = 2
+const CONTRACT_VERSION = 3
 
 function activeTheme() {
   const name = process.env.STORE_THEME || "laly"

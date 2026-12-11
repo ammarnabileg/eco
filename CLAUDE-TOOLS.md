@@ -103,6 +103,7 @@ decimals.
 - `STORE_THEME` (a build arg) selects `src/themes/<name>`. Contract v2 slots: Header, Logo, Hero, ProductCard and Footer, plus colour/radius/shadow/font tokens and two gradient classes.
 - The owner wanted WordPress-style uploads of theme code from the admin. Refused: theme code runs on the server. A theme always goes through `pnpm theme install`, review, commit and deploy.
 - No Laly colours are hard-coded outside themes, except other brands' colours (WhatsApp, KNET, Taly, Deema) and the starter's illustrations.
+- Store name: `store` in theme.json fills `{store}` in core messages (`{brand}` is already taken for the product brand). Laly-specific SEO wording lives in `src/themes/laly/messages.ts`. Never write "Laly" in core text.
 - `bg-laly-deep` is a solid colour; the gradient is `bg-laly-deep-grad`. Never give a backgroundImage key the same name as a colour token: the class would emit both properties.
 - After a dev run against a stub backend, clear `.next/cache` before `next build`: stale fetch cache breaks the sitemap prerender.
 

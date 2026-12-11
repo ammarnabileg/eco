@@ -16,7 +16,7 @@
   "greeting": "Hi {name}",
   "greeting_no_name": "Welcome",
   "last_order": "Last order #{number}:",
-  "welcome_back": "Good to see you at Laly again.",
+  "welcome_back": "Good to see you at {store} again.",
   "track_order": "Track order",
   "my_account": "My account",
   "continue_title": "Pick up where you left off",

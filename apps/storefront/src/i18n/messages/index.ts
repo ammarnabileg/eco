@@ -1,5 +1,7 @@
 import type { Locale } from "../config"
 import type { Messages } from "../translate"
+import { storeName } from "@lib/theme/store"
+import themeMessages from "@theme/messages"
 
 // Messages are grouped by namespace: one JSON file per area of the store.
 // Every language has the same files; a new namespace is added to each.
@@ -28,7 +30,21 @@ import enService from "./en/service.json"
 import enAftersales from "./en/aftersales.json"
 import enTools from "./en/tools.json"
 
-export const MESSAGES: Record<Locale, Messages> = {
+const CORE: Record<Locale, Messages> = {
   ar: { layout: arLayout, home: arHome, catalog: arCatalog, pages: arPages, product: arProduct, cart: arCart, checkout: arCheckout, order: arOrder, account: arAccount, service: arService, aftersales: arAftersales, tools: arTools },
   en: { layout: enLayout, home: enHome, catalog: enCatalog, pages: enPages, product: enProduct, cart: enCart, checkout: enCheckout, order: enOrder, account: enAccount, service: enService, aftersales: enAftersales, tools: enTools },
 }
+
+// The active theme's wording replaces core keys it lists, then {store} is
+// filled with the theme's store name in that language.
+function withTheme(locale: Locale): Messages {
+  const name = storeName(locale)
+  const out: Messages = {}
+  for (const [ns, keys] of Object.entries(CORE[locale])) {
+    const merged = { ...keys, ...themeMessages[locale]?.[ns] }
+    out[ns] = Object.fromEntries(Object.entries(merged).map(([k, v]) => [k, v.replaceAll("{store}", name)]))
+  }
+  return out
+}
+
+export const MESSAGES: Record<Locale, Messages> = { ar: withTheme("ar"), en: withTheme("en") }
