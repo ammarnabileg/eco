@@ -10,9 +10,12 @@ import { useT } from "@i18n/client"
 export default function AddToCartButton({
   variantId,
   disabled,
+  compact = false,
 }: {
   variantId?: string
   disabled?: boolean
+  // A round icon-only button (product cards); the label stays for screen readers.
+  compact?: boolean
 }) {
   const t = useT()
   const { countryCode } = useParams() as { countryCode: string }
@@ -50,17 +53,23 @@ export default function AddToCartButton({
       onClick={handleClick}
       disabled={disabled || isPending || !variantId}
       aria-live="polite"
-      className={`w-full h-10 rounded-btn flex items-center justify-center gap-2 text-[13px] font-bold transition-colors disabled:cursor-not-allowed ${
+      aria-label={compact ? label : undefined}
+      title={compact ? label : undefined}
+      className={`${
+        compact ? "w-9 h-9 small:w-10 small:h-10 shrink-0 rounded-full" : "w-full h-10 rounded-btn gap-2 text-[13px] font-bold"
+      } flex items-center justify-center transition-colors disabled:cursor-not-allowed ${
         state === "added"
           ? "bg-laly-green text-white"
           : disabled
             ? "bg-laly-line text-laly-faint"
-            : "bg-laly-teal-soft text-laly-teal hover:bg-laly-teal hover:text-white"
+            : compact
+              ? "bg-laly-teal text-white hover:bg-laly-teal-d"
+              : "bg-laly-teal-soft text-laly-teal hover:bg-laly-teal hover:text-white"
       }`}
       data-testid="add-product-button"
     >
-      <Icon name={state === "added" ? "check" : "cart"} size={17} />
-      {label}
+      <Icon name={state === "added" ? "check" : "cart"} size={compact ? 18 : 17} />
+      {!compact && label}
     </button>
   )
 }

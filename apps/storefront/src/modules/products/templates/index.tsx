@@ -14,6 +14,7 @@ import Icon from "@modules/laly/components/icon"
 import Gallery from "@modules/products/components/gallery"
 import ProductActions from "@modules/products/components/product-actions"
 import ProductDetails from "@modules/products/components/product-details"
+import KeySpecs from "@modules/products/components/key-specs"
 import ProductJsonLd from "@modules/products/components/product-json-ld"
 import ProductVideo from "@modules/products/components/product-video"
 import RelatedProducts from "@modules/products/components/related-products"
@@ -177,6 +178,7 @@ export default async function ProductTemplate({
           <ProductVideo product={product} />
           {header}
           {actions}
+          <KeySpecs groups={specGroups} locale={locale} />
           <ProductDetails
             product={product}
             badges={badges}
@@ -195,6 +197,7 @@ export default async function ProductTemplate({
             <div className="bg-white border border-laly-line rounded-card p-6 flex flex-col gap-6">
               {header}
               {actions}
+              <KeySpecs groups={specGroups} locale={locale} />
             </div>
             <ProductDetails
               product={product}

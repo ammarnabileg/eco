@@ -10,11 +10,11 @@ import { getListingBnpl } from "@lib/data/bnpl"
 import { BnplListing, EMPTY_BNPL_LISTING, bnplOffer } from "@lib/data/bnpl-offer"
 import { convertToLocale } from "@lib/util/money"
 import BnplLine from "@modules/laly/components/product-card/bnpl-line"
+import CardMedia from "@modules/laly/components/product-card/media"
+import ProductToolButtons from "@modules/tools/components/product-tools"
 import useSearchSettled from "@lib/hooks/use-search-settled"
 import LocalizedClientLink from "@modules/common/components/localized-client-link"
-import PlaceholderImage from "@modules/common/icons/placeholder-image"
 import SkeletonProductGrid from "@modules/skeletons/templates/skeleton-product-grid"
-import Image from "next/image"
 import SearchPagination from "./pagination"
 import HitPrice, { HitPricing, getHitPricing } from "./price"
 
@@ -57,48 +57,20 @@ const HitCard = ({
 
   return (
     <article
-      className="group h-full flex flex-col bg-white border border-laly-line rounded-card p-3 small:p-3.5 transition-shadow hover:shadow-laly"
+      className="group h-full flex flex-col bg-white border border-laly-line rounded-card p-2.5 small:p-3 transition-shadow hover:shadow-laly"
       data-testid="product-wrapper"
     >
-      <LocalizedClientLink
+      <CardMedia
         href={href}
-        className="relative block aspect-[4/3] rounded-[13px] bg-laly-bg overflow-hidden"
-        tabIndex={-1}
-        aria-hidden="true"
-      >
-        {hit.thumbnail ? (
-          <Image
-            src={hit.thumbnail}
-            alt=""
-            fill
-            priority={priority}
-            sizes="(max-width: 1024px) 50vw, 280px"
-            className="object-contain p-3 transition-transform duration-300 group-hover:scale-[1.04]"
-          />
-        ) : (
-          <span className="absolute inset-0 flex items-center justify-center">
-            <PlaceholderImage size={24} />
-          </span>
-        )}
-        {discount && (
-          <span
-            dir="ltr"
-            className="absolute top-2.5 start-2.5 rounded-full bg-laly-red text-white text-[11px] font-extrabold px-2 py-0.5"
-          >
-            -{discount}%
-          </span>
-        )}
-      </LocalizedClientLink>
+        image={hit.thumbnail}
+        tintKey={hit.objectID}
+        priority={priority}
+        brand={hit.brand}
+        discount={discount}
+        tools={<ProductToolButtons productId={hit.objectID} />}
+      />
 
-      <div className="flex flex-col flex-1 pt-3">
-        {hit.brand && (
-          <span
-            dir="ltr"
-            className="self-start mb-1 font-latin text-[11px] font-bold text-laly-teal"
-          >
-            {hit.brand}
-          </span>
-        )}
+      <div className="flex flex-col flex-1 pt-3 px-1">
         <h3 className="text-[13.5px] small:text-sm font-bold leading-snug line-clamp-2 min-h-[2.6em]">
           <LocalizedClientLink
             href={href}
