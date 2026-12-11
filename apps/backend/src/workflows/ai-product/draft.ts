@@ -8,6 +8,7 @@ import { attributesByCategory } from "../catalog/steps/product-attributes"
 import { newRunId } from "../ai/usage"
 import { aiText, parseJsonObject } from "./ai"
 import { fetchPage } from "./source"
+import { storeDescription, storeName } from "../../lib/store-identity"
 
 // First step of adding a product with AI: read the official page and write a
 // complete draft (Arabic and English copy, specs, SEO, FAQ), propose the
@@ -26,7 +27,7 @@ export type DraftInput = {
 
 type Query = { graph: (q: Record<string, unknown>) => Promise<{ data: unknown[] }> }
 
-const SYSTEM = `You write product listings for Laly, an electronics store in Kuwait (Arabic first, English second).
+const SYSTEM = `You write product listings for ${storeName()}, ${storeDescription()} (Arabic first, English second).
 Accuracy is everything: customers buy on these facts.
 
 Rules:

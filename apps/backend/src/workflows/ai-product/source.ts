@@ -2,6 +2,7 @@ import { lookup } from "node:dns/promises"
 import { isIP } from "node:net"
 
 import { MedusaError } from "@medusajs/framework/utils"
+import { storefrontOrigin } from "../../lib/store-identity"
 
 // Reading a manufacturer's product page: its text (for the facts) and its
 // images. Only public https addresses are fetched.
@@ -201,7 +202,7 @@ async function readLimited(res: Response, limit: number) {
 }
 
 const BROWSER_HEADERS = {
-  "User-Agent": "Mozilla/5.0 (compatible; LalyBot/1.0; +https://www.lalykw.com)",
+  "User-Agent": `Mozilla/5.0 (compatible; StoreBot/1.0; +${storefrontOrigin() || "https://www.lalykw.com"})`,
   Accept: "text/html,application/xhtml+xml,image/avif,image/webp,image/*,*/*;q=0.8",
   "Accept-Language": "en,ar;q=0.8",
 }

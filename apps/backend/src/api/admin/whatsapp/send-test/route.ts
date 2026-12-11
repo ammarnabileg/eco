@@ -16,6 +16,7 @@ import {
   whatsappSettings,
 } from "../../../../workflows/whatsapp";
 import { deliver } from "../../../../workflows/whatsapp/inbox";
+import { storeName } from "../../../../lib/store-identity"
 
 // Sends one sample of each message type. No text fallback here: the admin
 // should see whether the gateway and their phone accept buttons and cards.
@@ -38,7 +39,7 @@ export async function POST(
     await deliver(
       req.scope,
       phone,
-      { type: "text", text: "رسالة تجربة من متجر Laly ✅" },
+      { type: "text", text: `رسالة تجربة من متجر ${storeName("ar")} ✅` },
       { kind: "test" },
     );
   } else if (kind === "buttons") {
@@ -49,7 +50,7 @@ export async function POST(
         type: "buttons",
         title: "تجربة الأزرار",
         text: "كده هتظهر رسالة الطلب للعميل. اضغط أي زرار للتجربة (مش هيأثر على أي طلب).",
-        footer: "Laly",
+        footer: storeName("ar"),
         buttons: [
           { type: "reply", id: REPLY_CONFIRM, text: "✅ تأكيد الطلب" },
           { type: "reply", id: REPLY_CANCEL, text: "❌ إلغاء الطلب" },
@@ -91,14 +92,14 @@ export async function POST(
       phone,
       {
         type: "carousel",
-        body: "تجربة كروت المنتجات من Laly",
+        body: `تجربة كروت المنتجات من ${storeName("ar")}`,
         cards: products.map((p) => {
           const price = (p.variants ?? [])
             .flatMap((v) => v.prices ?? [])
             .find((x) => x.currency_code === "kwd")?.amount;
           return {
             body: p.title,
-            footer: price != null ? kwd(Number(price)) : "Laly",
+            footer: price != null ? kwd(Number(price)) : storeName("ar"),
             imageUrl: p.thumbnail as string,
             buttons: [
               {

@@ -40,6 +40,7 @@
    STOREFRONT_URL=https://laly.kw
    ```
    - من غير `/` في الآخر.
+   - لمتجر عميل جديد ضيف كمان `STORE_NAME` و`STORE_NAME_AR` و`STORE_DESCRIPTION` (لـ Laly سيبهم فاضيين). الأسهل: `pnpm new-client` بيكتبلك كل القيم في `clients/<العميل>/SETUP.md` (شوف `docs/THEMES.md`).
    - الباقي اختياري، ويتملى لما المفاتيح تيجي: KlickPay، وTaly، وDeema، وQuickBooks، وS3. التفاصيل في `docs/PAYMENTS.md` و`docs/QUICKBOOKS.md`.
    - كلمات السر بتتولّد لوحدها (`SERVICE_PASSWORD_*`، و`SERVICE_HEX_64_QUICKBOOKS`) ومبتتغيرش بين النشرات. **متغيرهاش بعد أول نشر:**
      - تغيير باسورد Postgres بعد ما الداتابيز اتعملت هيقطع الاتصال.

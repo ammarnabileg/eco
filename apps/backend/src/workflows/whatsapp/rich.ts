@@ -8,6 +8,7 @@ import { cartReminderText, kwd, normalizePhone, productsText } from "../../modul
 import WhatsAppModuleService from "../../modules/whatsapp/service"
 import { sendRich, storefrontUrl, WhatsAppSettings, whatsappSettings } from "./index"
 import { deliver } from "./inbox"
+import { storeName } from "../../lib/store-identity"
 
 const wa = (c: MedusaContainer) => c.resolve<WhatsAppModuleService>(WHATSAPP_MODULE)
 
@@ -73,12 +74,12 @@ export async function sendProducts(container: MedusaContainer, rawPhone: string,
   const products = (data as unknown as ProductRow[]).filter((p) => p.status === "published")
   if (!products.length) throw new MedusaError(MedusaError.Types.INVALID_DATA, "No published products to send")
   const rows = products.map((p) => ({ title: p.title, price: lowestKwd(p), url: storefrontUrl(`/products/${p.handle}`), image: absolute(p.thumbnail) }))
-  const body = note?.trim() || (rows.length > 1 ? "منتجات مختارة لك من Laly" : "منتج مختار لك من Laly")
+  const body = note?.trim() || (rows.length > 1 ? `منتجات مختارة لك من ${storeName("ar")}` : `منتج مختار لك من ${storeName("ar")}`)
   const cards = rows.map((r) =>
     r.image
       ? {
           body: r.title,
-          footer: r.price != null ? kwd(r.price) : "Laly",
+          footer: r.price != null ? kwd(r.price) : storeName("ar"),
           imageUrl: r.image,
           buttons: [{ type: "url" as const, text: "🛒 اشتري الآن", url: r.url }],
         }
@@ -159,13 +160,13 @@ export async function remindAbandonedCarts(container: MedusaContainer, now = Dat
         return image
           ? {
               body: `${i.product_title || i.title} × ${i.quantity}`,
-              footer: i.total != null ? kwd(Number(i.total)) : "Laly",
+              footer: i.total != null ? kwd(Number(i.total)) : storeName("ar"),
               imageUrl: image,
               buttons: [{ type: "url" as const, text: "✅ كمّل طلبك", url: link }],
             }
           : null
       })
-      if (cards.length > 1) await sendCards(container, settings, phone, "cart_reminder", "سلتك لسه مستنياك في Laly 🛒", cards, text)
+      if (cards.length > 1) await sendCards(container, settings, phone, "cart_reminder", `سلتك لسه مستنياك في ${storeName("ar")} 🛒`, cards, text)
       else await sendRich(container, settings, phone, "cart_reminder", text, { title: "سلتك مستنياك", buttons: [{ type: "url", text: "✅ كمّل طلبك", url: link }] })
       await saveCartReminderWorkflow(container).run({ input: { cart_id: cart.id, phone, status: "sent" } })
       sent++

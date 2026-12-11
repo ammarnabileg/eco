@@ -1,4 +1,5 @@
 import { createHmac, randomInt, timingSafeEqual } from "node:crypto"
+import { storeName } from "../../lib/store-identity"
 
 // WhatsApp texts and the small rules around them. Pure, unit-tested.
 
@@ -43,7 +44,7 @@ export function otpMatches(code: string, cartId: string, key: string, hash: stri
 export const kwd = (n: number) => `${Number(n).toFixed(3)} د.ك`
 
 export const welcomeText = (name: string | null) =>
-  `أهلاً${name ? ` ${name}` : ""} في Laly 👋\nتم إنشاء حسابك بنجاح. هنا هتوصلك تحديثات طلباتك، وتقدر تكلمنا في أي وقت على نفس الرقم.`
+  `أهلاً${name ? ` ${name}` : ""} في ${storeName("ar")} 👋\nتم إنشاء حسابك بنجاح. هنا هتوصلك تحديثات طلباتك، وتقدر تكلمنا في أي وقت على نفس الرقم.`
 
 export type OrderSummary = {
   display_id: number | string
@@ -57,7 +58,7 @@ export type OrderSummary = {
 export function orderText(o: OrderSummary) {
   const lines = o.items.map((i) => `• ${i.title} × ${i.quantity} — ${kwd(i.total)}`)
   return [
-    `شكراً لطلبك من Laly 🛍️`,
+    `شكراً لطلبك من ${storeName("ar")} 🛍️`,
     `رقم الطلب: #${o.display_id}`,
     ``,
     ...lines,
@@ -73,7 +74,7 @@ export function orderText(o: OrderSummary) {
 }
 
 export const otpText = (code: string) =>
-  `رمز التحقق لطلبك من Laly: *${code}*\nصالح لمدة 10 دقائق. لا تشاركه مع أي شخص.`
+  `رمز التحقق لطلبك من ${storeName("ar")}: *${code}*\nصالح لمدة 10 دقائق. لا تشاركه مع أي شخص.`
 
 export const confirmedText = (displayId: number | string) =>
   `تم تأكيد طلبك #${displayId} ✅ سنبلغك عند الشحن.`
@@ -84,7 +85,7 @@ export const cancelRequestedText = (displayId: number | string) =>
 export const cartReminderText = (name: string | null, items: { title: string; quantity: number }[], link: string) =>
   [
     `أهلاً${name ? ` ${name}` : ""} 👋`,
-    `لسه محتفظين لك بسلتك في Laly:`,
+    `لسه محتفظين لك بسلتك في ${storeName("ar")}:`,
     ...items.slice(0, 5).map((i) => `• ${i.title} × ${i.quantity}`),
     items.length > 5 ? `• و${items.length - 5} منتجات أخرى` : null,
     ``,

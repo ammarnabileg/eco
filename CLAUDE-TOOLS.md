@@ -104,6 +104,8 @@ decimals.
 - The owner wanted WordPress-style uploads of theme code from the admin. Refused: theme code runs on the server. A theme always goes through `pnpm theme install`, review, commit and deploy.
 - No Laly colours are hard-coded outside themes, except other brands' colours (WhatsApp, KNET, Taly, Deema) and the starter's illustrations.
 - Store name: `store` in theme.json fills `{store}` in core messages (`{brand}` is already taken for the product brand). Laly-specific SEO wording lives in `src/themes/laly/messages.ts`. Never write "Laly" in core text.
+- Backend store identity: `apps/backend/src/lib/store-identity.ts` (`STORE_NAME`, `STORE_NAME_AR`, `STORE_DESCRIPTION`; defaults are Laly's). Never hard-code "Laly" in backend messages or prompts.
+- `pnpm new-client <slug> …` creates the theme, `clients/<slug>/client.json` and `SETUP.md`. It touches no server. The owner chose not to give Claude Coolify API access.
 - `bg-laly-deep` is a solid colour; the gradient is `bg-laly-deep-grad`. Never give a backgroundImage key the same name as a colour token: the class would emit both properties.
 - After a dev run against a stub backend, clear `.next/cache` before `next build`: stale fetch cache breaks the sitemap prerender.
 

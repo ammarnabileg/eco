@@ -8,6 +8,7 @@ import {
 } from "@medusajs/framework/utils"
 
 import { buildGoogleFeed, FeedItem, FeedLang } from "../../../../lib/google-merchant"
+import { storeName } from "../../../../lib/store-identity"
 
 const COUNTRY = "kw"
 
@@ -137,9 +138,9 @@ export async function GET(req: MedusaRequest, res: MedusaResponse) {
   res.setHeader("Cache-Control", "public, max-age=3600")
   res.send(
     buildGoogleFeed({
-      title: store.name ?? "Laly",
+      title: store.name ?? storeName(lang),
       link: storefront,
-      description: lang === "ar" ? "منتجات Laly" : "Laly products",
+      description: lang === "ar" ? `منتجات ${storeName("ar")}` : `${storeName()} products`,
       items,
     })
   )

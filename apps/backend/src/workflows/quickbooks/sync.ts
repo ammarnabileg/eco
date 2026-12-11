@@ -13,6 +13,7 @@ import {
   variantToItem,
 } from "../../modules/quickbooks/mapping"
 import { exclusive, findOrCreateByName, QboContext, recordFailed, recordSynced, withQuickBooks } from "./qbo"
+import { storeName } from "../../lib/store-identity"
 
 // Store → QuickBooks. The store is the source of truth: products become
 // Items, paid orders SalesReceipts (unpaid ones Invoices), refunds
@@ -249,7 +250,7 @@ async function customerId(ctx: QboContext, order: OrderRow) {
   const existing = await ctx.service.findRecord("customer", key)
   if (existing?.qb_id) return existing.qb_id
   const person = order.shipping_address ?? order.customer ?? {}
-  const name = [person.first_name, person.last_name].filter(Boolean).join(" ") || "Laly customer"
+  const name = [person.first_name, person.last_name].filter(Boolean).join(" ") || `${storeName()} customer`
   const payload = customerPayload({
     name,
     email: order.email,
@@ -453,7 +454,7 @@ export async function syncCaptureToQuickBooks(container: MedusaContainer, paymen
                   },
                 }
               : {}),
-            PrivateNote: `Laly payment ${payment.id} for order ${orderId}`,
+            PrivateNote: `${storeName()} payment ${payment.id} for order ${orderId}`,
             Line: [
               {
                 Amount: amount,
@@ -543,7 +544,7 @@ export async function syncRefundsToQuickBooks(container: MedusaContainer, paymen
               PaymentMethodRef: {
                 value: await paymentMethodId(ctx, payment.provider_id),
               },
-              PrivateNote: `Refund ${refund.id} for Laly order ${order.id}`,
+              PrivateNote: `Refund ${refund.id} for ${storeName()} order ${order.id}`,
               Line: [
                 {
                   DetailType: "SalesItemLineDetail",

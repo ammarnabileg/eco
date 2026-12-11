@@ -17,6 +17,7 @@ import {
   StatusResult,
   WebhookResult,
 } from "../payment-redirect/base"
+import { storeName } from "../../lib/store-identity"
 
 // Deema BNPL (Kuwait), per docs.deema.me merchant API v1: hosted checkout,
 // auto-captured once the customer pays, refunds via /order/{ref}/refund.
@@ -152,7 +153,7 @@ class DeemaProviderService extends RedirectPaymentProvider<DeemaOptions> {
     const { status, body } = await this.request<{ success?: boolean; message?: string; data?: Record<string, unknown> }>(
       "POST",
       `/order/${encodeURIComponent(externalId)}/refund`,
-      { amount, currency: "KWD", comment: "Refund from Laly", merchant_reference: deemaRefundReference(data) }
+      { amount, currency: "KWD", comment: `Refund from ${storeName()}`, merchant_reference: deemaRefundReference(data) }
     )
     if (status >= 400 || body?.success === false) {
       throw new MedusaError(MedusaError.Types.UNEXPECTED_STATE, `Deema refund failed: ${body?.message ?? status}`)

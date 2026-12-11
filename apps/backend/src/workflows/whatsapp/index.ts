@@ -27,6 +27,7 @@ import {
 } from "../../modules/whatsapp/messages"
 import WhatsAppModuleService from "../../modules/whatsapp/service"
 import { deliver } from "./inbox"
+import { storeName, storefrontOrigin } from "../../lib/store-identity"
 
 const wa = (c: MedusaContainer) => c.resolve<WhatsAppModuleService>(WHATSAPP_MODULE)
 
@@ -57,7 +58,7 @@ export async function whatsappSettings(container: MedusaContainer): Promise<What
 
 /** Storefront address for links in messages (first of STOREFRONT_URL). */
 export const storefrontUrl = (path = "") =>
-  `${(process.env.STOREFRONT_URL ?? "").split(",")[0].trim().replace(/\/$/, "") || "https://www.lalykw.com"}/kw${path}`
+  `${storefrontOrigin() || "https://www.lalykw.com"}/kw${path}`
 
 /**
  * Sends `text` with buttons when interactive messages are on, and plain text
@@ -73,7 +74,7 @@ export async function sendRich(
 ) {
   if (settings.interactive && rich?.buttons.length) {
     try {
-      const message = { type: "buttons" as const, title: rich.title, text, footer: rich.footer ?? "Laly", buttons: rich.buttons }
+      const message = { type: "buttons" as const, title: rich.title, text, footer: rich.footer ?? storeName("ar"), buttons: rich.buttons }
       await deliver(container, phone, message, { kind, quietFailure: true })
       return "buttons" as const
     } catch {
@@ -103,7 +104,7 @@ export async function sendWelcome(container: MedusaContainer, customerId: string
   const phone = normalizePhone(customer?.phone)
   if (!customer?.has_account || !phone) return false
   await sendRich(container, settings, phone, "welcome", welcomeText(customer.first_name ?? null), {
-    title: "أهلاً بك في Laly",
+    title: `أهلاً بك في ${storeName("ar")}`,
     buttons: [
       { type: "url", text: "🛍️ تسوق الآن", url: storefrontUrl() },
       { type: "url", text: "👤 حسابي", url: storefrontUrl("/account") },

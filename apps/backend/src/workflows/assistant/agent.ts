@@ -8,6 +8,7 @@ import { resolveIntegration } from "../../modules/integrations/store"
 import { anthropicUsage, newRunId, openRouterUsage, recordAiUsage } from "../ai/usage"
 import { compactHistory } from "./history"
 import { Action, assistantTools, runTool } from "./tools"
+import { storeDescription, storefrontOrigin, storeName } from "../../lib/store-identity"
 
 // The admin assistant: one chat turn runs the model with the store tools until
 // it answers. Two providers: Anthropic (Claude, directly) and OpenRouter (any
@@ -30,7 +31,7 @@ const intSetting = (v: unknown, fallback: number, min: number, max: number) => {
   return Number.isInteger(n) && n >= min && n <= max ? n : fallback
 }
 
-const SYSTEM = `You are the admin assistant of Laly, an electronics store in Kuwait (prices in KWD with 3 decimals).
+const SYSTEM = `You are the admin assistant of ${storeName()}, ${storeDescription()} (prices in KWD with 3 decimals).
 You help the store staff in the admin panel: look up products, orders and sales, and prepare changes to products and prices.
 
 How you work:
@@ -246,8 +247,8 @@ async function openRouterTurn(
         headers: {
           Authorization: `Bearer ${settings.apiKey}`,
           "Content-Type": "application/json",
-          "HTTP-Referer": process.env.STOREFRONT_URL?.split(",")[0]?.trim() || "https://www.lalykw.com",
-          "X-OpenRouter-Title": "Laly Admin",
+          "HTTP-Referer": storefrontOrigin() || "https://www.lalykw.com",
+          "X-OpenRouter-Title": `${storeName()} Admin`,
         },
         body,
         signal: AbortSignal.timeout(180_000),

@@ -1,4 +1,5 @@
 import { MedusaError } from "@medusajs/framework/utils"
+import { storeName } from "../../lib/store-identity"
 
 // Store records to QuickBooks payloads. Pure functions, unit-tested.
 
@@ -126,7 +127,7 @@ export function orderToSale(order: OrderInput, refs: ItemRefs, priceDecimals = 3
       ...(refs.depositAccountId ? { DepositToAccountRef: { value: refs.depositAccountId } } : {}),
       ...(order.email ? { BillEmail: { Address: order.email } } : {}),
       PrivateNote: clip(
-        `Laly order ${order.id} · total ${order.total.toFixed(3)} ${order.currency_code.toUpperCase()}` +
+        `${storeName()} order ${order.id} · total ${order.total.toFixed(3)} ${order.currency_code.toUpperCase()}` +
           (fils !== 0 ? ` (QuickBooks rounds to 2 decimals: ${fils > 0 ? "-" : "+"}${Math.abs(fils).toFixed(3)})` : "") +
           (order.provider_id ? ` · ${order.provider_id}` : ""),
         4000

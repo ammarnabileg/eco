@@ -4,6 +4,7 @@ import { MedusaError } from "@medusajs/framework/utils"
 
 import { AiTask, anthropicUsage, newRunId, openRouterUsage, recordAiUsage } from "../ai/usage"
 import { assistantSettings } from "../assistant/agent"
+import { storefrontOrigin, storeName } from "../../lib/store-identity"
 
 // Model calls for creating products: text with the assistant's provider
 // (Anthropic or OpenRouter), images and video with OpenRouter.
@@ -41,8 +42,8 @@ async function openRouter<T>(
       headers: {
         Authorization: `Bearer ${key}`,
         "Content-Type": "application/json",
-        "HTTP-Referer": process.env.STOREFRONT_URL?.split(",")[0]?.trim() || "https://www.lalykw.com",
-        "X-OpenRouter-Title": "Laly Admin",
+        "HTTP-Referer": storefrontOrigin() || "https://www.lalykw.com",
+        "X-OpenRouter-Title": `${storeName()} Admin`,
       },
       body: init.body ? JSON.stringify(init.body) : undefined,
       signal: AbortSignal.timeout(init.timeoutMs ?? 180_000),

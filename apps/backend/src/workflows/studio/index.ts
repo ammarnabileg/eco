@@ -8,6 +8,7 @@ import { newRunId } from "../ai/usage"
 import { aiGenerateImage, aiText, parseJsonObject } from "../ai-product/ai"
 import { storeFile } from "../ai-product/create"
 import { createHeroSlideWorkflow, updateHeroSlideWorkflow } from "../store-content/hero-slides"
+import { storeDescription, storeName } from "../../lib/store-identity"
 
 // The image studio: backgrounds from the image model (no text in them), ad
 // copy from the text model on request, prices read from the store, and the
@@ -144,7 +145,7 @@ export async function adCopy(container: MedusaContainer, input: { product_id?: s
   }
   const text = await aiText(
     container,
-    `You write short ad copy for Laly, an electronics store in Kuwait. Arabic: natural Modern Standard Arabic that reads well in Kuwait. No prices, no discounts, no percentages, no promises that are not in the brief, no emojis. Headline at most 6 words, subtitle at most 12 words, button at most 3 words. Answer with JSON only: {"ar":{"headline":"","subtitle":"","button":""},"en":{"headline":"","subtitle":"","button":""}}`,
+    `You write short ad copy for ${storeName()}, ${storeDescription()}. Arabic: natural Modern Standard Arabic that reads well in Kuwait. No prices, no discounts, no percentages, no promises that are not in the brief, no emojis. Headline at most 6 words, subtitle at most 12 words, button at most 3 words. Answer with JSON only: {"ar":{"headline":"","subtitle":"","button":""},"en":{"headline":"","subtitle":"","button":""}}`,
     [product ? `PRODUCT: ${product}` : "", input.brief?.trim() ? `BRIEF: ${input.brief.trim()}` : "", product || input.brief ? "" : "General store promotion."]
       .filter(Boolean)
       .join("\n"),

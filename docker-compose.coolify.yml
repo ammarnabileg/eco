@@ -85,6 +85,12 @@ services:
       AUTH_CORS: ${AUTH_CORS:-${MEDUSA_BACKEND_URL},${STOREFRONT_URL}}
       MEDUSA_WORKER_MODE: shared
 
+      # The store this deployment serves (WhatsApp messages, AI prompts, payment
+      # descriptions, the store record). Empty = Laly's defaults.
+      STORE_NAME: ${STORE_NAME:-}
+      STORE_NAME_AR: ${STORE_NAME_AR:-}
+      STORE_DESCRIPTION: ${STORE_DESCRIPTION:-}
+
       # Uploads on Cloudflare R2 / S3 (optional; leave S3_BUCKET empty to use the volume).
       S3_BUCKET: ${S3_BUCKET}
       S3_ENDPOINT: ${S3_ENDPOINT}

@@ -21,8 +21,9 @@ import {
   linkSalesChannelsToApiKeyWorkflow,
   linkSalesChannelsToStockLocationWorkflow,
 } from "@medusajs/medusa/core-flows"
+import { storeName } from "../lib/store-identity"
 
-// Laly launch data: one Kuwait region in KWD, the store's categories, and the
+// Launch data (store name from STORE_NAME, Laly by default): one Kuwait region in KWD, the store's categories, and the
 // catalogue from the approved design. Prices are in KWD major units (12.5 = 12.500 KD).
 // Product images point at illustrations served by the storefront (/products/*.svg);
 // replace them with real photos from the admin.
@@ -82,7 +83,7 @@ export default async function initial_data_seed({
     result: [salesChannel],
   } = await createSalesChannelsWorkflow(container).run({
     input: {
-      salesChannelsData: [{ name: "Laly Online", description: "laly storefront" }],
+      salesChannelsData: [{ name: `${storeName()} Online`, description: `${storeName()} storefront` }],
     },
   })
 
@@ -102,7 +103,7 @@ export default async function initial_data_seed({
     input: {
       stores: [
         {
-          name: "Laly",
+          name: storeName(),
           supported_currencies: [{ currency_code: "kwd", is_default: true }],
           default_sales_channel_id: salesChannel.id,
         },
@@ -227,7 +228,7 @@ export default async function initial_data_seed({
   // import-botble.ts). These illustrated demo products are only for a local
   // database: set SEED_DEMO_CATALOG=true before the first migration.
   if (process.env.SEED_DEMO_CATALOG !== "true") {
-    logger.info("Finished seeding Laly data (no demo catalogue).")
+    logger.info(`Finished seeding ${storeName()} data (no demo catalogue).`)
     return
   }
 
@@ -325,5 +326,5 @@ export default async function initial_data_seed({
     },
   })
 
-  logger.info("Finished seeding Laly data.")
+  logger.info(`Finished seeding ${storeName()} data.`)
 }

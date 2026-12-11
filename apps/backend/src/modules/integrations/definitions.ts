@@ -77,7 +77,7 @@ export const INTEGRATIONS: IntegrationDefinition[] = [
         type: "text",
         env: "S3_PREFIX",
         default: "laly",
-        help: "كل ملفات Laly بتتحط جوه الفولدر ده، علشان ما تختلطش بملفات تانية في نفس الـ bucket.",
+        help: "كل ملفات المتجر بتتحط جوه الفولدر ده، علشان ما تختلطش بملفات تانية في نفس الـ bucket.",
       },
       {
         key: "naming",

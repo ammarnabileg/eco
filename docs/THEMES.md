@@ -125,6 +125,21 @@ Each client gets its own backend, database, payment accounts and domain — neve
 a shared Medusa with Laly. The storefront code is shared; the client gets a
 theme folder and builds with `STORE_THEME=<client>`.
 
+```bash
+pnpm new-client acme --name "Acme" --name-ar "أكمي" \
+  --domain www.acme.com.kw --api-domain api.acme.com.kw \
+  --description "a kitchenware store in Kuwait"
+```
+
+This creates the theme (with the store name set and no Laly wording),
+`clients/acme/client.json`, and `clients/acme/SETUP.md` — the Coolify steps
+with the client's values filled in. It touches no server and writes no
+secrets. The theme still has Laly's logo and colours until you replace them.
+
+The backend reads `STORE_NAME`, `STORE_NAME_AR` and `STORE_DESCRIPTION` (all
+optional, Laly's by default) for WhatsApp messages, AI prompts, payment and
+accounting descriptions and the seeded store record.
+
 ## Changing the contract
 
 Adding a slot or changing a prop breaks every theme that does not provide it.

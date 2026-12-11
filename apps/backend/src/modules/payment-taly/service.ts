@@ -15,6 +15,7 @@ import {
   StatusResult,
   WebhookResult,
 } from "../payment-redirect/base"
+import { storeName } from "../../lib/store-identity"
 
 // Taly BNPL (Kuwait), per docs.taly.io: OAuth password login, initiate
 // order, hosted checkout, status by merchantOrderId, cancel before
@@ -164,7 +165,7 @@ class TalyProviderService extends RedirectPaymentProvider<TalyOptions> {
         customerEmail: input.customer.email,
       },
       orderItems: [
-        { name: "Laly order", nameArabic: "طلب من Laly", quantity: 1, itemPrice: input.amount, type: "physical" },
+        { name: `${storeName()} order`, nameArabic: `طلب من ${storeName("ar")}`, quantity: 1, itemPrice: input.amount, type: "physical" },
       ],
     })
     if (status >= 400 || !body?.secureCheckoutUrl) {
@@ -205,7 +206,7 @@ class TalyProviderService extends RedirectPaymentProvider<TalyOptions> {
         orderId: externalId,
         refundAmount: amount,
         currency: "KWD",
-        returnReason: "Refund from Laly",
+        returnReason: `Refund from ${storeName()}`,
         merchantRefundId: `${externalId}-${Date.now().toString(36)}`,
       }
     )
