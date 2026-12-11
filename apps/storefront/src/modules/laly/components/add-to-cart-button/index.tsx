@@ -5,17 +5,21 @@ import { useState, useTransition } from "react"
 
 import { addToCart } from "@lib/data/cart"
 import Icon from "@modules/laly/components/icon"
+import { PRICE_PILL, PRICE_PILL_ICON } from "@modules/laly/components/product-card/pill"
 import { useT } from "@i18n/client"
 
 export default function AddToCartButton({
   variantId,
   disabled,
   compact = false,
+  price,
 }: {
   variantId?: string
   disabled?: boolean
   // A round icon-only button (product cards); the label stays for screen readers.
   compact?: boolean
+  // With a price: the card's price pill, price text plus a round cart icon.
+  price?: string
 }) {
   const t = useT()
   const { countryCode } = useParams() as { countryCode: string }
@@ -46,6 +50,29 @@ export default function AddToCartButton({
         : state === "error"
           ? t("layout.try_again")
           : t("layout.add_to_cart")
+
+  if (price) {
+    const done = state === "added"
+    return (
+      <button
+        type="button"
+        onClick={handleClick}
+        disabled={disabled || isPending || !variantId}
+        aria-live="polite"
+        aria-label={`${label} · ${price}`}
+        title={label}
+        className={`${PRICE_PILL} ${
+          done ? "bg-laly-green" : disabled ? "bg-laly-faint" : "bg-laly-teal hover:bg-laly-teal-d"
+        } disabled:cursor-not-allowed`}
+        data-testid="add-product-button"
+      >
+        <span className="whitespace-nowrap" data-testid="price">{price}</span>
+        <span className={PRICE_PILL_ICON}>
+          <Icon name={done ? "check" : "cart"} size={14} />
+        </span>
+      </button>
+    )
+  }
 
   return (
     <button

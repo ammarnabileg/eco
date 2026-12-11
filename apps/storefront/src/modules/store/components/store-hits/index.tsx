@@ -10,7 +10,9 @@ import { getListingBnpl } from "@lib/data/bnpl"
 import { BnplListing, EMPTY_BNPL_LISTING, bnplOffer } from "@lib/data/bnpl-offer"
 import { convertToLocale } from "@lib/util/money"
 import BnplLine from "@modules/laly/components/product-card/bnpl-line"
-import CardMedia from "@modules/laly/components/product-card/media"
+import CardShell from "@modules/laly/components/product-card/media"
+import { PRICE_PILL, PRICE_PILL_ICON } from "@modules/laly/components/product-card/pill"
+import Icon from "@modules/laly/components/icon"
 import ProductToolButtons from "@modules/tools/components/product-tools"
 import useSearchSettled from "@lib/hooks/use-search-settled"
 import LocalizedClientLink from "@modules/common/components/localized-client-link"
@@ -55,58 +57,74 @@ const HitCard = ({
       ? bnplOffer(bnpl, hit.objectID, pricing.min_price, currencyCode)
       : null
 
-  return (
-    <article
-      className="group h-full flex flex-col bg-white border border-laly-line rounded-card p-2.5 small:p-3 transition-shadow hover:shadow-laly"
-      data-testid="product-wrapper"
+  const priceText =
+    pricing && !pricing.isRange
+      ? convertToLocale({ amount: pricing.min_price, currency_code: pricing.currency_code, locale })
+      : null
+  const label = hit.price_on_request ? t("layout.request_quote") : t("layout.choose_options")
+  const action = (
+    <LocalizedClientLink
+      href={href}
+      aria-label={label}
+      title={label}
+      className={`${priceText ? PRICE_PILL : "shrink-0 p-1 rounded-full text-white"} bg-laly-teal hover:bg-laly-teal-d`}
     >
-      <CardMedia
+      {priceText && (
+        <span className="whitespace-nowrap" data-testid="price">
+          {priceText}
+        </span>
+      )}
+      <span className={PRICE_PILL_ICON}>
+        <Icon
+          name={hit.price_on_request ? "chat" : "arrowr"}
+          size={14}
+          className={hit.price_on_request ? undefined : "rtl:-scale-x-100"}
+        />
+      </span>
+    </LocalizedClientLink>
+  )
+  const subtitle = hit.price_on_request ? (
+    <span className="font-bold text-laly-teal" data-testid="price-on-request">
+      {t("catalog.price_on_request")}
+    </span>
+  ) : pricing?.isRange ? (
+    <HitPrice hit={hit} currencyCode={currencyCode} />
+  ) : pricing?.original_price ? (
+    <span className="line-through" data-testid="original-price">
+      {convertToLocale({ amount: pricing.original_price, currency_code: pricing.currency_code, locale })}
+    </span>
+  ) : null
+
+  return (
+    <article className="h-full flex flex-col gap-1.5" data-testid="product-wrapper">
+      <CardShell
         href={href}
         image={hit.thumbnail}
         tintKey={hit.objectID}
         priority={priority}
         brand={hit.brand}
-        discount={discount}
         tools={<ProductToolButtons productId={hit.objectID} />}
+        chip={discount ? <bdi>-{discount}%</bdi> : null}
+        title={hit.title ?? ""}
+        subtitle={subtitle}
+        action={action}
       />
-
-      <div className="flex flex-col flex-1 pt-3 px-1">
-        <h3 className="text-[13.5px] small:text-sm font-bold leading-snug line-clamp-2 min-h-[2.6em]">
-          <LocalizedClientLink
-            href={href}
-            className="hover:text-laly-teal"
-            data-testid="product-title"
-          >
-            <bdi>{hit.title}</bdi>
-          </LocalizedClientLink>
-        </h3>
-        <div className="mt-auto pt-2">
-          {hit.price_on_request ? (
-            <p
-              className="text-sm font-extrabold text-laly-teal"
-              data-testid="price-on-request"
-            >
-              {t("catalog.price_on_request")}
-            </p>
-          ) : (
-            <HitPrice hit={hit} currencyCode={currencyCode} />
-          )}
-          {instalment && pricing && (
-            <BnplLine
-              gateway={instalment.gateway}
-              text={t("catalog.bnpl_card", {
-                count: instalment.instalments,
-                amount: convertToLocale({
-                  amount: instalment.amount,
-                  currency_code: pricing.currency_code,
-                  locale,
-                }),
-              })}
-              providerLabel={t(`catalog.bnpl_with_${instalment.gateway}`)}
-            />
-          )}
+      {instalment && pricing && (
+        <div className="px-1">
+          <BnplLine
+            gateway={instalment.gateway}
+            text={t("catalog.bnpl_card", {
+              count: instalment.instalments,
+              amount: convertToLocale({
+                amount: instalment.amount,
+                currency_code: pricing.currency_code,
+                locale,
+              }),
+            })}
+            providerLabel={t(`catalog.bnpl_with_${instalment.gateway}`)}
+          />
         </div>
-      </div>
+      )}
     </article>
   )
 }

@@ -9,7 +9,9 @@ import LocalizedClientLink from "@modules/common/components/localized-client-lin
 import AddToCartButton from "@modules/laly/components/add-to-cart-button"
 import Countdown from "@modules/laly/components/countdown"
 import Icon from "@modules/laly/components/icon"
-import CardMedia from "@modules/laly/components/product-card/media"
+import CardShell from "@modules/laly/components/product-card/media"
+import { PRICE_PILL, PRICE_PILL_ICON } from "@modules/laly/components/product-card/pill"
+import { categoryName } from "@lib/util/category-name"
 import { intlLocale } from "@i18n/config"
 import BnplLine from "@modules/laly/components/product-card/bnpl-line"
 import { getLocale, getT } from "@i18n/server"
@@ -48,104 +50,74 @@ export default async function ProductCard({
     (typeof metaBrand === "string" ? metaBrand : undefined)
   const image = product.thumbnail || product.images?.[0]?.url
   const href = `/products/${product.handle}`
+  const category = product.categories?.[0]
+  const discount = onSale ? cheapestPrice?.percentage_diff : null
 
-  const action = onRequest ? (
+  const linkPill = (label: string, icon: "chat" | "arrowr", text?: string) => (
     <LocalizedClientLink
       href={href}
-      aria-label={t("layout.request_quote")}
-      title={t("layout.request_quote")}
-      className="w-9 h-9 small:w-10 small:h-10 shrink-0 rounded-full flex items-center justify-center bg-laly-teal-soft text-laly-teal hover:bg-laly-teal hover:text-white transition-colors"
+      aria-label={label}
+      title={label}
+      className={`${text ? PRICE_PILL : "shrink-0 p-1 rounded-full text-white"} bg-laly-teal hover:bg-laly-teal-d`}
     >
-      <Icon name="chat" size={18} />
-    </LocalizedClientLink>
-  ) : onlyVariant ? (
-    <AddToCartButton variantId={onlyVariant.id} disabled={!isInStock(onlyVariant)} compact />
-  ) : (
-    <LocalizedClientLink
-      href={href}
-      aria-label={t("layout.choose_options")}
-      title={t("layout.choose_options")}
-      className="w-9 h-9 small:w-10 small:h-10 shrink-0 rounded-full flex items-center justify-center bg-laly-teal-soft text-laly-teal hover:bg-laly-teal hover:text-white transition-colors"
-    >
-      <Icon name="arrowr" size={18} className="rtl:-scale-x-100" />
+      {text && (
+        <span className="whitespace-nowrap" data-testid="price">
+          {text}
+        </span>
+      )}
+      <span className={PRICE_PILL_ICON}>
+        <Icon name={icon} size={14} className={icon === "arrowr" ? "rtl:-scale-x-100" : undefined} />
+      </span>
     </LocalizedClientLink>
   )
 
+  const price = cheapestPrice?.calculated_price
+  const action = onRequest
+    ? linkPill(t("layout.request_quote"), "chat")
+    : onlyVariant && price
+      ? <AddToCartButton variantId={onlyVariant.id} disabled={!isInStock(onlyVariant)} price={price} />
+      : linkPill(t("layout.choose_options"), "arrowr", price)
+
+  const subtitle = onRequest ? (
+    <span className="font-bold text-laly-teal" data-testid="price-on-request">
+      {t("layout.price_on_request")}
+    </span>
+  ) : onSale && cheapestPrice ? (
+    <span className="line-through" data-testid="original-price">
+      {cheapestPrice.original_price}
+    </span>
+  ) : category ? (
+    // Too squeezed to read next to the price on phones.
+    <span className="hidden small:inline">{categoryName(category, locale)}</span>
+  ) : null
+
+  const chip = !inStock
+    ? t("layout.unavailable")
+    : discount
+      ? <bdi>-{discount}%</bdi>
+      : null
+
   return (
-    <article
-      className="group h-full flex flex-col bg-white border border-laly-line rounded-card p-2.5 small:p-3 transition-shadow hover:shadow-laly"
-      data-testid="product-wrapper"
-    >
-      <CardMedia
+    <article className="h-full flex flex-col gap-1.5" data-testid="product-wrapper">
+      <CardShell
         href={href}
         image={image}
         tintKey={product.id}
         priority={priority}
         brand={brandName}
-        discount={onSale ? cheapestPrice?.percentage_diff : null}
         tools={<ProductToolButtons productId={product.id} />}
+        chip={chip}
+        title={product.title}
+        subtitle={subtitle}
+        action={action}
       />
-
-      <div className="flex flex-col flex-1 pt-3 px-1">
-        <h3 className="text-[13.5px] small:text-sm font-bold leading-snug line-clamp-2 min-h-[2.6em]">
-          <LocalizedClientLink
-            href={href}
-            className="hover:text-laly-teal"
-            data-testid="product-title"
-          >
-            <bdi>{product.title}</bdi>
-          </LocalizedClientLink>
-        </h3>
-
-        <div className="mt-1.5 flex items-center gap-2 flex-wrap">
-          <span
-            className={`flex items-center gap-1 text-[11.5px] font-bold ${
-              inStock ? "text-laly-green" : "text-laly-faint"
-            }`}
-          >
-            <span
-              className={`w-1.5 h-1.5 rounded-full ${
-                inStock ? "bg-laly-green" : "bg-laly-faint"
-              }`}
-            />
-            {inStock ? t("layout.in_stock") : t("layout.unavailable")}
-          </span>
-          {onSale && offerEndsAt && (
-            <Countdown endsAt={offerEndsAt} variant="chip" />
-          )}
+      {onSale && offerEndsAt && (
+        <div className="px-1">
+          <Countdown endsAt={offerEndsAt} variant="chip" />
         </div>
-
-        <div className="mt-auto pt-3 flex items-end justify-between gap-2">
-          {onRequest ? (
-            <p
-              className="text-sm font-extrabold text-laly-teal"
-              data-testid="price-on-request"
-            >
-              {t("layout.price_on_request")}
-            </p>
-          ) : cheapestPrice ? (
-            <div className="flex flex-col min-w-0">
-              {onSale && (
-                <span
-                  className="text-xs text-laly-faint line-through"
-                  data-testid="original-price"
-                >
-                  {cheapestPrice.original_price}
-                </span>
-              )}
-              <span
-                className="text-[15px] small:text-[17px] font-extrabold text-laly-ink whitespace-nowrap"
-                data-testid="price"
-              >
-                {cheapestPrice.calculated_price}
-              </span>
-            </div>
-          ) : (
-            <span />
-          )}
-          {action}
-        </div>
-        {!onRequest && instalment && cheapestPrice && (
+      )}
+      {!onRequest && instalment && cheapestPrice && (
+        <div className="px-1">
           <BnplLine
             gateway={instalment.gateway}
             text={t("catalog.bnpl_card", {
@@ -158,8 +130,8 @@ export default async function ProductCard({
             })}
             providerLabel={t(`catalog.bnpl_with_${instalment.gateway}`)}
           />
-        )}
-      </div>
+        </div>
+      )}
     </article>
   )
 }
