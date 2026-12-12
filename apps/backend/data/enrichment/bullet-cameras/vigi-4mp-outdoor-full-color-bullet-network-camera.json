@@ -1,0 +1,87 @@
+{
+  "handle": "vigi-4mp-outdoor-full-color-bullet-network-camera",
+  "title_ar": "كاميرا بولت 4 ميجا ملونة ليلاً خارجية عدسة 2.8 مم TP-Link VIGI C340",
+  "title_en": "TP-Link VIGI C340 4 MP Outdoor Full-Color Bullet Network Camera (2.8 mm)",
+  "subtitle_ar": "صورة ملونة 24 ساعة مع تمييز الإنسان والمركبة وصوت باتجاهين وإنذار بالضوء والصوت",
+  "subtitle_en": "24-hour colour, human/vehicle detection, two-way audio and light-and-sound alarm",
+  "description_ar": "كاميرا TP-Link VIGI C340 هي كاميرا بولت شبكية (IP) للتركيب الخارجي بدقة 4 ميجابكسل (2560 × 1440) بعدسة ثابتة 2.8 مم وزاوية رؤية أفقية 96.1°. صُممت لتعطي صورة ملونة ليلاً ونهاراً بفضل عدسة بفتحة F1.6 ومستشعر عالي الحساسية وإضاءة مساعدة، مناسبة للمحلات الصغيرة والمكاتب ومداخل البيوت في الكويت.\n\nفيها مصباحان بالأشعة تحت الحمراء ومصباحان بالضوء الأبيض، كل منهما بمدى 30 متراً، ويمكن ضبط الإضاءة تلقائياً أو بجدول. تقنيات Smart IR وDWDR و3D DNR تحسّن الصورة في الإضاءة الصعبة.\n\nتميز الإنسان والمركبة لتقليل التنبيهات الخاطئة، مع عبور الخط والتسلل ودخول المنطقة والخروج منها واكتشاف الأشياء المتروكة أو المأخوذة. عند الحدث تطلق تحذيراً صوتياً ووميض ضوء أبيض، وفيها ميكروفون وسماعة للتحدث عبر التطبيق.\n\nتعمل بكيبل PoE أو محول 12 فولت، ومصنفة IP67. تسجل على بطاقة microSD حتى 256 جيجابايت أو على جهاز VIGI NVR، وتُدار عبر تطبيق VIGI أو برنامج VIGI Security Manager.",
+  "description_en": "The TP-Link VIGI C340 is a 4 MP (2560 × 1440) outdoor bullet network camera with a fixed 2.8 mm lens and a 96.1° horizontal view. It is built for colour day and night using an F1.6 lens, a sensitive sensor and supplemental lights, suiting small shops, offices and home entrances.\n\nIt has two IR LEDs and two white LEDs, each with a 30 m range, controlled automatically or on a schedule. Smart IR, DWDR and 3D DNR improve difficult scenes.\n\nHuman and vehicle classification cuts false alerts, with line crossing, intrusion, region entering/exiting and object abandoned/removal detection. Events can trigger an audible warning and white-light flashing, and a built-in microphone and speaker give two-way audio.\n\nPower it by PoE or 12 V DC; it is IP67 rated. Record to microSD up to 256 GB or a VIGI NVR, and manage it with the VIGI app or VIGI Security Manager.",
+  "highlights_ar": [
+    "دقة 4 ميجابكسل بعدسة 2.8 مم وزاوية 96.1°",
+    "صورة ملونة 24 ساعة مع ضوء أبيض وأشعة IR بمدى 30 متراً",
+    "تمييز الإنسان والمركبة مع عبور الخط والتسلل",
+    "إنذار صوتي ووميض ضوئي لردع المتسللين",
+    "صوت باتجاهين: ميكروفون وسماعة مدمجان",
+    "IP67، PoE أو 12 فولت، microSD حتى 256 جيجابايت"
+  ],
+  "highlights_en": [
+    "4 MP, 2.8 mm lens, 96.1° view",
+    "24-hour colour with white and IR LEDs, 30 m range",
+    "Human/vehicle classification, line crossing and intrusion",
+    "Audible warning and white-light flashing",
+    "Two-way audio: built-in mic and speaker",
+    "IP67; PoE or 12 V DC; microSD up to 256 GB"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "form_factor": "bullet",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "96.1°",
+    "night_technologies": [
+      "smart_hybrid",
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter"
+    ],
+    "audio": "two_way",
+    "active_deterrence": true,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 256 GB",
+    "protection": "IP67",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل الصورة ملونة في الليل؟",
+      "answer_ar": "نعم، الكاميرا مصممة لصورة ملونة 24 ساعة، ومصابيح الضوء الأبيض بمدى 30 متراً، ويمكن استخدام الأشعة تحت الحمراء بنفس المدى.",
+      "question_en": "Is the picture in colour at night?",
+      "answer_en": "Yes, it is designed for 24-hour colour; white LEDs reach 30 m, and IR LEDs cover the same range."
+    },
+    {
+      "question_ar": "هل تعمل مع تطبيق على الجوال؟",
+      "answer_ar": "نعم، عبر تطبيق VIGI، وأيضاً عبر واجهة الويب وبرنامج VIGI Security Manager وأجهزة VIGI NVR.",
+      "question_en": "Does it work with a phone app?",
+      "answer_en": "Yes, with the VIGI app, plus the web UI, VIGI Security Manager and VIGI NVRs."
+    },
+    {
+      "question_ar": "هل تعمل بدون NVR؟",
+      "answer_ar": "نعم، تسجل على بطاقة microSD حتى 256 جيجابايت (غير مرفقة).",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Yes, it records to a microSD card up to 256 GB (not included)."
+    },
+    {
+      "question_ar": "هل تحتاج محول كهرباء؟",
+      "answer_ar": "لا مع سويتش أو NVR يدعم PoE (802.3af/at)، وتقبل أيضاً 12 فولت DC.",
+      "question_en": "Do I need a power adapter?",
+      "answer_en": "Not with an 802.3af/at PoE switch or NVR; 12 V DC also works."
+    }
+  ],
+  "seo_title_ar": "كاميرا بولت 4 ميجا ملونة ليلاً TP-Link VIGI C340",
+  "seo_title_en": "TP-Link VIGI C340 4MP Full-Color Bullet Camera",
+  "seo_description_ar": "كاميرا بولت خارجية 4 ميجا من TP-Link VIGI بصورة ملونة 24 ساعة، تمييز الإنسان والمركبة، صوت باتجاهين، إنذار بالضوء والصوت، IP67، تعمل بكيبل PoE.",
+  "seo_description_en": "TP-Link VIGI C340 4MP outdoor bullet: 24-hour colour, human/vehicle detection, two-way audio, light and sound alarm, IP67, PoE or 12 V DC.",
+  "mpn": "VIGI C340",
+  "source_url": "https://www.tp-link.com/ae/business-networking/vigi-network-camera/vigi-c340/",
+  "sources": [
+    "https://www.tp-link.com/ae/business-networking/vigi-network-camera/vigi-c340/"
+  ],
+  "notes": "Specs from the official TP-Link UAE product page, which shows hardware version V2 (a V1 also exists; store does not state the version). Store SKU is VIGI C340(2.8mm), so FOV is for 2.8 mm. Page lists DWDR only (no dB value), so wdr_db left out. 'Full-Color' with white LEDs is mapped to smart_hybrid + ir since the page lists both IR and white LEDs; it is not Hikvision ColorVu. Housing is plastic."
+}

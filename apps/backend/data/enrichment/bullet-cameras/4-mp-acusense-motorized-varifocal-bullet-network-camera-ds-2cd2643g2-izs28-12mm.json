@@ -1,0 +1,50 @@
+{
+  "handle": "4-mp-acusense-motorized-varifocal-bullet-network-camera-ds-2cd2643g2-izs28-12mm",
+  "title_ar": "كاميرا بولت 4 ميجا AcuSense زووم 2.8-12 مم Hikvision DS-2CD2643G2-IZS",
+  "title_en": "Hikvision DS-2CD2643G2-IZS 4 MP AcuSense Motorized Varifocal Bullet Network Camera (2.8-12 mm)",
+  "subtitle_ar": "دقة 4 ميجا مع عدسة زووم بمحرك 2.8-12 مم وتمييز الإنسان والمركبة",
+  "subtitle_en": "4 MP with a 2.8-12 mm motorized zoom lens and human/vehicle detection",
+  "description_ar": "كاميرا Hikvision DS-2CD2643G2-IZS هي كاميرا بولت شبكية (IP) بدقة 4 ميجابكسل من سلسلة Pro، بعدسة متغيرة بمحرك من 2.8 إلى 12 مم تتيح ضبط الزووم والتركيز عن بعد بعد التركيب. تعتمد على تقنية AcuSense لتمييز الإنسان والمركبة وتقليل الإنذارات الكاذبة من الحيوانات وحركة الأشجار. مناسبة للبوابات ومواقف السيارات والممرات الطويلة في الفلل والشركات والمحلات في الكويت.\n\nتعمل الكاميرا عبر الشبكة، ويمكن ربطها بجهاز تسجيل NVR من Hikvision مع قرص صلب، أو بسويتش PoE يوصل الكهرباء والبيانات بكيبل شبكة واحد، والمشاهدة من الجوال عبر تطبيق Hik-Connect. قبل الطلب تأكد من أن جهاز التسجيل لديك يدعم دقة الكاميرا.\n\nتفاصيل المواصفات الفنية الكاملة (مدى الرؤية الليلية، الحماية، التخزين، الطاقة) ستُضاف بعد مراجعتها من نشرة Hikvision الرسمية. للاستفسار عن مدى ملاءمتها لموقعك تواصل معنا.",
+  "description_en": "The Hikvision DS-2CD2643G2-IZS is a 4 MP Pro Series bullet network camera with a 2.8-12 mm motorized varifocal lens, so zoom and focus can be set remotely after installation. AcuSense separates humans and vehicles from other motion to cut false alarms from animals or moving trees. It suits gates, car parks and long driveways at villas, offices and shops.\n\nIt is a network camera: connect it to a Hikvision NVR with a hard drive, or to a PoE switch that carries power and data over one network cable, and view it on your phone with Hik-Connect. Check that your recorder supports the camera's resolution before ordering.\n\nFull technical specifications (night range, protection rating, storage, power) will be added once verified against Hikvision's official datasheet. Contact us to check whether it suits your site.",
+  "highlights_ar": [
+    "دقة 4 ميجابكسل",
+    "عدسة زووم بمحرك 2.8-12 مم",
+    "AcuSense لتمييز الإنسان والمركبة",
+    "ضبط الزووم والتركيز عن بعد"
+  ],
+  "highlights_en": [
+    "4 MP resolution",
+    "2.8-12 mm motorized varifocal lens",
+    "AcuSense human/vehicle classification",
+    "Remote zoom and focus"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "هل تعمل مع تطبيق على الجوال؟",
+      "answer_ar": "نعم، كاميرات Hikvision الشبكية تُشاهد عبر تطبيق Hik-Connect.",
+      "question_en": "Does it work with a phone app?",
+      "answer_en": "Yes, Hikvision network cameras are viewed with the Hik-Connect app."
+    },
+    {
+      "question_ar": "ماذا أحتاج معها؟",
+      "answer_ar": "جهاز تسجيل NVR يدعم دقة الكاميرا مع قرص صلب، وكيبل شبكة، وسويتش PoE إذا لم يكن الـ NVR يوفّر PoE.",
+      "question_en": "What else do I need?",
+      "answer_en": "An NVR that supports the camera's resolution with a hard drive, a network cable, and a PoE switch if the NVR has no PoE ports."
+    },
+    {
+      "question_ar": "أين أجد المواصفات الكاملة؟",
+      "answer_ar": "سنضيف المواصفات بعد التحقق منها من نشرة Hikvision الرسمية، ويمكنك سؤالنا عن أي تفصيل الآن.",
+      "question_en": "Where are the full specifications?",
+      "answer_en": "We will add them once verified against Hikvision's official datasheet; ask us about any detail in the meantime."
+    }
+  ],
+  "seo_title_ar": "كاميرا بولت زووم 4 ميجا هيكفيجن DS-2CD2643G2-IZS",
+  "seo_title_en": "Hikvision DS-2CD2643G2-IZS 4MP Varifocal Bullet",
+  "seo_description_ar": "كاميرا مراقبة بولت 4 ميجا من Hikvision بعدسة زووم بمحرك 2.8-12 مم وتقنية AcuSense لتمييز الإنسان والمركبة، للفلل والمحلات والمكاتب في الكويت.",
+  "seo_description_en": "Hikvision DS-2CD2643G2-IZS 4MP AcuSense bullet camera with a 2.8-12 mm motorized varifocal lens and human/vehicle detection for homes and shops.",
+  "mpn": "DS-2CD2643G2-IZS",
+  "source_url": "",
+  "sources": [],
+  "notes": "specs left empty: official datasheet URLs found (hikvision.com/content/dam/hikvision/ca/... v5.5.113_20211217, .../mena/... 20230318, .../pt-br/... 20211111) all returned empty content through WebFetch, and the product page rendered empty. Only reseller copies were found, which are not allowed as a source. Copy is limited to what the model name and store title state; no numbers were added. Fill specs once the official datasheet can be read."
+}

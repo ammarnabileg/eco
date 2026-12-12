@@ -1,0 +1,86 @@
+{
+  "handle": "vigi-5mp-outdoor-full-color-bullet-network-camera-1",
+  "title_ar": "كاميرا بولت 5 ميجا ملونة ليلاً خارجية TP-Link VIGI S355",
+  "title_en": "TP-Link VIGI S355 5 MP Outdoor Full-Color Bullet Network Camera",
+  "subtitle_ar": "دقة 5 ميجا ملونة ليلاً مع تحليل الأشخاص والمركبات وصوت باتجاهين وهيكل معدني IP67",
+  "subtitle_en": "5 MP colour at night, people and vehicle analytics, two-way audio and a metal IP67 body",
+  "description_ar": "كاميرا TP-Link VIGI S355 (تظهر على موقع TP-Link باسم InSight S355) هي كاميرا بولت شبكية (IP) خارجية بدقة 5 ميجابكسل (2880 × 1620) بهيكل معدني. تعطي صورة ملونة ليلاً ونهاراً بفضل عدسة بفتحة F1.6 ومستشعر 1/2.7 بوصة وإضاءة مساعدة، مناسبة للمحلات والمكاتب ومداخل البيوت والفلل في الكويت.\n\nفيها مصباحان بالأشعة تحت الحمراء ومصباحان بالضوء الأبيض بمدى 30 متراً لكل منهما. تقنية WDR بقوة 120 dB مع Smart IR و3D DNR توضح الصورة في الإضاءة الصعبة.\n\nتميز الإنسان والمركبة، مع التسلل وعبور الخط ودخول المنطقة والخروج منها والتسكع واكتشاف الصوت غير الطبيعي، وتدعم البحث عن الأشخاص والمركبات حسب الصفات مع برامج VIGI. عند الحدث تطلق تحذيراً صوتياً ووميض ضوء أبيض، وفيها ميكروفون وسماعة للتحدث عبر التطبيق.\n\nتعمل بكيبل PoE أو محول 12 فولت، ومصنفة IP67. تسجل على بطاقة microSD حتى 512 جيجابايت أو جهاز VIGI NVR، وتُدار عبر تطبيق VIGI.",
+  "description_en": "The TP-Link VIGI S355 (listed by TP-Link as InSight S355) is a 5 MP (2880 × 1620) outdoor bullet network camera with a metal body. An F1.6 lens, a 1/2.7\" sensor and supplemental lights give colour day and night, suiting shops, offices and home and villa entrances.\n\nIt has two IR LEDs and two white LEDs, each with a 30 m range. 120 dB WDR with Smart IR and 3D DNR handles difficult light.\n\nHuman and vehicle classification works with intrusion, line crossing, region entering/exiting, loitering and abnormal sound detection, plus attribute search for people and vehicles in VIGI software. Events can trigger an audible warning and white-light flashing, and a built-in microphone and speaker give two-way audio.\n\nPower it by PoE or 12 V DC; it is IP67 rated. Record to microSD up to 512 GB or a VIGI NVR, and manage it with the VIGI app.",
+  "highlights_ar": [
+    "دقة 5 ميجابكسل (2880 × 1620)",
+    "صورة ملونة ليلاً مع ضوء أبيض وأشعة IR بمدى 30 متراً",
+    "تمييز الإنسان والمركبة وتحليل الأشخاص والمركبات",
+    "إنذار صوتي ووميض ضوئي وصوت باتجاهين",
+    "WDR بقوة 120 dB وهيكل معدني IP67",
+    "PoE أو 12 فولت، microSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "5 MP (2880 × 1620) resolution",
+    "Colour at night with white and IR LEDs, 30 m range",
+    "Human/vehicle classification and people & vehicle analytics",
+    "Audible warning, light flashing and two-way audio",
+    "120 dB WDR; metal IP67 body",
+    "PoE or 12 V DC; microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 5,
+    "form_factor": "bullet",
+    "lens_type": "fixed",
+    "wdr_db": 120,
+    "night_technologies": [
+      "smart_hybrid",
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter"
+    ],
+    "audio": "two_way",
+    "active_deterrence": true,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل الصورة ملونة في الليل؟",
+      "answer_ar": "نعم، مع مصابيح الضوء الأبيض بمدى 30 متراً، ويمكن استخدام الأشعة تحت الحمراء بنفس المدى.",
+      "question_en": "Is the picture in colour at night?",
+      "answer_en": "Yes, with white LEDs reaching 30 m; IR LEDs cover the same range."
+    },
+    {
+      "question_ar": "هل أقدر أتكلم مع الزائر؟",
+      "answer_ar": "نعم، فيها ميكروفون وسماعة مدمجان للتحدث عبر تطبيق VIGI.",
+      "question_en": "Can I talk to visitors?",
+      "answer_en": "Yes, the built-in microphone and speaker give two-way audio via the VIGI app."
+    },
+    {
+      "question_ar": "هل تعمل بدون NVR؟",
+      "answer_ar": "نعم، تسجل على بطاقة microSD حتى 512 جيجابايت (غير مرفقة).",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Yes, it records to a microSD card up to 512 GB (not included)."
+    },
+    {
+      "question_ar": "ما مقاس العدسة؟",
+      "answer_ar": "تتوفر بعدسة 2.8 أو 4 أو 6 مم؛ تأكد من مقاس العدسة مع المتجر قبل الطلب.",
+      "question_en": "Which lens does it have?",
+      "answer_en": "It comes in 2.8, 4 or 6 mm versions; confirm the lens with the store before ordering."
+    }
+  ],
+  "seo_title_ar": "كاميرا بولت 5 ميجا ملونة ليلاً TP-Link VIGI S355",
+  "seo_title_en": "TP-Link VIGI S355 5MP Full-Color Bullet Camera",
+  "seo_description_ar": "كاميرا بولت خارجية 5 ميجا من TP-Link VIGI بصورة ملونة ليلاً، تمييز الإنسان والمركبة، صوت باتجاهين، إنذار بالضوء والصوت، WDR 120 dB، IP67، PoE.",
+  "seo_description_en": "TP-Link VIGI S355 5MP outdoor bullet: colour at night, human/vehicle detection, two-way audio, light and sound alarm, 120 dB WDR, metal IP67, PoE.",
+  "mpn": "VIGI S355",
+  "source_url": "https://www.tp-link.com/ae/business-networking/vigi-network-camera/insight-s355/",
+  "sources": [
+    "https://www.tp-link.com/ae/business-networking/vigi-network-camera/insight-s355/"
+  ],
+  "notes": "Specs from the official TP-Link UAE product page, where the model is named 'InSight S355' (VIGI 5MP Outdoor Full-Color Bullet) and marked 'Coming Soon'; the old /vigi-s355/ URL no longer resolves. Lens is offered in 2.8/4/6 mm and the store SKU does not say which, so focal_length and field_of_view are left out. 120 dB WDR applies only when People & Vehicle Analytics is off (then DWDR). 'Full-Color' mapped to smart_hybrid + ir (IR and white LEDs); not Hikvision ColorVu. 5 MP per TP-Link (2880 x 1620)."
+}

@@ -1,0 +1,50 @@
+{
+  "handle": "16mp-acusense-strobe-light-and-audible-warning-fixed-bullet-network-camera-ds-2cd2t166g3-is2uysrb28mmefo-std",
+  "title_ar": "كاميرا بولت 16 ميجا AcuSense بفلاش أحمر وأزرق وإنذار صوتي 2.8 مم Hikvision DS-2CD2T166G3-IS2UY/SRB",
+  "title_en": "Hikvision DS-2CD2T166G3-IS2UY/SRB 16 MP AcuSense Strobe & Audible Warning Fixed Bullet (2.8 mm)",
+  "subtitle_ar": "دقة 16 ميجا مع فلاش أحمر وأزرق وإنذار صوتي لردع المتسللين",
+  "subtitle_en": "16 MP with red-and-blue strobe and audible warning to deter intruders",
+  "description_ar": "كاميرا Hikvision DS-2CD2T166G3-IS2UY/SRB هي كاميرا بولت شبكية (IP) بدقة 16 ميجابكسل من سلسلة Pro بعدسة ثابتة 2.8 مم، مع تقنية AcuSense لتمييز الإنسان والمركبة. نسخة /SRB تأتي بفلاش أحمر وأزرق وإنذار صوتي لردع المتسللين عند رصد حركة في المنطقة المحددة. مناسبة لمحيط الفلل ومداخل المحلات والمخازن ومواقف السيارات في الكويت حيث تحتاج تفاصيل عالية وردعاً فورياً.\n\nتعمل الكاميرا عبر الشبكة، ويمكن ربطها بجهاز تسجيل NVR من Hikvision مع قرص صلب، أو بسويتش PoE يوصل الكهرباء والبيانات بكيبل شبكة واحد، والمشاهدة من الجوال عبر تطبيق Hik-Connect. قبل الطلب تأكد من أن جهاز التسجيل لديك يدعم دقة الكاميرا.\n\nتفاصيل المواصفات الفنية الكاملة (مدى الرؤية الليلية، الحماية، التخزين، الطاقة) ستُضاف بعد مراجعتها من نشرة Hikvision الرسمية. للاستفسار عن مدى ملاءمتها لموقعك تواصل معنا.",
+  "description_en": "The Hikvision DS-2CD2T166G3-IS2UY/SRB is a 16 MP Pro Series bullet network camera with a fixed 2.8 mm lens and AcuSense human and vehicle classification. The /SRB version adds a red-and-blue strobe and an audible warning to deter intruders when motion is detected in a set zone. It suits villa perimeters, shop entrances, stores and car parks that need high detail and active deterrence.\n\nIt is a network camera: connect it to a Hikvision NVR with a hard drive, or to a PoE switch that carries power and data over one network cable, and view it on your phone with Hik-Connect. Check that your recorder supports the camera's resolution before ordering.\n\nFull technical specifications (night range, protection rating, storage, power) will be added once verified against Hikvision's official datasheet. Contact us to check whether it suits your site.",
+  "highlights_ar": [
+    "دقة 16 ميجابكسل",
+    "عدسة ثابتة 2.8 مم",
+    "AcuSense لتمييز الإنسان والمركبة",
+    "فلاش أحمر وأزرق وإنذار صوتي (/SRB)"
+  ],
+  "highlights_en": [
+    "16 MP resolution",
+    "Fixed 2.8 mm lens",
+    "AcuSense human/vehicle classification",
+    "Red-and-blue strobe and audible warning (/SRB)"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "هل تعمل مع تطبيق على الجوال؟",
+      "answer_ar": "نعم، كاميرات Hikvision الشبكية تُشاهد عبر تطبيق Hik-Connect.",
+      "question_en": "Does it work with a phone app?",
+      "answer_en": "Yes, Hikvision network cameras are viewed with the Hik-Connect app."
+    },
+    {
+      "question_ar": "ماذا أحتاج معها؟",
+      "answer_ar": "جهاز تسجيل NVR يدعم دقة الكاميرا مع قرص صلب، وكيبل شبكة، وسويتش PoE إذا لم يكن الـ NVR يوفّر PoE.",
+      "question_en": "What else do I need?",
+      "answer_en": "An NVR that supports the camera's resolution with a hard drive, a network cable, and a PoE switch if the NVR has no PoE ports."
+    },
+    {
+      "question_ar": "أين أجد المواصفات الكاملة؟",
+      "answer_ar": "سنضيف المواصفات بعد التحقق منها من نشرة Hikvision الرسمية، ويمكنك سؤالنا عن أي تفصيل الآن.",
+      "question_en": "Where are the full specifications?",
+      "answer_en": "We will add them once verified against Hikvision's official datasheet; ask us about any detail in the meantime."
+    }
+  ],
+  "seo_title_ar": "كاميرا بولت 16 ميجا بفلاش هيكفيجن DS-2CD2T166G3-IS2UY/SRB",
+  "seo_title_en": "Hikvision DS-2CD2T166G3-IS2UY/SRB 16MP Strobe Bullet",
+  "seo_description_ar": "كاميرا مراقبة بولت 16 ميجا من Hikvision بتقنية AcuSense وفلاش أحمر وأزرق وإنذار صوتي لردع المتسللين، عدسة 2.8 مم، للفلل والمحلات في الكويت.",
+  "seo_description_en": "Hikvision DS-2CD2T166G3-IS2UY/SRB 16MP AcuSense bullet camera with red-and-blue strobe and audible warning, 2.8 mm lens, for villas and shops.",
+  "mpn": "DS-2CD2T166G3-IS2UY/SRB",
+  "source_url": "",
+  "sources": [],
+  "notes": "specs left empty: the official datasheet (assets.hikvision.com .../sm000106753/pl-pl/DS-2CD2T166G3-IS2UY_SLRB_Datasheet_20251029.pdf) and the Hikvision product page returned HTTP 403 / empty content on every attempt, and no other official copy was found. /SRB = red & blue strobe per Hikvision's family naming. Copy is limited to what the model name and store title state; no numbers were added. Fill specs once the official datasheet can be read."
+}

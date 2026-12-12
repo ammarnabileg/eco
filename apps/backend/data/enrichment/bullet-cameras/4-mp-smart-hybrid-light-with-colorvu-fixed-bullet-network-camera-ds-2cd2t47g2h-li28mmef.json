@@ -1,0 +1,50 @@
+{
+  "handle": "4-mp-smart-hybrid-light-with-colorvu-fixed-bullet-network-camera-ds-2cd2t47g2h-li28mmef",
+  "title_ar": "كاميرا بولت 4 ميجا ColorVu بإضاءة هجينة عدسة 2.8 مم Hikvision DS-2CD2T47G2H-LI",
+  "title_en": "Hikvision DS-2CD2T47G2H-LI 4 MP Smart Hybrid Light ColorVu Fixed Bullet Network Camera (2.8 mm)",
+  "subtitle_ar": "صورة ملونة ليلاً بدقة 4 ميجا مع إضاءة هجينة ذكية تجمع الأشعة تحت الحمراء والضوء الأبيض",
+  "subtitle_en": "4 MP colour at night with Smart Hybrid Light combining IR and white light",
+  "description_ar": "كاميرا Hikvision DS-2CD2T47G2H-LI هي كاميرا بولت شبكية (IP) بدقة 4 ميجابكسل تجمع بين تقنية ColorVu والإضاءة الهجينة الذكية، بعدسة ثابتة 2.8 مم بزاوية واسعة. الإضاءة الهجينة تتيح لك الاختيار بين صورة ملونة ليلاً بالضوء الأبيض أو صورة أبيض وأسود بالأشعة تحت الحمراء دون ضوء ظاهر. مناسبة لمداخل البيوت والفلل والحوش والمحلات في الكويت.\n\nتعمل الكاميرا عبر الشبكة، ويمكن ربطها بجهاز تسجيل NVR من Hikvision مع قرص صلب، أو بسويتش PoE يوصل الكهرباء والبيانات بكيبل شبكة واحد، والمشاهدة من الجوال عبر تطبيق Hik-Connect. قبل الطلب تأكد من أن جهاز التسجيل لديك يدعم دقة الكاميرا.\n\nتفاصيل المواصفات الفنية الكاملة (مدى الرؤية الليلية، الحماية، التخزين، الطاقة) ستُضاف بعد مراجعتها من نشرة Hikvision الرسمية. للاستفسار عن مدى ملاءمتها لموقعك تواصل معنا.",
+  "description_en": "The Hikvision DS-2CD2T47G2H-LI is a 4 MP bullet network camera that combines ColorVu with Smart Hybrid Light, with a fixed wide-angle 2.8 mm lens. Hybrid light lets you choose colour at night with white light or discreet black-and-white with IR. It suits home and villa entrances, yards and shops.\n\nIt is a network camera: connect it to a Hikvision NVR with a hard drive, or to a PoE switch that carries power and data over one network cable, and view it on your phone with Hik-Connect. Check that your recorder supports the camera's resolution before ordering.\n\nFull technical specifications (night range, protection rating, storage, power) will be added once verified against Hikvision's official datasheet. Contact us to check whether it suits your site.",
+  "highlights_ar": [
+    "دقة 4 ميجابكسل",
+    "ColorVu مع إضاءة هجينة ذكية",
+    "عدسة ثابتة 2.8 مم",
+    "اختيار صورة ملونة أو أبيض وأسود ليلاً"
+  ],
+  "highlights_en": [
+    "4 MP resolution",
+    "ColorVu with Smart Hybrid Light",
+    "Fixed 2.8 mm lens",
+    "Choose colour or black-and-white at night"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "هل تعمل مع تطبيق على الجوال؟",
+      "answer_ar": "نعم، كاميرات Hikvision الشبكية تُشاهد عبر تطبيق Hik-Connect.",
+      "question_en": "Does it work with a phone app?",
+      "answer_en": "Yes, Hikvision network cameras are viewed with the Hik-Connect app."
+    },
+    {
+      "question_ar": "ماذا أحتاج معها؟",
+      "answer_ar": "جهاز تسجيل NVR يدعم دقة الكاميرا مع قرص صلب، وكيبل شبكة، وسويتش PoE إذا لم يكن الـ NVR يوفّر PoE.",
+      "question_en": "What else do I need?",
+      "answer_en": "An NVR that supports the camera's resolution with a hard drive, a network cable, and a PoE switch if the NVR has no PoE ports."
+    },
+    {
+      "question_ar": "أين أجد المواصفات الكاملة؟",
+      "answer_ar": "سنضيف المواصفات بعد التحقق منها من نشرة Hikvision الرسمية، ويمكنك سؤالنا عن أي تفصيل الآن.",
+      "question_en": "Where are the full specifications?",
+      "answer_en": "We will add them once verified against Hikvision's official datasheet; ask us about any detail in the meantime."
+    }
+  ],
+  "seo_title_ar": "كاميرا بولت 4 ميجا ملونة ليلاً هيكفيجن DS-2CD2T47G2H-LI",
+  "seo_title_en": "Hikvision DS-2CD2T47G2H-LI 4MP Hybrid ColorVu Bullet",
+  "seo_description_ar": "كاميرا مراقبة بولت 4 ميجا من Hikvision بتقنية ColorVu وإضاءة هجينة ذكية لصورة ملونة ليلاً، عدسة 2.8 مم، للفلل والبيوت والمحلات في الكويت.",
+  "seo_description_en": "Hikvision DS-2CD2T47G2H-LI 4MP ColorVu bullet camera with Smart Hybrid Light for colour night vision and a 2.8 mm lens, for homes, villas and shops.",
+  "mpn": "DS-2CD2T47G2H-LI",
+  "source_url": "",
+  "sources": [],
+  "notes": "specs left empty: no official datasheet PDF for the exact DS-2CD2T47G2H-LI was found (searches returned only the DS-2CD2047G2H-LI mini bullet and a Pakistan-region DS-2CD2T47G2H-LISU/SL sheet, which are different models), and Hikvision product pages rendered empty or 403. Search results indicate the model may be end-of-life. Copy is limited to what the model name and store title state; no numbers were added. Fill specs once the official datasheet can be read."
+}

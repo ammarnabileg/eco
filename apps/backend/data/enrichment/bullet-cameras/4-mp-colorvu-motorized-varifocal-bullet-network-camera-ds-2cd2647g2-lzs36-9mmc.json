@@ -1,0 +1,50 @@
+{
+  "handle": "4-mp-colorvu-motorized-varifocal-bullet-network-camera-ds-2cd2647g2-lzs36-9mmc",
+  "title_ar": "كاميرا بولت 4 ميجا ColorVu ملونة ليلاً زووم 3.6-9 مم Hikvision DS-2CD2647G2-LZS",
+  "title_en": "Hikvision DS-2CD2647G2-LZS 4 MP ColorVu Motorized Varifocal Bullet Network Camera (3.6-9 mm)",
+  "subtitle_ar": "صورة ملونة ليلاً بدقة 4 ميجا مع عدسة زووم بمحرك 3.6-9 مم",
+  "subtitle_en": "4 MP colour at night with a 3.6-9 mm motorized zoom lens",
+  "description_ar": "كاميرا Hikvision DS-2CD2647G2-LZS هي كاميرا بولت شبكية (IP) بدقة 4 ميجابكسل من عائلة ColorVu، بعدسة متغيرة بمحرك من 3.6 إلى 9 مم تتيح ضبط الزووم والتركيز عن بعد. فكرة ColorVu أن الصورة تبقى ملونة في الليل بدل الأبيض والأسود، فتعرف ألوان الملابس والسيارات. مناسبة لمحيط الفلل والحوش ومواقف السيارات ومداخل المحلات في الكويت.\n\nتعمل الكاميرا عبر الشبكة، ويمكن ربطها بجهاز تسجيل NVR من Hikvision مع قرص صلب، أو بسويتش PoE يوصل الكهرباء والبيانات بكيبل شبكة واحد، والمشاهدة من الجوال عبر تطبيق Hik-Connect. قبل الطلب تأكد من أن جهاز التسجيل لديك يدعم دقة الكاميرا.\n\nتفاصيل المواصفات الفنية الكاملة (مدى الرؤية الليلية، الحماية، التخزين، الطاقة) ستُضاف بعد مراجعتها من نشرة Hikvision الرسمية. للاستفسار عن مدى ملاءمتها لموقعك تواصل معنا.",
+  "description_en": "The Hikvision DS-2CD2647G2-LZS is a 4 MP ColorVu bullet network camera with a 3.6-9 mm motorized varifocal lens, so zoom and focus can be set remotely. ColorVu keeps the picture in colour at night instead of black-and-white, so you can tell clothing and car colours. It suits villa perimeters, yards, car parks and shop entrances.\n\nIt is a network camera: connect it to a Hikvision NVR with a hard drive, or to a PoE switch that carries power and data over one network cable, and view it on your phone with Hik-Connect. Check that your recorder supports the camera's resolution before ordering.\n\nFull technical specifications (night range, protection rating, storage, power) will be added once verified against Hikvision's official datasheet. Contact us to check whether it suits your site.",
+  "highlights_ar": [
+    "دقة 4 ميجابكسل",
+    "ColorVu: صورة ملونة ليلاً",
+    "عدسة زووم بمحرك 3.6-9 مم",
+    "ضبط الزووم والتركيز عن بعد"
+  ],
+  "highlights_en": [
+    "4 MP resolution",
+    "ColorVu colour at night",
+    "3.6-9 mm motorized varifocal lens",
+    "Remote zoom and focus"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "هل تعمل مع تطبيق على الجوال؟",
+      "answer_ar": "نعم، كاميرات Hikvision الشبكية تُشاهد عبر تطبيق Hik-Connect.",
+      "question_en": "Does it work with a phone app?",
+      "answer_en": "Yes, Hikvision network cameras are viewed with the Hik-Connect app."
+    },
+    {
+      "question_ar": "ماذا أحتاج معها؟",
+      "answer_ar": "جهاز تسجيل NVR يدعم دقة الكاميرا مع قرص صلب، وكيبل شبكة، وسويتش PoE إذا لم يكن الـ NVR يوفّر PoE.",
+      "question_en": "What else do I need?",
+      "answer_en": "An NVR that supports the camera's resolution with a hard drive, a network cable, and a PoE switch if the NVR has no PoE ports."
+    },
+    {
+      "question_ar": "أين أجد المواصفات الكاملة؟",
+      "answer_ar": "سنضيف المواصفات بعد التحقق منها من نشرة Hikvision الرسمية، ويمكنك سؤالنا عن أي تفصيل الآن.",
+      "question_en": "Where are the full specifications?",
+      "answer_en": "We will add them once verified against Hikvision's official datasheet; ask us about any detail in the meantime."
+    }
+  ],
+  "seo_title_ar": "كاميرا بولت 4 ميجا ملونة ليلاً هيكفيجن DS-2CD2647G2-LZS",
+  "seo_title_en": "Hikvision DS-2CD2647G2-LZS 4MP ColorVu Varifocal Bullet",
+  "seo_description_ar": "كاميرا مراقبة بولت 4 ميجا من Hikvision بتقنية ColorVu لصورة ملونة ليلاً وعدسة زووم بمحرك 3.6-9 مم، للفلل والمحلات ومواقف السيارات في الكويت.",
+  "seo_description_en": "Hikvision DS-2CD2647G2-LZS 4MP ColorVu bullet camera with colour night vision and a 3.6-9 mm motorized varifocal lens for homes, shops and car parks.",
+  "mpn": "DS-2CD2647G2-LZS",
+  "source_url": "",
+  "sources": [],
+  "notes": "specs left empty: the official datasheet (hikvision.com/content/dam/hikvision/ca-en/product-documents/ds-2cd2647g2-lzs_072821na.pdf) returned empty content, us-legacy.hikvision.com is blocked from this environment, and the product page rendered empty. Do not confuse with DS-2CD2647G2T-LZS (2.8-12 mm), which has its own datasheet. Search results indicate the model may be end-of-life. Copy is limited to what the model name and store title state; no numbers were added. Fill specs once the official datasheet can be read."
+}

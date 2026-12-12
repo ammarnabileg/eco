@@ -1,0 +1,91 @@
+{
+  "handle": "6-mp-smart-hybrid-light-with-colorvu-motorized-varifocal-bullet-network-camera-ds-2cd2667g2ht-lizs28-12efo-stdblk",
+  "title_ar": "كاميرا بولت 6 ميجا ColorVu بإضاءة هجينة زووم 2.8-12 مم Hikvision DS-2CD2667G2HT-LIZS",
+  "title_en": "Hikvision DS-2CD2667G2HT-LIZS 6 MP Smart Hybrid Light ColorVu Motorized Varifocal Bullet (2.8-12 mm)",
+  "subtitle_ar": "صورة ملونة ليلاً بدقة 6 ميجا مع إضاءة هجينة حتى 60 متراً وعدسة زووم بمحرك",
+  "subtitle_en": "6 MP colour at night with hybrid light up to 60 m and a motorized zoom lens",
+  "description_ar": "كاميرا Hikvision DS-2CD2667G2HT-LIZS هي كاميرا بولت شبكية (IP) بدقة 6 ميجابكسل (3200 × 1800) تجمع بين تقنية ColorVu والإضاءة الهجينة الذكية، بعدسة متغيرة بمحرك من 2.8 إلى 12 مم وزاوية أفقية من 112.3° إلى 41.2°. تضبط الزووم والتركيز عن بعد، فتناسب المواقف والبوابات ومحيط الفلل والمستودعات في الكويت.\n\nمستشعر 1/1.8 بوصة وفتحة F1.2 يعطيان صورة ملونة حتى 0.0028 لوكس، والإضاءة الهجينة تجمع بين الأشعة تحت الحمراء والضوء الأبيض بمدى يصل إلى 60 متراً، فتختار صورة ملونة ليلاً أو أبيض وأسود دون ضوء ظاهر. تقنية WDR بقوة 130 dB تعالج الإضاءة الخلفية.\n\nتعتمد على التعلم العميق لتمييز الإنسان والمركبة، مع عبور الخط والتسلل ودخول المنطقة والخروج منها والتقاط الوجوه. الهيكل معدني مصنف IP67 وIK10.\n\nتعمل بكيبل PoE (802.3at) أو محول 12 فولت، وتسجل على NVR يدعم 6 ميجا أو بطاقة microSD حتى 512 جيجابايت، مع تطبيق Hik-Connect. Hikvision تصنف النسخة السوداء كمتوقفة.",
+  "description_en": "The Hikvision DS-2CD2667G2HT-LIZS is a 6 MP (3200 × 1800) bullet network camera that combines ColorVu with Smart Hybrid Light, with a 2.8-12 mm motorized varifocal lens and a 112.3° to 41.2° horizontal view. Zoom and focus are set remotely, suiting car parks, gates, villa perimeters and warehouses.\n\nA 1/1.8\" sensor and an F1.2 lens give colour down to 0.0028 lux, and hybrid IR and white light reaches up to 60 m, so you can choose colour or discreet black-and-white at night. 130 dB WDR handles backlight.\n\nDeep learning classifies humans and vehicles, with line crossing, intrusion, region entrance/exit and face capture. The metal housing is rated IP67 and IK10.\n\nPower it by PoE (802.3at) or 12 VDC, record to a 6 MP-capable NVR or microSD up to 512 GB, and use Hik-Connect. Hikvision lists the black version as discontinued.",
+  "highlights_ar": [
+    "دقة 6 ميجابكسل مع ColorVu",
+    "عدسة زووم بمحرك 2.8-12 مم",
+    "إضاءة هجينة ذكية (IR وضوء أبيض) حتى 60 متراً",
+    "WDR بقوة 130 dB",
+    "تمييز الإنسان والمركبة مع حماية المحيط والتقاط الوجوه",
+    "هيكل معدني IP67 وIK10، PoE أو 12 فولت"
+  ],
+  "highlights_en": [
+    "6 MP with ColorVu",
+    "2.8-12 mm motorized varifocal lens",
+    "Smart Hybrid Light (IR + white) up to 60 m",
+    "130 dB WDR",
+    "Human/vehicle classification, perimeter protection, face capture",
+    "Metal IP67/IK10 housing; PoE or 12 VDC"
+  ],
+  "specs": {
+    "resolution_mp": 6,
+    "form_factor": "bullet",
+    "lens_type": "varifocal_motorized",
+    "focal_length": "2.8-12 mm",
+    "field_of_view": "112.3° to 41.2°",
+    "wdr_db": 130,
+    "night_technologies": [
+      "colorvu",
+      "smart_hybrid",
+      "ir"
+    ],
+    "night_range_m": 60,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "none",
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, IK10",
+    "vandal_proof": true,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل الصورة ملونة في الليل؟",
+      "answer_ar": "نعم، مع الضوء الأبيض تعطي صورة ملونة بمدى يصل إلى 60 متراً، ويمكن اختيار الأشعة تحت الحمراء لصورة أبيض وأسود.",
+      "question_en": "Is the picture in colour at night?",
+      "answer_en": "Yes, with white light up to 60 m; IR mode gives black-and-white without visible light."
+    },
+    {
+      "question_ar": "هل أقدر أغيّر الزووم بعد التركيب؟",
+      "answer_ar": "نعم، العدسة بمحرك من 2.8 إلى 12 مم وتُضبط عن بعد.",
+      "question_en": "Can I change the zoom later?",
+      "answer_en": "Yes, the 2.8-12 mm motorized lens is adjusted remotely."
+    },
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "لا تحتوي على ميكروفون مدمج.",
+      "question_en": "Does it record audio?",
+      "answer_en": "It has no built-in microphone."
+    },
+    {
+      "question_ar": "هل تعمل بدون NVR؟",
+      "answer_ar": "نعم، تسجل على بطاقة microSD حتى 512 جيجابايت وتُشاهد عبر Hik-Connect.",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Yes, it records to microSD up to 512 GB and works with Hik-Connect."
+    }
+  ],
+  "seo_title_ar": "كاميرا بولت 6 ميجا ملونة ليلاً هيكفيجن DS-2CD2667G2HT-LIZS",
+  "seo_title_en": "Hikvision DS-2CD2667G2HT-LIZS 6MP ColorVu Bullet",
+  "seo_description_ar": "كاميرا بولت 6 ميجا من Hikvision بتقنية ColorVu وإضاءة هجينة حتى 60 م وعدسة زووم 2.8-12 مم، تمييز الإنسان والمركبة، WDR 130 dB، IP67 وIK10.",
+  "seo_description_en": "Hikvision DS-2CD2667G2HT-LIZS 6MP ColorVu bullet: hybrid light up to 60 m, 2.8-12 mm motorized zoom, human/vehicle detection, 130 dB WDR, IP67/IK10.",
+  "mpn": "DS-2CD2667G2HT-LIZS",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/sm000058447/DS-2CD2667G2HT-LIZS_Datasheet_20240513.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000058447/DS-2CD2667G2HT-LIZS_Datasheet_20240513.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2667G2HT-LIZS datasheet dated 2024-05-13, which lists DS-2CD2667G2HT-LIZS(2.8-12)/eF/Black (the store variant). Hikvision's product page marks the black variant discontinued. No built-in mic listed, so audio 'none'."
+}
