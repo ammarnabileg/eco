@@ -1,0 +1,54 @@
+{
+  "handle": "6-mp-smart-hybrid-light-with-colorvu-motorized-ptrz-varifocal-dome-network-camera-ds-2cd2767g3-liptrzs2uysl28-12o-std",
+  "title_ar": "كاميرا دوم 6 ميجا ColorVu إضاءة هجينة PTRZ بإنذار Hikvision DS-2CD2767G3-LIPTRZS2UY/SL",
+  "title_en": "Hikvision DS-2CD2767G3-LIPTRZS2UY/SL 6 MP ColorVu Hybrid Light PTRZ Dome with Strobe",
+  "subtitle_ar": "رؤية ليلية ملونة مع ضوء تحذيري وإنذار صوتي، وتوجيه وزووم بمحرك",
+  "subtitle_en": "Colour night imaging with strobe and audible warning, plus motorized aiming and zoom",
+  "description_ar": "Hikvision DS-2CD2767G3-LIPTRZS2UY/SL كاميرا دوم من الجيل الثالث لسلسلة Pro تجمع ثلاث أفكار في جهاز واحد. الأولى الرؤية الليلية الملونة بتقنية ColorVu مع الإضاءة الهجينة الذكية التي تجمع الأشعة تحت الحمراء والضوء الأبيض. الثانية الردع النشط: الحرفان SL يعنيان ضوءاً وامضاً وإنذاراً صوتياً، والحرف U ميكروفوناً مدمجاً. والثالثة PTRZ، أي تحريكاً وإمالة وتدويراً وزووماً بمحرك لضبط الزاوية من البرنامج.\n\nالدقة 6 ميجابكسل حسب اسم المنتج. وتعتمد على التعلم العميق لتمييز الإنسان والمركبة حتى لا يشتغل الإنذار بلا سبب.\n\nتناسب محيط الفلل والمستودعات والمواقف في الكويت، وتعمل مع أجهزة NVR من Hikvision وتطبيق Hik-Connect وسويتش PoE مناسب. لم نتمكن من قراءة الداتاشيت الرسمي لهذا الموديل، لذلك لا نذكر أرقاماً تفصيلية؛ تواصل معنا لتأكيد المواصفات قبل الشراء.",
+  "description_en": "The Hikvision DS-2CD2767G3-LIPTRZS2UY/SL is a third-generation Pro Series dome that combines three ideas. First, colour night imaging with ColorVu and Smart Hybrid Light (IR plus white light). Second, active deterrence: SL means a strobe light and audible warning, and U a built-in microphone. Third, PTRZ: motorized pan, tilt, rotate and zoom set from software.\n\nIt is 6 MP according to the product name, and uses deep learning to separate people and vehicles so the alarm does not fire for no reason.\n\nIt suits villa perimeters, warehouses and car parks, and works with Hikvision NVRs, Hik-Connect and a suitable PoE switch. We could not read the official datasheet for this model, so detailed figures are not given; contact us to confirm specifications before buying.",
+  "highlights_ar": [
+    "رؤية ليلية ملونة ColorVu مع إضاءة هجينة ذكية",
+    "ضوء وامض وإنذار صوتي (SL)",
+    "ميكروفون مدمج (U)",
+    "تحريك وإمالة وتدوير وزووم بمحرك PTRZ",
+    "تمييز الإنسان والمركبة"
+  ],
+  "highlights_en": [
+    "ColorVu colour night imaging with Smart Hybrid Light",
+    "Strobe light and audible warning (SL)",
+    "Built-in microphone (U)",
+    "Motorized PTRZ",
+    "Human/vehicle classification"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "هل الصورة ملونة في الليل؟",
+      "answer_ar": "الكاميرا من فئة ColorVu مع إضاءة هجينة، وهذه الفئة مصممة لصورة ملونة ليلاً. تواصل معنا لمعرفة المدى الدقيق.",
+      "question_en": "Is the image in colour at night?",
+      "answer_en": "It is a ColorVu model with hybrid light, designed for colour at night. Contact us for the exact range."
+    },
+    {
+      "question_ar": "ما فائدة الضوء الوامض؟",
+      "answer_ar": "ينبه المتسلل بأنه مرصود عند حدث مثل التسلل، مع إنذار صوتي.",
+      "question_en": "What is the strobe for?",
+      "answer_en": "It warns an intruder they have been detected, together with an audible alarm."
+    },
+    {
+      "question_ar": "أين المواصفات الكاملة؟",
+      "answer_ar": "لم نتمكن من قراءة الداتاشيت الرسمي؛ تواصل معنا.",
+      "question_en": "Where are the full specs?",
+      "answer_en": "We could not read the official datasheet; contact us."
+    }
+  ],
+  "seo_title_ar": "كاميرا ملونة PTRZ بإنذار هيكفيجن DS-2CD2767G3-LIPTRZS2UY/SL",
+  "seo_title_en": "Hikvision DS-2CD2767G3-LIPTRZS2UY/SL ColorVu PTRZ Dome",
+  "seo_description_ar": "كاميرا دوم Hikvision DS-2CD2767G3-LIPTRZS2UY/SL برؤية ليلية ملونة وإضاءة هجينة، ضوء وامض وإنذار صوتي وميكروفون، وتحريك وزووم بمحرك PTRZ.",
+  "seo_description_en": "Hikvision DS-2CD2767G3-LIPTRZS2UY/SL dome: ColorVu hybrid light, strobe and audible warning, built-in mic, motorized PTRZ aiming and zoom, AcuSense.",
+  "mpn": "DS-2CD2767G3-LIPTRZS2UY/SL",
+  "source_url": "https://www.hikvision.com/es-la/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2767g3-liptrzs2uy-s-l--rb-",
+  "sources": [
+    "https://www.hikvision.com/es-la/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2767g3-liptrzs2uy-s-l--rb-"
+  ],
+  "notes": "No official datasheet PDF for this exact model was found on assets.hikvision.com; the Hikvision product page could not be rendered via WebFetch. Features stated only from the model code and official product title. Specs left empty on purpose: no official Hikvision datasheet for this exact model could be read, and resellers are not allowed as a spec source. The copy avoids numbers. Re-run once the official PDF is reachable."
+}

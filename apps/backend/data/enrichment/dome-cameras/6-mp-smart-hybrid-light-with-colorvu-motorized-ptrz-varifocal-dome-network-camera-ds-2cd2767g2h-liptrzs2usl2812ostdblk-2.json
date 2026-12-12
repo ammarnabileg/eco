@@ -1,0 +1,53 @@
+{
+  "handle": "6-mp-smart-hybrid-light-with-colorvu-motorized-ptrz-varifocal-dome-network-camera-ds-2cd2767g2h-liptrzs2usl2812ostdblk-2",
+  "title_ar": "كاميرا دوم 6 ميجا ColorVu بعدسة زووم بمحرك Hikvision DS-2CD2767G2T-LZS",
+  "title_en": "Hikvision DS-2CD2767G2T-LZS 6 MP ColorVu Motorized Varifocal Dome Camera (2.8-12 mm)",
+  "subtitle_ar": "كاميرا دوم ملونة ليلاً بتقنية ColorVu مع عدسة زووم تُضبط عن بُعد",
+  "subtitle_en": "ColorVu dome for colour night images with a remotely adjusted zoom lens",
+  "description_ar": "Hikvision DS-2CD2767G2T-LZS كاميرا دوم شبكية من سلسلة Pro بتقنية ColorVu، والهدف من هذه التقنية الحصول على صورة ملونة في الليل بدلاً من الأبيض والأسود، وذلك بالاعتماد على عدسة بفتحة واسعة وضوء أبيض مساعد. العدسة متغيرة بمحرك، فتضبط الزووم والتركيز من المتصفح أو البرنامج بعد التركيب.\n\nالدقة 6 ميجابكسل حسب اسم المنتج، وهي مناسبة لمداخل البيوت والفلل وواجهات المحلات حيث تهم الألوان مثل لون الملابس أو السيارة.\n\nتعمل مع أجهزة NVR من Hikvision وتطبيق Hik-Connect عبر كيبل شبكة PoE. تنبيه مهم: هذا الموديل مدرج في صفحة المنتجات المتوقفة لدى Hikvision، ولم نتمكن من قراءة الداتاشيت الرسمي له، لذلك لا نعرض أرقاماً تفصيلية. تواصل معنا للتأكد من التوفر والمواصفات أو لاقتراح البديل الأحدث.",
+  "description_en": "The Hikvision DS-2CD2767G2T-LZS is a Pro Series ColorVu dome network camera. ColorVu aims to keep images in colour at night instead of black and white, using a wide-aperture lens and white supplementary light. The motorized varifocal lens lets you set zoom and focus from a browser or software after mounting.\n\nIt is 6 MP according to the product name, and suits home and villa entrances and shop fronts where colour matters, such as clothing or car colour.\n\nIt works with Hikvision NVRs and Hik-Connect over a PoE network cable. Important: this model appears on Hikvision's discontinued products page, and we could not read its official datasheet, so detailed figures are not shown. Contact us to confirm availability and specifications, or for a current replacement.",
+  "highlights_ar": [
+    "تقنية ColorVu لصورة ملونة ليلاً",
+    "عدسة زووم بمحرك تُضبط عن بُعد",
+    "تعمل مع أجهزة NVR من Hikvision وتطبيق Hik-Connect",
+    "موديل متوقف من الشركة المصنعة"
+  ],
+  "highlights_en": [
+    "ColorVu colour night imaging",
+    "Remotely adjusted motorized zoom lens",
+    "Works with Hikvision NVRs and Hik-Connect",
+    "Discontinued by the manufacturer"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "هل الموديل ما زال يُصنع؟",
+      "answer_ar": "يظهر في صفحة المنتجات المتوقفة لدى Hikvision، فتواصل معنا لتأكيد التوفر أو البديل.",
+      "question_en": "Is this model still made?",
+      "answer_en": "It appears on Hikvision's discontinued list; contact us about stock or a replacement."
+    },
+    {
+      "question_ar": "هل الصورة ملونة في الليل؟",
+      "answer_ar": "هي من فئة ColorVu المصممة لصورة ملونة ليلاً بمساعدة ضوء أبيض.",
+      "question_en": "Is the image in colour at night?",
+      "answer_en": "It is a ColorVu model designed for colour at night with white light."
+    },
+    {
+      "question_ar": "أين المواصفات الكاملة؟",
+      "answer_ar": "لم نتمكن من قراءة الداتاشيت الرسمي؛ تواصل معنا.",
+      "question_en": "Where are the full specs?",
+      "answer_en": "We could not read the official datasheet; contact us."
+    }
+  ],
+  "seo_title_ar": "كاميرا دوم ملونة زووم هيكفيجن DS-2CD2767G2T-LZS",
+  "seo_title_en": "Hikvision DS-2CD2767G2T-LZS 6MP ColorVu Varifocal Dome",
+  "seo_description_ar": "كاميرا دوم Hikvision DS-2CD2767G2T-LZS بتقنية ColorVu للرؤية الليلية الملونة وعدسة زووم بمحرك، تعمل مع NVR وتطبيق Hik-Connect. موديل متوقف.",
+  "seo_description_en": "Hikvision DS-2CD2767G2T-LZS ColorVu dome with colour night imaging and a motorized varifocal lens, for Hikvision NVRs and Hik-Connect. Discontinued model.",
+  "mpn": "DS-2CD2767G2T-LZS",
+  "source_url": "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2767g2t-lzs/",
+  "sources": [
+    "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2767g2t-lzs/",
+    "https://www.hikvision.com/en/products/discontinued-products/"
+  ],
+  "notes": "HANDLE/MODEL MISMATCH: the handle reads 'smart-hybrid-light-with-colorvu-motorized-ptrz ... ds-2cd2767g2h-liptrzs2usl2812ostdblk-2' (a duplicate of the 2767G2H-LIPTRZS2U/SL handle), but the input's title, MPN and SKU are DS-2CD2767G2T-LZS (2.8-12mm)(C), a non-PTRZ ColorVu motorized varifocal dome. Copy written for DS-2CD2767G2T-LZS; the store should fix the handle. DISCONTINUED: listed on Hikvision's discontinued products page per search results (successor named by resellers: DS-2CD2767G2HT-LIZS, not verified). No official datasheet PDF found on assets.hikvision.com; product page rendered empty. Specs left empty on purpose: no official Hikvision datasheet for this exact model could be read, and resellers are not allowed as a spec source. The copy avoids numbers. Re-run once the official PDF is reachable."
+}

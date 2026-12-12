@@ -1,0 +1,52 @@
+{
+  "handle": "6mp-acusense-strobe-light-and-audible-warning-motorized-varifocal-dome-network-camera-ds-2cd2766g3-iptrzs2uysl28-12mmo-std",
+  "title_ar": "كاميرا دوم 6 ميجا AcuSense بضوء تحذيري وإنذار Hikvision DS-2CD2766G3-IPTRZS2UY/SL",
+  "title_en": "Hikvision DS-2CD2766G3-IPTRZS2UY/SL 6 MP AcuSense Strobe & Audio Warning PTRZ Dome",
+  "subtitle_ar": "كاميرا تردع المتسلل بضوء وامض وإنذار صوتي، مع توجيه وزووم بمحرك",
+  "subtitle_en": "Warns intruders off with strobe light and audible alarm, with motorized aiming and zoom",
+  "description_ar": "Hikvision DS-2CD2766G3-IPTRZS2UY/SL كاميرا دوم من الجيل الثالث لسلسلة Pro، بدقة 6 ميجابكسل حسب اسم الموديل، وهي من فئة الردع النشط: الحرف SL في الموديل يعني ضوءاً وامضاً أبيض وإنذاراً صوتياً يُطلقان عند رصد متسلل، والحرف U يعني ميكروفوناً مدمجاً. فهي لا تسجل فقط بل تنبه الشخص بأنه مراقب قبل أن يقترب أكثر.\n\nحروف PTRZ تعني تحريكاً وإمالة وتدويراً وزووماً بمحرك، فتضبط الزاوية من البرنامج بعد التركيب. وتقنية AcuSense تميّز الإنسان والمركبة لتقليل الإنذارات الكاذبة، وهذا مهم مع ضوء وإنذار حتى لا يشتغلا بسبب قطة أو شجرة.\n\nمناسبة لأسوار الفلل والمخازن والمواقف الخلفية في الكويت، وتعمل مع أجهزة NVR من Hikvision وتطبيق Hik-Connect عبر سويتش PoE مناسب. لم نتمكن من قراءة الداتاشيت الرسمي لهذا الموديل، لذا لا نعرض أرقاماً هنا؛ تواصل معنا لتأكيد المواصفات.",
+  "description_en": "The Hikvision DS-2CD2766G3-IPTRZS2UY/SL is a third-generation Pro Series dome, 6 MP according to its model name, built for active deterrence: SL stands for a white strobe light and an audible alarm triggered when an intruder is detected, and U for a built-in microphone. It warns people they are being watched before they get closer.\n\nPTRZ gives motorized pan, tilt, rotate and zoom, so the view is set from software after mounting. AcuSense separates people and vehicles to cut false alarms, which matters when a light and siren are involved.\n\nIt suits villa fences, warehouses and back car parks, and works with Hikvision NVRs and Hik-Connect via a suitable PoE switch. We could not read the official datasheet for this model, so no figures are shown here; contact us to confirm specifications.",
+  "highlights_ar": [
+    "ضوء وامض وإنذار صوتي لردع المتسللين (SL)",
+    "ميكروفون مدمج (U)",
+    "تحريك وإمالة وتدوير وزووم بمحرك PTRZ",
+    "AcuSense لتمييز الإنسان والمركبة"
+  ],
+  "highlights_en": [
+    "Strobe light and audible warning (SL)",
+    "Built-in microphone (U)",
+    "Motorized PTRZ aiming and zoom",
+    "AcuSense human/vehicle classification"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "ما معنى SL في الموديل؟",
+      "answer_ar": "حسب تسمية Hikvision يعني ضوءاً وامضاً أبيض مع إنذار صوتي لتنبيه المتسللين.",
+      "question_en": "What does SL mean?",
+      "answer_en": "In Hikvision naming it means a white strobe light with an audible alarm to warn intruders."
+    },
+    {
+      "question_ar": "هل تعمل مع تطبيق الجوال؟",
+      "answer_ar": "نعم، مع تطبيق Hik-Connect.",
+      "question_en": "Does it work with a phone app?",
+      "answer_en": "Yes, with Hik-Connect."
+    },
+    {
+      "question_ar": "أين المواصفات الكاملة؟",
+      "answer_ar": "لم نتمكن من قراءة الداتاشيت الرسمي؛ تواصل معنا لتأكيد التفاصيل.",
+      "question_en": "Where are the full specs?",
+      "answer_en": "We could not read the official datasheet; contact us to confirm details."
+    }
+  ],
+  "seo_title_ar": "كاميرا دوم بإنذار هيكفيجن DS-2CD2766G3-IPTRZS2UY/SL",
+  "seo_title_en": "Hikvision DS-2CD2766G3-IPTRZS2UY/SL Strobe PTRZ Dome",
+  "seo_description_ar": "كاميرا دوم Hikvision DS-2CD2766G3-IPTRZS2UY/SL بضوء وامض وإنذار صوتي وميكروفون، تحريك وزووم بمحرك PTRZ، تمييز الإنسان والمركبة AcuSense.",
+  "seo_description_en": "Hikvision DS-2CD2766G3-IPTRZS2UY/SL dome: strobe light and audible warning, built-in mic, motorized PTRZ zoom, AcuSense human/vehicle detection.",
+  "mpn": "DS-2CD2766G3-IPTRZS2UY/SL",
+  "source_url": "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2766g3-iptrzs2uy-s-l--rb-",
+  "sources": [
+    "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2766g3-iptrzs2uy-s-l--rb-"
+  ],
+  "notes": "No official datasheet PDF for this exact model was found on assets.hikvision.com (searches returned the 16 MP DS-2CD27166G3-IPTRZS2UY/SL, a different model; not used). Product page rendered empty via WebFetch. Feature wording (SL strobe/alarm, U mic, PTRZ) is from the model code and official product-page title only. Specs left empty on purpose: no official Hikvision datasheet for this exact model could be read, and resellers are not allowed as a spec source. The copy avoids numbers. Re-run once the official PDF is reachable."
+}

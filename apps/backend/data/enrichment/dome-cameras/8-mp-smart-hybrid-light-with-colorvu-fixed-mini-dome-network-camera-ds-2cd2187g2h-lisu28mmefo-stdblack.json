@@ -1,0 +1,55 @@
+{
+  "handle": "8-mp-smart-hybrid-light-with-colorvu-fixed-mini-dome-network-camera-ds-2cd2187g2h-lisu28mmefo-stdblack",
+  "title_ar": "كاميرا مراقبة دوم 8 ميجا 4K ColorVu إضاءة هجينة مع مايك Hikvision DS-2CD2187G2H-LISU",
+  "title_en": "Hikvision DS-2CD2187G2H-LISU 8 MP 4K ColorVu Smart Hybrid Light Mini Dome (2.8 mm, Black)",
+  "subtitle_ar": "دوم 4K بتقنية ColorVu وإضاءة هجينة ذكية ومايك مدمج",
+  "subtitle_en": "4K ColorVu dome with Smart Hybrid Light and a built-in microphone",
+  "description_ar": "Hikvision DS-2CD2187G2H-LISU كاميرا دوم صغيرة من سلسلة Pro بدقة 8 ميجابكسل 4K حسب اسم المنتج، بعدسة ثابتة 2.8 مم ولون أسود. تجمع تقنية ColorVu للرؤية الليلية الملونة مع الإضاءة الهجينة الذكية، أي أنها تستخدم الأشعة تحت الحمراء غير المرئية في الوضع العادي، وتشغّل الضوء الأبيض عند رصد حدث لتسجيل صورة ملونة توضح الملابس والسيارات.\n\nحسب تسمية Hikvision، الحرف U يعني ميكروفوناً مدمجاً، والحرف S يعني منافذ صوت وإنذار. وتعتمد على التعلم العميق لتمييز الإنسان والمركبة وتقليل التنبيهات الكاذبة.\n\nمناسبة للمداخل والصالات والمحلات والمكاتب، وتعمل بكيبل شبكة PoE مع أجهزة NVR من Hikvision وتطبيق Hik-Connect. تنبيه: بعض الموزعين يذكرون أن الموديل وصل لنهاية الإنتاج، ولم نتمكن من قراءة الداتاشيت الرسمي، لذا لا نعرض أرقاماً تفصيلية. تواصل معنا لتأكيد المواصفات.",
+  "description_en": "The Hikvision DS-2CD2187G2H-LISU is a compact Pro Series dome, 8 MP 4K according to the product name, with a fixed 2.8 mm lens in black. It pairs ColorVu colour night imaging with Smart Hybrid Light: invisible IR in normal mode, switching to white light when an event is detected to record clothing and car colours.\n\nIn Hikvision naming, U means a built-in microphone and S means audio and alarm terminals. Deep learning separates people and vehicles to cut false alerts.\n\nIt suits entrances, living areas, shops and offices, and works over PoE with Hikvision NVRs and Hik-Connect. Note: some distributors list this model as end of life, and we could not read the official datasheet, so detailed figures are not shown. Contact us to confirm specifications.",
+  "highlights_ar": [
+    "دقة 4K بعدسة ثابتة 2.8 مم",
+    "ColorVu مع إضاءة هجينة ذكية",
+    "ميكروفون مدمج (U) ومنافذ صوت وإنذار (S)",
+    "تمييز الإنسان والمركبة",
+    "تعمل بكيبل PoE مع Hik-Connect"
+  ],
+  "highlights_en": [
+    "4K, fixed 2.8 mm lens",
+    "ColorVu with Smart Hybrid Light",
+    "Built-in mic (U), audio/alarm ports (S)",
+    "Human/vehicle classification",
+    "PoE with Hik-Connect"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "حسب تسمية Hikvision، الحرف U يعني ميكروفوناً مدمجاً.",
+      "question_en": "Does it record audio?",
+      "answer_en": "In Hikvision naming, the U means a built-in microphone."
+    },
+    {
+      "question_ar": "هل يزعج الضوء الأبيض؟",
+      "answer_ar": "في الوضع الهجين الذكي تعمل الأشعة تحت الحمراء عادةً، ولا يشتغل الضوء الأبيض إلا عند حدث.",
+      "question_en": "Will the white light be a nuisance?",
+      "answer_en": "In Smart Hybrid mode it uses IR normally and turns on white light only on events."
+    },
+    {
+      "question_ar": "أين المواصفات الكاملة؟",
+      "answer_ar": "لم نتمكن من قراءة الداتاشيت الرسمي؛ تواصل معنا.",
+      "question_en": "Where are the full specs?",
+      "answer_en": "We could not read the official datasheet; contact us."
+    }
+  ],
+  "seo_title_ar": "كاميرا دوم 4K ملونة بمايك هيكفيجن DS-2CD2187G2H-LISU",
+  "seo_title_en": "Hikvision DS-2CD2187G2H-LISU 8MP ColorVu Mini Dome",
+  "seo_description_ar": "كاميرا دوم Hikvision DS-2CD2187G2H-LISU بدقة 4K ورؤية ليلية ملونة ColorVu وإضاءة هجينة ذكية، مايك مدمج، تمييز الإنسان والمركبة، تعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD2187G2H-LISU 4K mini dome: ColorVu colour night vision, Smart Hybrid Light, built-in mic, human/vehicle detection, PoE powered.",
+  "mpn": "DS-2CD2187G2H-LISU",
+  "source_url": "https://www.hikvision.com/cis/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2187g2h-li-su-/",
+  "sources": [
+    "https://www.hikvision.com/cis/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2187g2h-li-su-/",
+    "https://assets.hikvision.com/prd/public/all/doc/sm000051720/DS-2CD2187G2H-LISU_Datasheet_20240115.pdf"
+  ],
+  "notes": "Official datasheet found (assets.hikvision.com sm000051720, DS-2CD2187G2H-LISU_Datasheet_20240115.pdf) but every fetch (public and normal paths) returned HTTP 403; product page rendered empty. Possibly DISCONTINUED: a UK reseller lists it as end-of-life with DS-2CD2187G3-LIS2UY as replacement (not an official source, not verified). Store title says 'Mini Dome'; Hikvision's own page title also says Fixed Mini Dome. Specs left empty on purpose: no official Hikvision datasheet for this exact model could be read, and resellers are not allowed as a spec source. The copy avoids numbers. Re-run once the official PDF is reachable."
+}

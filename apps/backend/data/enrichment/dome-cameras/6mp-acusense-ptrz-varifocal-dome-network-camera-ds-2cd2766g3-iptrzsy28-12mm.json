@@ -1,0 +1,53 @@
+{
+  "handle": "6mp-acusense-ptrz-varifocal-dome-network-camera-ds-2cd2766g3-iptrzsy28-12mm",
+  "title_ar": "كاميرا مراقبة دوم 6 ميجا AcuSense بتحريك PTRZ وعدسة زووم Hikvision DS-2CD2766G3-IPTRZSY",
+  "title_en": "Hikvision DS-2CD2766G3-IPTRZSY 6 MP AcuSense PTRZ Varifocal Dome Camera (2.8-12 mm)",
+  "subtitle_ar": "كاميرا دوم من الجيل الثالث تُوجَّه وتُقرَّب عن بُعد، مع تمييز الإنسان والمركبة",
+  "subtitle_en": "Third-generation dome you aim and zoom remotely, with human and vehicle detection",
+  "description_ar": "Hikvision DS-2CD2766G3-IPTRZSY كاميرا دوم شبكية (IP) من الجيل الثالث لسلسلة Pro، بدقة 6 ميجابكسل حسب اسم الموديل. حروف PTRZ تعني أن العدسة تتحرك أفقياً وتميل وتدور وتقرّب بمحرك، فيضبط الفني الزاوية من البرنامج بعد التركيب دون الحاجة إلى سلم، وهذا مريح عند التركيب على أسقف مرتفعة في المخازن والمجمعات.\n\nتعتمد على تقنية AcuSense بالتعلم العميق لتمييز الإنسان والمركبة، فتقل التنبيهات الكاذبة من الحيوانات وحركة الأشجار والظلال. وهي مناسبة لمداخل الفلل ومواقف السيارات ومداخل المحلات والمكاتب في الكويت.\n\nتعمل ضمن منظومة Hikvision: تُربط بجهاز NVR مع قرص صلب، وتُشاهد من الجوال عبر تطبيق Hik-Connect، وتحتاج سويتش أو NVR بمنافذ PoE مناسبة. لم نتمكن من قراءة الداتاشيت الرسمي لهذا الموديل بعد، لذلك لا نعرض أرقاماً تفصيلية هنا؛ تواصل معنا لتأكيد المواصفات قبل الشراء.",
+  "description_en": "The Hikvision DS-2CD2766G3-IPTRZSY is a third-generation Pro Series dome network camera, 6 MP according to its model name. PTRZ means the lens pans, tilts, rotates and zooms by motor, so the installer sets the view from software after mounting, with no ladder needed; handy on high ceilings in warehouses and compounds.\n\nAcuSense deep learning separates people and vehicles from other motion, cutting false alerts from animals, trees and shadows. It suits villa entrances, car parks, shop fronts and offices.\n\nIt works within the Hikvision system: record to an NVR with a hard drive, view on Hik-Connect, and power it from a suitable PoE switch or NVR. We could not read the official datasheet for this model yet, so detailed figures are not shown here; contact us to confirm specifications before buying.",
+  "highlights_ar": [
+    "كاميرا دوم من الجيل الثالث G3",
+    "تحريك وإمالة وتدوير وزووم بمحرك (PTRZ)",
+    "AcuSense لتمييز الإنسان والمركبة",
+    "تعمل مع أجهزة NVR من Hikvision وتطبيق Hik-Connect"
+  ],
+  "highlights_en": [
+    "Third-generation (G3) dome",
+    "Motorized pan, tilt, rotate and zoom (PTRZ)",
+    "AcuSense human/vehicle classification",
+    "Works with Hikvision NVRs and Hik-Connect"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "ما معنى PTRZ؟",
+      "answer_ar": "تحريك أفقي وإمالة وتدوير وزووم بمحرك لضبط الزاوية عن بُعد بعد التركيب.",
+      "question_en": "What does PTRZ mean?",
+      "answer_en": "Motorized pan, tilt, rotate and zoom for setting the view remotely after installation."
+    },
+    {
+      "question_ar": "هل تعمل مع تطبيق الجوال؟",
+      "answer_ar": "نعم، كاميرات Hikvision Pro تعمل مع تطبيق Hik-Connect.",
+      "question_en": "Does it work with a phone app?",
+      "answer_en": "Yes, Hikvision Pro Series cameras work with the Hik-Connect app."
+    },
+    {
+      "question_ar": "أين أجد المواصفات الكاملة؟",
+      "answer_ar": "لم نتمكن من قراءة الداتاشيت الرسمي بعد؛ تواصل معنا لتأكيد التفاصيل.",
+      "question_en": "Where are the full specifications?",
+      "answer_en": "We could not read the official datasheet yet; contact us to confirm details."
+    }
+  ],
+  "seo_title_ar": "كاميرا دوم PTRZ هيكفيجن DS-2CD2766G3-IPTRZSY",
+  "seo_title_en": "Hikvision DS-2CD2766G3-IPTRZSY 6MP AcuSense PTRZ Dome",
+  "seo_description_ar": "كاميرا دوم Hikvision DS-2CD2766G3-IPTRZSY من الجيل الثالث بتحريك وزووم بمحرك PTRZ وتمييز الإنسان والمركبة AcuSense، تعمل مع NVR وتطبيق Hik-Connect.",
+  "seo_description_en": "Hikvision DS-2CD2766G3-IPTRZSY G3 dome camera with motorized PTRZ aiming and zoom, AcuSense human/vehicle detection, for Hikvision NVRs and Hik-Connect.",
+  "mpn": "DS-2CD2766G3-IPTRZSY",
+  "source_url": "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2766g3-iptrzsy",
+  "sources": [
+    "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2766g3-iptrzsy",
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000106853/DS-2CD2766G3-IPTRZSY_Datasheet_20260629.pdf"
+  ],
+  "notes": "Official datasheet URL found (assets.hikvision.com sm000106853, 2026-06-29) but every fetch returned HTTP 403 (normal and public paths); the hikvision.com product page rendered empty. Specs left empty on purpose: no official Hikvision datasheet for this exact model could be read, and resellers are not allowed as a spec source. The copy avoids numbers. Re-run once the official PDF is reachable."
+}
