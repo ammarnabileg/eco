@@ -1,0 +1,89 @@
+{
+  "handle": "12mp-acusense-strobe-light-and-audible-warning-fixed-turret-network-camera-ds-2cd23126g3-is2uysl28mmef",
+  "title_ar": "كاميرا تريت 12 ميجا بإضاءة وامضة وإنذار صوتي AcuSense عدسة 2.8 مم Hikvision DS-2CD23126G3-IS2UY/SL",
+  "title_en": "Hikvision DS-2CD23126G3-IS2UY/SL 12 MP AcuSense Strobe & Audio Warning Turret (2.8 mm)",
+  "subtitle_ar": "تردع المتسللين بضوء وامض وصوت تحذير قبل وقوع الضرر، مع صوت ثنائي الاتجاه",
+  "subtitle_en": "Deters intruders with a flashing light and spoken warning, plus two-way audio",
+  "description_ar": "كاميرا Hikvision DS-2CD23126G3-IS2UY/SL لا تكتفي بالتسجيل بل تتدخل: عندما تكتشف شخصاً أو مركبة في منطقة محمية تطلق ضوءاً أبيض وامضاً وتحذيراً صوتياً من سماعتها المدمجة لإبعاد المتسلل قبل أن يقترب. هي كاميرا تريت شبكية بدقة 12 ميجابكسل (4608 × 2592) وعدسة 2.8 مم بزاوية أفقية 94.2 درجة.\n\nمناسبة لأبواب الفلل والحدائق ومواقف السيارات والمخازن ومداخل المحلات في الكويت، حيث يهمك منع الحادث لا مجرد تسجيله. فيها ميكروفون مزدوج وسماعة بقوة 110 dB على 10 سم، فتسمع وتتكلم مع الزائر عبر التطبيق، مع منفذ إدخال وإخراج صوت ومنفذ إنذار.\n\nتقنية DarkFighter مع مستشعر 1/1.8 بوصة تعطي ألواناً حتى 0.0008 لوكس، والأشعة تحت الحمراء حتى 40 متراً في الظلام. WDR بقوة 130 dB. تقنية AcuSense تميز الإنسان والمركبة، مع عبور الخط والتسلل والتقاط الوجوه.\n\nهيكل معدني IP67 ومقاوم للتآكل NEMA 4X، يعمل من -30 إلى 60 درجة. تحتاج PoE بمعيار 802.3at أو محول 12 فولت، وتدعم microSD حتى 512 جيجابايت وتطبيق Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD23126G3-IS2UY/SL does more than record. When it detects a person or vehicle in a protected zone it fires a white strobe light and a spoken warning from its built-in speaker to turn the intruder away early. It is a 12 MP (4608 × 2592) turret network camera with a 2.8 mm lens and 94.2° horizontal view.\n\nIt suits villa gates, gardens, car parks, warehouses and shop entrances where preventing an incident matters. A dual-mic array and a speaker rated 110 dB at 10 cm allow two-way talk through the app, with line in/out and alarm I/O.\n\nDarkFighter and a 1/1.8\" sensor hold colour down to 0.0008 lux, with IR to 40 m in darkness, and 130 dB WDR. AcuSense classifies humans and vehicles, with line crossing, intrusion and face capture.\n\nThe metal body is IP67 and NEMA 4X anti-corrosion, rated -30 °C to 60 °C. It needs 802.3at PoE or 12 VDC, takes microSD up to 512 GB and works with Hik-Connect.",
+  "highlights_ar": [
+    "ردع نشط بضوء أبيض وامض وتحذير صوتي",
+    "صوت ثنائي الاتجاه: ميكروفون مزدوج وسماعة",
+    "دقة 12 ميجابكسل وعدسة 2.8 مم",
+    "DarkFighter وأشعة IR حتى 40 متراً",
+    "AcuSense لتمييز الإنسان والمركبة",
+    "هيكل معدني IP67 وNEMA 4X"
+  ],
+  "highlights_en": [
+    "Active deterrence: white strobe and audio warning",
+    "Two-way audio: dual mic and speaker",
+    "12 MP with 2.8 mm lens",
+    "DarkFighter, IR up to 40 m",
+    "AcuSense human/vehicle detection",
+    "Metal IP67, NEMA 4X"
+  ],
+  "specs": {
+    "resolution_mp": 12,
+    "form_factor": "turret",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "94.2°",
+    "wdr_db": 130,
+    "night_technologies": [
+      "darkfighter",
+      "ir"
+    ],
+    "night_range_m": 40,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "two_way",
+    "active_deterrence": true,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, NEMA 4X",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "ما معنى /SL في اسم الموديل؟",
+      "answer_ar": "يعني أن الإضاءة الوامضة بيضاء. نسخة /SRB تستخدم ضوءاً أحمر وأزرق.",
+      "question_en": "What does /SL mean?",
+      "answer_en": "The strobe light is white; the /SRB version uses red and blue."
+    },
+    {
+      "question_ar": "هل أستطيع التحدث مع الشخص أمام الكاميرا؟",
+      "answer_ar": "نعم، فيها ميكروفون مزدوج وسماعة مدمجة للتحدث عبر التطبيق.",
+      "question_en": "Can I talk to someone at the camera?",
+      "answer_en": "Yes, with the built-in dual mic and speaker through the app."
+    },
+    {
+      "question_ar": "هل تحتاج سويتش PoE خاص؟",
+      "answer_ar": "تحتاج PoE بمعيار 802.3at (Class 4، حتى 18 واط)، أو محول 12 فولت.",
+      "question_en": "Does it need a special PoE switch?",
+      "answer_en": "It needs 802.3at PoE (Class 4, up to 18 W) or a 12 VDC adapter."
+    },
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "بالأشعة تحت الحمراء حتى 40 متراً، وألوان في الإضاءة الضعيفة حتى 0.0008 لوكس.",
+      "question_en": "What is the night range?",
+      "answer_en": "IR up to 40 m, and colour in low light down to 0.0008 lux."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 12 ميجا بإنذار صوتي DS-2CD23126G3-IS2UY/SL",
+  "seo_title_en": "Hikvision DS-2CD23126G3-IS2UY/SL 12MP Strobe Turret",
+  "seo_description_ar": "كاميرا Hikvision تريت 12 ميجا بضوء وامض أبيض وإنذار صوتي وصوت ثنائي الاتجاه، DarkFighter وIR حتى 40 م، تمييز الإنسان والمركبة، IP67.",
+  "seo_description_en": "Hikvision DS-2CD23126G3-IS2UY/SL 12MP turret: white strobe and audio warning, two-way audio, DarkFighter, IR to 40 m, human/vehicle detection, IP67.",
+  "mpn": "DS-2CD23126G3-IS2UY/SL",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/sm000106809/DS-2CD23126G3-IS2UY_SLRB_Datasheet_20250825.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000106809/DS-2CD23126G3-IS2UY_SLRB_Datasheet_20250825.pdf"
+  ],
+  "notes": "Specs from the official datasheet DS-2CD23126G3-IS2UY/S(L)(RB) dated 2025-08-25 (assets.hikvision.com, WebFetch + pdftotext). The sheet title mentions \"Smart Hybrid Light\" and its intro carries ColorVu boilerplate, but the spec table lists supplement light type IR only and DarkFighter, so night_technologies = darkfighter + ir (not smart_hybrid/colorvu). Store suffix \"(eF)\" not in the datasheet model list (lists DS-2CD23126G3-IS2UY/SL(2.8mm)). No IK rating, so vandal_proof omitted."
+}

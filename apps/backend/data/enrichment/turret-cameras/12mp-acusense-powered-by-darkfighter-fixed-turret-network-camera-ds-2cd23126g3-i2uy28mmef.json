@@ -1,0 +1,89 @@
+{
+  "handle": "12mp-acusense-powered-by-darkfighter-fixed-turret-network-camera-ds-2cd23126g3-i2uy28mmef",
+  "title_ar": "كاميرا مراقبة تريت 12 ميجا AcuSense DarkFighter بمايك عدسة 2.8 مم Hikvision DS-2CD23126G3-I2UY",
+  "title_en": "Hikvision DS-2CD23126G3-I2UY 12 MP AcuSense DarkFighter Turret Camera with Mic (2.8 mm)",
+  "subtitle_ar": "صورة 12 ميجا واضحة ليلاً ونهاراً مع ميكروفون مزدوج وتمييز الإنسان والمركبة",
+  "subtitle_en": "Sharp 12 MP day and night, a dual-mic array and human/vehicle detection",
+  "description_ar": "كاميرا Hikvision DS-2CD23126G3-I2UY كاميرا تريت شبكية (IP) من سلسلة Pro بدقة 12 ميجابكسل (4608 × 2592) وعدسة ثابتة 2.8 مم تغطي زاوية أفقية 94.2 درجة. شكل التريت لا يعكس ضوء الأشعة تحت الحمراء داخل القبة، فيبقى الفيديو الليلي نظيفاً، وهو مناسب للمداخل والممرات والصالات والحدائق في البيوت والفلل والمحلات بالكويت.\n\nتقنية DarkFighter مع مستشعر 1/1.8 بوصة وفتحة F1.6 تحافظ على الألوان في الإضاءة الضعيفة حتى 0.0008 لوكس، وفي الظلام الكامل تعمل الأشعة تحت الحمراء الذكية حتى 40 متراً. WDR بقوة 130 dB يوضح الوجوه أمام باب مفتوح أو شمس قوية.\n\nحرف 2U يعني ميكروفون مزدوج مدمج مع فلترة ضوضاء البيئة، فتسجل الصوت مع الصورة. تقنية AcuSense تميز الإنسان والمركبة لتقليل الإنذارات الكاذبة، مع عبور الخط والتسلل ودخول المنطقة والخروج منها والتقاط الوجوه.\n\nهيكل معدني IP67 ومقاوم للتآكل NEMA 4X (حماية متوسطة مناسبة للمناطق على بعد نحو 2 كم من البحر)، ويعمل من -30 إلى 60 درجة. تعمل بكيبل PoE أو محول 12 فولت، وتسجل على microSD حتى 512 جيجابايت أو على NVR يدعم 12 ميجا، مع تطبيق Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD23126G3-I2UY is a Pro Series 12 MP (4608 × 2592) turret network camera with a fixed 2.8 mm lens and a 94.2° horizontal view. The turret shape avoids IR reflection inside a dome bubble, keeping night video clean, and suits entrances, corridors, halls and gardens in homes, villas and shops.\n\nDarkFighter, a 1/1.8\" sensor and F1.6 lens hold colour down to 0.0008 lux; in total darkness smart IR reaches 40 m. 130 dB WDR keeps faces readable against an open door or strong sun.\n\nThe 2U suffix means a built-in dual-mic array with noise filtering, so audio is recorded with video. AcuSense separates humans and vehicles to cut false alarms, with line crossing, intrusion, region entrance/exit and face capture.\n\nThe metal body is IP67 and anti-corrosion to NEMA 4X (moderate level, for areas about 2 km from the coast), rated -30 °C to 60 °C. Power by PoE or 12 VDC, record to microSD up to 512 GB or a 12 MP-capable NVR, and view in Hik-Connect.",
+  "highlights_ar": [
+    "دقة 12 ميجابكسل بعدسة 2.8 مم وزاوية 94.2°",
+    "DarkFighter وأشعة IR ذكية حتى 40 متراً",
+    "ميكروفون مزدوج مدمج بفلترة الضوضاء",
+    "AcuSense لتمييز الإنسان والمركبة والتقاط الوجوه",
+    "WDR بقوة 130 dB",
+    "هيكل معدني IP67 ومقاوم للتآكل NEMA 4X"
+  ],
+  "highlights_en": [
+    "12 MP, 2.8 mm lens, 94.2° view",
+    "DarkFighter, smart IR up to 40 m",
+    "Built-in dual-mic with noise filtering",
+    "AcuSense human/vehicle detection, face capture",
+    "130 dB WDR",
+    "Metal IP67 body, NEMA 4X anti-corrosion"
+  ],
+  "specs": {
+    "resolution_mp": 12,
+    "form_factor": "turret",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "94.2°",
+    "wdr_db": 130,
+    "night_technologies": [
+      "darkfighter",
+      "ir"
+    ],
+    "night_range_m": 40,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "mic",
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, NEMA 4X",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "نعم، فيها ميكروفون مزدوج مدمج. لا تحتوي على سماعة، فلا تدعم التحدث للطرف الآخر.",
+      "question_en": "Does it record audio?",
+      "answer_en": "Yes, via a built-in dual-mic array. It has no speaker, so no two-way talk."
+    },
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "ألوان في الإضاءة الضعيفة حتى 0.0008 لوكس، وأبيض وأسود بالأشعة تحت الحمراء حتى 40 متراً في الظلام التام.",
+      "question_en": "What is the night range?",
+      "answer_en": "Colour down to 0.0008 lux; black and white with IR up to 40 m in total darkness."
+    },
+    {
+      "question_ar": "هل تعمل بدون NVR؟",
+      "answer_ar": "نعم، تسجل على بطاقة microSD حتى 512 جيجابايت وتُشاهد عبر Hik-Connect.",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Yes. It records to microSD up to 512 GB and works with Hik-Connect."
+    },
+    {
+      "question_ar": "هل تحتاج محول كهرباء؟",
+      "answer_ar": "لا مع سويتش أو NVR يدعم PoE بمعيار 802.3af، وتقبل أيضاً 12 فولت.",
+      "question_en": "Do I need a power adapter?",
+      "answer_en": "Not with an 802.3af PoE switch or NVR; 12 VDC also works."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 12 ميجا هيكفيجن DS-2CD23126G3-I2UY",
+  "seo_title_en": "Hikvision DS-2CD23126G3-I2UY 12MP AcuSense Turret",
+  "seo_description_ar": "كاميرا Hikvision تريت 12 ميجا بعدسة 2.8 مم، DarkFighter وIR حتى 40 م، ميكروفون مزدوج، تمييز الإنسان والمركبة، WDR 130 dB، IP67 وPoE.",
+  "seo_description_en": "Hikvision DS-2CD23126G3-I2UY 12MP turret, 2.8 mm: DarkFighter, IR to 40 m, dual mic, human/vehicle detection, 130 dB WDR, IP67, PoE.",
+  "mpn": "DS-2CD23126G3-I2UY",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/m000170417/DS-2CD23126G3-I2UY_Datasheet_20251029.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/m000170417/DS-2CD23126G3-I2UY_Datasheet_20251029.pdf"
+  ],
+  "notes": "Specs from the official datasheet DS-2CD23126G3-I(2U)Y dated 2025-10-29 (assets.hikvision.com, WebFetch + pdftotext). FOV for the 2.8 mm store variant. Store suffix \"(eF)\" is not in the datasheet model list (which lists DS-2CD23126G3-I2UY(2.8mm)); likely a regional/packaging code. No IK rating in the sheet, so vandal_proof omitted. Main stream is 20 fps at full 12 MP. Anti-corrosion level: moderate."
+}
