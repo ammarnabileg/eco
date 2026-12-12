@@ -1,0 +1,54 @@
+{
+  "handle": "12mp-acusense-smart-hybrid-light-fixed-turret-network-camera-ds-2cd23123g2-li2uy28mm",
+  "title_ar": "كاميرا تريت 12 ميجا Smart Hybrid Light عدسة 2.8 مم Hikvision DS-2CD23123G2-LI2UY",
+  "title_en": "Hikvision DS-2CD23123G2-LI2UY 12 MP Smart Hybrid Light Turret Camera (2.8 mm)",
+  "subtitle_ar": "دقة 12 ميجا مع إضاءة هجينة تختار بين الأشعة تحت الحمراء والضوء الأبيض ليلاً",
+  "subtitle_en": "12 MP with hybrid lighting that switches between infrared and white light at night",
+  "description_ar": "كاميرا Hikvision DS-2CD23123G2-LI2UY كاميرا تريت شبكية (IP) من سلسلة Pro بدقة 12 ميجابكسل وعدسة ثابتة 2.8 مم، من فئة AcuSense. تناسب مداخل البيوت والفلل والمحلات والمكاتب في الكويت لمن يريد تفاصيل أوضح من كاميرات 4 و8 ميجا.\n\nإضاءة Smart Hybrid Light تجمع بين الأشعة تحت الحمراء والضوء الأبيض: في الوضع العادي تصور بالأبيض والأسود بالأشعة تحت الحمراء بدون إزعاج، وعند اكتشاف شخص أو مركبة يمكن أن يعمل الضوء الأبيض لتصبح الصورة ملونة. تقنية AcuSense تعتمد على التعلم العميق لتمييز الإنسان والمركبة وتقليل الإنذارات الكاذبة.\n\nالحرف U في اسم الموديل يدل على وجود ميكروفون مدمج لتسجيل الصوت مع الصورة، وشكل التريت يمنع انعكاس الأشعة داخل القبة.\n\nتعمل عادة عبر كيبل شبكة PoE، وتُربط بجهاز NVR من Hikvision يدعم دقة 12 ميجا، وتُشاهد على الجوال عبر تطبيق Hik-Connect. لم نتمكن من قراءة نشرة المواصفات الرسمية لهذا الموديل بالضبط، لذلك لا نذكر هنا أرقاماً مثل مدى الرؤية الليلية أو قوة WDR؛ اسأل فريق المبيعات عن التفاصيل.",
+  "description_en": "The Hikvision DS-2CD23123G2-LI2UY is a Pro Series 12 MP AcuSense turret network camera with a fixed 2.8 mm lens. It suits entrances to homes, villas, shops and offices where you want more detail than 4 or 8 MP cameras give.\n\nSmart Hybrid Light combines infrared and white light: it normally records in black and white under IR without disturbing anyone, and white light can switch on when a person or vehicle is detected so the picture turns to colour. AcuSense deep learning separates humans and vehicles to cut false alarms.\n\nThe U in the model name indicates a built-in microphone, and the turret shape avoids IR reflection inside a dome bubble.\n\nIt typically runs on a PoE network cable, pairs with a 12 MP-capable Hikvision NVR and is viewed in Hik-Connect. We could not read the official datasheet for this exact model, so figures such as night range or WDR are not given here; ask our sales team for details.",
+  "highlights_ar": [
+    "دقة 12 ميجابكسل بعدسة ثابتة 2.8 مم",
+    "إضاءة Smart Hybrid: أشعة تحت حمراء وضوء أبيض",
+    "AcuSense لتمييز الإنسان والمركبة",
+    "ميكروفون مدمج",
+    "شكل تريت بدون انعكاس للأشعة"
+  ],
+  "highlights_en": [
+    "12 MP, fixed 2.8 mm lens",
+    "Smart Hybrid Light: IR plus white light",
+    "AcuSense human/vehicle detection",
+    "Built-in microphone",
+    "Turret design, no IR reflection"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "هل الصورة ملونة في الليل؟",
+      "answer_ar": "تعمل بالأشعة تحت الحمراء (أبيض وأسود) عادة، ويمكن أن يعمل الضوء الأبيض عند اكتشاف حركة لتصبح الصورة ملونة.",
+      "question_en": "Is the night picture in colour?",
+      "answer_en": "It normally uses IR (black and white); white light can switch on upon detection to give colour."
+    },
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "نعم، الحرف U يعني ميكروفون مدمج.",
+      "question_en": "Does it record audio?",
+      "answer_en": "Yes, the U denotes a built-in microphone."
+    },
+    {
+      "question_ar": "ما الفرق بينها وبين نسخة LIS2UY/SL؟",
+      "answer_ar": "نسخة /SL تضيف ضوءاً وامضاً وإنذاراً صوتياً وسماعة، أما هذه النسخة فبدونها.",
+      "question_en": "How does it differ from the LIS2UY/SL?",
+      "answer_en": "The /SL adds a strobe light, audio warning and speaker; this version does not have them."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 12 ميجا هيكفيجن DS-2CD23123G2-LI2UY",
+  "seo_title_en": "Hikvision DS-2CD23123G2-LI2UY 12MP Hybrid Light Turret",
+  "seo_description_ar": "كاميرا Hikvision تريت 12 ميجا بعدسة 2.8 مم وإضاءة Smart Hybrid بالأشعة تحت الحمراء والضوء الأبيض، تمييز الإنسان والمركبة AcuSense، ميكروفون مدمج.",
+  "seo_description_en": "Hikvision DS-2CD23123G2-LI2UY 12MP turret, 2.8 mm lens, Smart Hybrid Light (IR plus white light), AcuSense human/vehicle detection, built-in mic.",
+  "mpn": "DS-2CD23123G2-LI2UY",
+  "source_url": "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd23123g2-li-2u-y/",
+  "sources": [
+    "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd23123g2-li-2u-y/"
+  ],
+  "notes": "specs EMPTY: the only official datasheet found (DS-2CD23123G2-LI2UY_SLRB, 20251027 and 20251225 on assets.hikvision.com) is for the LIS2UY/SL and /SRB strobe variants only (its Available Model list contains no plain LI2UY), so its numbers (WDR 120 dB, IR 40 m, PoE 802.3at etc.) cannot be applied to this model. The official product page renders empty to WebFetch and curl to hikvision is blocked. A search snippet suggests the product page lists a 30 m light range vs 40 m in the strobe datasheet, so numbers differ between variants. Copy uses only what the model name/title and Hikvision naming establish (12 MP, 2.8 mm, Smart Hybrid Light, AcuSense, U = mic). Re-run when the LI(2U)Y datasheet is readable."
+}

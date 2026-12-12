@@ -1,0 +1,54 @@
+{
+  "handle": "12mp-acusense-powered-by-darkfighter-motorized-varifocal-turret-network-camera-ds-2cd2h126g3-izsy28-12mmef",
+  "title_ar": "كاميرا تريت 12 ميجا DarkFighter زووم بمحرك 2.8–12 مم Hikvision DS-2CD2H126G3-IZSY",
+  "title_en": "Hikvision DS-2CD2H126G3-IZSY 12 MP DarkFighter Motorized Varifocal Turret 2.8–12 mm",
+  "subtitle_ar": "دقة 12 ميجا مع زووم بمحرك تضبطه عن بعد ورؤية ممتازة في الإضاءة المنخفضة",
+  "subtitle_en": "12 MP with remote-adjustable motorized zoom and strong low-light imaging",
+  "description_ar": "كاميرا Hikvision DS-2CD2H126G3-IZSY كاميرا تريت شبكية (IP) من سلسلة Pro بدقة 12 ميجابكسل، بعدسة متغيرة بمحرك من 2.8 إلى 12 مم. ميزة العدسة بمحرك أنك تضبط الزاوية والتقريب عن بعد من المتصفح أو البرنامج بعد التركيب: زاوية واسعة لساحة الفيلا، أو تقريب على بوابة أو موقف سيارات بعيد، بدون فك الكاميرا.\n\nتقنية DarkFighter مصممة لإعطاء صورة واضحة في الإضاءة المنخفضة، وتقنية AcuSense بالتعلم العميق تميز الإنسان والمركبة لتقليل الإنذارات الكاذبة من الحيوانات أو حركة الأشجار والظلال.\n\nتناسب الفلل والمجمعات ومواقف السيارات والمستودعات والمحلات في الكويت، حيث تختلف المسافات من موقع لآخر وتحتاج مرونة في اختيار الزاوية. هذه النسخة بدون ضوء وامض أو إنذار صوتي (هذه موجودة في نسخة IZS2UY/SL).\n\nتعمل عادة عبر كيبل شبكة PoE وتُربط بجهاز NVR من Hikvision يدعم 12 ميجا، مع تطبيق Hik-Connect. لم نتمكن من قراءة نشرة المواصفات الرسمية لهذا الموديل بالضبط، لذلك لا نذكر أرقاماً مثل مدى الأشعة تحت الحمراء أو WDR؛ اسأل فريق المبيعات عن التفاصيل.",
+  "description_en": "The Hikvision DS-2CD2H126G3-IZSY is a Pro Series 12 MP turret network camera with a motorized 2.8–12 mm varifocal lens. The motorized lens lets you set view and zoom remotely from a browser or software after installation: wide for a villa yard, or tight on a distant gate or car park, without taking the camera down.\n\nDarkFighter is designed for clear images in low light, and AcuSense deep learning separates humans and vehicles to cut false alarms from animals, trees and shadows.\n\nIt suits villas, compounds, car parks, warehouses and shops where distances vary and you need flexibility in framing. This version has no strobe light or audio warning (those are on the IZS2UY/SL).\n\nIt typically runs on a PoE network cable with a 12 MP-capable Hikvision NVR and Hik-Connect. We could not read the official datasheet for this exact model, so figures such as IR range or WDR are not given here; ask our sales team for details.",
+  "highlights_ar": [
+    "دقة 12 ميجابكسل",
+    "عدسة زووم بمحرك 2.8–12 مم تُضبط عن بعد",
+    "DarkFighter للإضاءة المنخفضة",
+    "AcuSense لتمييز الإنسان والمركبة",
+    "شكل تريت"
+  ],
+  "highlights_en": [
+    "12 MP resolution",
+    "Motorized 2.8–12 mm lens, remote adjustment",
+    "DarkFighter low-light imaging",
+    "AcuSense human/vehicle detection",
+    "Turret design"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "هل أستطيع تغيير التقريب بعد التركيب؟",
+      "answer_ar": "نعم، العدسة بمحرك من 2.8 إلى 12 مم وتُضبط عن بعد.",
+      "question_en": "Can I change the zoom after installation?",
+      "answer_en": "Yes. The motorized 2.8–12 mm lens adjusts remotely."
+    },
+    {
+      "question_ar": "هل فيها إنذار صوتي أو ضوء وامض؟",
+      "answer_ar": "لا، هذه النسخة بدونهما. نسخة DS-2CD2H126G3-IZS2UY/SL هي التي تحتوي عليهما.",
+      "question_en": "Does it have a siren or strobe?",
+      "answer_en": "No. The DS-2CD2H126G3-IZS2UY/SL version has them."
+    },
+    {
+      "question_ar": "هل تعمل مع NVR؟",
+      "answer_ar": "نعم، مع أجهزة NVR من Hikvision التي تدعم دقة 12 ميجا.",
+      "question_en": "Does it work with an NVR?",
+      "answer_en": "Yes, with Hikvision NVRs that support 12 MP."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 12 ميجا زووم DS-2CD2H126G3-IZSY",
+  "seo_title_en": "Hikvision DS-2CD2H126G3-IZSY 12MP Varifocal Turret",
+  "seo_description_ar": "كاميرا Hikvision تريت 12 ميجا بعدسة زووم بمحرك 2.8–12 مم تُضبط عن بعد، DarkFighter للإضاءة المنخفضة وتمييز الإنسان والمركبة AcuSense.",
+  "seo_description_en": "Hikvision DS-2CD2H126G3-IZSY 12MP turret with motorized 2.8–12 mm varifocal lens, DarkFighter low light and AcuSense human/vehicle detection.",
+  "mpn": "DS-2CD2H126G3-IZSY",
+  "source_url": "https://www.hikvision.com/europe/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2h126g3-izsy",
+  "sources": [
+    "https://www.hikvision.com/europe/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2h126g3-izsy"
+  ],
+  "notes": "specs EMPTY: no official datasheet PDF for DS-2CD2H126G3-IZS(Y) could be found on assets.hikvision.com (only the IZS2UY/S(L)(RB) strobe sibling), and the official product pages (europe/vn/il) render empty to WebFetch; curl to hikvision is blocked. Sibling-sheet numbers are not applied. Copy uses only what the model name/title establish (12 MP, motorized 2.8–12 mm, DarkFighter, AcuSense, no strobe/speaker). Search snippets mention IP67/IK10 and 15 W PoE on the product page but these could not be read directly, so they are not used. Re-run when the datasheet is readable."
+}
