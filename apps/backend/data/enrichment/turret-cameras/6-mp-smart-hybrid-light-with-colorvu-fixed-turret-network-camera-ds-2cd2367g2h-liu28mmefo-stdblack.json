@@ -1,0 +1,50 @@
+{
+  "handle": "6-mp-smart-hybrid-light-with-colorvu-fixed-turret-network-camera-ds-2cd2367g2h-liu28mmefo-stdblack",
+  "title_ar": "كاميرا مراقبة تريت 6 ميجا ColorVu بإضاءة هجينة ذكية Hikvision DS-2CD2367G2H-LIU",
+  "title_en": "Hikvision DS-2CD2367G2H-LIU 6 MP Smart Hybrid Light ColorVu Turret (2.8 mm, Black)",
+  "subtitle_ar": "كاميرا تريت 6 ميجا بإضاءة هجينة ذكية وتقنية ColorVu للصورة الملونة ليلاً",
+  "subtitle_en": "A 6 MP turret with Smart Hybrid Light and ColorVu for colour images at night",
+  "description_ar": "كاميرا Hikvision DS-2CD2367G2H-LIU كاميرا تريت شبكية بدقة 6 ميجابكسل بعدسة 2.8 مم ولون أسود، من فئة Smart Hybrid Light with ColorVu. الفكرة في هذه الفئة أن الكاميرا تحمل نوعين من الإضاءة: أشعة تحت حمراء غير مرئية وضوء أبيض، فيمكنها العمل بهدوء في الليل ثم التحول إلى صورة ملونة عند الحاجة. والحرف U في اسم الموديل يشير في تسمية Hikvision إلى ميكروفون مدمج.\n\nتصلح لمداخل البيوت، وكراجات الفلل، والمحلات الصغيرة في الكويت، وتعمل كاميرات هذه السلسلة مع أجهزة NVR من Hikvision وتطبيق Hik-Connect.\n\nلم نصل إلى النشرة الرسمية لهذا الموديل بالضبط، لذلك لا نذكر مدى الإضاءة أو الزاوية أو التغذية أو التخزين. اسألنا لتأكيد المواصفات قبل الطلب.",
+  "description_en": "The Hikvision DS-2CD2367G2H-LIU is a 6 MP turret network camera with a 2.8 mm lens in black, from the Smart Hybrid Light with ColorVu range. Cameras in this range carry both invisible IR and white light, so they can run discreetly at night and switch to colour when needed. In Hikvision naming, the U indicates a built-in microphone.\n\nIt suits house entrances, villa garages and small shops, and cameras in this series work with Hikvision NVRs and the Hik-Connect app.\n\nWe could not reach the official datasheet for this exact model, so light range, field of view, power and storage are not listed. Ask us to confirm the specifications before ordering.",
+  "highlights_ar": [
+    "كاميرا تريت شبكية بدقة 6 ميجابكسل",
+    "عدسة 2.8 مم وهيكل أسود",
+    "إضاءة هجينة ذكية مع ColorVu",
+    "ميكروفون مدمج حسب تسمية الموديل (U)"
+  ],
+  "highlights_en": [
+    "6 MP turret network camera",
+    "2.8 mm lens, black housing",
+    "Smart Hybrid Light with ColorVu",
+    "Built-in mic per model naming (U)"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "هل الصورة ملونة ليلاً؟",
+      "answer_ar": "هذه الفئة مصممة للصورة الملونة ليلاً بتقنية ColorVu، لكن لم نؤكد مدى الإضاءة من النشرة الرسمية بعد.",
+      "question_en": "Is it in colour at night?",
+      "answer_en": "This range is designed for colour at night with ColorVu, but we have not confirmed the light range from the official datasheet."
+    },
+    {
+      "question_ar": "ما الفرق بينها وبين DS-2CD2367G2-LU؟",
+      "answer_ar": "G2H-LIU من فئة الإضاءة الهجينة (IR وأبيض)، بينما G2-LU تعتمد على الضوء الأبيض فقط. تحقق معنا من بقية الفروق.",
+      "question_en": "How does it differ from the DS-2CD2367G2-LU?",
+      "answer_en": "The G2H-LIU is a hybrid-light (IR and white) model, while the G2-LU uses white light only. Check other differences with us."
+    },
+    {
+      "question_ar": "لماذا المواصفات ناقصة؟",
+      "answer_ar": "لا ننشر أرقاماً لم نتحقق منها من مصدر Hikvision الرسمي.",
+      "question_en": "Why are specs missing?",
+      "answer_en": "We do not publish figures we have not verified from Hikvision's official source."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 6 ميجا هجينة هيكفيجن DS-2CD2367G2H-LIU",
+  "seo_title_en": "Hikvision DS-2CD2367G2H-LIU 6MP Hybrid ColorVu Turret",
+  "seo_description_ar": "كاميرا مراقبة تريت 6 ميجا من Hikvision بإضاءة هجينة ذكية وتقنية ColorVu للصورة الملونة ليلاً، عدسة 2.8 مم وهيكل أسود وميكروفون مدمج.",
+  "seo_description_en": "Hikvision DS-2CD2367G2H-LIU 6MP turret camera with Smart Hybrid Light and ColorVu for colour at night, 2.8 mm lens, black housing, built-in mic.",
+  "mpn": "DS-2CD2367G2H-LIU",
+  "source_url": "",
+  "sources": [],
+  "notes": "specs left empty: no official DS-2CD2367G2H-LI(U) datasheet found on assets.hikvision.com (only siblings DS-2CD2347G2H-LIU, DS-2CD2387G2H-LIU, DS-2CD2367G3-LI2UY). Possibly discontinued/replaced by DS-2CD2367G3-LI2UY - verify. Copy only restates the model name/range."
+}

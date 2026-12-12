@@ -1,0 +1,70 @@
+{
+  "handle": "ax1500-wifi-6-router",
+  "title_ar": "راوتر واي فاي 6 ثنائي النطاق AX1500 بمنافذ جيجابت من Mercusys",
+  "title_en": "Mercusys AX1500 Wi-Fi 6 Router",
+  "subtitle_ar": "مدخل اقتصادي إلى واي فاي 6 بسرعة حتى 1.5 جيجابت/ث وأربعة هوائيات",
+  "subtitle_en": "An affordable entry to Wi-Fi 6 with up to 1.5 Gbps and four antennas",
+  "description_ar": "راوتر Mercusys بفئة AX1500 هو أرخص طريق للانتقال إلى واي فاي 6: حتى 1201 ميجابت/ث على تردد 5 جيجاهرتز و300 ميجابت/ث على 2.4 جيجاهرتز. يناسب الشقق والبيوت الصغيرة التي بدأت تمتلئ بالجوالات والتلفزيونات الحديثة الداعمة لواي فاي 6.\n\nتقنيتا OFDMA وMU-MIMO تتيحان إرسال البيانات لعدة أجهزة في نفس الوقت، فتتحسن السرعة عندما يستخدم أفراد العائلة الإنترنت معاً. أربعة هوائيات خارجية ثابتة بقوة 5 dBi توزع الإشارة في البيت، وميزة Smart Connect تجمع الترددين باسم شبكة واحد وتنقل كل جهاز للتردد الأفضل تلقائياً.\n\nمنفذ WAN جيجابت لتوصيل جهاز الفايبر، ومنافذ LAN جيجابت للأجهزة السلكية. يدعم WPA3 لحماية أقوى لكلمة سر الواي فاي، وشبكة ضيوف على الترددين، وجدار حماية SPI، وIPv6 وIPTV.\n\nالإعداد سهل عبر تطبيق MERCUSYS أو صفحة الويب. داخل العلبة الراوتر ومحول الكهرباء وكيبل شبكة RJ45 ودليل التركيب.",
+  "description_en": "A Mercusys AX1500 router is the cheapest way into Wi-Fi 6: up to 1201 Mbps on 5 GHz and 300 Mbps on 2.4 GHz. It suits apartments and smaller homes that are filling up with Wi-Fi 6 phones and smart TVs.\n\nOFDMA and MU-MIMO send data to several devices at the same time, so the connection holds up when the whole family is online. Four fixed 5 dBi external antennas spread the signal, and Smart Connect puts both bands under one network name and moves each device to the better band automatically.\n\nA Gigabit WAN port connects to your fiber ONT, with Gigabit LAN ports for wired devices. WPA3 gives stronger Wi-Fi password protection, and you also get guest networks on both bands, SPI firewall, IPv6 and IPTV.\n\nSet-up is simple in the MERCUSYS app or web interface. In the box: router, power adapter, RJ45 Ethernet cable and quick installation guide.",
+  "highlights_ar": [
+    "واي فاي 6 AX1500: حتى 1201 ميجابت/ث على 5 GHz و300 ميجابت/ث على 2.4 GHz",
+    "OFDMA وMU-MIMO لخدمة عدة أجهزة معاً",
+    "4 هوائيات خارجية بقوة 5 dBi",
+    "منفذ WAN جيجابت ومنافذ LAN جيجابت",
+    "تشفير WPA3 وشبكة ضيوف وجدار حماية SPI",
+    "إعداد سهل من تطبيق MERCUSYS"
+  ],
+  "highlights_en": [
+    "AX1500 Wi-Fi 6: up to 1201 Mbps on 5 GHz and 300 Mbps on 2.4 GHz",
+    "OFDMA and MU-MIMO for many devices at once",
+    "4 external 5 dBi antennas",
+    "Gigabit WAN and Gigabit LAN ports",
+    "WPA3, guest network and SPI firewall",
+    "Easy setup in the MERCUSYS app"
+  ],
+  "specs": {
+    "wifi_standard": "wifi6",
+    "speed_class": "AX1500",
+    "bands": "dual",
+    "max_speed_mbps": 1501,
+    "internet_connection": [
+      "fiber"
+    ],
+    "wan_speed": "1g",
+    "mounting": "desktop",
+    "gaming": false,
+    "poe_powered": false
+  },
+  "faq": [
+    {
+      "question_ar": "هل يعمل مع خط الفايبر؟",
+      "answer_ar": "نعم، يوصل منفذ WAN الجيجابت بجهاز الفايبر ويدعم Dynamic IP وStatic IP وPPPoE وL2TP وPPTP.",
+      "question_en": "Does it work with fiber?",
+      "answer_en": "Yes. The Gigabit WAN port connects to your ONT and supports Dynamic IP, Static IP, PPPoE, L2TP and PPTP."
+    },
+    {
+      "question_ar": "هل أحتاج أجهزة واي فاي 6؟",
+      "answer_ar": "يعمل مع جميع الأجهزة القديمة والحديثة، لكن مزايا واي فاي 6 مثل OFDMA تظهر مع الأجهزة الداعمة لها.",
+      "question_en": "Do I need Wi-Fi 6 devices?",
+      "answer_en": "It works with old and new devices, but Wi-Fi 6 features such as OFDMA need Wi-Fi 6 clients."
+    },
+    {
+      "question_ar": "هل يدعم WPA3؟",
+      "answer_ar": "نعم، يدعم WPA2/WPA3-Personal.",
+      "question_en": "Does it support WPA3?",
+      "answer_en": "Yes, WPA2/WPA3-Personal is supported."
+    }
+  ],
+  "seo_title_ar": "راوتر Mercusys واي فاي 6 AX1500 ثنائي النطاق",
+  "seo_title_en": "Mercusys AX1500 Wi-Fi 6 Dual-Band Router",
+  "seo_description_ar": "راوتر Mercusys واي فاي 6 AX1500 حتى 1201 ميجابت/ث على 5 GHz، أربعة هوائيات 5 dBi، منافذ جيجابت، OFDMA وMU-MIMO وWPA3. خيار اقتصادي للشقق.",
+  "seo_description_en": "Mercusys AX1500 Wi-Fi 6 router: up to 1201 Mbps on 5 GHz, four 5 dBi antennas, Gigabit ports, OFDMA, MU-MIMO and WPA3. A budget pick for apartments.",
+  "mpn": null,
+  "source_url": "https://www.mercusys.com/en/product/details/mr1500x/",
+  "sources": [
+    "https://www.mercusys.com/en/product/details/mr1500x/",
+    "https://www.mercusys.com/en/product/details/mr60x/",
+    "https://www.mercusys.com/en/product/wifi-router/"
+  ],
+  "notes": "MODEL NOT CONFIRMED. Input has no MPN, and two current Mercusys routers carry the official title 'AX1500 WiFi 6 Router': MR1500X (v2.20; 1× Gigabit WAN + 3× Gigabit LAN, EasyMesh) and MR60X (v2; 1× Gigabit WAN + 2× Gigabit LAN, no EasyMesh claim on its page). Specs and copy use only facts shared by both pages (speeds, 4× 5 dBi antennas, Gigabit WAN, WPA3, guest network). lan_ports and mesh omitted because they differ. Check the box model and update mpn/lan_ports/mesh. max_speed_mbps = 1201 + 300 = 1501."
+}

@@ -1,0 +1,71 @@
+{
+  "handle": "ax1800-dual-band-wifi-6-router",
+  "title_ar": "راوتر واي فاي 6 ثنائي النطاق AX1800 بمنافذ جيجابت من Mercusys",
+  "title_en": "Mercusys AX1800 Dual-Band Wi-Fi 6 Router",
+  "subtitle_ar": "واي فاي 6 بسرعة حتى 1.8 جيجابت/ث مع أربعة هوائيات وثلاثة منافذ LAN جيجابت",
+  "subtitle_en": "Wi-Fi 6 up to 1.8 Gbps with four antennas and three Gigabit LAN ports",
+  "description_ar": "راوتر Mercusys ثنائي النطاق بفئة AX1800 يعطي حتى 1201 ميجابت/ث على 5 جيجاهرتز و574 ميجابت/ث على 2.4 جيجاهرتز. الفرق عن فئة AX1500 أن تردد 2.4 جيجاهرتز نفسه يعمل بواي فاي 6 وبسرعة أعلى تقارب الضعف، وهذا مفيد للأجهزة البعيدة عن الراوتر وأجهزة البيت الذكي التي تستخدم هذا التردد.\n\nيناسب الشقق والبيوت المتوسطة. OFDMA وMU-MIMO تخدمان أجهزة متعددة في نفس الوقت، وأربعة هوائيات خارجية تنشر الإشارة في أرجاء البيت، وSmart Connect يختار التردد الأنسب لكل جهاز تحت اسم شبكة واحد.\n\nفي الخلف منفذ WAN جيجابت لجهاز الفايبر وثلاثة منافذ LAN جيجابت للكمبيوتر وجهاز الألعاب والتلفزيون. الحماية عبر WPA3 وجدار SPI وربط IP بعنوان MAC، مع شبكة ضيوف على الترددين ودعم IPv6 وIPTV.\n\nالإعداد خلال دقائق من تطبيق MERCUSYS أو صفحة الويب، وداخل العلبة الراوتر ومحول الكهرباء وكيبل شبكة RJ45.",
+  "description_en": "This Mercusys dual-band AX1800 router delivers up to 1201 Mbps on 5 GHz and 574 Mbps on 2.4 GHz. Compared with AX1500, the 2.4 GHz band also runs Wi-Fi 6 at nearly twice the speed, which helps devices far from the router and smart-home gadgets that use that band.\n\nIt suits apartments and mid-size homes. OFDMA and MU-MIMO serve several devices at once, four external antennas spread the signal through the home, and Smart Connect picks the better band for each device under one network name.\n\nAt the back are a Gigabit WAN port for your fiber ONT and three Gigabit LAN ports for a PC, console or TV. Security comes from WPA3, an SPI firewall and IP-MAC binding, with guest networks on both bands plus IPv6 and IPTV support.\n\nSet it up in minutes from the MERCUSYS app or web interface. In the box: router, power adapter and RJ45 Ethernet cable.",
+  "highlights_ar": [
+    "واي فاي 6 AX1800: حتى 1201 ميجابت/ث على 5 GHz و574 ميجابت/ث على 2.4 GHz",
+    "OFDMA وMU-MIMO وSmart Connect",
+    "4 هوائيات خارجية",
+    "منفذ WAN جيجابت و3 منافذ LAN جيجابت",
+    "WPA3 وجدار حماية SPI وشبكة ضيوف",
+    "إعداد من تطبيق MERCUSYS"
+  ],
+  "highlights_en": [
+    "AX1800 Wi-Fi 6: up to 1201 Mbps on 5 GHz and 574 Mbps on 2.4 GHz",
+    "OFDMA, MU-MIMO and Smart Connect",
+    "4 external antennas",
+    "Gigabit WAN plus 3 Gigabit LAN ports",
+    "WPA3, SPI firewall and guest network",
+    "Setup in the MERCUSYS app"
+  ],
+  "specs": {
+    "wifi_standard": "wifi6",
+    "speed_class": "AX1800",
+    "bands": "dual",
+    "max_speed_mbps": 1775,
+    "internet_connection": [
+      "fiber"
+    ],
+    "wan_speed": "1g",
+    "lan_ports": 3,
+    "mounting": "desktop",
+    "gaming": false,
+    "poe_powered": false
+  },
+  "faq": [
+    {
+      "question_ar": "كم منفذ LAN فيه؟",
+      "answer_ar": "ثلاثة منافذ LAN جيجابت ومنفذ WAN جيجابت واحد.",
+      "question_en": "How many LAN ports does it have?",
+      "answer_en": "Three Gigabit LAN ports and one Gigabit WAN port."
+    },
+    {
+      "question_ar": "ما الفرق بين AX1800 وAX1500؟",
+      "answer_ar": "كلاهما حتى 1201 ميجابت/ث على 5 GHz، لكن AX1800 يصل إلى 574 ميجابت/ث على 2.4 GHz مقابل 300 في AX1500.",
+      "question_en": "What is the difference between AX1800 and AX1500?",
+      "answer_en": "Both reach 1201 Mbps on 5 GHz, but AX1800 reaches 574 Mbps on 2.4 GHz versus 300 Mbps on AX1500."
+    },
+    {
+      "question_ar": "هل يعمل مع خط الفايبر؟",
+      "answer_ar": "نعم، يدعم Dynamic IP وStatic IP وPPPoE وL2TP وPPTP عبر منفذ WAN الجيجابت.",
+      "question_en": "Does it work with fiber?",
+      "answer_en": "Yes. Its Gigabit WAN supports Dynamic IP, Static IP, PPPoE, L2TP and PPTP."
+    }
+  ],
+  "seo_title_ar": "راوتر Mercusys واي فاي 6 AX1800 ثنائي النطاق",
+  "seo_title_en": "Mercusys AX1800 Dual-Band Wi-Fi 6 Router",
+  "seo_description_ar": "راوتر Mercusys واي فاي 6 AX1800 حتى 1201 ميجابت/ث على 5 GHz و574 على 2.4 GHz، أربعة هوائيات، منفذ WAN و3 منافذ LAN جيجابت، وتشفير WPA3.",
+  "seo_description_en": "Mercusys AX1800 Wi-Fi 6 router: up to 1201 Mbps on 5 GHz and 574 Mbps on 2.4 GHz, four antennas, Gigabit WAN plus 3 LAN ports, and WPA3.",
+  "mpn": null,
+  "source_url": "https://www.mercusys.com/en/product/details/mr70x/",
+  "sources": [
+    "https://www.mercusys.com/en/product/details/mr70x/",
+    "https://www.mercusys.com/en/product/details/mr1800x/",
+    "https://www.mercusys.com/en/product/wifi-router/"
+  ],
+  "notes": "MODEL NOT CONFIRMED. Input has no MPN, and two Mercusys routers carry the official title 'AX1800 Dual-Band WiFi 6 Router': MR70X (v1/v1.20/v2; EasyMesh-compatible) and MR1800X (v1; no EasyMesh claim on its page). Both have 1× Gigabit WAN + 3× Gigabit LAN, 4 antennas and WPA3, which are used here. mesh omitted because it differs. Check the box model and update mpn/mesh. max_speed_mbps = 1201 + 574 = 1775."
+}

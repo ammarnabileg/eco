@@ -1,0 +1,79 @@
+{
+  "handle": "be9300-tri-band-wi-fi-7-router",
+  "title_ar": "راوتر واي فاي 7 ثلاثي النطاق BE9300 بمنافذ 2.5 جيجابت من Mercusys MR47BE",
+  "title_en": "Mercusys MR47BE BE9300 Tri-Band Wi-Fi 7 Router",
+  "subtitle_ar": "واي فاي 7 بثلاثة ترددات تشمل 6 GHz وقنوات 320 MHz مع أربعة منافذ 2.5 جيجابت",
+  "subtitle_en": "Tri-band Wi-Fi 7 with 6 GHz, 320 MHz channels and four 2.5 Gbps ports",
+  "description_ar": "Mercusys MR47BE راوتر واي فاي 7 ثلاثي النطاق بفئة BE9300: حتى 5760 ميجابت/ث على تردد 6 جيجاهرتز و2880 ميجابت/ث على 5 جيجاهرتز، إضافة إلى تردد 2.4 جيجاهرتز. تردد 6 جيجاهرتز الجديد أقل ازدحاماً بكثير، وقنوات 320 ميجاهرتز وتقنية 4K-QAM ترفع السرعة للأجهزة الحديثة الداعمة لواي فاي 7.\n\nتقنية Multi-Link Operation (MLO) تسمح للجهاز بالاتصال على أكثر من تردد معاً لسرعة أعلى وتأخير أقل، وهو مفيد للألعاب أونلاين والبث بدقة 4K و8K. ستة هوائيات خارجية مع Beamforming، وتذكر Mercusys قدرة على أكثر من 300 جهاز متصل.\n\nكل المنافذ السلكية 2.5 جيجابت: منفذ WAN وثلاثة منافذ LAN، فيستفيد من باقات الفايبر فوق 1 جيجابت ويربط NAS أو كمبيوتر بسرعة عالية. يدعم EasyMesh لتغطية الفلل بشبكة ميش، ويوفر خادم وعميل VPN بأنواع OpenVPN وPPTP وL2TP وWireGuard، مع شبكة ضيوف على الترددات الثلاثة.\n\nالإدارة من تطبيق MERCUSYS أو صفحة الويب، ويدعم WPA3. داخل العلبة الراوتر ومحول الكهرباء وكيبل شبكة.",
+  "description_en": "The Mercusys MR47BE is a tri-band Wi-Fi 7 router in the BE9300 class: up to 5760 Mbps on 6 GHz and 2880 Mbps on 5 GHz, plus a 2.4 GHz band. The new 6 GHz band is far less crowded, and 320 MHz channels with 4K-QAM push speeds higher for Wi-Fi 7 devices.\n\nMulti-Link Operation (MLO) lets a device connect over more than one band at once for more speed and lower latency, useful for online gaming and 4K/8K streaming. Six external antennas use beamforming, and Mercusys quotes support for over 300 connected devices.\n\nEvery wired port is 2.5 Gbps: one WAN and three LAN, so fiber plans above 1 Gbps and a NAS or PC can run at full speed. EasyMesh support covers a villa with a mesh, and VPN server and client modes include OpenVPN, PPTP, L2TP and WireGuard, with guest networks on all three bands.\n\nManage it from the MERCUSYS app or web interface, with WPA3. In the box: router, power adapter and Ethernet cable.",
+  "highlights_ar": [
+    "واي فاي 7 BE9300: حتى 5760 ميجابت/ث على 6 GHz و2880 ميجابت/ث على 5 GHz",
+    "ثلاثة ترددات مع قنوات 320 MHz و4K-QAM وMLO",
+    "منفذ WAN و3 منافذ LAN بسرعة 2.5 جيجابت",
+    "6 هوائيات مع Beamforming لأكثر من 300 جهاز",
+    "خادم وعميل VPN بما فيه WireGuard",
+    "متوافق مع EasyMesh وتشفير WPA3"
+  ],
+  "highlights_en": [
+    "BE9300 Wi-Fi 7: up to 5760 Mbps on 6 GHz and 2880 Mbps on 5 GHz",
+    "Tri-band with 320 MHz channels, 4K-QAM and MLO",
+    "2.5 Gbps WAN plus 3× 2.5 Gbps LAN",
+    "6 antennas with beamforming, 300+ devices",
+    "VPN server and client including WireGuard",
+    "EasyMesh-compatible, WPA3"
+  ],
+  "specs": {
+    "wifi_standard": "wifi7",
+    "speed_class": "BE9300",
+    "bands": "tri",
+    "internet_connection": [
+      "fiber"
+    ],
+    "wan_speed": "2_5g",
+    "lan_ports": 3,
+    "mesh": [
+      "easymesh"
+    ],
+    "mounting": "desktop",
+    "gaming": false,
+    "poe_powered": false,
+    "vpn": true
+  },
+  "faq": [
+    {
+      "question_ar": "هل أحتاج أجهزة واي فاي 7؟",
+      "answer_ar": "يعمل مع كل الأجهزة، لكن تردد 6 GHz وقنوات 320 MHz وMLO تحتاج أجهزة تدعم واي فاي 7.",
+      "question_en": "Do I need Wi-Fi 7 devices?",
+      "answer_en": "It works with all devices, but 6 GHz, 320 MHz channels and MLO need Wi-Fi 7 clients."
+    },
+    {
+      "question_ar": "ما فائدة منافذ 2.5 جيجابت؟",
+      "answer_ar": "تسمح باستخدام باقات فايبر أسرع من 1 جيجابت وربط NAS أو كمبيوتر بكرت 2.5 جيجابت بسرعة كاملة.",
+      "question_en": "Why do 2.5 Gbps ports matter?",
+      "answer_en": "They let you use fiber plans above 1 Gbps and connect a NAS or PC with a 2.5 Gbps card at full speed."
+    },
+    {
+      "question_ar": "هل يغطي فيلا؟",
+      "answer_ar": "لا تذكر Mercusys مساحة تغطية محددة. للفلل متعددة الأدوار أضف أجهزة متوافقة مع EasyMesh لتكوين شبكة ميش.",
+      "question_en": "Will it cover a villa?",
+      "answer_en": "Mercusys gives no coverage figure. For multi-floor villas, add EasyMesh-compatible units to form a mesh."
+    },
+    {
+      "question_ar": "هل يدعم WireGuard؟",
+      "answer_ar": "نعم، يدعم OpenVPN وPPTP وL2TP وWireGuard كخادم وعميل.",
+      "question_en": "Does it support WireGuard?",
+      "answer_en": "Yes, OpenVPN, PPTP, L2TP and WireGuard as both server and client."
+    }
+  ],
+  "seo_title_ar": "راوتر Mercusys MR47BE واي فاي 7 BE9300 ثلاثي النطاق",
+  "seo_title_en": "Mercusys MR47BE BE9300 Tri-Band Wi-Fi 7 Router",
+  "seo_description_ar": "راوتر Mercusys MR47BE واي فاي 7 ثلاثي النطاق BE9300 مع 6 GHz وقنوات 320 MHz وMLO، أربعة منافذ 2.5 جيجابت، EasyMesh وVPN مع WireGuard.",
+  "seo_description_en": "Mercusys MR47BE BE9300 tri-band Wi-Fi 7 router: 6 GHz, 320 MHz channels, MLO, four 2.5 Gbps ports, EasyMesh and VPN with WireGuard support.",
+  "mpn": "MR47BE",
+  "source_url": "https://www.mercusys.com/en/product/details/mr47be/",
+  "sources": [
+    "https://www.mercusys.com/en/product/details/mr47be/",
+    "https://www.mercusys.com/en/product/wifi-router/"
+  ],
+  "notes": "Input had no MPN. Identified as MR47BE, the only Mercusys router officially titled 'BE9300 Tri-Band Wi-Fi 7 Router'; confirm against the box. Official page MR47BE v1. max_speed_mbps omitted: the spec table lists 2.4 GHz as 574 Mbps (802.11ax) while the Mercusys router list shows 688 Mbps, so the total is inconsistent (5760 + 2880 + 574 = 9214, or 9328 with 688); 2.4 GHz rate left out of copy. 'Over 300 devices' is not an exact figure, so max_devices omitted. Coverage not stated."
+}

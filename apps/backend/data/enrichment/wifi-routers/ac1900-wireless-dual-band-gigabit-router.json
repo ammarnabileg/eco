@@ -1,0 +1,79 @@
+{
+  "handle": "ac1900-wireless-dual-band-gigabit-router",
+  "title_ar": "راوتر واي فاي ثنائي النطاق AC1900 بستة هوائيات من Mercusys MR50G",
+  "title_en": "Mercusys MR50G AC1900 Wireless Dual Band Gigabit Router",
+  "subtitle_ar": "ستة هوائيات خارجية وسرعة حتى 1300 ميجابت/ث على 5 GHz مع منافذ جيجابت",
+  "subtitle_en": "Six external antennas, up to 1300 Mbps on 5 GHz and Gigabit ports",
+  "description_ar": "Mercusys MR50G راوتر واي فاي 5 بفئة AC1900: حتى 1300 ميجابت/ث على 5 جيجاهرتز و600 ميجابت/ث على 2.4 جيجاهرتز. هو خطوة فوق راوترات AC1200 لمن لديه أجهزة أكثر أو مساحة أوسع، مثل شقة كبيرة أو بيت من دور واحد.\n\nيعتمد على ستة هوائيات خارجية، ثلاثة لكل تردد، مع MU-MIMO للتعامل مع عدة أجهزة في نفس الوقت وAirtime Fairness حتى لا يبطئ الجهاز القديم بقية الشبكة. Smart Connect يجمع الترددين باسم واحد ويوجه كل جهاز إلى التردد الأنسب.\n\nالمنافذ جيجابت: منفذ WAN لجهاز الفايبر ومنفذا LAN للكمبيوتر أو جهاز الألعاب أو التلفزيون. يدعم EasyMesh لبناء شبكة ميش مع أجهزة متوافقة، ويوفر شبكة ضيوف ورقابة أبوية وجدولة للواي فاي وQoS، مع دعم IPTV وIPv6 وتشفير WPA3.\n\nيعمل كراوتر أو نقطة وصول، والإدارة من تطبيق MERCUSYS أو صفحة الويب. يعمل بمحول 12 فولت.",
+  "description_en": "The Mercusys MR50G is a Wi-Fi 5 router in the AC1900 class: up to 1300 Mbps on 5 GHz and 600 Mbps on 2.4 GHz. It is a step above AC1200 routers for homes with more devices or more space, such as a large apartment or single-floor house.\n\nIt uses six external antennas, three per band, with MU-MIMO to handle several devices at once and Airtime Fairness so older devices do not slow everyone down. Smart Connect puts both bands under one name and sends each device to the better band.\n\nPorts are Gigabit: one WAN for your fiber ONT and two LAN for a PC, console or TV. EasyMesh support builds a mesh with compatible devices, and you also get a guest network, parental controls, Wi-Fi scheduling, QoS, IPTV, IPv6 and WPA3.\n\nIt works as a router or access point and is managed from the MERCUSYS app or web page. Powered by a 12 V adapter.",
+  "highlights_ar": [
+    "واي فاي AC1900: حتى 1300 ميجابت/ث على 5 GHz و600 ميجابت/ث على 2.4 GHz",
+    "6 هوائيات خارجية مع MU-MIMO",
+    "منفذ WAN جيجابت ومنفذا LAN جيجابت",
+    "Smart Connect وAirtime Fairness",
+    "متوافق مع EasyMesh",
+    "شبكة ضيوف ورقابة أبوية وIPTV وWPA3"
+  ],
+  "highlights_en": [
+    "AC1900 Wi-Fi: up to 1300 Mbps on 5 GHz and 600 Mbps on 2.4 GHz",
+    "6 external antennas with MU-MIMO",
+    "Gigabit WAN plus 2 Gigabit LAN ports",
+    "Smart Connect and Airtime Fairness",
+    "EasyMesh-compatible",
+    "Guest network, parental controls, IPTV and WPA3"
+  ],
+  "specs": {
+    "wifi_standard": "wifi5",
+    "speed_class": "AC1900",
+    "bands": "dual",
+    "max_speed_mbps": 1900,
+    "internet_connection": [
+      "fiber"
+    ],
+    "wan_speed": "1g",
+    "lan_ports": 2,
+    "mesh": [
+      "easymesh"
+    ],
+    "mounting": "desktop",
+    "gaming": false,
+    "poe_powered": false
+  },
+  "faq": [
+    {
+      "question_ar": "ما الفرق بينه وبين راوترات AC1200؟",
+      "answer_ar": "MR50G يعطي حتى 1300 ميجابت/ث على 5 GHz و600 على 2.4 GHz بستة هوائيات، مقابل 867 و300 تقريباً في فئة AC1200.",
+      "question_en": "How is it different from AC1200 routers?",
+      "answer_en": "The MR50G offers up to 1300 Mbps on 5 GHz and 600 Mbps on 2.4 GHz with six antennas, versus 867 and 300 Mbps in typical AC1200 routers."
+    },
+    {
+      "question_ar": "هل يدعم واي فاي 6؟",
+      "answer_ar": "لا، هو راوتر واي فاي 5 (802.11ac). إذا كانت أجهزتك حديثة فراوتر واي فاي 6 أنسب.",
+      "question_en": "Does it support Wi-Fi 6?",
+      "answer_en": "No, it is a Wi-Fi 5 (802.11ac) router. For newer devices, a Wi-Fi 6 router is a better fit."
+    },
+    {
+      "question_ar": "كم منفذ LAN فيه؟",
+      "answer_ar": "منفذا LAN جيجابت ومنفذ WAN جيجابت.",
+      "question_en": "How many LAN ports?",
+      "answer_en": "Two Gigabit LAN ports and one Gigabit WAN port."
+    },
+    {
+      "question_ar": "هل يعمل مع الفايبر؟",
+      "answer_ar": "نعم، يوصل منفذ WAN بجهاز الفايبر ويدعم PPPoE وDynamic IP وStatic IP وPPTP وL2TP.",
+      "question_en": "Does it work with fiber?",
+      "answer_en": "Yes. Its WAN port connects to the ONT and supports PPPoE, Dynamic IP, Static IP, PPTP and L2TP."
+    }
+  ],
+  "seo_title_ar": "راوتر Mercusys MR50G واي فاي AC1900 بستة هوائيات",
+  "seo_title_en": "Mercusys MR50G AC1900 Dual Band Gigabit Router",
+  "seo_description_ar": "راوتر Mercusys MR50G ثنائي النطاق AC1900 حتى 1300 ميجابت/ث على 5 GHz، ستة هوائيات، منافذ جيجابت، MU-MIMO، دعم EasyMesh وWPA3 وIPTV.",
+  "seo_description_en": "Mercusys MR50G AC1900 dual-band router: up to 1300 Mbps on 5 GHz, six antennas, Gigabit ports, MU-MIMO, EasyMesh, WPA3 and IPTV support.",
+  "mpn": "MR50G",
+  "source_url": "https://www.mercusys.com/en/product/details/mr50g/",
+  "sources": [
+    "https://www.mercusys.com/en/product/details/mr50g/",
+    "https://www.mercusys.com/en/product/wifi-router/"
+  ],
+  "notes": "Input had no MPN. Identified as MR50G because it is the only Mercusys router officially titled 'AC1900 Wireless Dual Band Gigabit Router'; confirm against the box. Official page MR50G v1. max_speed_mbps = 1300 + 600 = 1900. No VPN listed, so vpn omitted. Coverage and device count not stated."
+}

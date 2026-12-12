@@ -1,0 +1,50 @@
+{
+  "handle": "8-mp-acusense-strobe-light-and-audible-warning-smart-hybrid-light-fixed-turret-network-camera-ds-2cd2383g2-li2usl28mm",
+  "title_ar": "كاميرا تريت 8 ميجا AcuSense هجينة بضوء تحذيري وإنذار Hikvision DS-2CD2383G2-LI2U/SL",
+  "title_en": "Hikvision DS-2CD2383G2-LI2U/SL 8 MP AcuSense Hybrid Light Strobe Turret (2.8 mm)",
+  "subtitle_ar": "كاميرا تريت 8 ميجا بإضاءة هجينة ذكية وAcuSense مع ضوء تحذيري وإنذار صوتي",
+  "subtitle_en": "An 8 MP turret with Smart Hybrid Light, AcuSense, strobe light and audible warning",
+  "description_ar": "كاميرا Hikvision DS-2CD2383G2-LI2U/SL كاميرا تريت شبكية بدقة 8 ميجابكسل وعدسة 2.8 مم، وهي نسخة /SL من موديل DS-2CD2383G2-LI2U. الاسم يجمع ثلاث أفكار: AcuSense لتمييز الإنسان والمركبة، وإضاءة هجينة ذكية تجمع الأشعة تحت الحمراء والضوء الأبيض، وضوء تحذيري أبيض مع إنذار صوتي يشير إليه الرمز /SL، إضافة إلى ميكروفون مزدوج (2U).\n\nهذا المزيج يناسب من يريد كاميرا تسجل وتنبه في نفس الوقت، مثل أسوار الفلل ومواقف المحلات والمستودعات في الكويت، مع NVR من Hikvision وتطبيق Hik-Connect.\n\nوجدنا النشرة الرسمية للنسخة الأساسية LI2U فقط، وهي لا تغطي إضافات نسخة /SL مثل السماعة والضوء الوامض، لذلك لا نعرض أرقاماً هنا حتى لا نخلط بين النسختين. تواصل معنا للتأكيد.",
+  "description_en": "The Hikvision DS-2CD2383G2-LI2U/SL is an 8 MP turret network camera with a 2.8 mm lens, the /SL version of the DS-2CD2383G2-LI2U. Its name combines AcuSense human and vehicle classification, Smart Hybrid Light with IR and white light, and a white strobe with audible warning (the /SL suffix), plus a dual microphone (2U).\n\nThat mix suits anyone who wants a camera that both records and warns, such as villa walls, shop car parks and warehouses, used with a Hikvision NVR and Hik-Connect.\n\nWe only found the official datasheet for the base LI2U model, which does not cover the /SL additions such as the speaker and strobe, so no figures are shown here to avoid mixing the two versions. Contact us to confirm.",
+  "highlights_ar": [
+    "كاميرا تريت شبكية بدقة 8 ميجابكسل وعدسة 2.8 مم",
+    "AcuSense لتمييز الإنسان والمركبة",
+    "إضاءة هجينة ذكية IR وأبيض",
+    "ضوء تحذيري أبيض وإنذار صوتي (/SL)"
+  ],
+  "highlights_en": [
+    "8 MP turret network camera, 2.8 mm lens",
+    "AcuSense human/vehicle classification",
+    "Smart Hybrid Light (IR + white)",
+    "White strobe and audible warning (/SL)"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "ما الفرق بين LI2U وLI2U/SL؟",
+      "answer_ar": "نسخة /SL تضيف ضوءاً تحذيرياً أبيض وإنذاراً صوتياً حسب تسمية Hikvision.",
+      "question_en": "How does LI2U differ from LI2U/SL?",
+      "answer_en": "Per Hikvision naming, /SL adds a white strobe light and audible warning."
+    },
+    {
+      "question_ar": "هل تعمل مع Hik-Connect؟",
+      "answer_ar": "نعم، كاميرات Hikvision الشبكية من هذه السلسلة تُدار عبر Hik-Connect.",
+      "question_en": "Does it work with Hik-Connect?",
+      "answer_en": "Yes, Hikvision network cameras in this series are managed through Hik-Connect."
+    },
+    {
+      "question_ar": "لماذا لا توجد مواصفات رقمية؟",
+      "answer_ar": "لم نجد نشرة رسمية لنسخة /SL تحديداً، ولا ننشر أرقاماً غير مؤكدة.",
+      "question_en": "Why no numeric specs?",
+      "answer_en": "No official datasheet for the /SL version was found, and we do not publish unverified figures."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 8 ميجا بإنذار هيكفيجن DS-2CD2383G2-LI2U/SL",
+  "seo_title_en": "Hikvision DS-2CD2383G2-LI2U/SL 8MP Hybrid Strobe Turret",
+  "seo_description_ar": "كاميرا مراقبة تريت 8 ميجا من Hikvision بتقنية AcuSense وإضاءة هجينة ذكية وضوء تحذيري أبيض وإنذار صوتي، عدسة 2.8 مم وميكروفون مزدوج.",
+  "seo_description_en": "Hikvision DS-2CD2383G2-LI2U/SL 8MP turret with AcuSense, Smart Hybrid Light, white strobe and audible warning, 2.8 mm lens and dual microphone.",
+  "mpn": "DS-2CD2383G2-LI2U/SL",
+  "source_url": "",
+  "sources": [],
+  "notes": "specs left empty: no official /SL datasheet found. The DS-2CD2383G2-LI2U datasheet (assets.hikvision.com sm000064822) covers only the base model and lists no speaker/strobe, so it cannot be used for this variant. Hikvision firmware release notes list DS-2CD2383G2-LI2U/SL(2.8mm)(O-STD) as an existing model (per search snippet; not read directly)."
+}

@@ -1,0 +1,79 @@
+{
+  "handle": "ac1200-wireless-dual-band-gigabit-router",
+  "title_ar": "راوتر واي فاي ثنائي النطاق AC1200 بمنافذ جيجابت من Mercusys MR30G",
+  "title_en": "Mercusys MR30G AC1200 Wireless Dual Band Gigabit Router",
+  "subtitle_ar": "راوتر اقتصادي بمنافذ جيجابت كاملة وMU-MIMO ودعم EasyMesh",
+  "subtitle_en": "An affordable router with all-Gigabit ports, MU-MIMO and EasyMesh support",
+  "description_ar": "Mercusys MR30G راوتر واي فاي 5 بسيط ومنخفض التكلفة بفئة AC1200: حتى 867 ميجابت/ث على 5 جيجاهرتز و300 ميجابت/ث على 2.4 جيجاهرتز. مناسب لشقة صغيرة أو غرفة أو مكتب صغير، أو كراوتر بديل لراوتر مزود الخدمة.\n\nميزته الأساسية أن منافذه جيجابت كلها: منفذ WAN واحد ومنفذا LAN، فلا يخنق سرعة اشتراك الفايبر حين توصل كمبيوتر أو جهاز ألعاب أو تلفزيون بالكيبل. أربعة هوائيات خارجية (اثنان لكل تردد) مع MU-MIMO لخدمة عدة أجهزة معاً، وميزة Smart Connect تجمع الترددين تحت اسم شبكة واحد وتوزع الأجهزة تلقائياً.\n\nيدعم EasyMesh، فيمكن ربطه مع راوتر أو مقوي متوافق لتكوين شبكة ميش واحدة. وفيه شبكة ضيوف على الترددين، ورقابة أبوية بملفات وتحديد أوقات وحجب مواقع، وجدولة الواي فاي، وQoS، ودعم IPTV وIPv6، وتشفير WPA3.\n\nيعمل كراوتر أو نقطة وصول، ويُركب على المكتب أو الجدار. الإعداد والإدارة عبر تطبيق MERCUSYS أو صفحة الويب، ويعمل بمحول 9 فولت.",
+  "description_en": "The Mercusys MR30G is a simple, low-cost Wi-Fi 5 router in the AC1200 class: up to 867 Mbps on 5 GHz and 300 Mbps on 2.4 GHz. It fits a small apartment, a single room or a small office, or replaces an ISP-supplied router.\n\nIts key point is that every port is Gigabit: one WAN and two LAN, so a wired PC, console or TV is not held back on a fiber plan. Four external antennas (two per band) with MU-MIMO serve several devices at once, and Smart Connect merges both bands under one network name and steers devices automatically.\n\nEasyMesh support lets you pair it with a compatible router or extender for one mesh network. It also offers guest networks on both bands, parental controls with profiles, time limits and website filtering, Wi-Fi scheduling, QoS, IPTV, IPv6 and WPA3.\n\nIt runs in Router or AP mode and can sit on a desk or mount on a wall. Manage it with the MERCUSYS app or web page; powered by a 9 V adapter.",
+  "highlights_ar": [
+    "واي فاي AC1200: حتى 867 ميجابت/ث على 5 GHz و300 ميجابت/ث على 2.4 GHz",
+    "منفذ WAN جيجابت ومنفذا LAN جيجابت",
+    "4 هوائيات خارجية مع MU-MIMO وSmart Connect",
+    "متوافق مع EasyMesh",
+    "رقابة أبوية وشبكة ضيوف وتشفير WPA3",
+    "وضع راوتر أو نقطة وصول وتركيب مكتبي أو جداري"
+  ],
+  "highlights_en": [
+    "AC1200 Wi-Fi: up to 867 Mbps on 5 GHz and 300 Mbps on 2.4 GHz",
+    "Gigabit WAN plus 2 Gigabit LAN ports",
+    "4 external antennas with MU-MIMO and Smart Connect",
+    "EasyMesh-compatible",
+    "Parental controls, guest network and WPA3",
+    "Router or AP mode; desk or wall mount"
+  ],
+  "specs": {
+    "wifi_standard": "wifi5",
+    "speed_class": "AC1200",
+    "bands": "dual",
+    "max_speed_mbps": 1167,
+    "internet_connection": [
+      "fiber"
+    ],
+    "wan_speed": "1g",
+    "lan_ports": 2,
+    "mesh": [
+      "easymesh"
+    ],
+    "mounting": "desktop",
+    "gaming": false,
+    "poe_powered": false
+  },
+  "faq": [
+    {
+      "question_ar": "كم منفذ LAN فيه؟",
+      "answer_ar": "منفذا LAN جيجابت إضافة إلى منفذ WAN جيجابت واحد.",
+      "question_en": "How many LAN ports does it have?",
+      "answer_en": "Two Gigabit LAN ports plus one Gigabit WAN port."
+    },
+    {
+      "question_ar": "هل يعمل مع خط الفايبر؟",
+      "answer_ar": "نعم، يوصل بجهاز الفايبر ويدعم Dynamic IP وStatic IP وPPPoE وPPTP وL2TP.",
+      "question_en": "Does it work with fiber?",
+      "answer_en": "Yes. It connects to your ONT and supports Dynamic IP, Static IP, PPPoE, PPTP and L2TP."
+    },
+    {
+      "question_ar": "هل أستطيع توسيع التغطية؟",
+      "answer_ar": "نعم، يدعم EasyMesh فتضيف راوتر أو مقوي متوافقاً لتكوين شبكة ميش واحدة.",
+      "question_en": "Can I extend the coverage?",
+      "answer_en": "Yes. It supports EasyMesh, so you can add a compatible router or extender for one mesh network."
+    },
+    {
+      "question_ar": "هل يدعم WPA3؟",
+      "answer_ar": "نعم، يدعم WPA وWPA2 وWPA3.",
+      "question_en": "Does it support WPA3?",
+      "answer_en": "Yes, it supports WPA, WPA2 and WPA3."
+    }
+  ],
+  "seo_title_ar": "راوتر Mercusys MR30G واي فاي AC1200 جيجابت",
+  "seo_title_en": "Mercusys MR30G AC1200 Dual Band Gigabit Router",
+  "seo_description_ar": "راوتر Mercusys MR30G ثنائي النطاق AC1200 بمنافذ جيجابت كاملة، 4 هوائيات وMU-MIMO، دعم EasyMesh وWPA3 ورقابة أبوية. خيار اقتصادي للشقق والمكاتب.",
+  "seo_description_en": "Mercusys MR30G AC1200 dual-band router with all-Gigabit ports, 4 antennas, MU-MIMO, EasyMesh, WPA3 and parental controls. Budget-friendly for small homes.",
+  "mpn": "MR30G",
+  "source_url": "https://www.mercusys.com/en/product/details/mr30g/",
+  "sources": [
+    "https://www.mercusys.com/en/product/details/mr30g/",
+    "https://www.mercusys.com/en/product/wifi-router/"
+  ],
+  "notes": "Input had no MPN. Identified as MR30G because it is the only current Mercusys router whose official title is exactly 'AC1200 Wireless Dual Band Gigabit Router' (the AC12G is now titled AC1300; the AC10/AC12 lack Gigabit). Please confirm against the box. Official page is MR30G v1. max_speed_mbps = 867 + 300 = 1167. No VPN listed, so vpn omitted. Coverage and device count not stated."
+}

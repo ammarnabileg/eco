@@ -1,0 +1,82 @@
+{
+  "handle": "vigi-4mp-full-color-turret-network-camera-2",
+  "title_ar": "كاميرا مراقبة واي فاي تريت 4 ميجا ملونة ليلاً TP-Link VIGI C440-W",
+  "title_en": "TP-Link VIGI C440-W 4MP Full-Color Wi-Fi Turret Network Camera",
+  "subtitle_ar": "كاميرا لاسلكية بدقة 4 ميجا، رؤية ليلية ملونة حتى 30 متراً وصوت باتجاهين",
+  "subtitle_en": "Wireless 4 MP camera with colour night vision up to 30 m and two-way audio",
+  "description_ar": "كاميرا TP-Link VIGI C440-W هي نسخة الواي فاي من VIGI C440، مناسبة للأماكن التي يصعب فيها تمديد كيبل شبكة، مثل محل مستأجر أو ملحق في البيت أو مكتب صغير. تحتاج فقط نقطة كهرباء ومحول 12 فولت، وتتصل بالراوتر لاسلكياً عبر هوائيات 2×2 MIMO على تردد 2.4 جيجاهرتز، وفيها أيضاً منفذ شبكة RJ45 إذا رغبت بالتوصيل السلكي.\n\nالدقة 4 ميجابكسل (2560 × 1440) بعدسة ثابتة 4 مم. في الليل تستخدم تقنية VIGI LightPro: مصباحا LED أبيض للصورة الملونة ومصباحا أشعة تحت حمراء، كل منهما بمدى 30 متراً.\n\nتدعم كشف الحركة وعبور الخط والتسلل وكشف الأشخاص وتغطية العدسة، مع إنذار صوتي ووميض ضوء أبيض عند الأحداث، وميكروفون وسماعة للتحدث باتجاهين.\n\nالتسجيل على بطاقة microSD حتى 256 جيجابايت أو على VIGI NVR، والإدارة من تطبيق VIGI. تعمل من -30 إلى 60 درجة مئوية. ملاحظة: هذه النسخة لا تعمل بـ PoE.",
+  "description_en": "The TP-Link VIGI C440-W is the Wi-Fi version of the VIGI C440, for places where running a network cable is hard: a rented shop, a home annex or a small office. It needs only a power point and a 12 VDC adapter and connects to your router over 2.4 GHz through built-in 2×2 MIMO antennas; an RJ45 port is there if you prefer a cable.\n\nIt records 4 MP (2560 × 1440) through a fixed 4 mm lens. At night VIGI LightPro uses two white LEDs for colour and two IR LEDs, each with a 30 m range.\n\nIt supports motion detection, line crossing, area intrusion, people detection and tamper detection, with an audible warning and flashing white light on events, plus a mic and speaker for two-way talk.\n\nRecord to microSD up to 256 GB or a VIGI NVR and manage it in the VIGI app. Operating range -30 °C to 60 °C. Note: this version does not support PoE.",
+  "highlights_ar": [
+    "اتصال واي فاي 2.4 جيجاهرتز بهوائيات 2×2 MIMO",
+    "دقة 4 ميجابكسل (2560 × 1440) بعدسة 4 مم",
+    "رؤية ليلية ملونة LightPro حتى 30 متراً",
+    "صوت باتجاهين وإنذار صوتي ووميض ضوئي",
+    "كشف الأشخاص وعبور الخط والتسلل",
+    "microSD حتى 256 جيجابايت، تعمل بمحول 12 فولت"
+  ],
+  "highlights_en": [
+    "2.4 GHz Wi-Fi with 2×2 MIMO antennas",
+    "4 MP (2560 × 1440), 4 mm lens",
+    "LightPro colour night vision up to 30 m",
+    "Two-way audio, sound and light alarm",
+    "People detection, line crossing, intrusion",
+    "microSD up to 256 GB, 12 VDC power"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "form_factor": "turret",
+    "lens_type": "fixed",
+    "focal_length": "4 mm",
+    "night_technologies": [
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "perimeter"
+    ],
+    "audio": "two_way",
+    "active_deterrence": true,
+    "power": [
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 256 GB",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل تحتاج كيبل شبكة؟",
+      "answer_ar": "لا، تتصل بالواي فاي 2.4 جيجاهرتز وتحتاج فقط محول كهرباء 12 فولت. ويمكن توصيلها بكيبل عبر منفذ RJ45 إن أردت.",
+      "question_en": "Does it need a network cable?",
+      "answer_en": "No. It connects over 2.4 GHz Wi-Fi and only needs a 12 VDC adapter; the RJ45 port is optional."
+    },
+    {
+      "question_ar": "هل تعمل بـ PoE؟",
+      "answer_ar": "لا، التغذية عبر محول 12 فولت فقط.",
+      "question_en": "Does it support PoE?",
+      "answer_en": "No, it is powered by 12 VDC only."
+    },
+    {
+      "question_ar": "هل تدعم واي فاي 5 جيجاهرتز؟",
+      "answer_ar": "لا، الصفحة الرسمية تذكر تردد 2.4 جيجاهرتز فقط.",
+      "question_en": "Does it support 5 GHz Wi-Fi?",
+      "answer_en": "No, the official page lists 2.4 GHz only."
+    },
+    {
+      "question_ar": "هل الصورة ملونة ليلاً؟",
+      "answer_ar": "نعم بمصابيح LED البيضاء حتى 30 متراً، أو بالأبيض والأسود بالأشعة تحت الحمراء.",
+      "question_en": "Is it in colour at night?",
+      "answer_en": "Yes with the white LEDs up to 30 m, or black and white with IR."
+    }
+  ],
+  "seo_title_ar": "كاميرا واي فاي تريت 4 ميجا TP-Link VIGI C440-W",
+  "seo_title_en": "TP-Link VIGI C440-W 4MP Full-Color Wi-Fi Turret Camera",
+  "seo_description_ar": "كاميرا VIGI C440-W واي فاي من TP-Link بدقة 4 ميجا وعدسة 4 مم، رؤية ليلية ملونة حتى 30 م، صوت باتجاهين، كشف الأشخاص، microSD حتى 256 جيجا.",
+  "seo_description_en": "TP-Link VIGI C440-W 4MP Wi-Fi turret: 4 mm lens, colour night vision up to 30 m, two-way audio, people detection and line crossing, microSD up to 256 GB.",
+  "mpn": "VIGI C440-W",
+  "source_url": "https://www.tp-link.com/ae/business-networking/vigi-network-camera/vigi-c440-w/v1/",
+  "sources": [
+    "https://www.tp-link.com/ae/business-networking/vigi-network-camera/vigi-c440-w/v1/"
+  ],
+  "notes": "Specs from the official TP-Link UAE product page (VIGI C440-W v1). FOV omitted: the page gives two different values (79° and 80° horizontal). WDR is DWDR only, so wdr_db omitted. Protection listed nowhere, so omitted. No PoE on the page; power 12 VDC only. night_technologies 'ir' only (white LEDs have no matching option). Store title omits 'Wi-Fi'."
+}

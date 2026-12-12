@@ -1,0 +1,50 @@
+{
+  "handle": "6-mp-smart-hybrid-light-with-colorvu-fixed-turret-network-camera-ds-2cd2367g2h-lisusl28efo-stdblk",
+  "title_ar": "كاميرا تريت 6 ميجا ColorVu بإضاءة هجينة وضوء تحذيري Hikvision DS-2CD2367G2H-LISU/SL",
+  "title_en": "Hikvision DS-2CD2367G2H-LISU/SL 6 MP Smart Hybrid Light ColorVu Turret (2.8 mm, Black)",
+  "subtitle_ar": "كاميرا تريت 6 ميجا من Hikvision تجمع ColorVu والإضاءة الهجينة مع ضوء تحذيري وإنذار",
+  "subtitle_en": "A 6 MP Hikvision turret combining ColorVu, hybrid light and strobe/audio warning",
+  "description_ar": "كاميرا Hikvision DS-2CD2367G2H-LISU/SL هي كاميرا تريت شبكية (IP) بدقة 6 ميجابكسل من الجيل G2H، بعدسة ثابتة 2.8 مم وهيكل أسود، كما يدل اسمها في كتالوج Hikvision: إضاءة هجينة ذكية مع تقنية ColorVu للصورة الملونة ليلاً، والحرف S مع /SL يشيران إلى ضوء تحذيري أبيض وإنذار صوتي لردع المتسللين.\n\nهذا النوع من الكاميرات يناسب بوابات الفلل ومداخل المحلات والمستودعات في الكويت حيث تريد صورة ملونة في الليل وتنبيهاً فورياً عند اقتراب أحد. تعمل الكاميرات من هذه الفئة عادة مع جهاز NVR من Hikvision وتطبيق Hik-Connect.\n\nلم نتمكن من الوصول إلى نشرة المواصفات الرسمية لهذا الموديل تحديداً، لذلك لا نعرض أرقاماً تفصيلية مثل مدى الإضاءة أو زاوية الرؤية أو طريقة التغذية. تواصل معنا لتأكيد المواصفات قبل الشراء.",
+  "description_en": "The Hikvision DS-2CD2367G2H-LISU/SL is a 6 MP G2H-generation turret network camera with a fixed 2.8 mm lens and a black housing. Its name in Hikvision's catalogue describes Smart Hybrid Light with ColorVu for colour images at night, and the S and /SL suffixes indicate a white strobe light and audible warning to deter intruders.\n\nThis kind of camera suits villa gates, shop entrances and warehouses where you want colour at night and an instant warning when someone approaches. Cameras in this range normally work with a Hikvision NVR and the Hik-Connect app.\n\nWe could not reach the official datasheet for this exact model, so detailed figures such as light range, field of view and power are not listed. Contact us to confirm the specifications before you buy.",
+  "highlights_ar": [
+    "كاميرا تريت شبكية بدقة 6 ميجابكسل",
+    "عدسة ثابتة 2.8 مم وهيكل أسود",
+    "ColorVu مع إضاءة هجينة ذكية",
+    "ضوء تحذيري أبيض وإنذار صوتي (/SL)"
+  ],
+  "highlights_en": [
+    "6 MP turret network camera",
+    "Fixed 2.8 mm lens, black housing",
+    "ColorVu with Smart Hybrid Light",
+    "White strobe and audible warning (/SL)"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "هل تعمل مع تطبيق Hik-Connect؟",
+      "answer_ar": "كاميرات Hikvision الشبكية من هذه السلسلة تعمل مع Hik-Connect وأجهزة NVR من Hikvision. نؤكد لك التفاصيل عند الطلب.",
+      "question_en": "Does it work with Hik-Connect?",
+      "answer_en": "Hikvision network cameras in this series work with Hik-Connect and Hikvision NVRs. We confirm the details on order."
+    },
+    {
+      "question_ar": "لماذا لا توجد مواصفات تفصيلية؟",
+      "answer_ar": "لأننا لم نتمكن من الوصول إلى النشرة الرسمية لهذا الموديل، ولا ننشر أرقاماً غير مؤكدة.",
+      "question_en": "Why are detailed specs missing?",
+      "answer_en": "We could not access the official datasheet for this model and do not publish unverified figures."
+    },
+    {
+      "question_ar": "ماذا تعني /SL في اسم الموديل؟",
+      "answer_ar": "في تسمية Hikvision تشير /SL إلى ضوء تحذيري أبيض مع إنذار صوتي.",
+      "question_en": "What does /SL mean in the model name?",
+      "answer_en": "In Hikvision naming, /SL indicates a white strobe light with an audible warning."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 6 ميجا هيكفيجن DS-2CD2367G2H-LISU/SL",
+  "seo_title_en": "Hikvision DS-2CD2367G2H-LISU/SL 6MP ColorVu Turret",
+  "seo_description_ar": "كاميرا مراقبة تريت 6 ميجا من Hikvision بتقنية ColorVu وإضاءة هجينة ذكية وضوء تحذيري أبيض وإنذار صوتي، عدسة 2.8 مم وهيكل أسود.",
+  "seo_description_en": "Hikvision DS-2CD2367G2H-LISU/SL 6MP turret camera with ColorVu, Smart Hybrid Light, white strobe and audible warning, 2.8 mm lens, black housing.",
+  "mpn": "DS-2CD2367G2H-LISU/SL",
+  "source_url": "",
+  "sources": [],
+  "notes": "specs left empty: no official datasheet for DS-2CD2367G2H-LISU/SL could be found on assets.hikvision.com (searches only returned sibling models: DS-2CD2347G2H-LISU/SL, DS-2CD2387G2H-LISU/SL, DS-2CD2367G3-LIS2UY/SL); hikvision.com product pages render empty. Model may be discontinued/replaced by the G3 DS-2CD2367G3-LIS2UY/SL - verify. Copy describes only what the model name states."
+}

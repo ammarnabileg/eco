@@ -1,0 +1,75 @@
+{
+  "handle": "be3600-dual-band-wi-fi-7-router",
+  "title_ar": "راوتر واي فاي 7 ثنائي النطاق BE3600 من Mercusys",
+  "title_en": "Mercusys BE3600 Dual-Band Wi-Fi 7 Router",
+  "subtitle_ar": "واي فاي 7 بسرعة حتى 3.6 جيجابت/ث مع MLO و4K-QAM ودعم EasyMesh",
+  "subtitle_en": "Wi-Fi 7 up to 3.6 Gbps with MLO, 4K-QAM and EasyMesh support",
+  "description_ar": "راوتر Mercusys بفئة BE3600 هو مدخل اقتصادي إلى واي فاي 7: حتى 2880 ميجابت/ث على 5 جيجاهرتز و688 ميجابت/ث على 2.4 جيجاهرتز. مناسب لمن يشتري جوالاً أو لابتوب حديثاً يدعم واي فاي 7 ويريد راوتراً يجاريه دون دفع سعر الراوترات ثلاثية النطاق.\n\nتقنية Multi-Link Operation (MLO) تسمح للجهاز الداعم بالاتصال على الترددين معاً، فتزيد السرعة ويقل التأخير في الألعاب ومكالمات الفيديو. تقنية 4K-QAM تحمل بيانات أكثر في كل إشارة، وقنوات 160 ميجاهرتز تعطي سرعة عالية على 5 جيجاهرتز. أربعة هوائيات خارجية مع Beamforming توجه الإشارة نحو الأجهزة.\n\nيدعم شبكة خاصة لأجهزة البيت الذكي IoT منفصلة عن شبكتك الرئيسية، وشبكة ضيوف، وتشفير WPA3، ويتوسع بشبكة ميش مع أجهزة EasyMesh لتغطية الفلل. فيه منفذ WAN وأربعة منافذ LAN، ويوفر خدمات VPN.\n\nيُركب على المكتب أو الجدار، والإعداد من تطبيق MERCUSYS أو صفحة الويب. وهو متوافق مع كل أجيال الواي فاي السابقة.",
+  "description_en": "A Mercusys BE3600 router is an affordable way into Wi-Fi 7: up to 2880 Mbps on 5 GHz and 688 Mbps on 2.4 GHz. It suits anyone buying a new Wi-Fi 7 phone or laptop who wants a router to match without paying for tri-band models.\n\nMulti-Link Operation (MLO) lets a supported device use both bands at once, raising speed and cutting latency in games and video calls. 4K-QAM packs more data into each signal, and 160 MHz channels deliver high speeds on 5 GHz. Four external antennas with beamforming focus signal toward your devices.\n\nIt offers a separate IoT network for smart-home devices, a guest network and WPA3, and extends with EasyMesh devices to cover a villa. There is one WAN port and four LAN ports, plus VPN features.\n\nPlace it on a desk or mount it on a wall, and set it up in the MERCUSYS app or web interface. It remains compatible with all earlier Wi-Fi generations.",
+  "highlights_ar": [
+    "واي فاي 7 BE3600: حتى 2880 ميجابت/ث على 5 GHz و688 ميجابت/ث على 2.4 GHz",
+    "Multi-Link Operation و4K-QAM وقنوات 160 MHz",
+    "4 هوائيات خارجية مع Beamforming",
+    "منفذ WAN و4 منافذ LAN",
+    "شبكة IoT منفصلة وشبكة ضيوف وWPA3",
+    "متوافق مع EasyMesh ويدعم VPN"
+  ],
+  "highlights_en": [
+    "BE3600 Wi-Fi 7: up to 2880 Mbps on 5 GHz and 688 Mbps on 2.4 GHz",
+    "Multi-Link Operation, 4K-QAM and 160 MHz channels",
+    "4 external antennas with beamforming",
+    "1 WAN plus 4 LAN ports",
+    "Separate IoT network, guest network and WPA3",
+    "EasyMesh-compatible with VPN support"
+  ],
+  "specs": {
+    "wifi_standard": "wifi7",
+    "speed_class": "BE3600",
+    "bands": "dual",
+    "max_speed_mbps": 3568,
+    "internet_connection": [
+      "fiber"
+    ],
+    "lan_ports": 4,
+    "mesh": [
+      "easymesh"
+    ],
+    "mounting": "desktop",
+    "gaming": false,
+    "poe_powered": false,
+    "vpn": true
+  },
+  "faq": [
+    {
+      "question_ar": "هل أحتاج أجهزة واي فاي 7؟",
+      "answer_ar": "يعمل مع جميع الأجهزة، لكن MLO و4K-QAM وأعلى السرعات تحتاج أجهزة تدعم واي فاي 7.",
+      "question_en": "Do I need Wi-Fi 7 devices?",
+      "answer_en": "It works with all devices, but MLO, 4K-QAM and top speeds need Wi-Fi 7 clients."
+    },
+    {
+      "question_ar": "ما الفرق بينه وبين راوتر واي فاي 7 ثلاثي النطاق؟",
+      "answer_ar": "هذا الراوتر ثنائي النطاق (2.4 و5 GHz) بدون تردد 6 GHz، وهو أوفر سعراً من الراوترات ثلاثية النطاق مثل فئة BE9300.",
+      "question_en": "How is it different from a tri-band Wi-Fi 7 router?",
+      "answer_en": "It is dual-band (2.4 and 5 GHz) without the 6 GHz band, and costs less than tri-band routers such as the BE9300 class."
+    },
+    {
+      "question_ar": "هل يدعم الميش؟",
+      "answer_ar": "نعم، متوافق مع EasyMesh لتكوين شبكة ميش مع أجهزة متوافقة.",
+      "question_en": "Does it support mesh?",
+      "answer_en": "Yes. It is EasyMesh-compatible for building a mesh with compatible devices."
+    }
+  ],
+  "seo_title_ar": "راوتر Mercusys واي فاي 7 BE3600 ثنائي النطاق",
+  "seo_title_en": "Mercusys BE3600 Dual-Band Wi-Fi 7 Router",
+  "seo_description_ar": "راوتر Mercusys واي فاي 7 BE3600 حتى 2880 ميجابت/ث على 5 GHz، تقنيات MLO و4K-QAM، أربعة هوائيات، شبكة IoT منفصلة، EasyMesh وWPA3.",
+  "seo_description_en": "Mercusys BE3600 Wi-Fi 7 router: up to 2880 Mbps on 5 GHz, MLO and 4K-QAM, four antennas, a separate IoT network, EasyMesh and WPA3. Affordable Wi-Fi 7.",
+  "mpn": null,
+  "source_url": "https://www.mercusys.com/en/product/details/mr27be/",
+  "sources": [
+    "https://www.mercusys.com/en/product/details/mr27be/",
+    "https://www.mercusys.com/en/product/details/mr25be/",
+    "https://www.mercusys.com/en/product/details/mr25wbe/",
+    "https://www.mercusys.com/en/product/wifi-router/"
+  ],
+  "notes": "MODEL NOT CONFIRMED. Input has no MPN, and three Mercusys routers carry the official title 'BE3600 Dual Band Wi-Fi 7 Router': MR27BE (v2; 2.5G WAN + 1× 2.5G LAN + 3× 1G LAN, 250 × 119 mm), MR25BE (v3) and MR25WBE (v3) (both 1G WAN + 4× 1G LAN). All three list 2880 + 688 Mbps, MLO, 4K-QAM, 160 MHz, 4 antennas, IoT network, EasyMesh, WPA3 and VPN features; only shared facts used. lan_ports=4 holds for all three; wan_speed omitted because it differs (2.5G vs 1G). Check the box model and update mpn/wan_speed. max_speed_mbps = 2880 + 688 = 3568."
+}

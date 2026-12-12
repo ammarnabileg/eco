@@ -1,0 +1,77 @@
+{
+  "handle": "ax6000-8-stream-wi-fi-6-router",
+  "title_ar": "راوتر واي فاي 6 AX6000 بثمانية هوائيات ومنفذ 2.5 جيجابت من Mercusys MR90X",
+  "title_en": "Mercusys MR90X AX6000 8-Stream Wi-Fi 6 Router",
+  "subtitle_ar": "8 تدفقات وسرعة حتى 6 جيجابت/ث مع منفذ 2.5 جيجابت ودعم حتى 256 جهازاً",
+  "subtitle_en": "8 streams up to 6 Gbps, a 2.5 Gbps port and support for up to 256 devices",
+  "description_ar": "Mercusys MR90X راوتر واي فاي 6 من الفئة العليا بسرعة AX6000: حتى 4804 ميجابت/ث على 5 جيجاهرتز و1148 ميجابت/ث على 2.4 جيجاهرتز، موزعة على 8 تدفقات وثمانية هوائيات خارجية. موجه للبيوت الكبيرة والفلل التي فيها عشرات الأجهزة، ولمحبي الألعاب والبث بدقة 4K.\n\nتقنية 4×4 MU-MIMO مع OFDMA تتيح التعامل مع أجهزة كثيرة في وقت واحد، وتذكر Mercusys اتصالاً مستقراً حتى 256 جهازاً (مجموع الترددين). Beamforming يوجه الإشارة نحو الأجهزة لتغطية أقوى.\n\nفيه منفذ 2.5 جيجابت يعمل WAN أو LAN، فيستفيد من باقات الفايبر الأسرع من 1 جيجابت أو يربط جهاز NAS أو كمبيوتر بسرعة عالية، إضافة إلى منفذ جيجابت WAN/LAN ومنفذي LAN جيجابت. يدعم خادم VPN بنوعي OpenVPN وPPTP للوصول إلى شبكة البيت من الخارج، مع شبكة ضيوف على الترددين وجدار حماية SPI وربط IP بعنوان MAC.\n\nالإدارة من تطبيق MERCUSYS أو صفحة الويب، وتدعم الأمان WPA3. داخل العلبة الراوتر ومحول الكهرباء وكيبل شبكة RJ45.",
+  "description_en": "The Mercusys MR90X is a top-tier AX6000 Wi-Fi 6 router: up to 4804 Mbps on 5 GHz and 1148 Mbps on 2.4 GHz across 8 streams and eight external antennas. It targets large homes and villas with dozens of devices, plus gamers and 4K streamers.\n\n4×4 MU-MIMO and OFDMA handle many devices at once, and Mercusys quotes stable connections for up to 256 devices (both bands combined). Beamforming focuses signal toward your devices.\n\nA 2.5 Gbps WAN/LAN port lets you use fiber plans faster than 1 Gbps or link a NAS or PC at high speed, alongside a Gigabit WAN/LAN port and two Gigabit LAN ports. A built-in OpenVPN and PPTP VPN server gives remote access to your home network, with guest networks on both bands, SPI firewall and IP-MAC binding.\n\nManage it from the MERCUSYS app or web interface, with WPA3 security. In the box: router, power adapter and RJ45 Ethernet cable.",
+  "highlights_ar": [
+    "واي فاي 6 AX6000: حتى 4804 ميجابت/ث على 5 GHz و1148 ميجابت/ث على 2.4 GHz",
+    "8 تدفقات و8 هوائيات خارجية مع Beamforming",
+    "منفذ 2.5 جيجابت WAN/LAN ومنفذ جيجابت WAN/LAN ومنفذا LAN",
+    "اتصال مستقر حتى 256 جهازاً",
+    "خادم VPN بنوعي OpenVPN وPPTP",
+    "4×4 MU-MIMO وOFDMA وتشفير WPA3"
+  ],
+  "highlights_en": [
+    "AX6000 Wi-Fi 6: up to 4804 Mbps on 5 GHz and 1148 Mbps on 2.4 GHz",
+    "8 streams and 8 external antennas with beamforming",
+    "2.5 Gbps WAN/LAN, Gigabit WAN/LAN and 2 Gigabit LAN ports",
+    "Stable connections for up to 256 devices",
+    "OpenVPN and PPTP VPN server",
+    "4×4 MU-MIMO, OFDMA and WPA3"
+  ],
+  "specs": {
+    "wifi_standard": "wifi6",
+    "speed_class": "AX6000",
+    "bands": "dual",
+    "max_speed_mbps": 5952,
+    "internet_connection": [
+      "fiber"
+    ],
+    "wan_speed": "2_5g",
+    "max_devices": 256,
+    "mounting": "desktop",
+    "gaming": false,
+    "poe_powered": false,
+    "vpn": true
+  },
+  "faq": [
+    {
+      "question_ar": "هل أستفيد من منفذ 2.5 جيجابت؟",
+      "answer_ar": "نعم إذا كانت باقة الفايبر أسرع من 1 جيجابت، أو إذا وصلت به جهاز NAS أو كمبيوتر بكرت شبكة 2.5 جيجابت.",
+      "question_en": "Will I benefit from the 2.5 Gbps port?",
+      "answer_en": "Yes, if your fiber plan is faster than 1 Gbps, or if you connect a NAS or PC with a 2.5 Gbps network card."
+    },
+    {
+      "question_ar": "كم جهازاً يتحمل؟",
+      "answer_ar": "تذكر Mercusys اتصالاً مستقراً حتى 256 جهازاً، وهو مجموع الاتصالات على الترددين.",
+      "question_en": "How many devices can it handle?",
+      "answer_en": "Mercusys quotes stable connections for up to 256 devices, combined across both bands."
+    },
+    {
+      "question_ar": "هل يدعم الميش؟",
+      "answer_ar": "صفحة المنتج الرسمية لـ MR90X لا تذكر دعم EasyMesh، لذلك لا نعتمده كراوتر ميش.",
+      "question_en": "Does it support mesh?",
+      "answer_en": "The official MR90X page does not list EasyMesh support, so do not count on it as a mesh router."
+    },
+    {
+      "question_ar": "هل يدعم VPN؟",
+      "answer_ar": "نعم، فيه خادم VPN يدعم OpenVPN وPPTP.",
+      "question_en": "Does it support VPN?",
+      "answer_en": "Yes, it has a VPN server supporting OpenVPN and PPTP."
+    }
+  ],
+  "seo_title_ar": "راوتر Mercusys MR90X واي فاي 6 AX6000 بمنفذ 2.5G",
+  "seo_title_en": "Mercusys MR90X AX6000 8-Stream Wi-Fi 6 Router",
+  "seo_description_ar": "راوتر Mercusys MR90X واي فاي 6 AX6000 بثمانية هوائيات، منفذ 2.5 جيجابت، 4×4 MU-MIMO، حتى 256 جهازاً، وخادم VPN. مناسب للفلل والبيوت الكبيرة.",
+  "seo_description_en": "Mercusys MR90X AX6000 Wi-Fi 6 router: 8 antennas, 2.5 Gbps port, 4×4 MU-MIMO, up to 256 devices and a VPN server. Built for large homes and villas.",
+  "mpn": "MR90X",
+  "source_url": "https://www.mercusys.com/en/product/details/mr90x/",
+  "sources": [
+    "https://www.mercusys.com/en/product/details/mr90x/",
+    "https://www.mercusys.com/en/product/wifi-router/"
+  ],
+  "notes": "Input had no MPN. Identified as MR90X, the only Mercusys router officially titled 'AX6000 8-Stream Wi-Fi 6 Router'; confirm against the box. Official page MR90X v1. max_speed_mbps = 4804 + 1148 = 5952 (marketed AX6000). Ports: 1× 2.5G WAN/LAN + 1× 1G WAN/LAN + 2× 1G LAN; lan_ports omitted because two ports are WAN/LAN switchable. wan_speed=2_5g since the 2.5G port can be WAN. 256 devices is the official combined figure. EasyMesh not stated on the MR90X page (only a generic EasyMesh FAQ link), so mesh omitted. WPA3 per spec."
+}

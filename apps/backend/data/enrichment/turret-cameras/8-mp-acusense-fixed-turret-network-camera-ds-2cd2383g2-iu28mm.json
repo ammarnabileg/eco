@@ -1,0 +1,50 @@
+{
+  "handle": "8-mp-acusense-fixed-turret-network-camera-ds-2cd2383g2-iu28mm",
+  "title_ar": "كاميرا مراقبة تريت 8 ميجا AcuSense عدسة 2.8 مم Hikvision DS-2CD2383G2-IU",
+  "title_en": "Hikvision DS-2CD2383G2-IU 8 MP AcuSense Fixed Turret Network Camera (2.8 mm)",
+  "subtitle_ar": "كاميرا تريت 8 ميجا بتقنية AcuSense لتمييز الإنسان والمركبة وتقليل الإنذارات الكاذبة",
+  "subtitle_en": "An 8 MP turret with AcuSense human and vehicle classification to cut false alarms",
+  "description_ar": "كاميرا Hikvision DS-2CD2383G2-IU كاميرا تريت شبكية بدقة 8 ميجابكسل من سلسلة AcuSense، بعدسة ثابتة 2.8 مم. اسم AcuSense في Hikvision يعني أن الكاميرا تفرّق بين الإنسان والمركبة وبقية الحركة، فلا يصلك تنبيه كل مرة تتحرك فيها شجرة أو يمر قط. والحرف U في الموديل يشير إلى ميكروفون مدمج.\n\nكاميرا 8 ميجا تعطي تفاصيل أكثر عند تكبير الصورة المسجلة، وهي مناسبة لمداخل البيوت والمكاتب والمحلات في الكويت، مع جهاز NVR من Hikvision يدعم هذه الدقة وتطبيق Hik-Connect للمشاهدة من الجوال.\n\nحاولنا قراءة النشرة الرسمية لهذا الموديل من موقع Hikvision لكن الوصول إليها لم ينجح، لذلك لا نعرض مواصفات رقمية. تواصل معنا لتأكيد مدى الرؤية الليلية والتغذية قبل الطلب.",
+  "description_en": "The Hikvision DS-2CD2383G2-IU is an 8 MP AcuSense turret network camera with a fixed 2.8 mm lens. AcuSense is Hikvision's name for telling humans and vehicles apart from other motion, so you are not alerted every time a tree moves or a cat walks past. The U in the model indicates a built-in microphone.\n\nAn 8 MP camera gives more detail when you zoom into recordings. It suits home entrances, offices and shops, paired with a Hikvision NVR that supports 8 MP and the Hik-Connect app.\n\nWe tried to read the official datasheet on Hikvision's site but access failed, so numeric specifications are not shown. Contact us to confirm night range and power before ordering.",
+  "highlights_ar": [
+    "كاميرا تريت شبكية بدقة 8 ميجابكسل",
+    "عدسة ثابتة 2.8 مم",
+    "AcuSense لتمييز الإنسان والمركبة",
+    "ميكروفون مدمج حسب تسمية الموديل (U)"
+  ],
+  "highlights_en": [
+    "8 MP turret network camera",
+    "Fixed 2.8 mm lens",
+    "AcuSense human/vehicle classification",
+    "Built-in mic per model naming (U)"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "ما فائدة AcuSense؟",
+      "answer_ar": "تميّز الإنسان والمركبة عن بقية الحركة، فتقل التنبيهات الكاذبة من الحيوانات والأشجار.",
+      "question_en": "What does AcuSense do?",
+      "answer_en": "It separates humans and vehicles from other motion, cutting false alerts from animals and trees."
+    },
+    {
+      "question_ar": "هل أحتاج NVR خاص؟",
+      "answer_ar": "يُفضّل NVR من Hikvision يدعم دقة 8 ميجا للاستفادة من الدقة الكاملة.",
+      "question_en": "Do I need a specific NVR?",
+      "answer_en": "A Hikvision NVR that supports 8 MP is recommended to use the full resolution."
+    },
+    {
+      "question_ar": "لماذا لا توجد مواصفات رقمية؟",
+      "answer_ar": "لم نتمكن من فتح النشرة الرسمية، ولا ننشر أرقاماً غير مؤكدة.",
+      "question_en": "Why no numeric specs?",
+      "answer_en": "We could not open the official datasheet and do not publish unverified figures."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 8 ميجا AcuSense هيكفيجن DS-2CD2383G2-IU",
+  "seo_title_en": "Hikvision DS-2CD2383G2-IU 8MP AcuSense Turret Camera",
+  "seo_description_ar": "كاميرا مراقبة تريت 8 ميجا من Hikvision بتقنية AcuSense لتمييز الإنسان والمركبة، عدسة 2.8 مم وميكروفون مدمج، تعمل مع NVR وتطبيق Hik-Connect.",
+  "seo_description_en": "Hikvision DS-2CD2383G2-IU 8MP AcuSense turret camera with human and vehicle classification, fixed 2.8 mm lens and built-in mic. Works with NVR and Hik-Connect.",
+  "mpn": "DS-2CD2383G2-IU",
+  "source_url": "",
+  "sources": [],
+  "notes": "specs left empty: official datasheets exist on assets.hikvision.com (m000037913/DS-2CD2383G2-IU-D_Datasheet_20260703.pdf and sm000058853/DS-2CD2383G2-IU_Datasheet_V5.5.113_20230303.pdf) but every WebFetch returned HTTP 403, so the text could not be read. Retry those URLs to fill specs. Note a newer (D) hardware revision exists."
+}

@@ -1,0 +1,87 @@
+{
+  "handle": "vigi-3mp-turret-network-camera",
+  "title_ar": "كاميرا مراقبة تريت 4 ميجا ملونة ليلاً مع صوت باتجاهين TP-Link VIGI C440",
+  "title_en": "TP-Link VIGI C440 4MP Full-Color Turret Network Camera",
+  "subtitle_ar": "صورة ملونة ليلاً بإضاءة حتى 30 متراً، صوت باتجاهين وإنذار ضوئي وصوتي، تعمل بكيبل PoE",
+  "subtitle_en": "Colour at night with lights up to 30 m, two-way audio, light and sound alarms, PoE powered",
+  "description_ar": "كاميرا TP-Link VIGI C440 تريت شبكية بدقة 4 ميجابكسل (2560 × 1440) من سلسلة VIGI المخصصة للمحلات والمكاتب الصغيرة والبيوت. متوفرة بعدسة 2.8 مم بزاوية أفقية 102 درجة لتغطية واسعة، أو 4 مم بزاوية 79 درجة لمسافة أبعد.\n\nتعتمد على تقنية VIGI LightPro للرؤية الليلية الملونة: فيها مصباحا LED أبيض ومصباحا أشعة تحت حمراء، كل منهما بمدى 30 متراً، فتختار بين صورة ملونة بالضوء الأبيض أو صورة أبيض وأسود بالأشعة تحت الحمراء.\n\nتدعم كشف الحركة وعبور الخط والتسلل إلى منطقة وكشف الأشخاص وتغطية الكاميرا، ويمكن ربط الأحداث بإنذار صوتي ووميض ضوء أبيض لتنبيه المتسلل. فيها ميكروفون وسماعة مدمجة للصوت باتجاهين.\n\nتعمل بكيبل شبكة PoE أو محول 12 فولت، وتسجل على بطاقة microSD حتى 256 جيجابايت أو على جهاز VIGI NVR، وتُدار من تطبيق VIGI. الهيكل بلاستيكي وتعمل من -30 إلى 60 درجة مئوية، والصفحة الرسمية لا تذكر تصنيف IP، لذا يُفضّل تركيبها في مكان مغطى.",
+  "description_en": "The TP-Link VIGI C440 is a 4 MP (2560 × 1440) turret network camera from the VIGI range for shops, small offices and homes. It comes with a 2.8 mm lens (102° horizontal view) for wide coverage, or a 4 mm lens (79°) for more reach.\n\nVIGI LightPro night vision uses two white LEDs and two IR LEDs, each with a 30 m range, so you can choose full-colour night video with white light or black-and-white with IR.\n\nIt supports motion detection, line crossing, area intrusion, people detection and tamper detection, and events can trigger an audible warning and flashing white light. A built-in microphone and speaker give two-way audio.\n\nPower it by PoE or 12 VDC, record to microSD up to 256 GB or a VIGI NVR, and manage it in the VIGI app. The housing is plastic and runs from -30 °C to 60 °C; the official page lists no IP rating, so a covered location is the safer choice.",
+  "highlights_ar": [
+    "دقة 4 ميجابكسل (2560 × 1440)",
+    "عدسة 2.8 مم (102°) أو 4 مم (79°)",
+    "رؤية ليلية ملونة LightPro: LED أبيض وIR حتى 30 متراً",
+    "صوت باتجاهين وإنذار صوتي ووميض ضوئي",
+    "كشف الأشخاص وعبور الخط والتسلل",
+    "PoE أو 12 فولت، microSD حتى 256 جيجابايت"
+  ],
+  "highlights_en": [
+    "4 MP (2560 × 1440)",
+    "2.8 mm (102°) or 4 mm (79°) lens",
+    "LightPro colour night vision: white LED and IR up to 30 m",
+    "Two-way audio, sound and light alarm",
+    "People detection, line crossing, intrusion",
+    "PoE or 12 VDC, microSD up to 256 GB"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "form_factor": "turret",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm / 4 mm",
+    "field_of_view": {
+      "ar": "102° (2.8 مم) / 79° (4 مم)",
+      "en": "102° (2.8 mm) / 79° (4 mm)"
+    },
+    "night_technologies": [
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "perimeter"
+    ],
+    "audio": "two_way",
+    "active_deterrence": true,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 256 GB",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل الصورة ملونة في الليل؟",
+      "answer_ar": "نعم عند تشغيل مصابيح LED البيضاء بمدى حتى 30 متراً، ويمكن بدلاً منها استخدام الأشعة تحت الحمراء بنفس المدى.",
+      "question_en": "Is the picture in colour at night?",
+      "answer_en": "Yes, with the white LEDs on (up to 30 m); IR with the same range is the alternative."
+    },
+    {
+      "question_ar": "أي عدسة أختار؟",
+      "answer_ar": "2.8 مم لزاوية أوسع (102°) في الغرف والحوش، و4 مم (79°) لرؤية أبعد في الممرات والمداخل.",
+      "question_en": "Which lens should I pick?",
+      "answer_en": "2.8 mm for a wider 102° view of rooms and yards; 4 mm (79°) for longer corridors and entrances."
+    },
+    {
+      "question_ar": "هل تعمل بدون NVR؟",
+      "answer_ar": "نعم، تسجل على بطاقة microSD حتى 256 جيجابايت وتُدار من تطبيق VIGI.",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Yes, it records to microSD up to 256 GB and works with the VIGI app."
+    },
+    {
+      "question_ar": "هل تعمل بكيبل واحد؟",
+      "answer_ar": "نعم مع سويتش أو NVR يدعم PoE، أو بمحول 12 فولت.",
+      "question_en": "Does it run on one cable?",
+      "answer_en": "Yes with a PoE switch or NVR, or use a 12 VDC adapter."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 4 ميجا ملونة ليلاً TP-Link VIGI C440",
+  "seo_title_en": "TP-Link VIGI C440 4MP Full-Color Turret Camera",
+  "seo_description_ar": "كاميرا تريت VIGI C440 من TP-Link بدقة 4 ميجا، رؤية ليلية ملونة حتى 30 م، صوت باتجاهين وإنذار ضوئي وصوتي، كشف الأشخاص، تعمل بكيبل PoE.",
+  "seo_description_en": "TP-Link VIGI C440 4MP full-colour turret: colour night vision up to 30 m, two-way audio, sound and light alarm, people detection, PoE or 12 V power.",
+  "mpn": "VIGI C440",
+  "source_url": "https://www.tp-link.com/ae/business-networking/vigi-network-camera/vigi-c440/v1/",
+  "sources": [
+    "https://www.tp-link.com/ae/business-networking/vigi-network-camera/vigi-c440/v1/"
+  ],
+  "notes": "MODEL MISMATCH: store title says 'VIGI 3MP Turret' but the official TP-Link page for VIGI C440 (v1) is a 4MP (2560x1440) Full-Color turret; copy follows the official 4MP spec. Confirm the stocked unit (a 3MP turret would be a different model). Store variant SKUs are both 'VIGI C440(2.8MM)-x' although one variant is titled 4mm. WDR is DWDR only (no dB), so wdr_db omitted. Official page says Protection: N/A, so protection omitted. night_technologies 'ir' only: the camera also has white LEDs (VIGI LightPro full colour), which has no matching option ('colorvu'/'smart_hybrid' are Hikvision terms). ai_features: people detection exists but there is no vehicle classification, so 'human_vehicle' not used."
+}
