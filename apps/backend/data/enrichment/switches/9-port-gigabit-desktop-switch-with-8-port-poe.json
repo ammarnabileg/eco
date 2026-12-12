@@ -1,0 +1,50 @@
+{
+  "handle": "9-port-gigabit-desktop-switch-with-8-port-poe",
+  "title_ar": "سويتش جيجابت مكتبي 9 منافذ مع 8 منافذ PoE من Tenda",
+  "title_en": "Tenda 9-Port Gigabit Desktop Switch with 8-Port PoE",
+  "subtitle_ar": "ثمانية منافذ PoE ومنفذ ربط واحد لتشغيل كاميرات البيت أو المحل",
+  "subtitle_en": "Eight PoE ports plus an uplink to run home or shop cameras",
+  "description_ar": "سويتش Tenda مكتبي بتسعة منافذ جيجابت، منها ثمانية منافذ PoE توصل الكهرباء والبيانات عبر كيبل الشبكة، ومنفذ تاسع للربط بالراوتر أو جهاز تسجيل الكاميرات NVR.\n\nهذا الترتيب شائع في أنظمة المراقبة المنزلية والتجارية الصغيرة في الكويت: ثماني كاميرات IP تتصل بالسويتش بكيبل واحد لكل كاميرا، والسويتش يتصل بجهاز التسجيل أو الراوتر. لا تحتاج إلى محول كهرباء عند كل كاميرا، ويمكن أيضاً تشغيل نقاط وصول واي فاي أو هواتف IP.\n\nالسويتشات المكتبية من هذه الفئة تكون عادة غير مُدارة وتعمل بالتوصيل المباشر. لم نتمكن من تحديد رقم الموديل الدقيق من بيانات المتجر، لذلك لا نذكر ميزانية PoE الكلية أو القدرة لكل منفذ. قبل توصيل ثماني كاميرات تحقق من رقم الموديل على العلبة واحسب مجموع استهلاك الكاميرات، فيجب ألا يتجاوز ميزانية السويتش.\n\nتأكد أيضاً من توافق الكاميرات مع معيار IEEE 802.3af/at.",
+  "description_en": "A Tenda desktop switch with nine Gigabit ports: eight PoE ports that carry power and data over the network cable, plus a ninth port to link to the router or NVR.\n\nThis layout is common in home and small-business CCTV: eight IP cameras each connect with a single cable, and the switch links to the recorder or router. No power adapter is needed at each camera, and it can also power Wi-Fi access points or IP phones.\n\nDesktop switches in this class are usually unmanaged and plug and play. We could not identify the exact model from the store data, so total PoE budget and per-port power are not stated here. Before connecting eight cameras, check the model number on the box and add up the cameras' power draw; it must stay within the switch's budget.\n\nAlso confirm your cameras follow IEEE 802.3af/at.",
+  "highlights_ar": [
+    "9 منافذ جيجابت",
+    "8 منافذ PoE للكاميرات ونقاط الوصول",
+    "منفذ ربط للراوتر أو NVR",
+    "تصميم مكتبي لأنظمة المراقبة الصغيرة"
+  ],
+  "highlights_en": [
+    "9 Gigabit ports",
+    "8 PoE ports for cameras and APs",
+    "Uplink to router or NVR",
+    "Desktop design for small CCTV systems"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "كم كاميرا يمكن توصيلها؟",
+      "answer_ar": "حتى ثماني كاميرات PoE، بشرط ألا يتجاوز مجموع استهلاكها ميزانية PoE للموديل. تحقق من رقم الموديل على العلبة.",
+      "question_en": "How many cameras can I connect?",
+      "answer_en": "Up to eight PoE cameras, as long as total draw stays within the model's PoE budget. Check the model on the box."
+    },
+    {
+      "question_ar": "هل يحتاج برمجة؟",
+      "answer_ar": "عادة لا، سويتشات PoE المكتبية من هذه الفئة تعمل بالتوصيل المباشر.",
+      "question_en": "Does it need setup?",
+      "answer_en": "Usually no; desktop PoE switches in this class are plug and play."
+    },
+    {
+      "question_ar": "هل يعمل مع جهاز NVR؟",
+      "answer_ar": "نعم، يوصل المنفذ التاسع بجهاز التسجيل أو الراوتر.",
+      "question_en": "Does it work with an NVR?",
+      "answer_en": "Yes. Connect the ninth port to the NVR or router."
+    }
+  ],
+  "seo_title_ar": "سويتش 9 منافذ مع 8 PoE من Tenda",
+  "seo_title_en": "Tenda 9-Port Gigabit Desktop Switch, 8-Port PoE",
+  "seo_description_ar": "سويتش Tenda مكتبي بتسعة منافذ جيجابت منها 8 منافذ PoE لتشغيل كاميرات المراقبة ونقاط الوصول بكيبل واحد، مع منفذ ربط للراوتر أو NVR.",
+  "seo_description_en": "Tenda 9-port Gigabit desktop switch with 8 PoE ports to power IP cameras and access points over one cable, plus an uplink for the router or NVR.",
+  "mpn": "",
+  "source_url": "",
+  "sources": [],
+  "notes": "No MPN/model number in the store data, and Tenda sells several products matching this generic title, so the exact model cannot be identified and no official spec page can be tied to it. specs left empty and copy kept to what the store title states; no numbers beyond the title. Add the exact Tenda model (from the box label) to enrich properly."
+}

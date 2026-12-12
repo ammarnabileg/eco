@@ -1,0 +1,50 @@
+{
+  "handle": "8-port-ethernet-switch",
+  "title_ar": "سويتش إيثرنت 8 منافذ Tenda",
+  "title_en": "Tenda 8-Port Ethernet Switch",
+  "subtitle_ar": "ثمانية منافذ لتوصيل أجهزة سلكية أكثر بالراوتر بتكلفة منخفضة",
+  "subtitle_en": "Eight ports to connect more wired devices to your router on a budget",
+  "description_ar": "سويتش Tenda بثمانية منافذ إيثرنت، حل اقتصادي لزيادة عدد الأجهزة السلكية المتصلة بالراوتر في البيت أو المحل أو المكتب الصغير. يناسب توصيل أجهزة مثل الطابعات وأجهزة الكاشير والهواتف وأجهزة IPTV والكمبيوترات المكتبية.\n\nانتبه: عنوان المنتج لا يذكر أن المنافذ جيجابت، ومثل هذه السويتشات الاقتصادية تكون غالباً بسرعة 10/100 ميجابت. لذلك تحقق من رقم الموديل المطبوع على العلبة قبل استخدامه مع خط فايبر سريع أو لنقل ملفات كبيرة، فإذا كانت المنافذ 100 ميجابت فلن تحصل على سرعة الخط الكاملة عبره.\n\nالسويتشات المكتبية من هذه الفئة تعمل عادة بدون برمجة: وصّل الكهرباء والراوتر ثم الأجهزة. للتطبيقات التي تحتاج سرعة أعلى اختر سويتش جيجابت، وإذا كنت تريد تشغيل كاميرات مراقبة بالكهرباء عبر الكيبل فاختر سويتشاً يدعم PoE.",
+  "description_en": "A Tenda eight-port Ethernet switch: a low-cost way to connect more wired devices to the router at home, in a shop or a small office, such as printers, POS terminals, phones, IPTV boxes and desktop PCs.\n\nNote that the title does not say the ports are Gigabit, and budget switches of this kind are often 10/100 Mbps. Check the model number on the box before using it with a fast fibre line or for large file transfers; if the ports are 100 Mbps you will not get the full line speed through it.\n\nDesktop switches in this class normally need no setup: connect power, the router and your devices. For higher speeds choose a Gigabit switch, and to power cameras over the cable choose a PoE switch.",
+  "highlights_ar": [
+    "8 منافذ إيثرنت",
+    "حل اقتصادي لتوسيع الشبكة السلكية",
+    "للطابعات وأجهزة الكاشير والكمبيوترات",
+    "تحقق من سرعة المنافذ برقم الموديل"
+  ],
+  "highlights_en": [
+    "8 Ethernet ports",
+    "Budget way to extend a wired network",
+    "For printers, POS and PCs",
+    "Check port speed by model number"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "هل المنافذ جيجابت؟",
+      "answer_ar": "العنوان لا يذكر جيجابت. تحقق من رقم الموديل على العلبة قبل الشراء إذا كانت السرعة مهمة لك.",
+      "question_en": "Are the ports Gigabit?",
+      "answer_en": "The title does not say Gigabit. Check the model number on the box if speed matters."
+    },
+    {
+      "question_ar": "هل يشغّل كاميرات PoE؟",
+      "answer_ar": "لا يذكر الوصف دعم PoE.",
+      "question_en": "Can it power PoE cameras?",
+      "answer_en": "The listing does not mention PoE."
+    },
+    {
+      "question_ar": "هل يحتاج برمجة؟",
+      "answer_ar": "عادة لا، يعمل بالتوصيل المباشر.",
+      "question_en": "Does it need setup?",
+      "answer_en": "Normally no; it is plug and play."
+    }
+  ],
+  "seo_title_ar": "سويتش إيثرنت 8 منافذ Tenda",
+  "seo_title_en": "Tenda 8-Port Ethernet Switch",
+  "seo_description_ar": "سويتش Tenda بثمانية منافذ إيثرنت، حل اقتصادي لتوصيل الطابعات والكمبيوترات وأجهزة الكاشير بالراوتر في البيت والمحل والمكتب.",
+  "seo_description_en": "Tenda 8-port Ethernet switch: a budget way to connect printers, PCs and POS terminals to your router at home, in a shop or a small office.",
+  "mpn": "",
+  "source_url": "",
+  "sources": [],
+  "notes": "No MPN/model number in the store data, and Tenda sells several products matching this generic title, so the exact model cannot be identified and no official spec page can be tied to it. specs left empty and copy kept to what the store title states; no numbers beyond the title. Add the exact Tenda model (from the box label) to enrich properly. Port speed is not stated in the title; copy tells buyers to check."
+}

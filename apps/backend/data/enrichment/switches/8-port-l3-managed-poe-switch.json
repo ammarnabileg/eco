@@ -1,0 +1,50 @@
+{
+  "handle": "8-port-l3-managed-poe-switch",
+  "title_ar": "سويتش PoE مُدار L3 بثمانية منافذ Tenda",
+  "title_en": "Tenda 8-Port L3 Managed PoE Switch",
+  "subtitle_ar": "سويتش مُدار من الطبقة الثالثة يشغّل الأجهزة بالكهرباء عبر كيبل الشبكة",
+  "subtitle_en": "A Layer 3 managed switch that powers devices over the network cable",
+  "description_ar": "سويتش Tenda مُدار من الطبقة الثالثة (L3) بثمانية منافذ تدعم PoE، أي أنها توصل الكهرباء والبيانات معاً عبر كيبل شبكة واحد إلى كاميرات المراقبة ونقاط الوصول وهواتف IP.\n\nالسويتش المُدار يتيح لفني الشبكات تقسيم الشبكة إلى شبكات VLAN منفصلة، مثل فصل الكاميرات عن أجهزة الموظفين أو الضيوف، والتحكم بأولوية الترافيك ومراقبة المنافذ. ميزة الطبقة الثالثة تعني إمكانية التوجيه بين هذه الشبكات داخل السويتش نفسه. هذا يناسب الشركات والمحلات متعددة الأقسام والفلل الكبيرة ذات الأنظمة المتعددة في الكويت.\n\nلم نتمكن من تحديد رقم الموديل الدقيق من بيانات المتجر، لذلك لا نذكر هنا أرقاماً مثل ميزانية PoE أو عدد منافذ SFP أو سرعات المنافذ. تحقق من الملصق على العلبة أو اسأل فريق المبيعات عن الموديل قبل تخطيط عدد الكاميرات، لأن مجموع استهلاك الأجهزة يجب ألا يتجاوز ميزانية PoE للسويتش.\n\nإعداد السويتش المُدار يحتاج عادة خبرة في الشبكات.",
+  "description_en": "A Tenda Layer 3 managed switch with eight PoE ports, which deliver power and data over one network cable to IP cameras, access points and IP phones.\n\nA managed switch lets a network technician split the network into VLANs, for example separating cameras from staff or guest devices, prioritise traffic and monitor ports. Layer 3 means it can route between those VLANs itself. This suits businesses, multi-department shops and large villas with several systems.\n\nWe could not identify the exact model from the store data, so figures such as PoE budget, SFP ports or port speeds are not given here. Check the label on the box or ask our sales team for the model before planning how many cameras to connect, as total device draw must stay within the PoE budget.\n\nSetting up a managed switch usually calls for networking experience.",
+  "highlights_ar": [
+    "8 منافذ PoE",
+    "إدارة من الطبقة الثالثة L3",
+    "تقسيم الشبكة إلى VLAN",
+    "مناسب للكاميرات ونقاط الوصول والهواتف"
+  ],
+  "highlights_en": [
+    "8 PoE ports",
+    "Layer 3 managed",
+    "VLAN segmentation",
+    "For cameras, APs and IP phones"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "كم كاميرا يمكن تشغيلها؟",
+      "answer_ar": "يعتمد على ميزانية PoE للموديل، وهي غير محددة في بيانات المتجر. تحقق من رقم الموديل قبل التخطيط.",
+      "question_en": "How many cameras can it power?",
+      "answer_en": "It depends on the model's PoE budget, which is not in the store data. Check the model before planning."
+    },
+    {
+      "question_ar": "هل يحتاج إعداداً؟",
+      "answer_ar": "نعم، كونه سويتش مُدار يُنصح بإعداده من فني شبكات للاستفادة من VLAN والتوجيه.",
+      "question_en": "Does it need configuration?",
+      "answer_en": "Yes. As a managed switch it is best set up by a network technician to use VLANs and routing."
+    },
+    {
+      "question_ar": "ما معنى L3؟",
+      "answer_ar": "يعني أن السويتش يستطيع التوجيه بين شبكات VLAN المختلفة بدون راوتر إضافي.",
+      "question_en": "What does L3 mean?",
+      "answer_en": "It can route between VLANs without a separate router."
+    }
+  ],
+  "seo_title_ar": "سويتش PoE مُدار L3 ثمانية منافذ Tenda",
+  "seo_title_en": "Tenda 8-Port L3 Managed PoE Switch",
+  "seo_description_ar": "سويتش Tenda مُدار L3 بثمانية منافذ PoE لتشغيل كاميرات المراقبة ونقاط الوصول عبر كيبل الشبكة، مع VLAN وتوجيه بين الشبكات.",
+  "seo_description_en": "Tenda 8-port L3 managed PoE switch: power cameras and access points over the network cable, with VLAN segmentation and inter-VLAN routing.",
+  "mpn": "",
+  "source_url": "",
+  "sources": [],
+  "notes": "No MPN/model number in the store data, and Tenda sells several products matching this generic title, so the exact model cannot be identified and no official spec page can be tied to it. specs left empty and copy kept to what the store title states; no numbers beyond the title. Add the exact Tenda model (from the box label) to enrich properly. Whether all 8 ports are PoE and whether there are extra uplink/SFP ports is unknown."
+}

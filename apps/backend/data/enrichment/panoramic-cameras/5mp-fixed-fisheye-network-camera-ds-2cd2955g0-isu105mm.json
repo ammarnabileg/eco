@@ -1,0 +1,85 @@
+{
+  "handle": "5mp-fixed-fisheye-network-camera-ds-2cd2955g0-isu105mm",
+  "title_ar": "كاميرا مراقبة عين السمكة 5 ميجا عدسة 1.05 مم Hikvision DS-2CD2955G0-ISU",
+  "title_en": "Hikvision DS-2CD2955G0-ISU 5 MP Fixed Fisheye Network Camera (1.05 mm)",
+  "subtitle_ar": "كاميرا سقف واحدة ترى الغرفة كلها بزاوية 180 درجة مع عرض بانورامي وتقسيمات PTZ",
+  "subtitle_en": "One ceiling camera sees the whole room, with panorama and virtual PTZ views",
+  "description_ar": "Hikvision DS-2CD2955G0-ISU كاميرا عين السمكة (Fisheye) من سلسلة Pro بدقة 5 ميجابكسل (2560 × 1920) ومستشعر 1/2.7 بوصة وعدسة 1.05 مم بزاوية 180 درجة أفقياً وعمودياً. عند تركيبها في منتصف السقف ترى الغرفة كاملة دون نقاط عمياء.\n\nتناسب المحلات الصغيرة والمكاتب المفتوحة وصالات الاستقبال والمخازن، حيث تحتاج عادة عدة كاميرات عادية. يمكن عرض الصورة الدائرية كما هي، أو تصحيحها إلى عرض بانورامي 180 أو 360 درجة، أو تقسيمها إلى نوافذ PTZ افتراضية (مثل 4PTZ أو بانوراما 360 مع 8PTZ) للتركيز على الكاشير والباب في الوقت نفسه.\n\nفيها أشعة تحت الحمراء بمدى 8 أمتار، وWDR بقوة 120 dB، ومايكروفون مدمج (نسخة U) لتسجيل الصوت، إضافة إلى منفذ إنذار. تدعم عبور الخط وكشف التسلل.\n\nتعمل بكيبل PoE (802.3af) أو 12 فولت، وتسجل على microSD حتى 256 جيجابايت أو NVR. نطاق التشغيل من -10 إلى 50 درجة مئوية، ولا تذكر النشرة تصنيف حماية من الماء، لذا فهي للاستخدام الداخلي.",
+  "description_en": "The Hikvision DS-2CD2955G0-ISU is a Pro Series 5 MP (2560 × 1920) fisheye with a 1/2.7\" sensor and a 1.05 mm lens covering 180° horizontally and vertically. Mounted in the middle of a ceiling it sees the whole room with no blind spots.\n\nIt suits small shops, open offices, reception areas and stockrooms that would otherwise need several cameras. View the round image as is, dewarp it into 180° or 360° panoramas, or split it into virtual PTZ windows (such as 4PTZ or 360 panorama + 8PTZ) to watch the till and the door at once.\n\nIR reaches 8 m, WDR is 120 dB, and the U version has a built-in microphone plus an alarm interface. Line crossing and intrusion detection are supported.\n\nPower by 802.3af PoE or 12 VDC; record to microSD up to 256 GB or an NVR. It operates from -10 °C to 50 °C and the datasheet lists no ingress rating, so treat it as an indoor camera.",
+  "highlights_ar": [
+    "5 ميجابكسل (2560 × 1920) بعدسة عين السمكة 1.05 مم",
+    "زاوية 180° أفقياً وعمودياً",
+    "عرض بانورامي وتقسيمات PTZ افتراضية",
+    "مايكروفون مدمج وأشعة IR حتى 8 أمتار",
+    "WDR بقوة 120 dB",
+    "PoE 802.3af وmicroSD حتى 256 جيجابايت"
+  ],
+  "highlights_en": [
+    "5 MP (2560 × 1920), 1.05 mm fisheye",
+    "180° horizontal and vertical",
+    "Panorama dewarping and virtual PTZ",
+    "Built-in mic, IR up to 8 m",
+    "120 dB WDR",
+    "802.3af PoE, microSD up to 256 GB"
+  ],
+  "specs": {
+    "resolution_mp": 5,
+    "form_factor": "fisheye",
+    "lens_type": "fixed",
+    "focal_length": "1.05 mm",
+    "field_of_view": "180°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "ir"
+    ],
+    "night_range_m": 8,
+    "ai_features": [
+      "perimeter"
+    ],
+    "audio": "mic",
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 256 GB",
+    "operating_temperature": "-10 °C to 50 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل تصلح للتركيب الخارجي؟",
+      "answer_ar": "النشرة الرسمية لا تذكر تصنيف IP ونطاق تشغيلها من -10 إلى 50 درجة، لذلك هي مخصصة للداخل.",
+      "question_en": "Can it go outdoors?",
+      "answer_en": "The datasheet gives no IP rating and a -10 °C to 50 °C range, so it is meant for indoors."
+    },
+    {
+      "question_ar": "كيف تظهر الصورة؟",
+      "answer_ar": "دائرية كعين السمكة، ويمكن تصحيحها إلى بانوراما 180 أو 360 درجة أو تقسيمها إلى نوافذ PTZ افتراضية.",
+      "question_en": "What does the image look like?",
+      "answer_en": "A round fisheye image that can be dewarped to 180°/360° panoramas or split into virtual PTZ windows."
+    },
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "نعم، نسخة ISU فيها مايكروفون مدمج، لكن لا توجد سماعة مدمجة.",
+      "question_en": "Does it record audio?",
+      "answer_en": "Yes, the ISU version has a built-in microphone; there is no built-in speaker."
+    },
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "الأشعة تحت الحمراء حتى 8 أمتار، وهو مناسب لغرفة أو محل.",
+      "question_en": "What is the night range?",
+      "answer_en": "IR up to 8 m, suitable for a room or shop."
+    }
+  ],
+  "seo_title_ar": "كاميرا عين السمكة 5 ميجا Hikvision DS-2CD2955G0-ISU",
+  "seo_title_en": "Hikvision DS-2CD2955G0-ISU 5MP Fisheye Camera",
+  "seo_description_ar": "كاميرا عين السمكة 5 ميجا من Hikvision بزاوية 180° لتغطية الغرفة كاملة من السقف، تصحيح بانورامي، مايكروفون، IR حتى 8 م، تعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD2955G0-ISU 5MP fisheye: 1.05 mm lens, 180° view of the whole room, dewarping and virtual PTZ, built-in mic, IR up to 8 m, PoE, microSD.",
+  "mpn": "DS-2CD2955G0-ISU",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/sm000058805/DS-2CD2955G0-ISU_Datasheet_20241211.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000058805/DS-2CD2955G0-ISU_Datasheet_20241211.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2955G0-IS(U) datasheet dated 2024-12-11. Audio \"mic\": -U has a built-in microphone; no speaker listed. ai_features \"perimeter\" = line crossing and intrusion (smart events, not deep-learning classification). No IP/IK rating in the sheet, so protection and vandal_proof left out. Older G0 generation; check stock availability."
+}

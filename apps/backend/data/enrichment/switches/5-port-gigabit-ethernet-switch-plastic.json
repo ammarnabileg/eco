@@ -1,0 +1,50 @@
+{
+  "handle": "5-port-gigabit-ethernet-switch-plastic",
+  "title_ar": "سويتش جيجابت 5 منافذ بهيكل بلاستيكي Tenda",
+  "title_en": "Tenda 5-Port Gigabit Ethernet Switch (Plastic)",
+  "subtitle_ar": "خمسة منافذ جيجابت لتوسيع شبكة البيت السلكية بسهولة",
+  "subtitle_en": "Five Gigabit ports to extend a wired home network easily",
+  "description_ar": "سويتش Tenda بخمسة منافذ جيجابت وهيكل بلاستيكي خفيف، يُستخدم عندما لا تكفي منافذ الراوتر في البيت أو المكتب الصغير. يوصل منفذ واحد بالراوتر وتبقى بقية المنافذ للأجهزة السلكية مثل الكمبيوتر وجهاز الألعاب والتلفزيون الذكي وجهاز IPTV.\n\nالسويتشات المكتبية من هذا النوع عادة غير مُدارة، أي تعمل بمجرد توصيلها بالكهرباء والراوتر بدون أي برمجة. السرعة الجيجابت مناسبة لخطوط الفايبر المنزلية ولنقل الملفات بين الأجهزة داخل البيت.\n\nحجمه صغير فيوضع بجانب الراوتر أو خلف التلفزيون. قبل الشراء تأكد من رقم الموديل المطبوع على العلبة إذا كنت تحتاج تفاصيل مثل نوع محول الكهرباء أو إمكانية التعليق على الجدار، لأن Tenda تصنع أكثر من موديل بهذا الوصف.\n\nإذا كنت تريد تشغيل كاميرات مراقبة من السويتش مباشرة فاختر سويتشاً يدعم PoE، لأن هذا الوصف لا يذكر دعم PoE.",
+  "description_en": "A Tenda five-port Gigabit switch in a light plastic case, for when your router runs out of ports at home or in a small office. One port links to the router and the rest serve wired devices such as a PC, game console, smart TV or IPTV box.\n\nDesktop switches like this are usually unmanaged: connect power and the router and they work with no setup. Gigabit speed suits home fibre lines and file transfers between devices in the house.\n\nIts small size lets it sit beside the router or behind a TV. Tenda makes more than one model with this description, so check the model number on the box if you need details such as the power adapter or wall mounting.\n\nIf the switch must power cameras directly, choose a PoE switch; this listing does not mention PoE.",
+  "highlights_ar": [
+    "5 منافذ جيجابت",
+    "هيكل بلاستيكي خفيف وصغير",
+    "لتوسيع منافذ الراوتر في البيت والمكتب",
+    "مناسب لخطوط الفايبر المنزلية"
+  ],
+  "highlights_en": [
+    "5 Gigabit ports",
+    "Light, compact plastic case",
+    "Adds ports to your router",
+    "Suits home fibre lines"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "هل يحتاج برمجة؟",
+      "answer_ar": "سويتشات Tenda المكتبية من هذه الفئة تعمل عادة بالتوصيل المباشر. تأكد من رقم الموديل على العلبة.",
+      "question_en": "Does it need setup?",
+      "answer_en": "Tenda desktop switches in this class are normally plug and play. Check the model number on the box."
+    },
+    {
+      "question_ar": "هل يشغّل كاميرات PoE؟",
+      "answer_ar": "الوصف لا يذكر PoE، فلا تعتمد عليه لتشغيل الكاميرات بالكهرباء.",
+      "question_en": "Can it power PoE cameras?",
+      "answer_en": "The listing does not mention PoE, so do not rely on it to power cameras."
+    },
+    {
+      "question_ar": "هل يناسب خط الفايبر؟",
+      "answer_ar": "نعم، المنافذ جيجابت.",
+      "question_en": "Does it suit my fibre line?",
+      "answer_en": "Yes, the ports are Gigabit."
+    }
+  ],
+  "seo_title_ar": "سويتش جيجابت 5 منافذ Tenda بلاستيك",
+  "seo_title_en": "Tenda 5-Port Gigabit Ethernet Switch, Plastic",
+  "seo_description_ar": "سويتش Tenda بخمسة منافذ جيجابت وهيكل بلاستيكي صغير لتوسيع منافذ الراوتر في البيت والمكتب، مناسب لخطوط الفايبر.",
+  "seo_description_en": "Tenda 5-port Gigabit Ethernet switch in a compact plastic case. Adds wired ports to your router at home or in a small office; suits fibre lines.",
+  "mpn": "",
+  "source_url": "",
+  "sources": [],
+  "notes": "No MPN/model number in the store data, and Tenda sells several products matching this generic title, so the exact model cannot be identified and no official spec page can be tied to it. specs left empty and copy kept to what the store title states; no numbers beyond the title. Add the exact Tenda model (from the box label) to enrich properly."
+}

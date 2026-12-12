@@ -1,0 +1,82 @@
+{
+  "handle": "6-mp-panoramic-acusense-fixed-turret-network-camera-ds-2cd2366g2p-isusl28mmc",
+  "title_ar": "كاميرا مراقبة تريت بانوراما 6 ميجا AcuSense 180° Hikvision DS-2CD2366G2P-ISU/SL",
+  "title_en": "Hikvision DS-2CD2366G2P-ISU/SL 6 MP 180° Panoramic AcuSense Turret Camera (2.8 mm)",
+  "subtitle_ar": "تريت أنيقة بعدستين تغطي 180 درجة، مثالية تحت المظلات وعلى الأسقف والجدران",
+  "subtitle_en": "Compact dual-lens turret covering 180°, neat under eaves and on walls",
+  "description_ar": "Hikvision DS-2CD2366G2P-ISU/SL هي نسخة التريت من الكاميرا البانورامية ذات العدستين في سلسلة Pro. مستشعران 1/2.5 بوصة وعدستان 2.8 مم تعطيان صورة مدمجة بدقة 3632 × 1632 (6 ميجابكسل) وزاوية أفقية 180 درجة.\n\nشكل التريت المستدير أصغر وأهدأ من البولت، فيناسب المداخل المسقوفة وواجهات المحلات والممرات الداخلية والمكاتب، ويُركّب على الجدار أو السقف. مسافة الكشف حسب DORI تصل إلى 42 متراً والتمييز حتى 8 أمتار.\n\nAcuSense تفرز الإنسان والمركبة لتقليل الإنذارات الكاذبة في عبور الخط والتسلل ودخول المنطقة، وتستطيع الكاميرا إطلاق فلاش أبيض وتحذير صوتي، مع سماعة ومايكروفون للصوت باتجاهين.\n\nالأداء الليلي بتقنية DarkFighter حتى 0.003 لوكس، والأشعة تحت الحمراء حتى 30 متراً، وهو أقل من نسخة البولت (40 متراً). WDR بقوة 120 dB. هيكل معدني IP67، من -30 إلى 60 درجة. الطاقة PoE 802.3af أو 12 فولت، والتخزين على microSD حتى 512 جيجابايت أو NVR.",
+  "description_en": "The Hikvision DS-2CD2366G2P-ISU/SL is the turret version of the Pro Series dual-lens panoramic camera: two 1/2.5\" sensors and two 2.8 mm lenses make a stitched 3632 × 1632 (6 MP) image with a 180° horizontal view.\n\nThe round turret is smaller and less imposing than a bullet, so it fits covered entrances, shopfronts, corridors and offices on a wall or ceiling. DORI is detect 42 m, recognise 8 m.\n\nAcuSense sorts people and vehicles to reduce false alarms on line crossing, intrusion and region entrance, and the camera can fire a white strobe and audible warning, with speaker and mic for two-way audio.\n\nDarkFighter keeps colour to 0.003 lux; IR reaches 30 m, shorter than the bullet's 40 m. 120 dB WDR. Metal IP67 body, -30 °C to 60 °C. Power by 802.3af PoE or 12 VDC; record to microSD up to 512 GB or an NVR.",
+  "highlights_ar": [
+    "6 ميجابكسل بزاوية 180° من مستشعرين",
+    "تصميم تريت للجدار أو السقف",
+    "AcuSense لتمييز الإنسان والمركبة",
+    "فلاش وتحذير صوتي وصوت باتجاهين",
+    "DarkFighter وأشعة IR حتى 30 متراً",
+    "IP67 وPoE 802.3af"
+  ],
+  "highlights_en": [
+    "6 MP across 180° from two sensors",
+    "Turret for wall or ceiling",
+    "AcuSense human/vehicle classification",
+    "Strobe, audible warning, two-way audio",
+    "DarkFighter, IR up to 30 m",
+    "IP67, 802.3af PoE"
+  ],
+  "specs": {
+    "resolution_mp": 6,
+    "form_factor": "panoramic",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "180°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "darkfighter",
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter"
+    ],
+    "audio": "two_way",
+    "active_deterrence": true,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "أيهما أفضل: التريت أم البولت؟",
+      "answer_ar": "الدقة والزاوية متماثلتان، لكن مدى IR في التريت 30 متراً مقابل 40 متراً في البولت، والتريت أصغر وأنسب للأسقف والمداخل.",
+      "question_en": "Turret or bullet?",
+      "answer_en": "Resolution and view are the same, but IR is 30 m on the turret vs 40 m on the bullet; the turret is smaller and suits ceilings and entrances."
+    },
+    {
+      "question_ar": "هل تصلح داخل المكتب؟",
+      "answer_ar": "نعم، وتصلح أيضاً للخارج لأنها مصنفة IP67.",
+      "question_en": "Can it be used indoors?",
+      "answer_en": "Yes, and outdoors too since it is IP67."
+    },
+    {
+      "question_ar": "ما الذي أحتاجه لتشغيلها؟",
+      "answer_ar": "كيبل شبكة من سويتش أو NVR يدعم PoE 802.3af، أو محول 12 فولت، ثم بطاقة microSD أو جهاز NVR للتسجيل.",
+      "question_en": "What do I need to run it?",
+      "answer_en": "A network cable from an 802.3af PoE switch or NVR (or 12 VDC), plus a microSD card or NVR for recording."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت بانوراما 6 ميجا Hikvision DS-2CD2366G2P",
+  "seo_title_en": "Hikvision DS-2CD2366G2P-ISU/SL 6MP Panoramic Turret",
+  "seo_description_ar": "كاميرا تريت بانوراما 180° دقة 6 ميجا من Hikvision بعدستين، AcuSense، DarkFighter، IR حتى 30 م، فلاش وصوت باتجاهين، IP67، تعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision 6MP 180° panoramic AcuSense turret: dual 2.8 mm lenses, DarkFighter, IR up to 30 m, strobe, two-way audio, human/vehicle alerts, IP67, PoE.",
+  "mpn": "DS-2CD2366G2P-ISU/SL",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000059131/DS-2CD2366G2P-ISU_SL-C_Datasheet_20240731.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000059131/DS-2CD2366G2P-ISU_SL-C_Datasheet_20240731.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2366G2P-ISU/SL datasheet dated 2024-07-31. IR 30 m (bullet sibling is 40 m). Anti-corrosion \"no specific protection\". No IK rating; vandal_proof left out. Input series field was null for a sibling; this one says Pro Series."
+}

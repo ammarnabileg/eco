@@ -1,0 +1,50 @@
+{
+  "handle": "8-port-gigabit-desktop-switch-metal",
+  "title_ar": "سويتش جيجابت 8 منافذ مكتبي بهيكل معدني Tenda",
+  "title_en": "Tenda 8-Port Gigabit Desktop Switch (Metal)",
+  "subtitle_ar": "ثمانية منافذ جيجابت في هيكل معدني متين للمكتب والبيت",
+  "subtitle_en": "Eight Gigabit ports in a sturdy metal case for office and home",
+  "description_ar": "سويتش Tenda مكتبي بثمانية منافذ جيجابت وهيكل معدني، يناسب المكاتب والمحلات والبيوت التي فيها أجهزة سلكية كثيرة. الهيكل المعدني أمتن من البلاستيك ويساعد على تبديد الحرارة، فيناسب الاستخدام المتواصل طوال اليوم.\n\nوصّل منفذاً واحداً بالراوتر واستخدم السبعة الباقية للكمبيوترات والطابعات وأجهزة الألعاب والتلفزيونات وجهاز تسجيل الكاميرات. السرعة الجيجابت تناسب خطوط الفايبر وتسمح بنقل الملفات الكبيرة داخل الشبكة بسرعة.\n\nالسويتشات المكتبية من هذه الفئة تعمل عادة بالتوصيل المباشر بدون برمجة. لأن عنوان المنتج لا يحدد رقم الموديل، تحقق من الملصق على العلبة إذا كنت تحتاج تفاصيل مثل استهلاك الكهرباء أو التعليق على الجدار.\n\nهذا الوصف لا يذكر PoE، لذلك إذا كنت تريد تشغيل كاميرات مراقبة أو نقاط وصول بالكهرباء عبر الكيبل فاختر سويتش PoE.",
+  "description_en": "A Tenda desktop switch with eight Gigabit ports in a metal case, for offices, shops and homes with many wired devices. Metal is sturdier than plastic and helps shed heat, which suits all-day use.\n\nConnect one port to the router and use the other seven for PCs, printers, consoles, TVs or an NVR. Gigabit speed suits fibre lines and moves large files quickly across the network.\n\nDesktop switches in this class normally work straight out of the box. The listing does not give a model number, so check the label on the box for details such as power draw or wall mounting.\n\nPoE is not mentioned, so pick a PoE switch to power cameras or access points over the cable.",
+  "highlights_ar": [
+    "8 منافذ جيجابت",
+    "هيكل معدني متين",
+    "مناسب لخطوط الفايبر والمكاتب",
+    "توصيل وتشغيل عادة بدون برمجة"
+  ],
+  "highlights_en": [
+    "8 Gigabit ports",
+    "Sturdy metal case",
+    "Suits fibre lines and offices",
+    "Usually plug and play"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "هل يناسب المكتب؟",
+      "answer_ar": "نعم، ثمانية منافذ جيجابت وهيكل معدني مناسب للتشغيل المتواصل.",
+      "question_en": "Is it suitable for an office?",
+      "answer_en": "Yes: eight Gigabit ports and a metal case for continuous use."
+    },
+    {
+      "question_ar": "هل فيه PoE؟",
+      "answer_ar": "الوصف لا يذكر PoE.",
+      "question_en": "Does it have PoE?",
+      "answer_en": "The listing does not mention PoE."
+    },
+    {
+      "question_ar": "هل يحتاج برمجة؟",
+      "answer_ar": "عادة لا. تأكد من رقم الموديل على العلبة.",
+      "question_en": "Does it need setup?",
+      "answer_en": "Normally no. Check the model on the box."
+    }
+  ],
+  "seo_title_ar": "سويتش جيجابت 8 منافذ معدني Tenda",
+  "seo_title_en": "Tenda 8-Port Gigabit Desktop Switch, Metal",
+  "seo_description_ar": "سويتش Tenda مكتبي بثمانية منافذ جيجابت وهيكل معدني متين، مناسب لخطوط الفايبر والمكاتب والمحلات والبيوت ذات الأجهزة السلكية الكثيرة.",
+  "seo_description_en": "Tenda 8-port Gigabit desktop switch with a sturdy metal case. Suits fibre lines, offices, shops and homes with many wired devices.",
+  "mpn": "",
+  "source_url": "",
+  "sources": [],
+  "notes": "No MPN/model number in the store data, and Tenda sells several products matching this generic title, so the exact model cannot be identified and no official spec page can be tied to it. specs left empty and copy kept to what the store title states; no numbers beyond the title. Add the exact Tenda model (from the box label) to enrich properly."
+}

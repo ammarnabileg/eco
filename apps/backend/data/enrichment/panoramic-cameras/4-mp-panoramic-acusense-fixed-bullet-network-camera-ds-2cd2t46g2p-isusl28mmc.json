@@ -1,0 +1,88 @@
+{
+  "handle": "4-mp-panoramic-acusense-fixed-bullet-network-camera-ds-2cd2t46g2p-isusl28mmc",
+  "title_ar": "كاميرا مراقبة بولت بانوراما 4 ميجا AcuSense بعدستين 180° Hikvision DS-2CD2T46G2P-ISU/SL",
+  "title_en": "Hikvision DS-2CD2T46G2P-ISU/SL 4 MP 180° Panoramic AcuSense Bullet Camera (2.8 mm)",
+  "subtitle_ar": "عدستان ومستشعران يدمجان صورة واحدة بزاوية 180 درجة مع تنبيهات ذكية أقل إزعاجاً",
+  "subtitle_en": "Two sensors stitched into one 180° image, with smarter, fewer false alarms",
+  "description_ar": "Hikvision DS-2CD2T46G2P-ISU/SL كاميرا بولت بانورامية من سلسلة Pro، تستخدم مستشعرين 1/2.5 بوصة وعدستين 2.8 مم تُدمج صورتاهما في مشهد واحد بدقة 3040 × 1368 (4 ميجابكسل) وزاوية أفقية 180 درجة.\n\nخيار اقتصادي لتغطية مساحة عريضة بكاميرا واحدة وكيبل واحد، مثل حوش البيت أو ساحة ورشة أو موقف صغير لمحل. حسب DORI الرسمية تكشف الحركة حتى 37 متراً وتميّز حتى 7 أمتار، لذلك هي للمشهد العام القريب وليست لقراءة اللوحات من بعيد.\n\nتقنية AcuSense المبنية على التعلم العميق تفرق بين الإنسان والمركبة وبين الحيوانات وأوراق الشجر، فتقل الإنذارات الكاذبة في تنبيهات عبور الخط والتسلل ودخول المنطقة. عند الإنذار تطلق الكاميرا فلاشاً أبيض وصوت تحذير، وفيها مايكروفون وسماعة للصوت باتجاهين.\n\nفي الليل تعمل بتقنية DarkFighter حتى 0.003 لوكس بالألوان، ثم بالأشعة تحت الحمراء حتى 40 متراً بالأبيض والأسود. WDR بقوة 120 dB. الهيكل معدني IP67 ويعمل من -30 إلى 60 درجة. الطاقة PoE 802.3af أو 12 فولت، والتخزين على microSD حتى 512 جيجابايت أو NVR.",
+  "description_en": "The Hikvision DS-2CD2T46G2P-ISU/SL is a Pro Series panoramic bullet that stitches two 1/2.5\" sensors and two 2.8 mm lenses into one 3040 × 1368 (4 MP) image with a 180° horizontal view.\n\nIt is an economical way to cover a wide area with one camera and one cable: a home yard, workshop or small shop car park. Official DORI is detect 37 m and recognise 7 m, so it is for the overall scene, not reading plates far away.\n\nAcuSense deep learning tells people and vehicles from pets and leaves, cutting false alarms on line crossing, intrusion and region entrance. On alarm it flashes a white strobe and plays a warning, and a mic and speaker give two-way audio.\n\nDarkFighter keeps colour to 0.003 lux, then IR covers up to 40 m in black and white, with 120 dB WDR. The metal body is IP67, -30 °C to 60 °C. Power by 802.3af PoE or 12 VDC; record to microSD up to 512 GB or an NVR.",
+  "highlights_ar": [
+    "مستشعران وعدستان 2.8 مم بصورة مدمجة 180°",
+    "دقة 3040 × 1368 (4 ميجا)",
+    "AcuSense لتمييز الإنسان والمركبة",
+    "فلاش أبيض وإنذار صوتي وصوت باتجاهين",
+    "DarkFighter وأشعة IR حتى 40 متراً",
+    "IP67 وPoE 802.3af"
+  ],
+  "highlights_en": [
+    "Two sensors and 2.8 mm lenses, stitched 180°",
+    "3040 × 1368 (4 MP)",
+    "AcuSense human/vehicle classification",
+    "Strobe, audible warning, two-way audio",
+    "DarkFighter and IR up to 40 m",
+    "IP67, 802.3af PoE"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "form_factor": "panoramic",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "180°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "darkfighter",
+      "ir"
+    ],
+    "night_range_m": 40,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter"
+    ],
+    "audio": "two_way",
+    "active_deterrence": true,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل الصورة ملونة في الليل؟",
+      "answer_ar": "في الإضاءة الضعيفة حتى 0.003 لوكس نعم بتقنية DarkFighter، وفي الظلام التام تتحول للأبيض والأسود بأشعة IR حتى 40 متراً.",
+      "question_en": "Is the night picture in colour?",
+      "answer_en": "In low light down to 0.003 lux, yes (DarkFighter); in total darkness it switches to black and white with IR up to 40 m."
+    },
+    {
+      "question_ar": "هل تصلح لقراءة لوحات السيارات؟",
+      "answer_ar": "لا، فهي كاميرا مشهد عريض، ومسافة التمييز حسب DORI حوالي 7 أمتار.",
+      "question_en": "Can it read number plates?",
+      "answer_en": "No. It is a wide-scene camera; DORI recognition is about 7 m."
+    },
+    {
+      "question_ar": "هل تحتاج سويتش PoE خاص؟",
+      "answer_ar": "يكفي PoE عادي بمعيار 802.3af (أقصى استهلاك 12.5 واط)، أو محول 12 فولت.",
+      "question_en": "Does it need a special PoE switch?",
+      "answer_en": "Standard 802.3af PoE is enough (max 12.5 W), or a 12 VDC adapter."
+    },
+    {
+      "question_ar": "هل تصلح قرب البحر؟",
+      "answer_ar": "مصنفة IP67 ضد الماء والغبار، لكن Hikvision تصنفها بلا حماية خاصة من التآكل، فالأفضل تجنب المواقع الساحلية المباشرة.",
+      "question_en": "Is it suitable near the sea?",
+      "answer_en": "It is IP67, but Hikvision lists no specific anti-corrosion protection, so avoid direct coastal sites."
+    }
+  ],
+  "seo_title_ar": "كاميرا بانوراما 4 ميجا Hikvision DS-2CD2T46G2P-ISU/SL",
+  "seo_title_en": "Hikvision DS-2CD2T46G2P-ISU/SL 4MP Panoramic Bullet",
+  "seo_description_ar": "كاميرا بولت بانوراما 180° دقة 4 ميجا من Hikvision بعدستين، AcuSense لتمييز الإنسان والمركبة، IR حتى 40 م، فلاش وإنذار، IP67، تعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision 4MP 180° panoramic AcuSense bullet: dual 2.8 mm lenses, human/vehicle alerts, DarkFighter, IR up to 40 m, strobe, two-way audio, IP67, PoE.",
+  "mpn": "DS-2CD2T46G2P-ISU/SL",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000059186/DS-2CD2T46G2P-ISU_SL-C_Datasheet_20240731.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000059186/DS-2CD2T46G2P-ISU_SL-C_Datasheet_20240731.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2T46G2P-ISU/SL datasheet dated 2024-07-31 (available model DS-2CD2T46G2P-ISU/SL(2.8mm)(C)). 3040 × 1368 stitched image rounded to 4 MP. Anti-corrosion: \"no specific protection\" per sheet. No IK rating; vandal_proof left out. Face capture not listed."
+}
