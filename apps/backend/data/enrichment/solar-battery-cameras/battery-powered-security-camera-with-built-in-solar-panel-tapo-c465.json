@@ -1,0 +1,94 @@
+{
+  "handle": "battery-powered-security-camera-with-built-in-solar-panel-tapo-c465",
+  "title_ar": "كاميرا مراقبة 4K بالبطارية ولوح شمسي مدمج من Tapo C465",
+  "title_en": "Tapo C465 4K Battery Security Camera with Built-In Solar Panel",
+  "subtitle_ar": "لوح شمسي مدمج يكفيه 50 دقيقة شمس ليوم كامل، دقة 4K وكشف ذكي محلي بدون رسوم",
+  "subtitle_en": "Built-in solar panel needs 50 minutes of sun per day, with 4K and local AI, no fees",
+  "description_ar": "Tapo C465 كاميرا خارجية تجمع الكاميرا واللوح الشمسي في جهاز واحد، فلا توجد أسلاك ولا لوح منفصل تركبه. حسب TP-Link، 50 دقيقة من الشمس المباشرة تكفي لتشغيلها يومًا كاملًا، وهذا مناسب لصيف الكويت المشمس. وعند غياب الشمس تعمل البطارية 7800mAh حتى 180 يومًا بشحنة واحدة.\n\nتصور بدقة 4K (8 ميغابكسل) بحساس Starlight مقاس 1/2.7 إنش، مع زوم رقمي 18× وزاوية رؤية واسعة. في الليل تختار بين الصورة الملونة بمساعدة كشافين مدمجين، أو الأشعة تحت الحمراء 850nm للأماكن المظلمة تمامًا. يعمل الذكاء الاصطناعي محليًا على معالج NPU لتمييز الأشخاص والحيوانات والسيارات بسرعة وبدون رسوم شهرية، مع مناطق نشاط ومناطق خصوصية تحجب أجزاء من الصورة.\n\nفيها قاعدة مغناطيسية وحبل مقاوم للسرقة مع إنذار عند محاولة نزعها، وصفارة 100 ديسيبل، وصوت ثنائي الاتجاه. يمكن توجيه اللوح الشمسي 45 درجة في أي اتجاه. تتصل بالواي فاي 2.4GHz أو 5GHz، والتخزين على microSD حتى 512GB أو سحابة Tapo Care أو هب Tapo H500. مقاومة IP65، وتعمل مع Alexa وGoogle Assistant.",
+  "description_en": "The Tapo C465 combines camera and solar panel in one unit, so there are no wires and no separate panel to mount. TP-Link says 50 minutes of direct sun powers it for a full day, a good fit for sunny Kuwait. Without sun, the 7,800 mAh battery runs up to 180 days per charge.\n\nIt records 4K (8 MP) on a 1/2.7\" Starlight sensor with 18x digital zoom and a wide view. At night choose colour with two built-in spotlights or 850 nm infrared for total darkness. Local AI on an NPU quickly identifies people, pets and vehicles with no monthly fee, plus activity zones and privacy zones that block parts of the image.\n\nA magnetic base and anti-tamper cord with alarm protect it from theft, alongside a 100 dB siren and two-way audio. The panel tilts 45° in any direction. It connects on 2.4 or 5 GHz Wi-Fi and stores to microSD up to 512 GB, Tapo Care cloud, or a Tapo H500 hub. IP65 rated, works with Alexa and Google Assistant.",
+  "highlights_ar": [
+    "لوح شمسي مدمج: 50 دقيقة شمس ليوم كامل",
+    "دقة 4K 8MP مع زوم رقمي 18×",
+    "بطارية 7800mAh حتى 180 يومًا بدون شمس",
+    "ذكاء اصطناعي محلي للأشخاص والحيوانات والسيارات",
+    "حبل مقاوم للسرقة وصفارة 100 ديسيبل",
+    "واي فاي ثنائي النطاق ومقاومة IP65"
+  ],
+  "highlights_en": [
+    "Built-in solar: 50 min of sun runs a full day",
+    "4K 8 MP with 18x digital zoom",
+    "7,800 mAh battery, up to 180 days without sun",
+    "Local AI for people, pets and vehicles",
+    "Anti-tamper cord and 100 dB siren",
+    "Dual-band Wi-Fi, IP65 rated"
+  ],
+  "specs": {
+    "resolution_mp": 8,
+    "video_resolution": "3840 × 2160",
+    "pan_tilt": false,
+    "dual_lens": false,
+    "placement": "outdoor",
+    "power_source": [
+      "battery",
+      "solar"
+    ],
+    "connectivity": [
+      "wifi_dual"
+    ],
+    "night_vision": [
+      "ir",
+      "color"
+    ],
+    "smart_detection": [
+      "person",
+      "vehicle",
+      "pet"
+    ],
+    "two_way_audio": true,
+    "siren": true,
+    "storage_options": [
+      "microsd",
+      "cloud",
+      "hub"
+    ],
+    "max_microsd_gb": 512,
+    "protection": "IP65",
+    "battery": "7,800 mAh"
+  },
+  "faq": [
+    {
+      "question_ar": "هل أحتاج لوح شمسي إضافي؟",
+      "answer_ar": "لا، اللوح الشمسي مدمج في الكاميرا ولا يمكن توصيله بكاميرات أخرى.",
+      "question_en": "Do I need a separate solar panel?",
+      "answer_en": "No. The panel is built in and cannot power other cameras."
+    },
+    {
+      "question_ar": "هل تتحمل حرارة الصيف في الكويت؟",
+      "answer_ar": "المواصفات الرسمية تذكر تشغيلًا حتى 45 درجة مئوية، لذا يفضل تركيبها في مكان يصله الشمس للوح مع تجنب الحرارة الزائدة على جسم الكاميرا.",
+      "question_en": "Can it handle Kuwait summer heat?",
+      "answer_en": "The official spec lists operation up to 45°C, so mount it where the panel gets sun but the body avoids extreme heat."
+    },
+    {
+      "question_ar": "هل تحتاج اشتراك شهري؟",
+      "answer_ar": "لا، الكشف الذكي مجاني ومحلي، والتخزين على microSD. الاشتراك اختياري للسحابة Tapo Care.",
+      "question_en": "Is a monthly subscription needed?",
+      "answer_en": "No. AI detection is free and local, with microSD storage; Tapo Care cloud is optional."
+    },
+    {
+      "question_ar": "هل تدعم RTSP أو ONVIF للربط مع NVR؟",
+      "answer_ar": "لا، المواصفات الرسمية تذكر أنها لا تدعم RTSP ولا ONVIF ولا منفذ شبكة.",
+      "question_en": "Does it support RTSP or ONVIF for an NVR?",
+      "answer_en": "No. The official specs list no RTSP, no ONVIF and no Ethernet port."
+    }
+  ],
+  "seo_title_ar": "كاميرا Tapo C465 4K بلوح شمسي مدمج",
+  "seo_title_en": "Tapo C465 4K Camera with Built-In Solar Panel",
+  "seo_description_ar": "كاميرا مراقبة Tapo C465 بدقة 4K ولوح شمسي مدمج، بطارية 7800mAh، رؤية ليلية ملونة وكشف ذكي محلي بدون رسوم، IP65. متوفرة في الكويت.",
+  "seo_description_en": "Tapo C465 4K security camera with built-in solar panel, 7,800 mAh battery, colour night vision and local AI detection with no fees. IP65. In Kuwait.",
+  "mpn": "Tapo C465",
+  "source_url": "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c465/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c465/"
+  ],
+  "notes": "Specs from tp-link.com/ae Tapo C465 page (4K 8MP 3840x2160, 1/2.7\" Starlight, 18x zoom, 7,800 mAh, built-in solar, 2.4/5 GHz, 100 dB siren, microSD 512 GB, IP65, H500 hub compatible, no RTSP/ONVIF/Ethernet). Page inconsistencies: aperture F1.6 (feature) vs F1.65 (spec), FOV 135 deg (feature) vs 134 deg diag (spec), operating temp -20~45°C (spec) vs \"122°F (50°C)\" and \"-40°F to 140°F\" in marketing text; copy uses the spec table values and avoids FOV/aperture numbers. Night IR range is not stated, so night_range_m omitted."
+}

@@ -1,0 +1,100 @@
+{
+  "handle": "smart-wire-free-security-camera-and-solar-panel-tapo-c425-kit",
+  "title_ar": "كاميرا مراقبة لاسلكية 2K مع لوح شمسي من Tapo C425 KIT",
+  "title_en": "Tapo C425 KIT 2K Wire-Free Security Camera with Solar Panel",
+  "subtitle_ar": "كاميرا 2K QHD بالبطارية مع لوح شمسي في العلبة، رؤية ليلية ملونة وزاوية 142 درجة",
+  "subtitle_en": "2K QHD battery camera with solar panel in the box, colour night vision and 142° view",
+  "description_ar": "Tapo C425 KIT طقم مراقبة خارجي يضم كاميرا Tapo C425 العاملة بالبطارية ولوحًا شمسيًا في العلبة نفسها، فلا تحتاج إلى كهرباء أو تمديد كيبل. يمكن تركيب اللوح مع الكاميرا كقطعة واحدة، أو بعيدًا عنها بكيبل طوله 4 أمتار للوصول إلى أفضل مكان للشمس. مناسب للحوش، والمزرعة، والجاخور، والكراج، ومداخل الفلل.\n\nتصور الكاميرا بدقة 2K QHD (4 ميغابكسل، 2560 × 1440) بحساس Starlight وعدسة F1.6 بزاوية واسعة 142 درجة قطريًا. في الليل تعطي صورة ملونة بفضل الكشافات المدمجة، أو بالأشعة تحت الحمراء حتى 15 مترًا. يميز الذكاء الاصطناعي الأشخاص والحيوانات والسيارات مجانًا، مع مناطق نشاط ومناطق خصوصية.\n\nحسب TP-Link، 45 دقيقة من الشمس المباشرة تكفي لتشغيل الكاميرا يومًا كاملًا، والبطارية وحدها تدوم حتى 300 يوم بشحنة واحدة. فيها صوت ثنائي الاتجاه، وإنذار صوتي وضوئي قابل للتخصيص حتى 94 ديسيبل، وتنبيه عند نزع الكاميرا، وقفل بكلمة مرور لبطاقة الذاكرة.\n\nتتصل بواي فاي 2.4GHz فقط. التخزين على microSD حتى 512GB (تباع منفصلة) أو سحابة Tapo Care أو هب Tapo H200. الكاميرا IP66 واللوح IP65، وتعمل مع Alexa وGoogle Assistant.",
+  "description_en": "The Tapo C425 KIT is an outdoor set with the battery-powered Tapo C425 camera and a solar panel in the same box, so no power or cable runs are needed. Mount the panel with the camera as one unit, or up to 4 m away on the included cable for the best sun.\n\nThe camera records 2K QHD (4 MP, 2560 x 1440) on a Starlight sensor with an F1.6 lens and a wide 142° diagonal view. At night it shows colour with built-in spotlights, or infrared up to 15 m. Free AI identifies people, pets and vehicles, with activity and privacy zones.\n\nTP-Link says 45 minutes of direct sun powers the camera for a full day, and the battery alone lasts up to 300 days per charge. It has two-way audio, a custom sound and light alarm up to 94 dB and a removal alert.\n\nIt uses 2.4 GHz Wi-Fi only. Store to microSD up to 512 GB, Tapo Care cloud or a Tapo H200 hub. Camera IP66, panel IP65; works with Alexa and Google Assistant.",
+  "highlights_ar": [
+    "طقم كامل: كاميرا ولوح شمسي في العلبة",
+    "دقة 2K QHD 4MP بزاوية 142 درجة",
+    "رؤية ليلية ملونة وأشعة تحت حمراء حتى 15 متر",
+    "45 دقيقة شمس ليوم كامل وبطارية حتى 300 يوم",
+    "كشف أشخاص وحيوانات وسيارات مجانًا",
+    "كاميرا IP66 ولوح IP65 وmicroSD حتى 512GB"
+  ],
+  "highlights_en": [
+    "Complete kit: camera and solar panel included",
+    "2K QHD 4 MP with 142° view",
+    "Colour night vision and IR up to 15 m",
+    "45 min of sun per day; battery up to 300 days",
+    "Free person, pet and vehicle detection",
+    "Camera IP66, panel IP65, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "video_resolution": "2560 × 1440",
+    "pan_tilt": false,
+    "dual_lens": false,
+    "placement": "outdoor",
+    "power_source": [
+      "battery",
+      "solar"
+    ],
+    "connectivity": [
+      "wifi_2_4"
+    ],
+    "night_vision": [
+      "ir",
+      "color"
+    ],
+    "night_range_m": 15,
+    "smart_detection": [
+      "person",
+      "vehicle",
+      "pet"
+    ],
+    "two_way_audio": true,
+    "siren": true,
+    "storage_options": [
+      "microsd",
+      "cloud",
+      "hub"
+    ],
+    "max_microsd_gb": 512,
+    "protection": "IP66",
+    "battery": {
+      "ar": "بطارية ليثيوم أيون مدمجة قابلة للشحن",
+      "en": "Built-in rechargeable Li-ion"
+    }
+  },
+  "faq": [
+    {
+      "question_ar": "هل اللوح الشمسي مرفق؟",
+      "answer_ar": "نعم، الطقم يضم الكاميرا C425 ولوحًا شمسيًا مع كيبل تمديد.",
+      "question_en": "Is the solar panel included?",
+      "answer_en": "Yes, the kit includes the C425 camera, a solar panel and an extension cable."
+    },
+    {
+      "question_ar": "هل تعمل على واي فاي 5GHz؟",
+      "answer_ar": "لا، تدعم 2.4GHz فقط، فتأكد من وصول إشارة 2.4GHz إلى مكان التركيب.",
+      "question_en": "Does it work on 5 GHz Wi-Fi?",
+      "answer_en": "No, it is 2.4 GHz only, so check the 2.4 GHz signal reaches the mounting spot."
+    },
+    {
+      "question_ar": "هل تسجل 24 ساعة؟",
+      "answer_ar": "لا، كاميرا البطارية تسجل مقاطع عند رصد الحركة فقط حسب TP-Link.",
+      "question_en": "Does it record 24/7?",
+      "answer_en": "No. Per TP-Link, the battery camera records motion clips only when activity is detected."
+    },
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "حتى 15 مترًا بالأشعة تحت الحمراء، مع رؤية ليلية ملونة بالكشافات.",
+      "question_en": "What is the night vision range?",
+      "answer_en": "Up to 15 m in infrared, plus colour night vision with the spotlights."
+    }
+  ],
+  "seo_title_ar": "كاميرا Tapo C425 KIT لاسلكية 2K مع لوح شمسي",
+  "seo_title_en": "Tapo C425 KIT 2K Wire-Free Camera with Solar Panel",
+  "seo_description_ar": "طقم كاميرا مراقبة Tapo C425 KIT بدقة 2K مع لوح شمسي، رؤية ليلية ملونة حتى 15 متر، كشف ذكي مجاني، مقاومة IP66. متوفر في الكويت.",
+  "seo_description_en": "Tapo C425 KIT: 2K wire-free security camera with solar panel included, colour night vision, IR up to 15 m, free AI detection, IP66 camera. In Kuwait.",
+  "mpn": "Tapo C425 KIT",
+  "source_url": "https://www.tp-link.com/en/home-networking/cloud-camera/tapo-c425-kit/",
+  "sources": [
+    "https://www.tp-link.com/en/home-networking/cloud-camera/tapo-c425-kit/",
+    "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c425-kit/",
+    "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c425/"
+  ],
+  "notes": "The /ae/ C425 KIT page (V1/V1.20) has no spec table; specs taken from the tp-link.com/en C425 KIT page, which lists V1.20 and a \"coming soon\" V2 - the spec table shown there may be V2. Camera specs agree with the /ae/ Tapo C425 page (2K 4MP 2560x1440, F1.6, 142 deg, IR 15 m, 2.4 GHz, 94 dB, microSD 512 GB, IP66). Kit panel named as Tapo A201 in the en spec table (2.5 W max), while the /ae/ C425 page names A202 as the optional panel; panel model and capacity not claimed in copy. Battery capacity (mAh) not stated anywhere; battery spec kept descriptive. Confirm hardware version of stocked kits."
+}

@@ -1,0 +1,101 @@
+{
+  "handle": "battery-powered-outdoor-security-camera-tapo-c460-1",
+  "title_ar": "كاميرا مراقبة خارجية لاسلكية بالبطارية 4K من Tapo C460 مع رؤية ليلية ملونة",
+  "title_en": "Tapo C460 4K Battery-Powered Outdoor Security Camera, Colour Night Vision",
+  "subtitle_ar": "دقة 4K وبطارية 10000mAh حتى 200 يوم، واي فاي ثنائي النطاق وكشف ذكي بدون اشتراك",
+  "subtitle_en": "4K detail, 10,000 mAh battery for up to 200 days, dual-band Wi-Fi and free AI detection",
+  "description_ar": "Tapo C460 كاميرا مراقبة خارجية تعمل بالبطارية بالكامل، فلا تحتاج إلى فيش كهرباء أو تمديد كيبل. مناسبة لحوش الفيلا، والمدخل، والكراج، والسطح، والشاليه، وأي مكان يصعب فيه توصيل الكهرباء.\n\nتصور بدقة 4K (8 ميغابكسل، 3840 × 2160) بحساس Starlight مقاس 1/2.7 إنش وعدسة F1.65 بزاوية 134 درجة قطريًا، مع زوم رقمي 18×. في الليل تعطي صورة ملونة بفضل الحساس وكشافين مدمجين، أو رؤية بالأشعة تحت الحمراء حتى 14.9 متر. يميز الذكاء الاصطناعي الأشخاص والحيوانات والسيارات مجانًا لتقليل التنبيهات المزعجة، مع مناطق نشاط تحددها بنفسك.\n\nالبطارية المدمجة 10000mAh تكفي حتى 200 يوم بشحنة واحدة حسب اختبارات TP-Link، ويمكن إضافة لوح شمسي Tapo A201 (يباع منفصلًا) لشحن مستمر. تتصل بالواي فاي 2.4GHz أو 5GHz، وفيها صوت ثنائي الاتجاه وصفارة 100 ديسيبل وإنذار عند محاولة سرقة الكاميرا.\n\nالتخزين على بطاقة microSD حتى 512GB (تباع منفصلة)، أو سحابة Tapo Care باشتراك، أو مركزيًا عبر هب Tapo H200. مقاومة IP66، وتعمل مع Alexa وGoogle Assistant. القاعدة مغناطيسية لتركيب سريع على الجدار أو السقف.",
+  "description_en": "The Tapo C460 is a fully battery-powered outdoor camera, so there is no socket or cable to run. It suits villa yards, entrances, garages, roofs, chalets and anywhere power is hard to reach.\n\nIt records 4K (8 MP, 3840 x 2160) with a 1/2.7\" Starlight sensor and an F1.65 lens covering 134° diagonally, plus 18x digital zoom. At night it shows colour using the sensor and two built-in spotlights, or infrared up to 14.9 m. Free AI tells people, pets and vehicles apart to cut nuisance alerts, with custom activity zones.\n\nThe 10,000 mAh battery lasts up to 200 days per charge in TP-Link testing, and an optional Tapo A201 solar panel (sold separately) keeps it topped up. It connects on 2.4 GHz or 5 GHz Wi-Fi and has two-way audio, a 100 dB siren and an anti-theft alarm.\n\nStore to microSD up to 512 GB (sold separately), Tapo Care cloud by subscription, or centrally on a Tapo H200 hub. IP66 rated, works with Alexa and Google Assistant, with a magnetic base for wall or ceiling mounting.",
+  "highlights_ar": [
+    "دقة 4K 8MP مع زوم رقمي 18×",
+    "رؤية ليلية ملونة وأشعة تحت حمراء حتى 14.9 متر",
+    "بطارية 10000mAh حتى 200 يوم ودعم لوح شمسي",
+    "كشف أشخاص وحيوانات وسيارات بدون اشتراك",
+    "واي فاي 2.4GHz و5GHz وصفارة 100 ديسيبل",
+    "microSD حتى 512GB ومقاومة IP66"
+  ],
+  "highlights_en": [
+    "4K 8 MP with 18x digital zoom",
+    "Colour night vision and IR up to 14.9 m",
+    "10,000 mAh battery, up to 200 days, solar-ready",
+    "Free person, pet and vehicle detection",
+    "2.4/5 GHz Wi-Fi and 100 dB siren",
+    "microSD up to 512 GB, IP66 rated"
+  ],
+  "specs": {
+    "resolution_mp": 8,
+    "video_resolution": "3840 × 2160",
+    "pan_tilt": false,
+    "dual_lens": false,
+    "placement": "outdoor",
+    "power_source": [
+      "battery",
+      "solar"
+    ],
+    "connectivity": [
+      "wifi_dual"
+    ],
+    "night_vision": [
+      "ir",
+      "color"
+    ],
+    "night_range_m": 14.9,
+    "smart_detection": [
+      "person",
+      "vehicle",
+      "pet"
+    ],
+    "two_way_audio": true,
+    "siren": true,
+    "storage_options": [
+      "microsd",
+      "cloud",
+      "hub"
+    ],
+    "max_microsd_gb": 512,
+    "protection": "IP66",
+    "battery": "10,000 mAh"
+  },
+  "faq": [
+    {
+      "question_ar": "كم تدوم البطارية؟",
+      "answer_ar": "حتى 200 يوم بشحنة واحدة حسب اختبارات TP-Link (270 ثانية استخدام يوميًا)، وتختلف حسب الحركة والإعدادات.",
+      "question_en": "How long does the battery last?",
+      "answer_en": "Up to 200 days per charge in TP-Link tests (270 s of use a day); it varies with activity and settings."
+    },
+    {
+      "question_ar": "هل اللوح الشمسي مرفق؟",
+      "answer_ar": "لا، الكاميرا تدعم لوح Tapo A201 الشمسي الذي يباع منفصلًا.",
+      "question_en": "Is the solar panel included?",
+      "answer_en": "No. The camera supports the Tapo A201 solar panel, sold separately."
+    },
+    {
+      "question_ar": "هل تحتاج NVR أو هب؟",
+      "answer_ar": "لا، تعمل وحدها بالواي فاي مع بطاقة microSD أو سحابة Tapo Care، والهب H200 اختياري للتخزين المركزي.",
+      "question_en": "Does it need an NVR or hub?",
+      "answer_en": "No. It works on its own over Wi-Fi with microSD or Tapo Care; the H200 hub is optional for central storage."
+    },
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "بالأشعة تحت الحمراء حتى 14.9 متر، ويمكنها التصوير بالألوان ليلًا بمساعدة الكشافات.",
+      "question_en": "What is the night vision range?",
+      "answer_en": "Infrared reaches up to 14.9 m, and it can show colour at night using its spotlights."
+    },
+    {
+      "question_ar": "هل تشتغل على واي فاي 5GHz؟",
+      "answer_ar": "نعم، تدعم 2.4GHz و5GHz.",
+      "question_en": "Does it work on 5 GHz Wi-Fi?",
+      "answer_en": "Yes, it supports both 2.4 GHz and 5 GHz."
+    }
+  ],
+  "seo_title_ar": "كاميرا Tapo C460 خارجية بالبطارية 4K",
+  "seo_title_en": "Tapo C460 4K Battery Outdoor Security Camera",
+  "seo_description_ar": "كاميرا مراقبة Tapo C460 خارجية لاسلكية 4K، بطارية 10000mAh حتى 200 يوم، رؤية ليلية ملونة، كشف أشخاص وسيارات، IP66. متوفرة في الكويت.",
+  "seo_description_en": "Tapo C460 wire-free 4K outdoor camera: 10,000 mAh battery up to 200 days, colour night vision, person and vehicle detection, dual-band Wi-Fi, IP66.",
+  "mpn": "Tapo C460",
+  "source_url": "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c460/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c460/"
+  ],
+  "notes": "Specs from tp-link.com/ae Tapo C460 page (4K 8MP 3840x2160, 1/2.7\" Starlight, 3.17 mm F1.65, 134 deg diag, IR 14.9 m, 10,000 mAh, 2.4/5 GHz, 100 dB siren, microSD 512 GB, IP66, Alexa/Google). Store product has 1-pack/2-pack/3-pack variants; copy describes a single camera. power_source includes solar because the camera supports the optional A201 panel (not included). \"hub\" storage = Tapo H200 unified storage, per page. 24/7 low-frame-rate capture is described as a future firmware feature, so not claimed."
+}
