@@ -1,0 +1,90 @@
+{
+  "handle": "4k-acusense-varifocal-bullet-network-camera-ds-2cd2686g2-izs28-12mmc",
+  "title_ar": "كاميرا بولت 4K زووم 2.8-12 مم AcuSense DarkFighter Hikvision DS-2CD2686G2-IZS",
+  "title_en": "Hikvision DS-2CD2686G2-IZS 4K AcuSense DarkFighter Motorized Varifocal Bullet Camera (2.8-12 mm)",
+  "subtitle_ar": "دقة 4K مع عدسة زووم بمحرك وDarkFighter وأشعة IR حتى 60 متراً",
+  "subtitle_en": "4K detail with motorized zoom, DarkFighter and IR up to 60 m",
+  "description_ar": "كاميرا Hikvision DS-2CD2686G2-IZS هي كاميرا بولت شبكية (IP) بدقة 8 ميجابكسل (4K، 3840 × 2160) من سلسلة Pro، بعدسة متغيرة بمحرك من 2.8 إلى 12 مم وزاوية رؤية أفقية من 108° إلى 46°. تضبط الزووم والتركيز عن بعد، فتناسب المواقف والبوابات ومحيط الفلل والمستودعات في الكويت حيث تحتاج تفاصيل واضحة على مسافة.\n\nتقنية DarkFighter مع مستشعر 1/1.8 بوصة وفتحة F1.4 تعطي صورة ملونة في الإضاءة الضعيفة حتى 0.003 لوكس، وفي الظلام التام تعمل الأشعة تحت الحمراء الذكية بمدى يصل إلى 60 متراً. تقنية WDR بقوة 120 dB تعالج الإضاءة الخلفية.\n\nتعتمد على AcuSense لتمييز الإنسان والمركبة، مع عبور الخط والتسلل ودخول المنطقة والخروج منها والتقاط الوجوه. فيها مدخل ومخرج صوت ومنفذ إنذار. الهيكل معدني مصنف IP66 وIK10.\n\nتعمل بكيبل PoE (802.3at) أو محول 12 فولت، وتسجل على NVR يدعم 4K أو بطاقة microSD حتى 512 جيجابايت، مع تطبيق Hik-Connect. Hikvision تصنف الموديل كمتوقف.",
+  "description_en": "The Hikvision DS-2CD2686G2-IZS is an 8 MP (4K, 3840 × 2160) Pro Series bullet network camera with a 2.8-12 mm motorized varifocal lens and a 108° to 46° horizontal view. Zoom and focus are set remotely, suiting car parks, gates, villa perimeters and warehouses that need detail at distance.\n\nDarkFighter, a 1/1.8\" sensor and an F1.4 lens keep colour down to 0.003 lux, and smart IR reaches up to 60 m in darkness. 120 dB WDR handles backlight.\n\nAcuSense classifies humans and vehicles, with line crossing, intrusion, region entrance/exit and face capture. It has audio in/out and alarm terminals. The metal housing is rated IP66 and IK10.\n\nPower it by PoE (802.3at) or 12 VDC, record to a 4K-capable NVR or microSD up to 512 GB, and use Hik-Connect. Hikvision lists the model as discontinued.",
+  "highlights_ar": [
+    "دقة 4K (8 ميجابكسل)",
+    "عدسة زووم بمحرك 2.8-12 مم",
+    "DarkFighter وأشعة IR حتى 60 متراً",
+    "AcuSense مع حماية المحيط والتقاط الوجوه",
+    "مدخل/مخرج صوت ومنفذ إنذار",
+    "هيكل معدني IP66 وIK10، PoE أو 12 فولت"
+  ],
+  "highlights_en": [
+    "4K (8 MP) resolution",
+    "2.8-12 mm motorized varifocal lens",
+    "DarkFighter, IR up to 60 m",
+    "AcuSense, perimeter protection, face capture",
+    "Audio in/out and alarm terminals",
+    "Metal IP66/IK10 housing; PoE or 12 VDC"
+  ],
+  "specs": {
+    "resolution_mp": 8,
+    "form_factor": "bullet",
+    "lens_type": "varifocal_motorized",
+    "focal_length": "2.8-12 mm",
+    "field_of_view": "108° to 46°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "darkfighter",
+      "ir"
+    ],
+    "night_range_m": 60,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "none",
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP66, IK10",
+    "vandal_proof": true,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "صورة ملونة في الإضاءة الضعيفة حتى 0.003 لوكس، وفي الظلام التام أشعة تحت الحمراء حتى 60 متراً.",
+      "question_en": "What is the night range?",
+      "answer_en": "Colour down to 0.003 lux; in total darkness IR up to 60 m."
+    },
+    {
+      "question_ar": "هل أقدر أغيّر الزووم بعد التركيب؟",
+      "answer_ar": "نعم، العدسة بمحرك من 2.8 إلى 12 مم ويُضبط الزووم والتركيز عن بعد.",
+      "question_en": "Can I change the zoom later?",
+      "answer_en": "Yes, the 2.8-12 mm motorized lens is adjusted remotely."
+    },
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "لا يوجد ميكروفون مدمج، لكن فيها مدخل صوت لميكروفون خارجي.",
+      "question_en": "Does it record audio?",
+      "answer_en": "No built-in microphone; an audio input allows an external one."
+    },
+    {
+      "question_ar": "ما نوع الـ PoE المطلوب؟",
+      "answer_ar": "سويتش أو NVR يدعم 802.3at (Class 4)، أو محول 12 فولت.",
+      "question_en": "Which PoE does it need?",
+      "answer_en": "An 802.3at (Class 4) switch or NVR, or a 12 VDC adapter."
+    }
+  ],
+  "seo_title_ar": "كاميرا بولت زووم 4K هيكفيجن DS-2CD2686G2-IZS",
+  "seo_title_en": "Hikvision DS-2CD2686G2-IZS 4K Varifocal Bullet",
+  "seo_description_ar": "كاميرا بولت 4K من Hikvision بعدسة زووم 2.8-12 مم وDarkFighter وأشعة IR حتى 60 م، تمييز الإنسان والمركبة والتقاط الوجوه، IP66 وIK10، PoE.",
+  "seo_description_en": "Hikvision DS-2CD2686G2-IZS 4K bullet: 2.8-12 mm motorized zoom, DarkFighter, IR up to 60 m, AcuSense, face capture, IP66/IK10, PoE.",
+  "mpn": "DS-2CD2686G2-IZS",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000059137/DS-2CD2686G2-IZS-C_Datasheet_V5.5.112_20230218.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000059137/DS-2CD2686G2-IZS-C_Datasheet_V5.5.112_20230218.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2686G2-IZS (C) datasheet V5.5.112 dated 2023-02-18 (title: 8 MP AcuSense Powered-by-DarkFighter). Store calls it 4K; 3840 x 2160 = 8 MP. Hikvision's product page marks it discontinued. Audio 'none': no built-in mic; line in/out available."
+}

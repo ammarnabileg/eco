@@ -1,0 +1,89 @@
+{
+  "handle": "8-mp-colorvu-strobe-light-and-audible-warning-fixed-bullet-network-camera-ds-2cd2t87g2-lsusl28mmc",
+  "title_ar": "كاميرا بولت 8 ميجا 4K ColorVu بضوء وامض وإنذار عدسة 2.8 مم Hikvision DS-2CD2T87G2-LSU/SL",
+  "title_en": "Hikvision DS-2CD2T87G2-LSU/SL 8 MP ColorVu Strobe & Audible Warning Bullet (2.8 mm)",
+  "subtitle_ar": "صورة 4K ملونة ليلاً ونهاراً بمستشعر 1/1.2 بوصة وضوء أبيض حتى 60 متراً مع ضوء وامض وإنذار",
+  "subtitle_en": "4K colour day and night, 1/1.2\" sensor, white light up to 60 m, strobe and audible warning",
+  "description_ar": "كاميرا Hikvision DS-2CD2T87G2-LSU/SL هي كاميرا بولت شبكية بدقة 8 ميجابكسل 4K (3840 × 2160) بتقنية ColorVu، بعدسة ثابتة 2.8 مم وزاوية رؤية أفقية 102 درجة. تناسب الساحات الكبيرة ومداخل الفلل ومواقف السيارات وواجهات المحلات في الكويت حيث تحتاج تفاصيل دقيقة وألواناً واضحة ليلاً.\n\nمستشعر كبير 1/1.2 بوصة مع فتحة عدسة F1.0 يعطي صورة ملونة حتى 0.0005 لوكس، ومع الضوء الأبيض المدمج بمدى 60 متراً تبقى الصورة ملونة في الظلام التام. تقنية WDR بقوة 130 dB توضح الصورة أمام الشمس والإضاءة الخلفية.\n\nتميز الإنسان والمركبة بالتعلم العميق، وعند الرصد تشغّل ضوءاً وامضاً وإنذاراً صوتياً من السماعة المدمجة. فيها ميكروفون وسماعة للتحدث في الاتجاهين، مع عبور الخط والتسلل ودخول المنطقة والخروج منها والتقاط الوجوه. الهيكل مصنف IP67 ويعمل من -30 إلى 60 درجة مئوية.\n\nتعمل بكيبل PoE (802.3af) أو محول 12 فولت، وتسجل على NVR يدعم 4K أو بطاقة microSD حتى 512 جيجابايت، مع تطبيق Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2T87G2-LSU/SL is an 8 MP 4K (3840 × 2160) ColorVu bullet network camera with a fixed 2.8 mm lens and a 102° horizontal view. It suits large yards, villa entrances, car parks and shop fronts where you need detail and clear colour at night.\n\nA large 1/1.2\" sensor and an F1.0 lens give colour down to 0.0005 lux, and the built-in white light covers 60 m so the picture stays in colour in total darkness. 130 dB WDR handles sun and backlight.\n\nDeep learning separates humans and vehicles, and on detection the camera flashes a strobe light and plays an audible warning. A built-in microphone and speaker give two-way audio, with line crossing, intrusion, region entrance/exit and face capture. The housing is IP67 rated for -30 °C to 60 °C.\n\nPower it by 802.3af PoE or 12 VDC, record to a 4K-capable NVR or a microSD card up to 512 GB, and use Hik-Connect.",
+  "highlights_ar": [
+    "دقة 4K (8 ميجابكسل) بعدسة 2.8 مم وزاوية 102°",
+    "ColorVu بمستشعر 1/1.2 بوصة وفتحة F1.0",
+    "ضوء أبيض حتى 60 متراً لصورة ملونة في الظلام",
+    "ضوء وامض وإنذار صوتي وصوت باتجاهين",
+    "WDR بقوة 130 dB",
+    "IP67، PoE أو 12 فولت، microSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "4K (8 MP), 2.8 mm lens, 102° view",
+    "ColorVu, 1/1.2\" sensor, F1.0",
+    "White light up to 60 m for colour in the dark",
+    "Strobe, audible warning and two-way audio",
+    "130 dB WDR",
+    "IP67, PoE or 12 VDC, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 8,
+    "form_factor": "bullet",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "102°",
+    "wdr_db": 130,
+    "night_technologies": [
+      "colorvu"
+    ],
+    "night_range_m": 60,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "two_way",
+    "active_deterrence": true,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل الصورة ملونة في الظلام التام؟",
+      "answer_ar": "نعم، ColorVu مع الضوء الأبيض المدمج تعطي صورة ملونة حتى 60 متراً.",
+      "question_en": "Is it in colour in total darkness?",
+      "answer_en": "Yes, ColorVu with the white light gives colour up to 60 m."
+    },
+    {
+      "question_ar": "هل أستطيع التحدث عبر الكاميرا؟",
+      "answer_ar": "نعم، فيها ميكروفون وسماعة مدمجان للتحدث في الاتجاهين.",
+      "question_en": "Can I talk through it?",
+      "answer_en": "Yes, it has a built-in microphone and speaker."
+    },
+    {
+      "question_ar": "هل تعمل بدون جهاز تسجيل NVR؟",
+      "answer_ar": "نعم، تسجل على بطاقة microSD حتى 512 جيجابايت. لعدة كاميرات 4K يُفضّل NVR يدعم 8 ميجا مع قرص صلب.",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Yes, to microSD up to 512 GB. For several 4K cameras use an 8 MP-capable NVR with a hard drive."
+    },
+    {
+      "question_ar": "هل تحتاج إلى محول كهرباء؟",
+      "answer_ar": "لا مع سويتش أو NVR يدعم PoE (802.3af)، وتقبل أيضاً محول 12 فولت.",
+      "question_en": "Do I need a power adapter?",
+      "answer_en": "Not with 802.3af PoE; it also accepts 12 VDC."
+    }
+  ],
+  "seo_title_ar": "كاميرا ColorVu بولت 4K وإنذار DS-2CD2T87G2-LSU/SL",
+  "seo_title_en": "Hikvision DS-2CD2T87G2-LSU/SL 4K ColorVu Strobe Bullet",
+  "seo_description_ar": "كاميرا هيكفيجن 4K ColorVu بولت بعدسة 2.8 مم، صورة ملونة ليلاً حتى 60 م، ضوء وامض وإنذار صوتي، صوت باتجاهين، WDR 130 dB، IP67.",
+  "seo_description_en": "Hikvision DS-2CD2T87G2-LSU/SL 4K ColorVu bullet: colour night view up to 60 m, strobe and audible warning, two-way audio, 130 dB WDR, IP67.",
+  "mpn": "DS-2CD2T87G2-LSU/SL",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000058393/DS-2CD2T87G2-LSU_SL-C_Datasheet_V5.5.115_20230418.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000058393/DS-2CD2T87G2-LSU_SL-C_Datasheet_V5.5.115_20230418.pdf",
+    "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2t87g2-lsu-sl/"
+  ],
+  "notes": "Specs from the official DS-2CD2T87G2-LSU/SL (C) datasheet V5.5.115 dated 2023-04-18 (lists 2.8/4/6 mm). FOV for the 2.8 mm store variant. Hikvision's global page reportedly marks this model discontinued (search snippet, not verified). Speaker 2 W, 97 dB @ 10 cm."
+}

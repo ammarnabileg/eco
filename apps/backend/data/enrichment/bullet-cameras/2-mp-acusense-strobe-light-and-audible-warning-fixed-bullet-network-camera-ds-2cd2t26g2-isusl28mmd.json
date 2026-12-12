@@ -1,0 +1,54 @@
+{
+  "handle": "2-mp-acusense-strobe-light-and-audible-warning-fixed-bullet-network-camera-ds-2cd2t26g2-isusl28mmd",
+  "title_ar": "كاميرا مراقبة بولت 2 ميجا بضوء وامض وإنذار صوتي Hikvision DS-2CD2T26G2-ISU/SL",
+  "title_en": "Hikvision DS-2CD2T26G2-ISU/SL 2 MP AcuSense Strobe & Audible Warning Fixed Bullet",
+  "subtitle_ar": "كاميرا بولت شبكية من Hikvision بدقة 2 ميجابكسل حسب اسم الموديل، بعدسة ثابتة ومزودة بضوء وامض وإنذار صوتي",
+  "subtitle_en": "Hikvision bullet network camera rated 2 MP by its model name, with a fixed lens, strobe light and audible warning",
+  "description_ar": "كاميرا Hikvision DS-2CD2T26G2-ISU/SL هي كاميرا مراقبة بولت شبكية (IP) للتركيب الخارجي والداخلي بدقة 2 ميجابكسل حسب اسم الموديل، بعدسة ثابتة ومزودة بضوء وامض وإنذار صوتي. تناسب مداخل البيوت والفلل ومحيط الأسوار وواجهات المحلات والمكاتب ومواقف السيارات في الكويت.\n\nكاميرات AcuSense من Hikvision تعتمد على التعلم العميق لتمييز الإنسان والمركبة عن حركة الأشجار والحيوانات، فتقلل الإنذارات الكاذبة وتسهّل البحث في التسجيلات. تُشاهد الكاميرا من الجوال عبر تطبيق Hik-Connect، وتعمل مع أجهزة التسجيل NVR من Hikvision.\n\nللتركيب تحتاج عادة كيبل شبكة إلى سويتش أو جهاز NVR يدعم PoE، أو محول كهرباء مناسب، مع قرص صلب في جهاز التسجيل أو بطاقة ذاكرة microSD إذا أردت التسجيل داخل الكاميرا.\n\nلم نتمكن بعد من قراءة النشرة الفنية الرسمية لهذا الموديل بالتحديد، لذلك لا نعرض هنا أرقاماً للمواصفات مثل مدى الرؤية الليلية أو زاوية العدسة أو نوع التغذية. تواصل معنا لتأكيد المواصفات الدقيقة قبل الشراء.",
+  "description_en": "The Hikvision DS-2CD2T26G2-ISU/SL is a bullet IP camera rated 2 MP by its model name, with a fixed lens, strobe light and audible warning. It suits home and villa entrances, perimeter walls, shop fronts, offices and car parks.\n\nHikvision AcuSense cameras use deep learning to tell people and vehicles apart from moving trees and animals, which cuts false alarms and makes footage easier to search. You can view it on your phone with Hik-Connect and record it on a Hikvision NVR.\n\nInstallation usually needs a network cable to a PoE switch or NVR (or a suitable power adapter), plus a hard drive in the recorder or a microSD card for on-camera recording.\n\nWe have not yet been able to read the official datasheet for this exact model, so no spec figures (night range, lens angle, power) are shown here. Contact us to confirm exact specifications before buying.",
+  "highlights_ar": [
+    "كاميرا بولت شبكية IP من Hikvision",
+    "تقنية AcuSense لتمييز الإنسان والمركبة",
+    "مشاهدة من الجوال عبر Hik-Connect",
+    "تعمل مع أجهزة NVR من Hikvision",
+    "المواصفات الدقيقة تُؤكَّد عند الطلب"
+  ],
+  "highlights_en": [
+    "Hikvision bullet IP camera",
+    "AcuSense human/vehicle classification",
+    "Mobile viewing with Hik-Connect",
+    "Works with Hikvision NVRs",
+    "Exact specifications confirmed on request"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "هل تعمل مع تطبيق الجوال؟",
+      "answer_ar": "نعم، كاميرات Hikvision الشبكية تُضاف إلى تطبيق Hik-Connect للمشاهدة المباشرة والتنبيهات.",
+      "question_en": "Does it work with a phone app?",
+      "answer_en": "Yes, Hikvision IP cameras are added to the Hik-Connect app for live view and alerts."
+    },
+    {
+      "question_ar": "ماذا أحتاج مع الكاميرا؟",
+      "answer_ar": "كيبل شبكة وسويتش أو NVR يدعم PoE (أو محول كهرباء)، وقرص صلب أو بطاقة microSD للتسجيل.",
+      "question_en": "What else do I need?",
+      "answer_en": "A network cable and a PoE switch or NVR (or a power adapter), plus a hard drive or microSD card for recording."
+    },
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "لم نتحقق بعد من النشرة الرسمية لهذا الموديل، لذا نؤكد المدى عند الطلب بدلاً من ذكر رقم غير موثق.",
+      "question_en": "What is the night range?",
+      "answer_en": "We have not verified the official datasheet for this model yet, so we confirm the range on request rather than quote an unverified number."
+    }
+  ],
+  "seo_title_ar": "كاميرا بولت هيكفيجن DS-2CD2T26G2-ISU/SL",
+  "seo_title_en": "Hikvision DS-2CD2T26G2-ISU/SL Bullet IP Camera",
+  "seo_description_ar": "كاميرا مراقبة بولت شبكية Hikvision DS-2CD2T26G2-ISU/SL مع AcuSense لتمييز الإنسان والمركبة، تعمل مع Hik-Connect وأجهزة NVR.",
+  "seo_description_en": "Hikvision DS-2CD2T26G2-ISU/SL bullet IP camera with AcuSense human/vehicle classification, Hik-Connect app and Hikvision NVR support.",
+  "mpn": "DS-2CD2T26G2-ISU/SL",
+  "source_url": "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2t26g2-isu-sl/",
+  "sources": [
+    "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2t26g2-isu-sl/"
+  ],
+  "notes": "specs left empty: no official datasheet for this exact model could be read. No datasheet PDF URL for DS-2CD2T26G2-ISU/SL was found; the Hikvision product page is blank to the fetcher. Search snippets say the global page marks the model discontinued (the (D) variant may still be listed). Store variant is (2.8mm)(D). Store title: 2 MP AcuSense Strobe Light and Audible Warning Fixed Bullet Network Camera (DS-2CD2T26G2-ISU/SL(2.8mm)(D))"
+}

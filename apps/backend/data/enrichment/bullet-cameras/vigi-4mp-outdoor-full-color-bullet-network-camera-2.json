@@ -1,0 +1,88 @@
+{
+  "handle": "vigi-4mp-outdoor-full-color-bullet-network-camera-2",
+  "title_ar": "كاميرا مراقبة بولت خارجية 4 ميجا بالألوان ليلاً TP-Link VIGI C345",
+  "title_en": "TP-Link VIGI C345 4 MP Outdoor Full-Color Bullet Network Camera",
+  "subtitle_ar": "4 ميجا مع إضاءة مزدوجة (IR وضوء أبيض) حتى 30 متراً وصوت باتجاهين وتمييز الإنسان والمركبة",
+  "subtitle_en": "4 MP with dual IR/white LEDs up to 30 m, two-way audio and human/vehicle detection",
+  "description_ar": "كاميرا TP-Link VIGI C345 هي كاميرا بولت شبكية خارجية بدقة 4 ميجابكسل (2688 × 1520) من سلسلة VIGI، بعدسة ثابتة (تتوفر بأطوال 2.8 و4 و6 مم) وفتحة F1.6. تناسب مداخل البيوت والفلل والحدائق وواجهات المحلات والمكاتب الصغيرة في الكويت.\n\nفيها مصباحان للأشعة تحت الحمراء ومصباحان للضوء الأبيض، كلٌّ بمدى يصل إلى 30 متراً، فتعطي صورة ملونة ليلاً عند تشغيل الضوء الأبيض أو صورة بالأبيض والأسود بالأشعة تحت الحمراء، ويمكن ضبط الإضاءة تلقائياً أو بجدول. تقنية WDR بقوة 120 dB تساعد أمام الإضاءة الخلفية.\n\nتميز الإنسان والمركبة وتدعم عبور الخط والتسلل ودخول المنطقة والخروج منها والتسكع والأجسام المتروكة أو المأخوذة. عند الرصد يمكنها تشغيل إنذار صوتي ووميض بالضوء الأبيض وإرسال إشعار للجوال. فيها ميكروفون وسماعة مدمجان للتحدث في الاتجاهين.\n\nالهيكل معدني مصنف IP67 ويعمل من -30 إلى 60 درجة مئوية. تعمل بكيبل شبكة PoE أو محول 12 فولت، وتسجل على بطاقة microSD حتى 256 جيجابايت أو على جهاز VIGI NVR، وتُدار من تطبيق VIGI أو برنامج VIGI Security Manager، وتدعم ONVIF.",
+  "description_en": "The TP-Link VIGI C345 is a 4 MP (2688 × 1520) outdoor VIGI bullet network camera, with a fixed F1.6 lens (offered in 2.8, 4 and 6 mm). It suits home and villa entrances, gardens, shop fronts and small offices.\n\nTwo IR LEDs and two white LEDs each reach up to 30 m, so it can show colour at night with white light or black and white with IR, set to auto or on a schedule. 120 dB WDR handles backlight.\n\nIt classifies humans and vehicles and supports line crossing, intrusion, region entering/exiting, loitering and object left/removed detection. On an event it can sound an audible warning, flash the white light and push an app notification. A built-in microphone and speaker give two-way audio.\n\nThe metal housing is IP67 rated for -30 °C to 60 °C. Power it by PoE or 12 VDC, record to a microSD card up to 256 GB or a VIGI NVR, and manage it in the VIGI app or VIGI Security Manager; ONVIF is supported.",
+  "highlights_ar": [
+    "دقة 4 ميجابكسل (2688 × 1520)",
+    "إضاءة مزدوجة IR وضوء أبيض حتى 30 متراً لصورة ملونة ليلاً",
+    "تمييز الإنسان والمركبة مع عبور الخط والتسلل والتسكع",
+    "إنذار صوتي ووميض ضوئي وصوت باتجاهين",
+    "WDR بقوة 120 dB وهيكل معدني IP67",
+    "PoE أو 12 فولت، وmicroSD حتى 256 جيجابايت"
+  ],
+  "highlights_en": [
+    "4 MP (2688 × 1520)",
+    "Dual IR + white LEDs up to 30 m for colour night view",
+    "Human/vehicle classification, line crossing, intrusion, loitering",
+    "Audible warning, light flashing and two-way audio",
+    "120 dB WDR, metal IP67 housing",
+    "PoE or 12 VDC, microSD up to 256 GB"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "form_factor": "bullet",
+    "lens_type": "fixed",
+    "focal_length": "2.8 / 4 / 6 mm",
+    "field_of_view": "100° (2.8 mm), 80.4° (4 mm), 52.7° (6 mm)",
+    "wdr_db": 120,
+    "night_technologies": [
+      "smart_hybrid",
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter"
+    ],
+    "audio": "two_way",
+    "active_deterrence": true,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 256 GB",
+    "protection": "IP67",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل الصورة ملونة في الليل؟",
+      "answer_ar": "نعم عند تشغيل الضوء الأبيض بمدى حتى 30 متراً، ويمكن أيضاً العمل بالأشعة تحت الحمراء بالأبيض والأسود.",
+      "question_en": "Is it colour at night?",
+      "answer_en": "Yes with the white LEDs up to 30 m; it can also run on IR in black and white."
+    },
+    {
+      "question_ar": "هل أستطيع التحدث عبر الكاميرا؟",
+      "answer_ar": "نعم، فيها ميكروفون وسماعة مدمجان للتحدث في الاتجاهين من تطبيق VIGI.",
+      "question_en": "Can I talk through it?",
+      "answer_en": "Yes, the built-in microphone and speaker allow two-way audio in the VIGI app."
+    },
+    {
+      "question_ar": "هل تعمل بدون جهاز تسجيل NVR؟",
+      "answer_ar": "نعم، تسجل على بطاقة microSD حتى 256 جيجابايت وتُشاهد من تطبيق VIGI. لعدة كاميرات يُفضّل جهاز VIGI NVR.",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Yes, to microSD up to 256 GB with the VIGI app; for several cameras use a VIGI NVR."
+    },
+    {
+      "question_ar": "هل تحتاج إلى محول كهرباء؟",
+      "answer_ar": "لا مع سويتش أو NVR يدعم PoE (802.3af/at)، وتقبل أيضاً محول 12 فولت.",
+      "question_en": "Do I need a power adapter?",
+      "answer_en": "Not with an 802.3af/at PoE switch or NVR; it also accepts 12 VDC."
+    }
+  ],
+  "seo_title_ar": "كاميرا بولت 4 ميجا ملونة ليلاً TP-Link VIGI C345",
+  "seo_title_en": "TP-Link VIGI C345 4MP Full-Color Bullet Camera",
+  "seo_description_ar": "كاميرا TP-Link VIGI C345 بولت خارجية 4 ميجا، إضاءة IR وضوء أبيض حتى 30 م، تمييز الإنسان والمركبة، صوت باتجاهين، IP67، تعمل بكيبل PoE.",
+  "seo_description_en": "TP-Link VIGI C345 4MP outdoor bullet: IR and white LEDs up to 30 m, human/vehicle detection, two-way audio, audible warning, IP67, PoE.",
+  "mpn": "VIGI C345",
+  "source_url": "https://www.tp-link.com/ae/business-networking/vigi-network-camera/vigi-c345/v1/",
+  "sources": [
+    "https://www.tp-link.com/ae/business-networking/vigi-network-camera/vigi-c345/v1/"
+  ],
+  "notes": "Specs from the official TP-Link UAE product page specification section (hardware V1), fetched with curl. Night range is the IR/white LED range (30 m each). 'smart_hybrid' is used for TP-Link's dual IR + white LED 'Full-Color' design (TP-Link does not use the Hikvision term). The store listing does not say which lens version it stocks, so focal_length and field_of_view list all three official options; confirm the lens with the supplier. microSD limit is 256 GB per TP-Link. People & Vehicle Analytics is also listed; when enabled only DWDR is supported."
+}

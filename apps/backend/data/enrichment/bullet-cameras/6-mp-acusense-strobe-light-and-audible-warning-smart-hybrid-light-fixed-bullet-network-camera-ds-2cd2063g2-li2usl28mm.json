@@ -1,0 +1,88 @@
+{
+  "handle": "6-mp-acusense-strobe-light-and-audible-warning-smart-hybrid-light-fixed-bullet-network-camera-ds-2cd2063g2-li2usl28mm",
+  "title_ar": "كاميرا بولت 6 ميجا بإضاءة هجينة وفلاش وإنذار صوتي 2.8 مم Hikvision DS-2CD2063G2-LI2U/SL",
+  "title_en": "Hikvision DS-2CD2063G2-LI2U/SL 6 MP AcuSense Strobe & Audible Warning Hybrid Light Bullet (2.8 mm)",
+  "subtitle_ar": "دقة 6 ميجا مع إضاءة هجينة حتى 40 متراً وفلاش أبيض وإنذار وصوت باتجاهين",
+  "subtitle_en": "6 MP with hybrid light up to 40 m, white strobe, siren and two-way audio",
+  "description_ar": "كاميرا Hikvision DS-2CD2063G2-LI2U/SL هي كاميرا بولت شبكية (IP) بدقة 6 ميجابكسل (3200 × 1800) بعدسة ثابتة 2.8 مم وزاوية رؤية أفقية واسعة 105°. تجمع بين التسجيل والردع: عند رصد شخص أو مركبة تشغّل فلاشاً أبيض وتطلق إنذاراً صوتياً من سماعة مدمجة تصل إلى 110 dB على بعد 10 سم.\n\nالإضاءة الهجينة الذكية تجمع بين الأشعة تحت الحمراء والضوء الأبيض بمدى يصل إلى 40 متراً مع ثلاثة أوضاع إضاءة، فتختار صورة ملونة ليلاً أو أبيض وأسود. تقنية WDR بقوة 120 dB تعالج الإضاءة الخلفية.\n\nتعتمد على AcuSense لتمييز الإنسان والمركبة، مع عبور الخط والتسلل. فيها ميكروفون مزدوج وسماعة للتحدث مع الزائر عبر التطبيق. هيكلها معدني مصنف IP67، مناسبة لمداخل البيوت والفلل والمحلات في الكويت.\n\nتعمل بكيبل PoE (802.3at) أو محول 12 فولت، وتسجل على NVR أو بطاقة microSD حتى 512 جيجابايت، مع تطبيق Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2063G2-LI2U/SL is a 6 MP (3200 × 1800) bullet network camera with a fixed 2.8 mm lens and a wide 105° horizontal view. It records and deters: on detecting a person or vehicle it can fire a white strobe and sound an alarm from a built-in speaker rated up to 110 dB at 10 cm.\n\nSmart Hybrid Light combines IR and white light up to 40 m with three lighting modes, for colour or black-and-white at night. 120 dB WDR handles backlight.\n\nAcuSense classifies humans and vehicles, with line crossing and intrusion detection. A dual microphone and speaker give two-way audio. The metal housing is IP67 rated, suiting home, villa and shop entrances.\n\nPower it by PoE (802.3at) or 12 VDC, record to an NVR or microSD up to 512 GB, and use Hik-Connect.",
+  "highlights_ar": [
+    "دقة 6 ميجابكسل بعدسة 2.8 مم وزاوية 105°",
+    "فلاش أبيض وإنذار صوتي حتى 110 dB",
+    "إضاءة هجينة ذكية (IR وضوء أبيض) حتى 40 متراً",
+    "صوت باتجاهين: ميكروفون مزدوج وسماعة",
+    "AcuSense مع عبور الخط والتسلل",
+    "هيكل معدني IP67، PoE أو 12 فولت"
+  ],
+  "highlights_en": [
+    "6 MP, 2.8 mm lens, 105° view",
+    "White strobe and audible warning up to 110 dB",
+    "Smart Hybrid Light (IR + white) up to 40 m",
+    "Two-way audio: dual mic and speaker",
+    "AcuSense line crossing and intrusion",
+    "Metal IP67 housing; PoE or 12 VDC"
+  ],
+  "specs": {
+    "resolution_mp": 6,
+    "form_factor": "bullet",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "105°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "smart_hybrid",
+      "ir"
+    ],
+    "night_range_m": 40,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter"
+    ],
+    "audio": "two_way",
+    "active_deterrence": true,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "كيف تردع المتسلل؟",
+      "answer_ar": "عند رصد إنسان أو مركبة في المنطقة المحددة تشغّل فلاشاً أبيض وإنذاراً صوتياً، وترسل تنبيهاً للتطبيق.",
+      "question_en": "How does it deter intruders?",
+      "answer_en": "When a person or vehicle enters a set zone it fires a white strobe and a sound alarm, and sends an app alert."
+    },
+    {
+      "question_ar": "هل الصورة ملونة في الليل؟",
+      "answer_ar": "نعم عند تشغيل الضوء الأبيض، بمدى يصل إلى 40 متراً، ويمكن اختيار وضع الأشعة تحت الحمراء.",
+      "question_en": "Is the night picture in colour?",
+      "answer_en": "Yes with the white light on, up to 40 m; IR mode is also available."
+    },
+    {
+      "question_ar": "هل أقدر أتكلم مع الزائر؟",
+      "answer_ar": "نعم، فيها ميكروفون مزدوج وسماعة للتحدث عبر Hik-Connect.",
+      "question_en": "Can I talk to visitors?",
+      "answer_en": "Yes, a dual microphone and speaker give two-way audio via Hik-Connect."
+    },
+    {
+      "question_ar": "هل تحتاج محول كهرباء؟",
+      "answer_ar": "لا مع سويتش أو NVR يدعم PoE بمعيار 802.3at، وتقبل أيضاً 12 فولت.",
+      "question_en": "Do I need a power adapter?",
+      "answer_en": "Not with an 802.3at PoE switch or NVR; 12 VDC also works."
+    }
+  ],
+  "seo_title_ar": "كاميرا بولت 6 ميجا بفلاش هيكفيجن DS-2CD2063G2-LI2U/SL",
+  "seo_title_en": "Hikvision DS-2CD2063G2-LI2U/SL 6MP Strobe Bullet",
+  "seo_description_ar": "كاميرا بولت 6 ميجا من Hikvision بفلاش أبيض وإنذار صوتي وإضاءة هجينة حتى 40 م، صوت باتجاهين، تمييز الإنسان والمركبة، IP67، تعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD2063G2-LI2U/SL 6MP bullet: white strobe and siren, hybrid light up to 40 m, two-way audio, AcuSense, 120 dB WDR, IP67, PoE.",
+  "mpn": "DS-2CD2063G2-LI2U/SL",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000074709/DS-2CD2063G2-LI2U_SLRB_Datasheet_20250704.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000074709/DS-2CD2063G2-LI2U_SLRB_Datasheet_20250704.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2063G2-LI2U/S(L)(RB) family datasheet dated 2025-07-04, which lists DS-2CD2063G2-LI2U/SL(2.8mm); /SL = white strobe. FOV for 2.8 mm. The sheet lists 'face detection' as a smart event but no face capture function, so 'face' left out. No IK rating, so vandal_proof left out."
+}

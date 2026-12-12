@@ -1,0 +1,91 @@
+{
+  "handle": "8-mp-smart-hybrid-light-with-colorvu-fixed-bullet-network-camera-ds-2cd2t87g2h-li28mmef",
+  "title_ar": "كاميرا بولت 8 ميجا 4K ColorVu بإضاءة هجينة ذكية عدسة 2.8 مم Hikvision DS-2CD2T87G2H-LI",
+  "title_en": "Hikvision DS-2CD2T87G2H-LI 8 MP Smart Hybrid Light ColorVu Fixed Bullet (2.8 mm)",
+  "subtitle_ar": "صورة 4K ملونة بفتحة F1.0 وإضاءة هجينة (IR وضوء أبيض) حتى 60 متراً",
+  "subtitle_en": "4K colour imaging with F1.0 and hybrid IR/white light up to 60 m",
+  "description_ar": "كاميرا Hikvision DS-2CD2T87G2H-LI هي كاميرا بولت شبكية بدقة 8 ميجابكسل 4K (3840 × 2160) بتقنية ColorVu والإضاءة الهجينة الذكية، بعدسة ثابتة 2.8 مم وزاوية رؤية أفقية 105.1 درجة. تناسب محيط الفلل والبيوت ومواقف السيارات وساحات المحلات والمستودعات في الكويت.\n\nمستشعر 1/1.8 بوصة مع فتحة F1.0 يعطي صورة ملونة حتى 0.0005 لوكس. الإضاءة الهجينة تجمع الأشعة تحت الحمراء والضوء الأبيض بمدى يصل إلى 60 متراً، فيمكن إبقاء الصورة بالأبيض والأسود بهدوء وتشغيل الضوء الأبيض لصورة ملونة عند الحاجة. تقنية WDR بقوة 130 dB توضح الصورة أمام الإضاءة الخلفية القوية.\n\nتميز الإنسان والمركبة بالتعلم العميق وتقلل الإنذارات الكاذبة، مع عبور الخط والتسلل ودخول المنطقة والخروج منها والتقاط الوجوه. هذه النسخة بدون ميكروفون. الهيكل مصنف IP67 ويعمل من -30 إلى 60 درجة مئوية.\n\nتعمل بكيبل PoE (802.3af) أو محول 12 فولت، وتسجل على NVR يدعم 4K أو بطاقة microSD حتى 512 جيجابايت، مع تطبيق Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2T87G2H-LI is an 8 MP 4K (3840 × 2160) ColorVu bullet network camera with Smart Hybrid Light, a fixed 2.8 mm lens and a 105.1° horizontal view. It suits villa and home perimeters, car parks, shop yards and warehouses.\n\nA 1/1.8\" sensor and F1.0 lens give colour down to 0.0005 lux. Hybrid light combines IR and white light up to 60 m, so you can keep a discreet black-and-white picture and use white light for colour when needed. 130 dB WDR handles strong backlight.\n\nDeep learning separates humans and vehicles to cut false alarms, with line crossing, intrusion, region entrance/exit and face capture. This version has no microphone. The housing is IP67 rated for -30 °C to 60 °C.\n\nPower it by 802.3af PoE or 12 VDC, record to a 4K-capable NVR or a microSD card up to 512 GB, and use Hik-Connect.",
+  "highlights_ar": [
+    "دقة 4K (8 ميجابكسل) بعدسة 2.8 مم وزاوية 105.1°",
+    "ColorVu بفتحة F1.0 ومستشعر 1/1.8 بوصة",
+    "إضاءة هجينة (IR وضوء أبيض) حتى 60 متراً",
+    "WDR بقوة 130 dB",
+    "تمييز الإنسان والمركبة مع التقاط الوجوه",
+    "IP67، PoE أو 12 فولت، microSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "4K (8 MP), 2.8 mm lens, 105.1° view",
+    "ColorVu, F1.0, 1/1.8\" sensor",
+    "Hybrid IR + white light up to 60 m",
+    "130 dB WDR",
+    "Human/vehicle detection and face capture",
+    "IP67, PoE or 12 VDC, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 8,
+    "form_factor": "bullet",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "105.1°",
+    "wdr_db": 130,
+    "night_technologies": [
+      "colorvu",
+      "smart_hybrid",
+      "ir"
+    ],
+    "night_range_m": 60,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "none",
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل الصورة ملونة في الليل؟",
+      "answer_ar": "نعم عند تشغيل الضوء الأبيض حتى 60 متراً، ويمكن ضبطها لتعمل بالأشعة تحت الحمراء (أبيض وأسود) بدون إضاءة مزعجة.",
+      "question_en": "Is it colour at night?",
+      "answer_en": "Yes with the white light up to 60 m, or it can run on IR in black and white without visible light."
+    },
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "لا، هذه النسخة بدون ميكروفون.",
+      "question_en": "Does it record audio?",
+      "answer_en": "No, this version has no microphone."
+    },
+    {
+      "question_ar": "هل تعمل بدون جهاز تسجيل NVR؟",
+      "answer_ar": "نعم، تسجل على بطاقة microSD حتى 512 جيجابايت. لعدة كاميرات 4K يُفضّل NVR يدعم 8 ميجا مع قرص صلب.",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Yes, to microSD up to 512 GB; for several 4K cameras use an 8 MP-capable NVR."
+    },
+    {
+      "question_ar": "هل تحتاج إلى محول كهرباء؟",
+      "answer_ar": "لا مع سويتش أو NVR يدعم PoE (802.3af)، وتقبل أيضاً محول 12 فولت.",
+      "question_en": "Do I need a power adapter?",
+      "answer_en": "Not with 802.3af PoE; it also accepts 12 VDC."
+    }
+  ],
+  "seo_title_ar": "كاميرا ColorVu بولت 4K هجينة DS-2CD2T87G2H-LI",
+  "seo_title_en": "Hikvision DS-2CD2T87G2H-LI 4K ColorVu Hybrid Bullet",
+  "seo_description_ar": "كاميرا هيكفيجن 4K ColorVu بولت بإضاءة هجينة حتى 60 م، عدسة 2.8 مم F1.0، WDR 130 dB، تمييز الإنسان والمركبة، IP67، PoE متوفرة في الكويت.",
+  "seo_description_en": "Hikvision DS-2CD2T87G2H-LI 4K ColorVu bullet with hybrid light up to 60 m, 2.8 mm F1.0, 130 dB WDR, human/vehicle detection, IP67, PoE.",
+  "mpn": "DS-2CD2T87G2H-LI",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/m000081925/DS-2CD2T87G2H-LI_Datasheet_20230719.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/m000081925/DS-2CD2T87G2H-LI_Datasheet_20230719.pdf",
+    "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2t87g2h-li/"
+  ],
+  "notes": "Specs from the official DS-2CD2T87G2H-LI datasheet dated 2023-07-19 (lists 2.8 mm, 4 mm and 2.8 mm black). FOV for the 2.8 mm store variant. Audio 'none': the sheet has no audio section. Store SKU suffix (eF) is packaging/region."
+}

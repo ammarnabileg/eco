@@ -1,0 +1,89 @@
+{
+  "handle": "8mp-acusense-strobe-light-and-audible-warning-fixed-bullet-network-camera-ds-2cd2t86g2h-is2usl28mmef",
+  "title_ar": "كاميرا بولت 8 ميجا 4K بضوء وامض وإنذار صوتي عدسة 2.8 مم Hikvision DS-2CD2T86G2H-IS2U/SL",
+  "title_en": "Hikvision DS-2CD2T86G2H-IS2U/SL 8 MP AcuSense Strobe & Audible Warning Bullet (2.8 mm)",
+  "subtitle_ar": "4K بفتحة F1.0 وأشعة IR حتى 60 متراً مع ضوء وامض وإنذار صوتي وصوت باتجاهين",
+  "subtitle_en": "4K with F1.0, IR up to 60 m, strobe light, audible warning and two-way audio",
+  "description_ar": "كاميرا Hikvision DS-2CD2T86G2H-IS2U/SL هي كاميرا بولت شبكية بدقة 8 ميجابكسل 4K (3840 × 2160) بعدسة ثابتة 2.8 مم وزاوية رؤية أفقية 105 درجات. تناسب محيط الفلل ومداخل البيوت والمحلات ومواقف السيارات في الكويت حيث تريد تفاصيل دقيقة وردعاً فعلياً للمتسللين.\n\nمستشعر 1/1.8 بوصة مع فتحة F1.0 يعطي صورة ملونة حتى 0.0008 لوكس، وفي الظلام التام تعمل الأشعة تحت الحمراء بمدى يصل إلى 60 متراً. تقنية WDR بقوة 120 dB تساعد أمام الإضاءة الخلفية.\n\nبتقنية AcuSense تميز الإنسان والمركبة، وعند الرصد تشغّل ضوءاً أبيض وامضاً وإنذاراً صوتياً قوياً من السماعة المدمجة. فيها ميكروفونان مدمجان للتحدث في الاتجاهين، ومنافذ صوت وإنذار، مع عبور الخط والتسلل ودخول المنطقة والخروج منها والتقاط الوجوه. الهيكل مصنف IP67 ويعمل من -30 إلى 60 درجة مئوية.\n\nتحتاج كيبل PoE من نوع 802.3at أو محول 12 فولت، وتسجل على NVR يدعم 4K أو بطاقة microSD حتى 512 جيجابايت، مع تطبيق Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2T86G2H-IS2U/SL is an 8 MP 4K (3840 × 2160) bullet network camera with a fixed 2.8 mm lens and a 105° horizontal view. It suits villa perimeters, home and shop entrances and car parks where you want detail and active deterrence.\n\nA 1/1.8\" sensor and F1.0 lens give colour down to 0.0008 lux, and IR covers up to 60 m in total darkness. 120 dB WDR handles backlight.\n\nAcuSense separates humans and vehicles, and on detection it flashes a white strobe and plays a loud warning from the built-in speaker. Two built-in microphones give two-way audio, with audio and alarm I/O, line crossing, intrusion, region entrance/exit and face capture. The housing is IP67 rated for -30 °C to 60 °C.\n\nIt needs 802.3at PoE or 12 VDC, records to a 4K-capable NVR or a microSD card up to 512 GB, and works with Hik-Connect.",
+  "highlights_ar": [
+    "دقة 4K (8 ميجابكسل) بعدسة 2.8 مم وزاوية 105°",
+    "فتحة F1.0 وأشعة IR حتى 60 متراً",
+    "ضوء أبيض وامض وإنذار صوتي عند الرصد",
+    "صوت باتجاهين بميكروفونين وسماعة",
+    "تمييز الإنسان والمركبة AcuSense مع التقاط الوجوه",
+    "IP67، PoE 802.3at أو 12 فولت"
+  ],
+  "highlights_en": [
+    "4K (8 MP), 2.8 mm lens, 105° view",
+    "F1.0, IR up to 60 m",
+    "White strobe and audible warning",
+    "Two-way audio with dual mics and speaker",
+    "AcuSense human/vehicle detection, face capture",
+    "IP67, 802.3at PoE or 12 VDC"
+  ],
+  "specs": {
+    "resolution_mp": 8,
+    "form_factor": "bullet",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "105°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "ir"
+    ],
+    "night_range_m": 60,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "two_way",
+    "active_deterrence": true,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "صورة ملونة في الإضاءة الخافتة حتى 0.0008 لوكس، وفي الظلام التام أبيض وأسود بالأشعة تحت الحمراء حتى 60 متراً.",
+      "question_en": "What is the night range?",
+      "answer_en": "Colour down to 0.0008 lux; in total darkness black and white with IR up to 60 m."
+    },
+    {
+      "question_ar": "ما فائدة الضوء الوامض والصافرة؟",
+      "answer_ar": "عند رصد شخص أو مركبة تشغّل الكاميرا ضوءاً أبيض وامضاً وإنذاراً صوتياً لإبعاده.",
+      "question_en": "What do the strobe and siren do?",
+      "answer_en": "On human or vehicle detection it flashes white light and sounds a warning."
+    },
+    {
+      "question_ar": "هل تعمل بدون جهاز تسجيل NVR؟",
+      "answer_ar": "نعم، تسجل على بطاقة microSD حتى 512 جيجابايت. لعدة كاميرات 4K يُفضّل NVR يدعم 8 ميجا.",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Yes, to microSD up to 512 GB; for several 4K cameras use an 8 MP-capable NVR."
+    },
+    {
+      "question_ar": "هل تحتاج إلى محول كهرباء؟",
+      "answer_ar": "تحتاج سويتش أو NVR يدعم PoE من نوع 802.3at، أو محول 12 فولت.",
+      "question_en": "Do I need a power adapter?",
+      "answer_en": "It needs 802.3at PoE or a 12 VDC adapter."
+    }
+  ],
+  "seo_title_ar": "كاميرا بولت 4K وإنذار DS-2CD2T86G2H-IS2U/SL",
+  "seo_title_en": "Hikvision DS-2CD2T86G2H-IS2U/SL 8MP Strobe Bullet",
+  "seo_description_ar": "كاميرا هيكفيجن بولت 4K بعدسة 2.8 مم F1.0، أشعة IR حتى 60 م، ضوء وامض وإنذار صوتي، صوت باتجاهين، تمييز الإنسان والمركبة، IP67.",
+  "seo_description_en": "Hikvision DS-2CD2T86G2H-IS2U/SL 4K bullet, 2.8 mm F1.0, IR up to 60 m, strobe and audible warning, two-way audio, AcuSense, IP67.",
+  "mpn": "DS-2CD2T86G2H-IS2U/SL",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000070236/DS-2CD2T86G2H-IS2U_SLRB_Datasheet_20240517.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000070236/DS-2CD2T86G2H-IS2U_SLRB_Datasheet_20240517.pdf",
+    "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2t86g2h-is2u-s-l--rb-/"
+  ],
+  "notes": "Specs from the official DS-2CD2T86G2H-IS2U/S(L)(RB) family datasheet dated 2024-05-17, which lists DS-2CD2T86G2H-IS2U/SL(2.8mm). FOV for 2.8 mm. The sheet does not claim DarkFighter, so night_technologies is IR only. PoE max 17 W per the PDF (product page reportedly says 18 W)."
+}

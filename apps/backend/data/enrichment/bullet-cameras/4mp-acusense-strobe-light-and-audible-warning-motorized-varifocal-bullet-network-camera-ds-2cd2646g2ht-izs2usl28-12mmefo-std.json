@@ -1,0 +1,89 @@
+{
+  "handle": "4mp-acusense-strobe-light-and-audible-warning-motorized-varifocal-bullet-network-camera-ds-2cd2646g2ht-izs2usl28-12mmefo-std",
+  "title_ar": "كاميرا بولت 4 ميجا زووم 2.8-12 مم بفلاش وإنذار صوتي Hikvision DS-2CD2646G2HT-IZS2U/SL",
+  "title_en": "Hikvision DS-2CD2646G2HT-IZS2U/SL 4 MP AcuSense Strobe & Audible Warning Varifocal Bullet (2.8-12 mm)",
+  "subtitle_ar": "زووم بمحرك وفلاش أبيض وإنذار صوتي حتى 120 dB مع صوت باتجاهين وأشعة IR حتى 60 متراً",
+  "subtitle_en": "Motorized zoom, white strobe, alarm up to 120 dB, two-way audio and IR up to 60 m",
+  "description_ar": "كاميرا Hikvision DS-2CD2646G2HT-IZS2U/SL هي كاميرا بولت شبكية (IP) بدقة 4 ميجابكسل (2688 × 1520) بعدسة متغيرة بمحرك من 2.8 إلى 12 مم وزاوية أفقية من 105.4° إلى 34.3°. تجمع بين المراقبة والردع: عند رصد شخص أو مركبة تشغّل فلاشاً أبيض وتطلق إنذاراً من سماعة مدمجة تصل إلى 120 dB على بعد 10 سم.\n\nفتحة العدسة F1.28 تعطي صورة ملونة في الإضاءة الضعيفة حتى 0.001 لوكس، وفي الظلام التام تعمل الأشعة تحت الحمراء الذكية بمدى يصل إلى 60 متراً. تقنية WDR بقوة 120 dB تعالج الإضاءة الخلفية.\n\nتعتمد على AcuSense لتمييز الإنسان والمركبة، مع عبور الخط والتسلل ودخول المنطقة والخروج منها والتقاط الوجوه. فيها ميكروفونان وسماعة للتحدث مع الزائر عبر التطبيق. هيكلها معدني IP67 وIK10، مناسبة لمداخل الفلل والمحلات والمخازن في الكويت.\n\nتعمل بكيبل PoE (802.3at) أو محول 12 فولت، وتسجل على NVR أو بطاقة microSD حتى 512 جيجابايت، مع تطبيق Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2646G2HT-IZS2U/SL is a 4 MP (2688 × 1520) bullet network camera with a 2.8-12 mm motorized varifocal lens and a 105.4° to 34.3° horizontal view. It watches and deters: on detecting a person or vehicle it can fire a white strobe and sound an alarm from a built-in speaker rated up to 120 dB at 10 cm.\n\nAn F1.28 lens keeps colour down to 0.001 lux, and smart IR reaches up to 60 m in darkness. 120 dB WDR handles backlight.\n\nAcuSense classifies humans and vehicles, with line crossing, intrusion, region entrance/exit and face capture. Two microphones and a speaker give two-way audio. The metal housing is rated IP67 and IK10, suiting villa entrances, shops and stores.\n\nPower it by PoE (802.3at) or 12 VDC, record to an NVR or microSD up to 512 GB, and use Hik-Connect.",
+  "highlights_ar": [
+    "دقة 4 ميجابكسل بعدسة زووم بمحرك 2.8-12 مم",
+    "فلاش أبيض وإنذار صوتي حتى 120 dB",
+    "صوت باتجاهين: ميكروفونان وسماعة مدمجة",
+    "أشعة IR ذكية حتى 60 متراً",
+    "AcuSense مع حماية المحيط والتقاط الوجوه",
+    "هيكل معدني IP67 وIK10، PoE أو 12 فولت"
+  ],
+  "highlights_en": [
+    "4 MP with 2.8-12 mm motorized lens",
+    "White strobe and audible warning up to 120 dB",
+    "Two-way audio: two mics and a speaker",
+    "Smart IR up to 60 m",
+    "AcuSense, perimeter protection, face capture",
+    "Metal IP67/IK10 housing; PoE or 12 VDC"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "form_factor": "bullet",
+    "lens_type": "varifocal_motorized",
+    "focal_length": "2.8-12 mm",
+    "field_of_view": "105.4° to 34.3°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "ir"
+    ],
+    "night_range_m": 60,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "two_way",
+    "active_deterrence": true,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, IK10",
+    "vandal_proof": true,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "كيف تردع المتسلل؟",
+      "answer_ar": "عند رصد إنسان أو مركبة في المنطقة المحددة تشغّل فلاشاً أبيض وإنذاراً صوتياً، وترسل تنبيهاً للتطبيق.",
+      "question_en": "How does it deter intruders?",
+      "answer_en": "When a person or vehicle enters a set zone it fires a white strobe and a sound alarm, and sends an app alert."
+    },
+    {
+      "question_ar": "هل أقدر أتكلم مع الزائر؟",
+      "answer_ar": "نعم، فيها ميكروفونان وسماعة مدمجة للتحدث عبر Hik-Connect.",
+      "question_en": "Can I talk to visitors?",
+      "answer_en": "Yes, two built-in microphones and a speaker give two-way audio via Hik-Connect."
+    },
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "الأشعة تحت الحمراء حتى 60 متراً، والصورة ملونة في الإضاءة الضعيفة حتى 0.001 لوكس.",
+      "question_en": "What is the night range?",
+      "answer_en": "IR up to 60 m; colour down to 0.001 lux in low light."
+    },
+    {
+      "question_ar": "هل أقدر أغيّر الزووم بعد التركيب؟",
+      "answer_ar": "نعم، العدسة بمحرك من 2.8 إلى 12 مم وتُضبط عن بعد.",
+      "question_en": "Can I change the zoom later?",
+      "answer_en": "Yes, the 2.8-12 mm motorized lens is adjusted remotely."
+    }
+  ],
+  "seo_title_ar": "كاميرا بولت 4 ميجا بفلاش هيكفيجن DS-2CD2646G2HT-IZS2U/SL",
+  "seo_title_en": "Hikvision DS-2CD2646G2HT-IZS2U/SL 4MP Strobe Bullet",
+  "seo_description_ar": "كاميرا بولت 4 ميجا من Hikvision بعدسة زووم 2.8-12 مم وفلاش وإنذار صوتي وصوت باتجاهين، أشعة IR حتى 60 م، تمييز الإنسان والمركبة، IP67 وIK10.",
+  "seo_description_en": "Hikvision DS-2CD2646G2HT-IZS2U/SL 4MP bullet: 2.8-12 mm motorized zoom, white strobe and siren, two-way audio, IR up to 60 m, AcuSense, IP67/IK10.",
+  "mpn": "DS-2CD2646G2HT-IZS2U/SL",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000070216/DS-2CD2646G2HT-IZS2U_SLRB_Datasheet_20240517.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000070216/DS-2CD2646G2HT-IZS2U_SLRB_Datasheet_20240517.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2646G2HT-IZS2U/S(L)(RB) family datasheet dated 2024-05-17; /SL = white strobe, /SRB = red/blue. The sheet does not use DarkFighter or ColorVu branding, so night_technologies is IR only. Store suffix eF/O-STD is a version/packaging code."
+}

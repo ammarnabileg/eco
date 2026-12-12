@@ -1,0 +1,91 @@
+{
+  "handle": "6-mp-acusense-strobe-light-and-audible-warning-smart-hybrid-light-motorized-varifocal-bullet-network-camera-ds-2cd2663g2-lizs2usl28-12mm",
+  "title_ar": "كاميرا بولت 6 ميجا زوم آلي 2.8-12 مم بضوء وامض وإنذار Hikvision DS-2CD2663G2-LIZS2U/SL",
+  "title_en": "Hikvision DS-2CD2663G2-LIZS2U/SL 6 MP Strobe & Audible Warning Hybrid Light Varifocal Bullet",
+  "subtitle_ar": "6 ميجا مع زوم آلي وإضاءة هجينة حتى 60 متراً وضوء وامض وإنذار صوتي وصوت باتجاهين",
+  "subtitle_en": "6 MP, motorized zoom, hybrid light up to 60 m, strobe, audible warning and two-way audio",
+  "description_ar": "كاميرا Hikvision DS-2CD2663G2-LIZS2U/SL هي كاميرا بولت شبكية بدقة 6 ميجابكسل (3200 × 1800) بعدسة متغيرة آلية من 2.8 إلى 12 مم، وزاوية رؤية أفقية من 102.3 إلى 35 درجة. يُضبط الزوم والتركيز عن بُعد بعد التركيب، لذا تناسب الأسوار ومواقف السيارات ومداخل الفلل والمحلات والمستودعات في الكويت.\n\nالإضاءة الهجينة الذكية تجمع الأشعة تحت الحمراء والضوء الأبيض بمدى يصل إلى 60 متراً، مع ثلاثة أوضاع: أبيض وأسود هادئ، أو صورة ملونة بالضوء الأبيض، أو التحول للون عند الرصد. تقنية WDR بقوة 120 dB تساعد أمام الإضاءة الخلفية.\n\nبتقنية AcuSense تميز الإنسان والمركبة، وعند عبور الخط أو التسلل تستطيع تشغيل ضوء أبيض وامض وإنذار صوتي من السماعة المدمجة. فيها ميكروفونان وسماعة للتحدث في الاتجاهين، ومنفذ إنذار. الهيكل مصنف IP67 ومقاوم للصدمات IK10، ويعمل من -30 إلى 60 درجة مئوية.\n\nتحتاج كيبل PoE من نوع 802.3at أو محول 12 فولت، وتسجل على NVR من Hikvision أو بطاقة microSD حتى 512 جيجابايت، مع تطبيق Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2663G2-LIZS2U/SL is a 6 MP (3200 × 1800) bullet network camera with a motorized 2.8-12 mm lens and a 102.3° to 35° horizontal view. Zoom and focus are set remotely, which suits fences, car parks, villa and shop entrances and warehouses.\n\nSmart Hybrid Light combines IR and white light up to 60 m with three modes: discreet black and white, full colour, or switching to colour on detection. 120 dB WDR handles backlight.\n\nAcuSense separates humans and vehicles, and on line crossing or intrusion it can trigger a white strobe and an audible warning from the built-in speaker. Dual microphones and a speaker give two-way audio, plus an alarm I/O. The housing is IP67 and IK10 rated for -30 °C to 60 °C.\n\nIt needs 802.3at PoE or 12 VDC, records to a Hikvision NVR or a microSD card up to 512 GB, and works with Hik-Connect.",
+  "highlights_ar": [
+    "دقة 6 ميجابكسل بعدسة آلية 2.8-12 مم",
+    "إضاءة هجينة (IR وضوء أبيض) حتى 60 متراً",
+    "ضوء أبيض وامض وإنذار صوتي لردع المتسللين",
+    "صوت باتجاهين بميكروفونين وسماعة",
+    "تمييز الإنسان والمركبة مع عبور الخط والتسلل",
+    "هيكل IP67 ومقاوم للصدمات IK10"
+  ],
+  "highlights_en": [
+    "6 MP with motorized 2.8-12 mm lens",
+    "Smart Hybrid Light (IR + white) up to 60 m",
+    "White strobe and audible warning",
+    "Two-way audio with dual mics and speaker",
+    "Human/vehicle line crossing and intrusion",
+    "IP67 and IK10 housing"
+  ],
+  "specs": {
+    "resolution_mp": 6,
+    "form_factor": "bullet",
+    "lens_type": "varifocal_motorized",
+    "focal_length": "2.8-12 mm",
+    "field_of_view": "102.3° to 35°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "smart_hybrid",
+      "ir"
+    ],
+    "night_range_m": 60,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "two_way",
+    "active_deterrence": true,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, IK10",
+    "vandal_proof": true,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "ما فائدة الضوء الوامض والصافرة؟",
+      "answer_ar": "عند رصد شخص أو مركبة يعبر الخط أو يدخل المنطقة تشغّل الكاميرا ضوءاً أبيض وامضاً وإنذاراً صوتياً لإبعاده.",
+      "question_en": "What do the strobe and siren do?",
+      "answer_en": "When a person or vehicle crosses the line or enters the zone, the camera flashes white light and sounds a warning."
+    },
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "الإضاءة الهجينة تصل حتى 60 متراً، بالأشعة تحت الحمراء أو بالضوء الأبيض لصورة ملونة.",
+      "question_en": "What is the night range?",
+      "answer_en": "Up to 60 m with IR or white light for colour."
+    },
+    {
+      "question_ar": "هل أستطيع التحدث عبر الكاميرا؟",
+      "answer_ar": "نعم، فيها ميكروفونان وسماعة مدمجة للتحدث في الاتجاهين من التطبيق.",
+      "question_en": "Can I talk through it?",
+      "answer_en": "Yes, dual microphones and a built-in speaker give two-way audio."
+    },
+    {
+      "question_ar": "هل تحتاج إلى محول كهرباء؟",
+      "answer_ar": "تحتاج سويتش أو NVR يدعم PoE من نوع 802.3at، أو محول 12 فولت.",
+      "question_en": "Do I need a power adapter?",
+      "answer_en": "It needs 802.3at PoE or a 12 VDC adapter."
+    }
+  ],
+  "seo_title_ar": "كاميرا بولت 6 ميجا زوم وإنذار DS-2CD2663G2-LIZS2U/SL",
+  "seo_title_en": "Hikvision DS-2CD2663G2-LIZS2U/SL 6MP Strobe Bullet",
+  "seo_description_ar": "كاميرا هيكفيجن بولت 6 ميجا بعدسة آلية 2.8-12 مم، إضاءة هجينة حتى 60 م، ضوء وامض وإنذار صوتي، صوت باتجاهين، IP67 وIK10 متوفرة في الكويت.",
+  "seo_description_en": "Hikvision 6MP bullet, motorized 2.8-12 mm, hybrid light up to 60 m, strobe and audible warning, two-way audio, IP67, IK10, PoE.",
+  "mpn": "DS-2CD2663G2-LIZS2U/SL",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000074669/DS-2CD2663G2-LIZS2U_SLRB_Datasheet_20250704.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000074669/DS-2CD2663G2-LIZS2U_SLRB_Datasheet_20250704.pdf",
+    "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2663g2-lizs2u-sl/"
+  ],
+  "notes": "Specs from the official DS-2CD2663G2-LIZS2U/S(L)(RB) family datasheet dated 2025-07-04, which lists DS-2CD2663G2-LIZS2U/SL(2.8-12mm). 'face' in ai_features is face detection (smart event), not face capture; perimeter is line crossing and intrusion only. Colour min. illumination 0.005 lux @ F1.6."
+}
