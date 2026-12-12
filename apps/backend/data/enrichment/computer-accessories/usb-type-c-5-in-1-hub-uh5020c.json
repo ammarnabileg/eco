@@ -1,0 +1,65 @@
+{
+  "handle": "usb-type-c-5-in-1-hub-uh5020c",
+  "title_ar": "موزع USB-C خماسي مع HDMI 4K وشحن 100 واط و3 منافذ USB TP-Link UH5020C",
+  "title_en": "TP-Link UH5020C USB Type-C 5-in-1 Hub (4K HDMI, 100W PD, 3x USB)",
+  "subtitle_ar": "شاشة 4K وشحن 100 واط وثلاثة منافذ USB بسرعة 5 جيجابت بتصميم يحفظ الوصلة",
+  "subtitle_en": "4K display, 100 W charging and three 5 Gbps USB ports in a self-storing design",
+  "description_ar": "TP-Link UH5020C موزع USB-C يحوّل منفذاً واحداً إلى خمسة: HDMI بدقة 4K عند 60 هرتز، ومنفذ شحن Power Delivery حتى 100 واط، ومنفذ USB-C للبيانات، ومنفذا USB-A، وكل منافذ البيانات بسرعة 5 جيجابت (USB 3.0).\n\nمفيد لمن يعمل على لابتوب نحيف ويحتاج توصيل شاشة وفلاش وهارد خارجي وماوس في نفس الوقت مع شحن الجهاز، سواء في المكتب أو البيت أو الجامعة. تصميمه يخزّن الوصلة داخل الجسم لحمايتها وسهولة حملها، وهيكله من الألمنيوم مع كيبل مضفر بطول 180 ملم.\n\nلا يحتاج تعريفات على macOS وWindows 11/10/8.1/8/7 وLinux وiPadOS وiOS وAndroid وChrome OS، ويعمل أيضاً مع أجهزة Nintendo حسب TP-Link. منافذ USB 3.0 متوافقة مع أجهزة USB 2.0 و1.1. لإخراج الصورة يجب أن يدعم منفذ USB-C في جهازك إخراج الفيديو، وللشحن الكامل استخدم شاحن USB-C مناسب.",
+  "description_en": "The TP-Link UH5020C turns one USB-C port into five: HDMI at 4K 60 Hz, a Power Delivery input passing up to 100 W, one USB-C data port and two USB-A ports, all data ports at 5 Gbps (USB 3.0).\n\nIt helps anyone on a thin laptop who needs a monitor, flash drive, external disk and mouse connected while charging, at the office, home or university. The connector stores inside the body for protection and portability, with an aluminium case and 180 mm braided cable.\n\nNo drivers are needed on macOS, Windows 11/10/8.1/8/7, Linux, iPadOS, iOS, Android and Chrome OS, and TP-Link lists Nintendo support too. The USB 3.0 ports work with USB 2.0/1.1 devices. Video output requires a USB-C port that carries video, and full charging needs a suitable USB-C charger.",
+  "highlights_ar": [
+    "HDMI بدقة 4K عند 60 هرتز",
+    "شحن PD حتى 100 واط",
+    "منفذ USB-C ومنفذا USB-A بسرعة 5 جيجابت",
+    "تصميم يحفظ الوصلة داخل الجسم",
+    "هيكل ألمنيوم وكيبل مضفر"
+  ],
+  "highlights_en": [
+    "HDMI up to 4K 60 Hz",
+    "Up to 100 W PD pass-through",
+    "1 USB-C + 2 USB-A at 5 Gbps",
+    "Self-storing connector design",
+    "Aluminium case, braided cable"
+  ],
+  "specs": {
+    "connector": "usb_c",
+    "ports_count": 5,
+    "ports": [
+      "hdmi",
+      "usb_a",
+      "usb_c",
+      "pd"
+    ],
+    "max_video": "4K@60Hz",
+    "pd_watts": 100
+  },
+  "faq": [
+    {
+      "question_ar": "كم جهاز USB أقدر أوصل؟",
+      "answer_ar": "ثلاثة: منفذ USB-C ومنفذا USB-A للبيانات بسرعة 5 جيجابت.",
+      "question_en": "How many USB devices can I connect?",
+      "answer_en": "Three: one USB-C and two USB-A data ports at 5 Gbps."
+    },
+    {
+      "question_ar": "هل منفذ USB-C الإضافي يشحن اللابتوب؟",
+      "answer_ar": "الشحن يتم عبر منفذ PD المخصص حتى 100 واط، ومنفذ USB-C الآخر للبيانات.",
+      "question_en": "Does the extra USB-C port charge the laptop?",
+      "answer_en": "Charging goes through the dedicated PD port (up to 100 W); the other USB-C port is for data."
+    },
+    {
+      "question_ar": "هل يعمل مع الآيباد؟",
+      "answer_ar": "يدعم iPadOS حسب TP-Link، بشرط أن يكون المنفذ USB-C.",
+      "question_en": "Does it work with an iPad?",
+      "answer_en": "TP-Link lists iPadOS support for USB-C iPads."
+    }
+  ],
+  "seo_title_ar": "موزع USB-C خماسي TP-Link UH5020C مع HDMI 4K",
+  "seo_title_en": "TP-Link UH5020C USB-C 5-in-1 Hub, 4K HDMI, 100W PD",
+  "seo_description_ar": "موزع TP-Link UH5020C خماسي: HDMI بدقة 4K عند 60 هرتز، شحن PD حتى 100 واط، منفذ USB-C ومنفذا USB-A بسرعة 5 جيجابت، هيكل ألمنيوم.",
+  "seo_description_en": "TP-Link UH5020C USB-C 5-in-1 hub: 4K 60 Hz HDMI, 100 W Power Delivery, one USB-C and two USB-A 5 Gbps ports, self-storing aluminium design.",
+  "mpn": "UH5020C",
+  "source_url": "https://www.tp-link.com/ae/home-networking/usb-c-hub-and-converter/uh5020c/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/usb-c-hub-and-converter/uh5020c/"
+  ],
+  "notes": "Specs from the official TP-Link UAE page."
+}

@@ -1,0 +1,89 @@
+{
+  "handle": "8-mp-acusense-ptrz-varifocal-dome-network-camera-ds-2cd2786g2h-iptrzs28-12mm",
+  "title_ar": "كاميرا دوم 8 ميجا 4K AcuSense بتحريك PTRZ وزووم 2.8-12 مم Hikvision DS-2CD2786G2H-IPTRZS",
+  "title_en": "Hikvision DS-2CD2786G2H-IPTRZS 8 MP 4K AcuSense PTRZ Varifocal Dome Camera (2.8-12 mm)",
+  "subtitle_ar": "دقة 4K مع توجيه وزووم بمحرك عن بُعد، وأشعة IR حتى 40 متراً",
+  "subtitle_en": "4K resolution with remote motorized aiming and zoom, plus IR up to 40 m",
+  "description_ar": "Hikvision DS-2CD2786G2H-IPTRZS كاميرا دوم بدقة 8 ميجابكسل 4K (3840 × 2160) لمن يريد تفاصيل عالية مع مرونة في التوجيه. تدعم PTRZ: تحريك أفقي حتى 350 درجة وإمالة حتى 85 درجة وتدوير حتى 350 درجة وزووم، كلها بمحرك من البرنامج، فلا حاجة لسلم كلما أردت تعديل الزاوية. العدسة 2.8-12 مم بزاوية أفقية من 112.3 إلى 41.2 درجة.\n\nفي الإضاءة الضعيفة تعطي ألواناً حتى 0.0008 لوكس بفتحة F1.2 ومستشعر 1/1.8 بوصة، وفي الظلام الكامل تعمل الأشعة تحت الحمراء حتى 40 متراً.\n\nتقنية AcuSense تصنف الإنسان والمركبة لتقليل الإنذارات الكاذبة، مع عبور الخط والتسلل ودخول المنطقة والخروج منها والتقاط الوجوه. مناسبة لمداخل المجمعات ومواقف السيارات والمخازن.\n\nالهيكل IP66 وIK10. تعمل بـPoE بمعيار 802.3at (حتى 15 واط) أو محول 12 فولت، وفيها microSD حتى 512 جيجابايت ومنافذ صوت وإنذار، وتعمل مع NVR يدعم 4K وتطبيق Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2786G2H-IPTRZS is an 8 MP 4K (3840 × 2160) dome for high detail with flexible aiming. PTRZ gives motorized pan up to 350°, tilt up to 85°, rotate up to 350° and zoom from software, so no ladder is needed to change the view. The 2.8-12 mm lens covers 112.3° to 41.2°.\n\nIn low light it keeps colour down to 0.0008 lux with F1.2 and a 1/1.8\" sensor; IR covers up to 40 m in darkness.\n\nAcuSense classifies humans and vehicles to cut false alarms, with line crossing, intrusion, region entrance/exit and face capture. It suits compound entrances, car parks and warehouses.\n\nThe housing is IP66 and IK10. Power is 802.3at PoE (up to 15 W) or 12 VDC, with microSD up to 512 GB, audio/alarm terminals, a 4K NVR and Hik-Connect.",
+  "highlights_ar": [
+    "دقة 8 ميجابكسل 4K",
+    "PTRZ: تحريك وإمالة وتدوير وزووم بمحرك",
+    "عدسة 2.8-12 مم بزاوية 112.3° إلى 41.2°",
+    "ألوان حتى 0.0008 لوكس وأشعة IR حتى 40 متراً",
+    "AcuSense لتمييز الإنسان والمركبة والتقاط الوجوه",
+    "IP66 وIK10 وPoE+ أو 12 فولت"
+  ],
+  "highlights_en": [
+    "8 MP 4K",
+    "PTRZ motorized pan, tilt, rotate and zoom",
+    "2.8-12 mm, 112.3° to 41.2°",
+    "Colour to 0.0008 lux, IR up to 40 m",
+    "AcuSense human/vehicle and face capture",
+    "IP66, IK10, PoE+ or 12 VDC"
+  ],
+  "specs": {
+    "resolution_mp": 8,
+    "form_factor": "dome",
+    "lens_type": "varifocal_motorized",
+    "focal_length": "2.8-12 mm",
+    "field_of_view": "112.3° to 41.2°",
+    "night_technologies": [
+      "darkfighter",
+      "ir"
+    ],
+    "night_range_m": 40,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP66",
+    "vandal_proof": true,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل تلاحق الأشخاص تلقائياً؟",
+      "answer_ar": "لا، التحريك والزووم لضبط الزاوية عن بُعد (PTRZ)، وليست كاميرا PTZ بتتبع تلقائي.",
+      "question_en": "Does it follow people automatically?",
+      "answer_en": "No. PTRZ is for remote aiming and zoom; it is not an auto-tracking PTZ."
+    },
+    {
+      "question_ar": "كم مدى الرؤية الليلية؟",
+      "answer_ar": "حتى 40 متراً بالأشعة تحت الحمراء، والصورة ملونة حتى 0.0008 لوكس.",
+      "question_en": "What is the night range?",
+      "answer_en": "Up to 40 m with IR; colour is kept down to 0.0008 lux."
+    },
+    {
+      "question_ar": "هل تسجل صوتاً؟",
+      "answer_ar": "ليس فيها ميكروفون مدمج حسب الداتاشيت، لكن فيها مدخل ومخرج صوت لتوصيل ميكروفون أو سماعة.",
+      "question_en": "Does it record audio?",
+      "answer_en": "No built-in mic per the datasheet, but it has audio line in/out for external devices."
+    },
+    {
+      "question_ar": "أي PoE تحتاج؟",
+      "answer_ar": "802.3at الفئة 4 (حتى 15 واط)، أو محول 12 فولت.",
+      "question_en": "Which PoE does it need?",
+      "answer_en": "802.3at Class 4 (up to 15 W), or 12 VDC."
+    }
+  ],
+  "seo_title_ar": "كاميرا دوم 4K PTRZ هيكفيجن DS-2CD2786G2H-IPTRZS",
+  "seo_title_en": "Hikvision DS-2CD2786G2H-IPTRZS 8MP 4K PTRZ Dome Camera",
+  "seo_description_ar": "كاميرا دوم Hikvision بدقة 4K وتحريك PTRZ وزووم 2.8-12 مم، أشعة IR حتى 40 م، تمييز الإنسان والمركبة AcuSense، حماية IP66 وIK10، تعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD2786G2H-IPTRZS 8MP 4K dome: motorized pan/tilt/rotate/zoom 2.8-12 mm, IR up to 40 m, AcuSense human/vehicle detection, IP66, IK10.",
+  "mpn": "DS-2CD2786G2H-IPTRZS",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000072141/DS-2CD2786G2H-IPTRZS_Datasheet_20240529.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000072141/DS-2CD2786G2H-IPTRZS_Datasheet_20240529.pdf",
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000072141/DS-2CD2786G2H-IPTRZS_Datasheet_20260629.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2786G2H-IPTRZS datasheet dated 2024-05-29 (assets.hikvision.com, WebFetch + pdftotext). It lists 130 dB WDR and 'DarkFighterS'; a newer 2026-06-29 revision exists (URL in sources) but returned HTTP 403 and could not be read. Search snippets suggest the newer sheet may list 120 dB WDR, so wdr_db is left out until verified. Audio key left out: line in/out only, no built-in mic. IP66."
+}

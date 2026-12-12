@@ -1,0 +1,73 @@
+{
+  "handle": "4g-lte-mobile-wi-fi-m7005-1",
+  "title_ar": "جهاز واي فاي متنقل 4G LTE بواي فاي 6 من TP-Link M7005",
+  "title_en": "TP-Link M7005 4G LTE Mobile Wi-Fi with Wi-Fi 6",
+  "subtitle_ar": "إنترنت 4G متنقل لحتى 10 أجهزة، بطارية 2400 mAh حتى 12 ساعة وشحن USB-C",
+  "subtitle_en": "Portable 4G for up to 10 devices, a 2400 mAh battery for up to 12 hours and USB-C charging",
+  "description_ar": "TP-Link M7005 جهاز واي فاي متنقل بحجم الجيب يحوّل شريحة البيانات إلى نقطة اتصال لك ولعائلتك أو زملائك. يدعم 4G LTE بسرعة تنزيل حتى 150 ميجابت/ث ورفع حتى 50 ميجابت/ث، ويشارك الإنترنت لاسلكياً مع ما يصل إلى 10 أجهزة.\n\nالجديد فيه مقارنة بأجهزة MiFi الأقدم أن الواي فاي من الجيل السادس (802.11ax) على تردد 2.4 GHz بسرعة حتى 287 ميجابت/ث مع تشفير WPA3، والبطارية بسعة 2400 mAh تكفي حسب TP-Link حتى 12 ساعة استخدام، أي يوم عمل أو رحلة كاملة. الشحن عبر منفذ USB-C بكيبل مرفق.\n\nفتحة الشريحة على الجانب، فلا تحتاج لفك الغطاء الخلفي لتغيير شريحة Nano SIM، وهذا مريح عند السفر وتبديل الشرائح. ويدعم أيضاً RNDIS، أي يمكن توصيله بلابتوب ويندوز بكيبل USB لاستخدام الإنترنت مباشرة.\n\nمناسب للسفر، والرحلات البرية، والسيارة، والعمل الميداني. الإدارة من تطبيق tpMiFi لتحديد حد البيانات والتحكم في الأجهزة المتصلة وقراءة الرسائل. تأكد أن الشريحة تدعم 4G وغير مقفلة.",
+  "description_en": "TP-Link M7005 is a pocket mobile Wi-Fi that turns a data SIM into a hotspot for you, your family or colleagues. It supports 4G LTE with up to 150 Mbps download and 50 Mbps upload, and shares the connection with up to 10 devices.\n\nCompared with older MiFi units, its Wi-Fi is Wi-Fi 6 (802.11ax) on 2.4 GHz at up to 287 Mbps with WPA3, and its 2400 mAh battery lasts up to 12 hours per TP-Link, enough for a working day or a full trip. It charges over USB-C with the included cable.\n\nThe Nano SIM slot is on the side, so you can swap SIMs without removing the back cover. It also supports RNDIS, so you can plug it into a Windows laptop by USB and go online directly.\n\nIt suits travel, desert trips, the car and fieldwork. Manage it in the tpMiFi app to set data limits, control connected devices and read messages. Make sure your SIM supports 4G and is unlocked.",
+  "highlights_ar": [
+    "4G LTE: تنزيل حتى 150 ورفع حتى 50 ميجابت/ث",
+    "واي فاي 6 على 2.4 GHz حتى 287 ميجابت/ث مع WPA3",
+    "بطارية 2400 mAh حتى 12 ساعة وشحن USB-C",
+    "فتحة شريحة جانبية بدون فك الغطاء",
+    "حتى 10 أجهزة ودعم RNDIS للابتوب"
+  ],
+  "highlights_en": [
+    "4G LTE up to 150 Mbps down / 50 Mbps up",
+    "Wi-Fi 6 on 2.4 GHz up to 287 Mbps with WPA3",
+    "2400 mAh battery, up to 12 hours, USB-C charging",
+    "Side SIM slot, no cover removal",
+    "Up to 10 devices, plus RNDIS USB tethering"
+  ],
+  "specs": {
+    "wifi_standard": "wifi6",
+    "bands": "single",
+    "max_speed_mbps": 287,
+    "internet_connection": [
+      "4g"
+    ],
+    "max_devices": 10,
+    "gaming": false,
+    "poe_powered": false,
+    "vpn": false,
+    "usb_ports": "1× USB-C"
+  },
+  "faq": [
+    {
+      "question_ar": "كم تدوم البطارية؟",
+      "answer_ar": "حتى 12 ساعة حسب TP-Link ببطارية 2400 mAh، وتختلف حسب الاستخدام.",
+      "question_en": "How long does the battery last?",
+      "answer_en": "Up to 12 hours from the 2400 mAh battery per TP-Link; it varies with use."
+    },
+    {
+      "question_ar": "ما الفرق بينه وبين M7000؟",
+      "answer_ar": "M7005 يستخدم واي فاي 6 مع WPA3، وبطارية 2400 mAh حتى 12 ساعة، وشحن USB-C، ويدعم RNDIS، بينما M7000 بواي فاي 4 وبطارية 2000 mAh حتى 8 ساعات.",
+      "question_en": "How does it differ from M7000?",
+      "answer_en": "M7005 has Wi-Fi 6 with WPA3, a 2400 mAh battery for up to 12 hours, USB-C and RNDIS; M7000 uses Wi-Fi 4 with a 2000 mAh battery for up to 8 hours."
+    },
+    {
+      "question_ar": "هل يمكن توصيله باللابتوب بالكيبل؟",
+      "answer_ar": "نعم، يدعم RNDIS مع ويندوز XP حتى 11 عبر USB-C.",
+      "question_en": "Can I connect it to a laptop by cable?",
+      "answer_en": "Yes. It supports RNDIS on Windows XP to 11 over USB-C."
+    },
+    {
+      "question_ar": "كم جهازاً يمكن توصيله؟",
+      "answer_ar": "حتى 10 أجهزة في الوقت نفسه.",
+      "question_en": "How many devices can connect?",
+      "answer_en": "Up to 10 devices at once."
+    }
+  ],
+  "seo_title_ar": "TP-Link M7005 واي فاي متنقل 4G بواي فاي 6",
+  "seo_title_en": "TP-Link M7005 4G LTE Mobile Wi-Fi 6 Hotspot",
+  "seo_description_ar": "جهاز واي فاي متنقل TP-Link M7005 بشريحة 4G حتى 150 ميجابت، واي فاي 6، بطارية 2400 mAh حتى 12 ساعة وشحن USB-C لحتى 10 أجهزة.",
+  "seo_description_en": "TP-Link M7005 4G LTE pocket hotspot: up to 150 Mbps, Wi-Fi 6, 2400 mAh battery for up to 12 hours, USB-C and RNDIS tethering for up to 10 devices.",
+  "mpn": "M7005",
+  "source_url": "https://www.tp-link.com/ae/home-networking/mifi/m7005/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/mifi/m7005/",
+    "https://www.tp-link.com/ae/home-networking/mifi/m7005/#specifications"
+  ],
+  "notes": "Portable MiFi: mounting, wan_speed, lan_ports not applicable. Spec table lists 'External 5V/1A' power supply; the 2400 mAh battery is from the overview. Package content lists no separate battery item. VPN not listed (set false)."
+}

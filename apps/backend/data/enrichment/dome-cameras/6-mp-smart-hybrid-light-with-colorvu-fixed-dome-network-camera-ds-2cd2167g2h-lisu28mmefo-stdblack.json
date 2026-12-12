@@ -1,0 +1,90 @@
+{
+  "handle": "6-mp-smart-hybrid-light-with-colorvu-fixed-dome-network-camera-ds-2cd2167g2h-lisu28mmefo-stdblack",
+  "title_ar": "كاميرا مراقبة دوم 6 ميجا ColorVu إضاءة هجينة مع مايك 2.8 مم Hikvision DS-2CD2167G2H-LISU",
+  "title_en": "Hikvision DS-2CD2167G2H-LISU 6 MP ColorVu Smart Hybrid Light Fixed Dome Camera (2.8 mm)",
+  "subtitle_ar": "صورة ملونة ليلاً بفتحة F1.0 وإضاءة هجينة حتى 30 متراً، مع مايك مدمج",
+  "subtitle_en": "Colour at night through an F1.0 lens, hybrid light up to 30 m and a built-in mic",
+  "description_ar": "كاميرا Hikvision DS-2CD2167G2H-LISU كاميرا دوم ثابتة بدقة 6 ميجابكسل (3200 × 1800) وعدسة 2.8 مم بزاوية أفقية 105.1 درجة، مناسبة لصالات البيوت والمداخل والمحلات والمكاتب حيث تريد رؤية المكان كاملاً من زاوية واحدة.\n\nأبرز ما فيها الرؤية الليلية الملونة: عدسة بفتحة F1.0 مع مستشعر 1/1.8 بوصة وتقنية ColorVu تعطي ألواناً حتى 0.0005 لوكس. والإضاءة الهجينة الذكية تشغّل الأشعة تحت الحمراء عادة، وتحوّل إلى الضوء الأبيض عند رصد حركة فتسجّل المشهد بالألوان، بمدى يصل إلى 30 متراً. وتقنية WDR بقوة 130 dB تتعامل مع الإضاءة الخلفية.\n\nفيها مايك مدمج لتسجيل الصوت مع الفيديو، ومنافذ صوت وإنذار (حرف S). وتصنّف الإنسان والمركبة وتدعم عبور الخط والتسلل ودخول المنطقة والخروج منها والتقاط الوجوه.\n\nمصنفة IP67 وIK10، وتعمل بكيبل شبكة PoE (802.3af) أو محول 12 فولت، مع منفذ microSD حتى 512 جيجابايت وتطبيق Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2167G2H-LISU is a 6 MP (3200 × 1800) fixed dome with a 2.8 mm lens and a 105.1° horizontal view, for living areas, entrances, shops and offices where one camera should see the whole space.\n\nIts strength is colour at night. An F1.0 lens, 1/1.8\" sensor and ColorVu keep colour down to 0.0005 lux. Smart Hybrid Light runs IR normally and switches to white light when motion is detected, so events are recorded in colour, up to 30 m. 130 dB WDR handles backlight.\n\nIt has a built-in microphone plus audio and alarm terminals (the S). It classifies humans and vehicles, with line crossing, intrusion, region entrance/exit and face capture.\n\nRated IP67 and IK10, powered by 802.3af PoE or 12 VDC, with microSD up to 512 GB and Hik-Connect.",
+  "highlights_ar": [
+    "دقة 6 ميجابكسل بعدسة 2.8 مم وزاوية 105.1°",
+    "ColorVu بفتحة F1.0 وألوان حتى 0.0005 لوكس",
+    "إضاءة هجينة ذكية حتى 30 متراً",
+    "مايك مدمج ومنافذ صوت وإنذار",
+    "تمييز الإنسان والمركبة والتقاط الوجوه",
+    "IP67 وIK10 وتعمل بكيبل PoE"
+  ],
+  "highlights_en": [
+    "6 MP, 2.8 mm lens, 105.1° view",
+    "ColorVu with F1.0, colour to 0.0005 lux",
+    "Smart Hybrid Light up to 30 m",
+    "Built-in mic plus audio/alarm terminals",
+    "Human/vehicle classification, face capture",
+    "IP67, IK10, PoE"
+  ],
+  "specs": {
+    "resolution_mp": 6,
+    "form_factor": "dome",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "105.1°",
+    "wdr_db": 130,
+    "night_technologies": [
+      "colorvu",
+      "smart_hybrid"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "mic",
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67",
+    "vandal_proof": true,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل الصورة ملونة في الليل؟",
+      "answer_ar": "نعم، بفضل ColorVu وفتحة F1.0 تبقى ملونة حتى 0.0005 لوكس، ويمكن تشغيل الضوء الأبيض حتى 30 متراً.",
+      "question_en": "Is the image in colour at night?",
+      "answer_en": "Yes. ColorVu and F1.0 keep colour to 0.0005 lux, and white light reaches 30 m."
+    },
+    {
+      "question_ar": "هل يزعج الضوء الأبيض الجيران؟",
+      "answer_ar": "في وضع الإضاءة الهجينة الذكية تعمل الأشعة تحت الحمراء غير المرئية عادة، ولا يشتغل الضوء الأبيض إلا عند رصد حدث.",
+      "question_en": "Will the white light bother neighbours?",
+      "answer_en": "In Smart Hybrid mode it uses invisible IR and only turns on white light when an event is detected."
+    },
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "نعم، فيها مايك مدمج.",
+      "question_en": "Does it record audio?",
+      "answer_en": "Yes, it has a built-in microphone."
+    },
+    {
+      "question_ar": "هل تعمل بدون NVR؟",
+      "answer_ar": "نعم، تسجل على microSD حتى 512 جيجابايت وتُشاهد عبر Hik-Connect.",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Yes, it records to microSD up to 512 GB and works with Hik-Connect."
+    }
+  ],
+  "seo_title_ar": "كاميرا دوم 6 ميجا ملونة ليلاً هيكفيجن DS-2CD2167G2H-LISU",
+  "seo_title_en": "Hikvision DS-2CD2167G2H-LISU 6MP ColorVu Dome Camera",
+  "seo_description_ar": "كاميرا دوم Hikvision بدقة 6 ميجا ورؤية ليلية ملونة ColorVu بفتحة F1.0 وإضاءة هجينة حتى 30 م، مايك مدمج، تمييز الإنسان والمركبة، IP67 وPoE.",
+  "seo_description_en": "Hikvision DS-2CD2167G2H-LISU 6MP dome: ColorVu F1.0 colour night vision, hybrid light up to 30 m, built-in mic, human/vehicle detection, IP67, PoE.",
+  "mpn": "DS-2CD2167G2H-LISU",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000058457/DS-2CD2167G2H-LISU_Datasheet_20240116.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000058457/DS-2CD2167G2H-LISU_Datasheet_20240116.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2167G2H-LI(SU) family datasheet dated 2024-01-16 (assets.hikvision.com, WebFetch + pdftotext). LISU variant values used: built-in mic (-U), audio/alarm terminals (-S). FOV is for the 2.8 mm lens. Store suffix eF/O-STD/BLACK is a packaging/colour code."
+}

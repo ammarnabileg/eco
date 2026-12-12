@@ -1,0 +1,80 @@
+{
+  "handle": "2-mp-acusense-fixed-dome-network-camera-ds-2cd2126g2-isu28mmd",
+  "title_ar": "كاميرا مراقبة دوم 2 ميجا DarkFighter بميكروفون ومنافذ إنذار عدسة 2.8 مم Hikvision DS-2CD2126G2-ISU",
+  "title_en": "Hikvision DS-2CD2126G2-ISU 2 MP AcuSense DarkFighter Dome Camera with Mic (2.8 mm)",
+  "subtitle_ar": "صورة ملونة في إضاءة 0.002 لوكس، ميكروفون مدمج، منافذ صوت وإنذار، وهيكل معدني IP67 وIK10",
+  "subtitle_en": "Colour down to 0.002 lux, built-in mic, audio and alarm I/O, metal IP67/IK10 body",
+  "description_ar": "Hikvision DS-2CD2126G2-ISU كاميرا دوم شبكية (IP) بدقة 2 ميجابكسل (1920 × 1080) من الجيل الأعلى في فئة الـ 2 ميجا، بعدسة 2.8 مم مفتوحة F1.4 وزاوية أفقية 107 درجات. ما يميزها عن الموديلات الأرخص أمران: أداء أفضل في الظلام، ومنافذ توصيل إضافية للمشاريع.\n\nبفضل تقنية DarkFighter تبقى الصورة ملونة حتى إضاءة 0.002 لوكس، أي في شارع أو ممر بإنارة خافتة، ثم تنتقل إلى الأشعة تحت الحمراء بمدى حتى 30 متراً في الظلام التام. وتقنية WDR بقوة 120 dB تعالج الإضاءة الخلفية عند المداخل.\n\nفيها ميكروفون مدمج لتسجيل الصوت مع الفيديو، ومنفذ دخل وخرج صوت لتوصيل سماعة خارجية، ومنفذ دخل وخرج إنذار لربطها بحساسات أو صفارة. تميّز AcuSense الإنسان والمركبة، مع عبور الخط والتسلل ودخول المنطقة والخروج منها والتقاط الوجوه.\n\nالهيكل معدني مصنف IP67 وIK10 ويعمل من -30 إلى 60 درجة. تعمل بكيبل PoE أو محول 12 فولت، وتسجل على microSD حتى 512 جيجابايت أو على NVR، وتُشاهد عبر Hik-Connect. مناسبة للمحلات والمكاتب والعمارات ومداخل الفلل.",
+  "description_en": "The Hikvision DS-2CD2126G2-ISU is a 2 MP (1920 × 1080) dome network camera from the upper tier of Hikvision's 2 MP range, with a 2.8 mm F1.4 lens covering 107°. Two things set it apart from cheaper models: better low-light imaging and extra connections for projects.\n\nPowered-by-DarkFighter keeps colour down to 0.002 lux, such as a dimly lit street or corridor, and IR covers up to 30 m in total darkness. 120 dB WDR handles backlit entrances.\n\nA built-in microphone records audio with video, audio in/out lets you add an external speaker, and alarm in/out connects sensors or a siren. AcuSense classifies humans and vehicles, with line crossing, intrusion, region entrance/exit and face capture.\n\nThe metal body is IP67 and IK10 rated and runs from -30 °C to 60 °C. Power by PoE or 12 VDC, record to microSD up to 512 GB or an NVR, and view on Hik-Connect. It suits shops, offices, buildings and villa entrances.",
+  "highlights_ar": [
+    "دقة 2 ميجابكسل بعدسة 2.8 مم F1.4 وزاوية 107°",
+    "DarkFighter: صورة ملونة حتى 0.002 لوكس، وأشعة IR حتى 30 متراً",
+    "ميكروفون مدمج ومنافذ صوت وإنذار",
+    "AcuSense مع حماية المحيط والتقاط الوجوه",
+    "هيكل معدني IP67 وIK10",
+    "PoE أو 12 فولت، وmicroSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "2 MP, 2.8 mm F1.4 lens, 107° view",
+    "DarkFighter colour down to 0.002 lux, IR up to 30 m",
+    "Built-in mic plus audio and alarm I/O",
+    "AcuSense perimeter protection and face capture",
+    "Metal IP67 and IK10 housing",
+    "PoE or 12 VDC, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 2,
+    "form_factor": "dome",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "107°",
+    "wdr_db": 120,
+    "night_technologies": ["darkfighter", "ir"],
+    "night_range_m": 30,
+    "ai_features": ["human_vehicle", "perimeter", "face"],
+    "audio": "mic",
+    "active_deterrence": false,
+    "power": ["poe", "12v_dc"],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67",
+    "vandal_proof": true,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل الصورة ملونة في الليل؟",
+      "answer_ar": "تبقى ملونة ما دامت هناك إضاءة خفيفة حتى 0.002 لوكس بفضل DarkFighter. في الظلام التام تعمل الأشعة تحت الحمراء حتى 30 متراً بالأبيض والأسود.",
+      "question_en": "Is the picture in colour at night?",
+      "answer_en": "Yes while there is some light, down to 0.002 lux with DarkFighter. In total darkness IR covers up to 30 m in black and white."
+    },
+    {
+      "question_ar": "هل تسجل الصوت؟ وهل أستطيع التحدث من خلالها؟",
+      "answer_ar": "فيها ميكروفون مدمج يسجل الصوت. لا توجد سماعة مدمجة، لكن منفذ خرج الصوت يسمح بتوصيل سماعة خارجية.",
+      "question_en": "Does it record audio, and can I talk through it?",
+      "answer_en": "It has a built-in mic. There is no built-in speaker, but the audio-out port takes an external speaker."
+    },
+    {
+      "question_ar": "هل تتحمل الضرب والعبث؟",
+      "answer_ar": "نعم، مصنفة IK10 لمقاومة التخريب وIP67 ضد الماء والغبار.",
+      "question_en": "Is it vandal resistant?",
+      "answer_en": "Yes, it is IK10 rated, and IP67 against water and dust."
+    },
+    {
+      "question_ar": "هل تعمل بدون NVR؟",
+      "answer_ar": "نعم، تسجل على بطاقة microSD حتى 512 جيجابايت. ولعدة كاميرات يُفضّل NVR مع قرص صلب.",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Yes, it records to microSD up to 512 GB. For several cameras an NVR with a hard drive is better."
+    }
+  ],
+  "seo_title_ar": "كاميرا دوم 2 ميجا بميكروفون Hikvision DS-2CD2126G2-ISU",
+  "seo_title_en": "Hikvision DS-2CD2126G2-ISU 2MP DarkFighter Dome Camera",
+  "seo_description_ar": "كاميرا دوم 2 ميجا من Hikvision بتقنية DarkFighter وAcuSense، ميكروفون مدمج ومنافذ إنذار، أشعة IR حتى 30 م، هيكل معدني IP67 وIK10، PoE.",
+  "seo_description_en": "Hikvision DS-2CD2126G2-ISU 2MP dome: DarkFighter low light, AcuSense, built-in mic, audio/alarm I/O, 30 m IR, IP67 and IK10 metal body, PoE.",
+  "mpn": "DS-2CD2126G2-ISU",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/sm000064595/DS-2CD2126G2-ISU_Datasheet_20260525.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000064595/DS-2CD2126G2-ISU_Datasheet_20260525.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2126G2-I(SU) family datasheet dated 2026-05-25, which lists values per variant; the DS-2CD2126G2-ISU(2.8mm)(D) rows were used (built-in mic: Yes; audio and alarm interface). Audio set to 'mic' because there is no built-in speaker (line-out only). FOV for 2.8 mm. Sheet states no specific anti-corrosion protection."
+}

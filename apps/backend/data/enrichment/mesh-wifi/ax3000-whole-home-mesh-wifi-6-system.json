@@ -1,0 +1,68 @@
+{
+  "handle": "ax3000-whole-home-mesh-wifi-6-system",
+  "title_ar": "نظام واي فاي ميش AX3000 واي فاي 6 بمنافذ جيجابت Mercusys Halo H80X",
+  "title_en": "Mercusys Halo H80X AX3000 Whole Home Mesh Wi-Fi 6 System",
+  "subtitle_ar": "سرعة 3000 ميجابت وتغطية حتى 650 م² بثلاث قطع، و3 منافذ جيجابت في كل قطعة",
+  "subtitle_en": "3000 Mbps Wi-Fi 6, up to 650 m² with a 3-pack and 3 Gigabit ports on every unit",
+  "description_ar": "Mercusys Halo H80X خطوة أعلى من أنظمة الميش الاقتصادية: واي فاي 6 بسرعة حتى 3000 ميجابت (2402 ميجابت على 5 جيجاهرتز و574 على 2.4 جيجاهرتز)، وهو مناسب للبيوت التي فيها بث 4K وألعاب أونلاين وكاميرات وعدد كبير من الأجهزة الذكية.\n\nكل القطع متطابقة، وكل قطعة فيها 3 منافذ جيجابت تتعرف تلقائياً على WAN أو LAN، فيمكن توصيل التلفزيون أو جهاز الألعاب أو الكمبيوتر بالكيبل بجانب أي قطعة. ثلاث قطع تغطي حتى 650 م² (بيت 4 إلى 6 غرف نوم)، والنظام يتحمل أكثر من 150 جهازاً.\n\nبيوت الكويت المبنية بالخرسانة والطوابق المتعددة تضعف الإشارة بين الأدوار، وهنا يساعد الميش: ضع قطعة في كل دور، ويمكن ربطها بكيبل شبكة إن كان متوفراً للحصول على أفضل سرعة.\n\nيُوصل بمودم أو راوتر الفايبر من مزود الخدمة، ويدار من تطبيق MERCUSYS مع الرقابة الأبوية وشبكة الضيوف وتحديد أولوية الأجهزة.",
+  "description_en": "The Mercusys Halo H80X steps up from entry mesh: Wi-Fi 6 at up to 3000 Mbps (2402 Mbps on 5 GHz plus 574 Mbps on 2.4 GHz), suited to homes with 4K streaming, online gaming, cameras and lots of smart devices.\n\nAll units are identical, each with 3 Gigabit auto-sensing WAN/LAN ports, so a TV, console or PC can be wired next to any unit. A 3-pack covers up to 650 m² (4-6 bedroom homes) and the system handles 150+ devices.\n\nConcrete multi-storey homes weaken signal between floors; mesh fixes that with one unit per floor, and Ethernet backhaul where cabling exists.\n\nConnect it to your fibre modem or ISP router and manage it in the MERCUSYS app with parental controls, guest network and device priority.",
+  "highlights_ar": [
+    "واي فاي 6 بسرعة حتى 3000 ميجابت",
+    "تغطية حتى 650 م² بثلاث قطع",
+    "أكثر من 150 جهازاً متصلاً",
+    "3 منافذ جيجابت في كل قطعة مع تعرف تلقائي WAN/LAN",
+    "ربط اختياري بالكيبل بين القطع",
+    "تطبيق MERCUSYS مع رقابة أبوية وشبكة ضيوف"
+  ],
+  "highlights_en": [
+    "Wi-Fi 6 up to 3000 Mbps",
+    "Up to 650 m² with a 3-pack",
+    "150+ connected devices",
+    "3 Gigabit auto-sensing ports per unit",
+    "Optional Ethernet backhaul",
+    "MERCUSYS app, parental controls, guest network"
+  ],
+  "specs": {
+    "wifi_standard": "wifi6",
+    "speed_class": "AX3000",
+    "bands": "dual",
+    "max_speed_mbps": 3000,
+    "internet_connection": [
+      "fiber"
+    ],
+    "wan_speed": "1g",
+    "lan_ports": 2,
+    "max_devices": 150,
+    "mounting": "desktop"
+  },
+  "faq": [
+    {
+      "question_ar": "هل يناسب فيلا من دورين أو ثلاثة؟",
+      "answer_ar": "نعم، ثلاث قطع تغطي حتى 650 م² حسب الشركة. ضع قطعة في كل دور، ويفضل ربطها بالكيبل إن أمكن.",
+      "question_en": "Will it cover a 2-3 floor villa?",
+      "answer_en": "Yes, Mercusys rates a 3-pack at up to 650 m². Put one unit per floor and wire them if possible."
+    },
+    {
+      "question_ar": "كم منفذ شبكة في كل قطعة؟",
+      "answer_ar": "3 منافذ جيجابت في كل قطعة، أحدها يُستخدم للإنترنت في القطعة الرئيسية.",
+      "question_en": "How many Ethernet ports?",
+      "answer_en": "3 Gigabit ports per unit; on the main unit one is used for the internet line."
+    },
+    {
+      "question_ar": "كم جهاز يتحمل؟",
+      "answer_ar": "أكثر من 150 جهازاً حسب Mercusys.",
+      "question_en": "How many devices?",
+      "answer_en": "Over 150, per Mercusys."
+    }
+  ],
+  "seo_title_ar": "ميش واي فاي 6 Mercusys Halo H80X AX3000",
+  "seo_title_en": "Mercusys Halo H80X AX3000 Mesh Wi-Fi 6 System",
+  "seo_description_ar": "نظام ميش Mercusys Halo H80X واي فاي 6 بسرعة 3000 ميجابت، تغطية حتى 650 م² بثلاث قطع، أكثر من 150 جهازاً و3 منافذ جيجابت لكل قطعة.",
+  "seo_description_en": "Mercusys Halo H80X AX3000 Wi-Fi 6 mesh: 3000 Mbps, up to 650 m² with a 3-pack, 150+ devices and 3 Gigabit ports on each unit. App setup.",
+  "mpn": "Halo H80X",
+  "source_url": "https://www.mercusys.com/en/product/details/halo-h80x",
+  "sources": [
+    "https://www.mercusys.com/en/product/details/halo-h80x"
+  ],
+  "notes": "Store has no MPN. Mercusys sells two AX3000 Wi-Fi 6 mesh kits: Halo H80X (1/2/3-pack, 650 m² per 3-pack) and Halo H3000X (2/3-pack only, 460 m² per 2-pack). Mapped to H80X because the store offers a 1-pack; wireless/port specs are identical for both. Verify against product photos. lan_ports=2 = 3 auto-sensing ports minus the WAN port on the main unit. coverage_sqm omitted because it depends on pack variant (only the 3-pack 650 m² figure is published). All store variants priced 36 KWD looks like a data error."
+}

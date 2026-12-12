@@ -1,0 +1,46 @@
+{
+  "handle": "4-mp-smart-hybrid-light-with-colorvu-motorized-ptrz-varifocal-dome-network-camera-ds-2cd2747g3-liptrzs2uysl2812ostdblk",
+  "title_ar": "كاميرا دوم 4 ميجا ColorVu هجينة PTRZ بضوء تحذيري Hikvision DS-2CD2747G3-LIPTRZS2UY/SL",
+  "title_en": "Hikvision DS-2CD2747G3-LIPTRZS2UY/SL 4 MP ColorVu Hybrid Light PTRZ Dome, Strobe",
+  "subtitle_ar": "تحريك وزووم عن بعد، رؤية ليلية ملونة، وضوء وإنذار صوتي لردع المتسللين",
+  "subtitle_en": "Remote PTRZ, colour night vision, and a strobe light with audio alarm to deter intruders",
+  "description_ar": "Hikvision DS-2CD2747G3-LIPTRZS2UY/SL كاميرا دوم شبكية بدقة 4 ميجابكسل من الجيل G3، بعدسة زووم بمحرك 2.8-12 مم وحامل PTRZ يسمح بتحريك الكاميرا وتدويرها وضبط الزووم عن بعد بعد التركيب، حسب اسم الموديل وعنوانه.\n\nتجمع بين الإضاءة الهجينة الذكية وتقنية ColorVu للحصول على صورة ملونة في الليل عند الحاجة. الرمز /SL يعني ضوءاً أبيض وامضاً مع إنذار صوتي يعمل عند رصد متسلل، والرمز 2U يشير إلى مايك مزدوج مدمج. هذا النوع مناسب لمداخل الفلل والمحلات والمخازن التي تريد ردعاً فعلياً وليس تسجيلاً فقط.\n\nلم نتمكن من قراءة الداتاشيت الرسمي لهذا الموديل، لذلك لم ننشر أرقام المواصفات (مدى الإضاءة، الطاقة، الحماية). تواصل معنا لتأكيدها قبل الشراء ولمعرفة جهاز التسجيل وسويتش PoE المناسبين.",
+  "description_en": "The Hikvision DS-2CD2747G3-LIPTRZS2UY/SL is a 4 MP G3-generation dome network camera with a motorized 2.8–12 mm lens and a PTRZ mount, so pan, tilt, rotate and zoom can be set remotely after installation, as the model name and title indicate.\n\nIt combines Smart Hybrid Light with ColorVu for colour images at night when needed. The /SL suffix means a white strobe light and audio alarm that react to intruders, and 2U indicates a built-in dual microphone. It suits villa entrances, shops and stores that want active deterrence, not just recording.\n\nWe could not read the official datasheet for this exact model, so specification figures (light range, power, protection) are not published here. Contact us to confirm them, and the right recorder and PoE switch, before you buy.",
+  "highlights_ar": [
+    "4 ميجابكسل بعدسة زووم بمحرك 2.8-12 مم",
+    "تحريك وتدوير وزووم عن بعد PTRZ",
+    "إضاءة هجينة ذكية مع ColorVu",
+    "ضوء أبيض وامض وإنذار صوتي (/SL)"
+  ],
+  "highlights_en": [
+    "4 MP with motorized 2.8–12 mm lens",
+    "Remote PTRZ adjustment",
+    "Smart Hybrid Light with ColorVu",
+    "White strobe light and audio alarm (/SL)"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "ماذا يعني /SL في اسم الموديل؟",
+      "answer_ar": "يعني أن الكاميرا فيها ضوء أبيض وامض وإنذار صوتي للردع عند رصد متسلل.",
+      "question_en": "What does /SL mean?",
+      "answer_en": "It means the camera has a white strobe light and audio alarm for deterrence when an intruder is detected."
+    },
+    {
+      "question_ar": "هل يمكن تعديل الزاوية بعد التركيب؟",
+      "answer_ar": "نعم، الكاميرا من نوع PTRZ بعدسة بمحرك، فيتم التحريك والزووم من البرنامج أو التطبيق.",
+      "question_en": "Can I adjust the angle after installation?",
+      "answer_en": "Yes. It is a PTRZ camera with a motorized lens, adjusted from the software or app."
+    }
+  ],
+  "seo_title_ar": "كاميرا PTRZ ‏4 ميجا هيكفيجن DS-2CD2747G3-LIPTRZS2UY/SL",
+  "seo_title_en": "Hikvision DS-2CD2747G3-LIPTRZS2UY/SL 4MP PTRZ Dome",
+  "seo_description_ar": "كاميرا دوم Hikvision بدقة 4 ميجا وزووم 2.8-12 مم وتحريك PTRZ عن بعد، إضاءة هجينة ColorVu وضوء تحذيري مع إنذار صوتي. تواصل معنا للمواصفات.",
+  "seo_description_en": "Hikvision DS-2CD2747G3-LIPTRZS2UY/SL 4MP PTRZ dome: 2.8-12 mm motorized zoom, ColorVu hybrid light, strobe and audio alarm. Ask us for full specs.",
+  "mpn": "DS-2CD2747G3-LIPTRZS2UY/SL",
+  "source_url": "",
+  "sources": [
+    "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2747g3-liptrzs2uy-s-l--rb-/"
+  ],
+  "notes": "specs left empty: no official datasheet could be read. Searches of assets.hikvision.com found no PDF for DS-2CD2747G3-LIPTRZS2UY/S(L)(RB); the hikvision.com product pages (/en/, /sg/) return empty to WebFetch and curl to hikvision is blocked. A reseller (secplan.de) hosts a DS-2CD2747G3-LIPTRZS2UY_SLBlack datasheet but resellers are not allowed as a source. Copy only uses facts from the model name (4 MP, 2.8-12 mm, PTRZ, Smart Hybrid Light/ColorVu, /SL strobe, 2U dual mic per Hikvision suffix convention). Do not reuse DS-2CD2747G2H-LIPTRZS figures: G3 differs."
+}

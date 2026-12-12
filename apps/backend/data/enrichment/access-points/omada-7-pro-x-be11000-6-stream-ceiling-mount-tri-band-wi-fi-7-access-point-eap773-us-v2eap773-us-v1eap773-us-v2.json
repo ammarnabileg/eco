@@ -1,0 +1,74 @@
+{
+  "handle": "omada-7-pro-x-be11000-6-stream-ceiling-mount-tri-band-wi-fi-7-access-point-eap773-us-v2eap773-us-v1eap773-us-v2",
+  "title_ar": "أكسس بوينت سقفي واي فاي 7 ثلاثي التردد BE9300 بمنفذ 10G TP-Link Omada EAP773",
+  "title_en": "TP-Link Omada EAP773 BE9300 Tri-Band Wi-Fi 7 Ceiling Mount Access Point",
+  "subtitle_ar": "واي فاي 7 بتردد 6 جيجاهرتز وقناة 320 ميجاهرتز ومنفذ 10 جيجابت",
+  "subtitle_en": "Wi-Fi 7 with 6 GHz, 320 MHz channels, MLO and a 10G uplink",
+  "description_ar": "TP-Link EAP773 نقطة وصول سقفية بمعيار واي فاي 7 (802.11be) ثلاثية التردد: 574 ميجابت على 2.4 جيجاهرتز و2880 ميجابت على 5 جيجاهرتز و5760 ميجابت على 6 جيجاهرتز. موجهة للشركات والمكاتب الحديثة والفنادق والفلل الذكية التي تريد أعلى سرعة لاسلكية وأقل تأخير.\n\nتقنية MLO تتيح للجهاز استخدام أكثر من تردد في الوقت نفسه، وقناة 320 ميجاهرتز على 6 جيجاهرتز و4K-QAM ترفع السرعة، مع OFDMA وMU-MIMO. تغطي نحو 140 متراً مربعاً لأكثر من 380 جهازاً حسب TP-Link، وتدعم حتى 24 شبكة SSID، وتشفير WPA3، وMesh والتنقل عبر Omada، وفيها Bluetooth 5.2.\n\nفيها منفذ 10 جيجابت واحد، لذلك تستفيد أكثر مع سويتش أو راوتر بمنافذ متعددة الجيجابت. تعمل بـ PoE 802.3bt بكامل الأداء، أو بمحول 12 فولت/2.5 أمبير يُشترى منفصلاً (المحول غير مرفق)؛ وعلى PoE 802.3at تنخفض قدرة تردد 6 جيجاهرتز. تُدار عبر تطبيق Omada ووحدات التحكم Omada.",
+  "description_en": "The TP-Link EAP773 is a tri-band Wi-Fi 7 (802.11be) ceiling access point: 574 Mbps on 2.4 GHz, 2880 Mbps on 5 GHz and 5760 Mbps on 6 GHz. It targets modern offices, hotels and smart villas that want the fastest wireless with low latency.\n\nMulti-Link Operation lets a client use several bands at once, while 320 MHz channels on 6 GHz and 4K-QAM raise speed, alongside OFDMA and MU-MIMO. TP-Link rates it at about 140 m² and 380+ clients, with up to 24 SSIDs, WPA3, Omada mesh and roaming, and Bluetooth 5.2.\n\nIts single 10G Ethernet port pairs best with a multi-gig switch or router. Full performance needs 802.3bt PoE or a 12 V/2.5 A adapter (not included); on 802.3at the 6 GHz power is reduced. Manage it with the Omada app and Omada controllers.",
+  "highlights_ar": [
+    "واي فاي 7 ثلاثي التردد BE9300 (574 + 2880 + 5760 ميجابت)",
+    "MLO وقناة 320 ميجاهرتز و4K-QAM",
+    "منفذ 10 جيجابت",
+    "تغطية نحو 140 م² وأكثر من 380 جهاز",
+    "PoE 802.3bt أو محول 12 فولت (غير مرفق)",
+    "حتى 24 شبكة SSID وWPA3"
+  ],
+  "highlights_en": [
+    "BE9300 tri-band Wi-Fi 7 (574 + 2880 + 5760 Mbps)",
+    "MLO, 320 MHz channels, 4K-QAM",
+    "10G Ethernet port",
+    "About 140 m², 380+ clients",
+    "802.3bt PoE or 12 V adapter (not included)",
+    "Up to 24 SSIDs and WPA3"
+  ],
+  "specs": {
+    "wifi_standard": "wifi7",
+    "speed_class": "BE9300",
+    "bands": "tri",
+    "max_speed_mbps": 9214,
+    "mesh": [
+      "omada"
+    ],
+    "coverage_sqm": 140,
+    "max_devices": 380,
+    "mounting": "ceiling",
+    "poe_powered": true
+  },
+  "faq": [
+    {
+      "question_ar": "هل يأتي معها محول كهرباء؟",
+      "answer_ar": "لا، المحول غير مرفق. تعمل بـ PoE 802.3bt أو بمحول 12 فولت/2.5 أمبير يُشترى منفصلاً.",
+      "question_en": "Is a power adapter included?",
+      "answer_en": "No. Use 802.3bt PoE or a separately bought 12 V/2.5 A adapter."
+    },
+    {
+      "question_ar": "هل تعمل مع سويتش PoE+ عادي؟",
+      "answer_ar": "نعم مع 802.3at لكن بقدرة أقل لتردد 6 جيجاهرتز؛ الأداء الكامل يحتاج 802.3bt.",
+      "question_en": "Will it work on a normal PoE+ switch?",
+      "answer_en": "Yes on 802.3at, but with reduced 6 GHz power; full performance needs 802.3bt."
+    },
+    {
+      "question_ar": "هل أحتاج أجهزة واي فاي 7؟",
+      "answer_ar": "تعمل مع الأجهزة القديمة، لكن ميزات MLO و320 ميجاهرتز و6 جيجاهرتز تحتاج أجهزة تدعمها.",
+      "question_en": "Do I need Wi-Fi 7 devices?",
+      "answer_en": "Older devices work, but MLO, 320 MHz and 6 GHz need clients that support them."
+    },
+    {
+      "question_ar": "كم تغطي؟",
+      "answer_ar": "نحو 140 متراً مربعاً حسب TP-Link.",
+      "question_en": "How much does it cover?",
+      "answer_en": "About 140 m² according to TP-Link."
+    }
+  ],
+  "seo_title_ar": "أكسس بوينت TP-Link EAP773 واي فاي 7 ثلاثي التردد",
+  "seo_title_en": "TP-Link EAP773 BE9300 Wi-Fi 7 Tri-Band Ceiling AP",
+  "seo_description_ar": "نقطة وصول سقفية TP-Link Omada EAP773 بواي فاي 7 ثلاثي التردد BE9300، منفذ 10G، MLO وقناة 320 ميجاهرتز، تغطية 140 م²، PoE 802.3bt.",
+  "seo_description_en": "TP-Link Omada EAP773 BE9300 tri-band Wi-Fi 7 ceiling access point: 10G port, MLO, 320 MHz, 6 GHz, about 140 m² and 380+ clients, 802.3bt PoE.",
+  "mpn": "EAP773",
+  "source_url": "https://www.tp-link.com/ae/business-networking/omada-wifi-ceiling-mount/eap773/",
+  "sources": [
+    "https://www.tp-link.com/ae/business-networking/omada-wifi-ceiling-mount/eap773/"
+  ],
+  "notes": "MODEL/TITLE MISMATCH: store title says \"Omada 7 Pro X - BE11000 6-Stream\"; the official TP-Link page names the EAP773 \"BE9300 Ceiling Mount Tri-Band Wi-Fi 7 Access Point\" (574 + 2880 + 5760 = 9214 Mbps). Copy uses BE9300. Store title also says (US) V1/V2; specs read from the TP-Link UAE page, which does not split by version; US units may differ in regulatory power. Power adapter not included."
+}

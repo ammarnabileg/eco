@@ -1,0 +1,80 @@
+{
+  "handle": "2-mp-acusense-fixed-dome-network-camera-ds-2cd2123g2-i28mm",
+  "title_ar": "كاميرا مراقبة دوم 2 ميجا AcuSense مقاومة للتخريب IK10 عدسة 2.8 مم Hikvision DS-2CD2123G2-I",
+  "title_en": "Hikvision DS-2CD2123G2-I 2 MP AcuSense Fixed Dome Network Camera (2.8 mm)",
+  "subtitle_ar": "دوم Full HD بهيكل معدني IP67 وIK10 وأشعة IR حتى 30 متراً وتمييز الإنسان والمركبة",
+  "subtitle_en": "Full HD dome with a metal IP67/IK10 body, 30 m IR and human/vehicle detection",
+  "description_ar": "Hikvision DS-2CD2123G2-I كاميرا دوم شبكية (IP) بدقة 2 ميجابكسل (1920 × 1080) وعدسة ثابتة 2.8 مم تغطي 107 درجات أفقياً. هي خيار عملي لمن يريد تغطية واسعة بتكلفة معقولة في الممرات والمداخل والمواقف والمكاتب والمحلات، داخل المبنى أو خارجه.\n\nجسمها من سبيكة ألمنيوم مع قبة بلاستيكية، ومصنفة IP67 ضد الماء والغبار وIK10 ضد التخريب والضرب، لذلك تناسب الأماكن التي قد يعبث فيها أحد بالكاميرا. تعمل من -30 إلى 60 درجة مئوية.\n\nبتقنية AcuSense تميّز الإنسان والمركبة، فتصلك تنبيهات الحركة الحقيقية بدل كل حركة ظل أو قطة، وتدعم عبور الخط والتسلل واكتشاف الوجه. في الليل تعمل الأشعة تحت الحمراء حتى 30 متراً، وتقنية WDR بقوة 120 dB توازن الإضاءة الخلفية عند الأبواب الزجاجية.\n\nتُغذّى بكيبل شبكة PoE أو محول 12 فولت، وتسجل على بطاقة microSD حتى 256 جيجابايت أو على جهاز NVR من Hikvision، وتُشاهد عبر تطبيق Hik-Connect. هذه النسخة بدون ميكروفون.",
+  "description_en": "The Hikvision DS-2CD2123G2-I is a 2 MP (1920 × 1080) fixed dome network camera with a 2.8 mm lens covering 107° horizontally. It is a practical, wide-coverage choice for corridors, entrances, car parks, offices and shops, indoors or out.\n\nThe aluminium-alloy body with a plastic bubble is rated IP67 against water and dust and IK10 against impact, so it suits places where someone might tamper with the camera. It runs from -30 °C to 60 °C.\n\nAcuSense classifies humans and vehicles so alerts come from real targets, with line crossing, intrusion and face detection. IR covers up to 30 m at night, and 120 dB WDR handles backlit glass doors.\n\nPower it by PoE or 12 VDC, record to a microSD card up to 256 GB or a Hikvision NVR, and view with Hik-Connect. This version has no microphone.",
+  "highlights_ar": [
+    "دقة 2 ميجابكسل Full HD بعدسة 2.8 مم وزاوية 107°",
+    "تمييز الإنسان والمركبة AcuSense مع عبور الخط والتسلل",
+    "أشعة IR حتى 30 متراً",
+    "هيكل معدني IP67 ومقاوم للتخريب IK10",
+    "WDR بقوة 120 dB وضغط H.265+",
+    "PoE أو 12 فولت، وmicroSD حتى 256 جيجابايت"
+  ],
+  "highlights_en": [
+    "2 MP Full HD, 2.8 mm lens, 107° view",
+    "AcuSense human/vehicle classification, line crossing, intrusion",
+    "IR up to 30 m",
+    "Metal IP67 housing, IK10 vandal resistant",
+    "120 dB WDR and H.265+",
+    "PoE or 12 VDC, microSD up to 256 GB"
+  ],
+  "specs": {
+    "resolution_mp": 2,
+    "form_factor": "dome",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "107°",
+    "wdr_db": 120,
+    "night_technologies": ["ir"],
+    "night_range_m": 30,
+    "ai_features": ["human_vehicle", "perimeter", "face"],
+    "audio": "none",
+    "active_deterrence": false,
+    "power": ["poe", "12v_dc"],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 256 GB",
+    "protection": "IP67",
+    "vandal_proof": true,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل تصلح للتركيب الخارجي؟",
+      "answer_ar": "نعم، مصنفة IP67 ضد الماء والغبار وتعمل من -30 إلى 60 درجة مئوية. لكن المصنع لا يصنفها للحماية من التآكل، لذا ليست الخيار الأمثل على الواجهة البحرية مباشرة.",
+      "question_en": "Can it go outdoors?",
+      "answer_en": "Yes. It is IP67 rated and works from -30 °C to 60 °C. Hikvision lists no anti-corrosion protection, so it is not ideal right on the seafront."
+    },
+    {
+      "question_ar": "كم مدى الرؤية الليلية؟",
+      "answer_ar": "حتى 30 متراً بالأشعة تحت الحمراء، والصورة الليلية بالأبيض والأسود.",
+      "question_en": "What is the night range?",
+      "answer_en": "Up to 30 m with IR, in black and white."
+    },
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "لا، هذه النسخة بدون ميكروفون ولا منفذ صوت. نسخة -IU فيها ميكروفون مدمج، ونسخة -IS فيها منافذ صوت وإنذار.",
+      "question_en": "Does it record audio?",
+      "answer_en": "No. This version has no mic or audio port. The -IU version adds a built-in mic and the -IS version adds audio and alarm terminals."
+    },
+    {
+      "question_ar": "هل تحتاج إلى محول كهرباء؟",
+      "answer_ar": "لا مع سويتش أو NVR يدعم PoE، فكيبل الشبكة يكفي للكهرباء والبيانات. وتقبل أيضاً محول 12 فولت.",
+      "question_en": "Do I need a power adapter?",
+      "answer_en": "Not with a PoE switch or NVR; one network cable carries power and data. It also accepts 12 VDC."
+    }
+  ],
+  "seo_title_ar": "كاميرا دوم 2 ميجا هيكفيجن DS-2CD2123G2-I",
+  "seo_title_en": "Hikvision DS-2CD2123G2-I 2MP AcuSense Dome Camera",
+  "seo_description_ar": "كاميرا مراقبة دوم 2 ميجا من Hikvision بتقنية AcuSense وأشعة IR حتى 30 م، هيكل معدني IP67 وIK10، عدسة 2.8 مم، تعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD2123G2-I 2MP AcuSense dome: human/vehicle detection, 30 m IR, 120 dB WDR, IP67 and IK10 metal housing, 2.8 mm lens, PoE.",
+  "mpn": "DS-2CD2123G2-I",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/sm000058892/DS-2CD2123G2-I_Datasheet_20260525.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000058892/DS-2CD2123G2-I_Datasheet_20260525.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2123G2-I(S) datasheet dated 2026-05-25. The sheet covers -I and -IS; this is the plain -I, so the -S audio/alarm interface is excluded and audio is 'none'. FOV is the 2.8 mm variant. The sheet states 'NO SPECIFIC' anti-corrosion protection."
+}

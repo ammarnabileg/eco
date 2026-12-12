@@ -1,0 +1,84 @@
+{
+  "handle": "5g-ax3000-wireless-dual-band-gigabit-router-archer-nx500",
+  "title_ar": "راوتر شريحة 5G بواي فاي 6 AX3000 ثنائي التردد من TP-Link Archer NX500",
+  "title_en": "TP-Link Archer NX500 5G AX3000 Wireless Dual-Band Gigabit Router",
+  "subtitle_ar": "إنترنت 5G للبيت مع واي فاي 6 حتى 2402 ميجابت على 5 GHz وقنوات أعرض للأجهزة الحديثة",
+  "subtitle_en": "Home 5G internet with Wi-Fi 6 up to 2402 Mbps on 5 GHz for faster modern devices",
+  "description_ar": "TP-Link Archer NX500 هو الأخ الأسرع لـ Archer NX200: نفس فكرة الراوتر الذي يعمل بشريحة 5G، لكن بواي فاي أقوى من فئة AX3000. على تردد 5 GHz تصل السرعة إلى 2402 ميجابت/ث وعلى 2.4 GHz إلى 574 ميجابت/ث، فتستفيد الهواتف والحواسيب الحديثة من سرعة 5G بشكل أفضل داخل البيت.\n\nبعد تركيب شريحة Nano SIM يتصل بشبكة 5G بسرعة تنزيل قصوى نظرية حتى 4.67 جيجابت/ث حسب TP-Link، ويرجع إلى 4G أو 3G عند الحاجة. داخله 8 هوائيات 5G/LTE وهوائيان للواي فاي، ومعه منفذان SMA-F لتركيب هوائيات خارجية عندما تكون الإشارة ضعيفة، كما في الأدوار الأرضية أو المخازن.\n\nفيه منفذ جيجابت LAN/WAN ومنفذا جيجابت LAN، فيمكن توصيل خط فايبر أو كيبل واستخدام الشريحة كخط احتياطي عبر WAN Failover. يدعم EasyMesh لتوسيع التغطية مع أجهزة متوافقة، وVPN بأنواع PPTP وIPSec وOpenVPN، ورقابة أبوية وQoS وشبكة ضيوف على الترددين.\n\nمناسب للبيوت والشاليهات والمزارع والمحلات المؤقتة. الإعداد من تطبيق Tether. الشريحة غير مرفقة.",
+  "description_en": "TP-Link Archer NX500 is the faster sibling of Archer NX200: the same 5G SIM router idea with stronger AX3000 Wi-Fi. It reaches up to 2402 Mbps on 5 GHz and 574 Mbps on 2.4 GHz, so modern phones and laptops make better use of 5G speed indoors.\n\nWith a Nano SIM inserted it connects to 5G, with TP-Link quoting a theoretical maximum download of 4.67 Gbps, and falls back to 4G or 3G. Inside are 8 5G/LTE and 2 Wi-Fi antennas, plus two SMA-F connectors for external antennas where signal is weak, such as ground floors or warehouses.\n\nOne Gigabit LAN/WAN and two Gigabit LAN ports let you add a fibre or cable line and keep the SIM as backup through WAN failover. It supports EasyMesh with compatible devices, PPTP/IPSec/OpenVPN VPN, parental controls, QoS and guest Wi-Fi on both bands.\n\nIt suits homes, chalets, farms and pop-up shops. Set it up in the Tether app. SIM card not included.",
+  "highlights_ar": [
+    "واي فاي 6 AX3000: حتى 2402 ميجابت/ث على 5 GHz و574 على 2.4 GHz",
+    "مودم 5G بسرعة تنزيل نظرية حتى 4.67 جيجابت/ث",
+    "منفذا SMA-F لهوائيات 5G/4G خارجية",
+    "منفذ LAN/WAN جيجابت ومنفذا LAN مع WAN Failover",
+    "EasyMesh وVPN ورقابة أبوية"
+  ],
+  "highlights_en": [
+    "AX3000 Wi-Fi 6: up to 2402 Mbps (5 GHz) + 574 Mbps (2.4 GHz)",
+    "5G modem, theoretical downloads up to 4.67 Gbps",
+    "Two SMA-F ports for external 5G/4G antennas",
+    "Gigabit LAN/WAN plus two LAN ports, WAN failover",
+    "EasyMesh, VPN and parental controls"
+  ],
+  "specs": {
+    "wifi_standard": "wifi6",
+    "speed_class": "AX3000",
+    "bands": "dual",
+    "max_speed_mbps": 2976,
+    "internet_connection": [
+      "5g",
+      "4g",
+      "fiber"
+    ],
+    "wan_speed": "1g",
+    "lan_ports": 2,
+    "mesh": [
+      "easymesh"
+    ],
+    "mounting": "desktop",
+    "gaming": false,
+    "poe_powered": false,
+    "vpn": true,
+    "usb_ports": {
+      "ar": "لا يوجد",
+      "en": "None"
+    }
+  },
+  "faq": [
+    {
+      "question_ar": "ما الفرق بين NX500 وNX200؟",
+      "answer_ar": "الاثنان بمودم 5G ومنافذ ومواصفات خلوية متشابهة، لكن NX500 بواي فاي AX3000 (حتى 2402 ميجابت/ث على 5 GHz) بينما NX200 بفئة AX1800 (حتى 1201 ميجابت/ث).",
+      "question_en": "How does NX500 differ from NX200?",
+      "answer_en": "Both share a 5G modem and similar ports, but NX500 has AX3000 Wi-Fi (up to 2402 Mbps on 5 GHz) while NX200 is AX1800 (up to 1201 Mbps)."
+    },
+    {
+      "question_ar": "هل يعمل مع خط الفايبر؟",
+      "answer_ar": "نعم، عبر منفذ LAN/WAN الجيجابت، مع إمكانية استخدام الشريحة كخط احتياطي.",
+      "question_en": "Does it work with fibre?",
+      "answer_en": "Yes, through the Gigabit LAN/WAN port, with the SIM available as backup."
+    },
+    {
+      "question_ar": "الإشارة ضعيفة عندي، ماذا أفعل؟",
+      "answer_ar": "ركّب هوائيات 5G/4G خارجية على منفذي SMA-F، وضع الراوتر قرب النافذة.",
+      "question_en": "My signal is weak. What can I do?",
+      "answer_en": "Fit external 5G/4G antennas on the two SMA-F ports and place the router near a window."
+    },
+    {
+      "question_ar": "ما نطاقات 5G المدعومة؟",
+      "answer_ar": "منها N1 وN3 وN28 وN41 وN77 وN78، ونطاقات 4G منها B1 وB3 وB7 وB20. تأكد من نطاق مزودك.",
+      "question_en": "Which 5G bands are supported?",
+      "answer_en": "Including N1, N3, N28, N41, N77 and N78, plus 4G bands such as B1, B3, B7 and B20. Check your carrier's band."
+    }
+  ],
+  "seo_title_ar": "TP-Link Archer NX500 راوتر شريحة 5G واي فاي 6 AX3000",
+  "seo_title_en": "TP-Link Archer NX500 5G AX3000 Wi-Fi 6 SIM Router",
+  "seo_description_ar": "راوتر شريحة TP-Link Archer NX500 بمودم 5G حتى 4.67 جيجابت نظرياً وواي فاي 6 AX3000، منافذ جيجابت وهوائيات خارجية اختيارية ودعم EasyMesh وVPN.",
+  "seo_description_en": "TP-Link Archer NX500 5G SIM router with AX3000 Wi-Fi 6, up to 4.67 Gbps theoretical 5G, Gigabit ports, external antenna ports, EasyMesh and VPN.",
+  "mpn": "Archer NX500",
+  "source_url": "https://www.tp-link.com/ae/home-networking/5g-4g-router/archer-nx500/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/5g-4g-router/archer-nx500/",
+    "https://www.tp-link.com/uk/home-networking/5g-4g-router/archer-nx500/"
+  ],
+  "notes": "The AE page has copy errors: feature line says 'AX1800' and spec table says '1201 Mbps at 5 GHz' and lists 'Archer NX600' in package content, while the title is AX3000. The UK spec table gives 574 Mbps (2.4 GHz) + 2402 Mbps (5 GHz) and package 'Archer NX500'; those values are used. max_speed_mbps = 2402+574. 4.67 Gbps is theoretical 5G downlink. Device count not stated. No USB on spec sheet."
+}

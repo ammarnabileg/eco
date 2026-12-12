@@ -1,0 +1,55 @@
+{
+  "handle": "ax3000-whole-home-mesh-wifi-6-unit-unknown",
+  "title_ar": "وحدة ميش واي فاي 6 AX3000 من TP-Link Deco – قطعة واحدة",
+  "title_en": "TP-Link Deco AX3000 Whole Home Mesh Wi-Fi 6 Unit (1-Pack)",
+  "subtitle_ar": "وحدة Deco بواي فاي 6 تعمل كراوتر رئيسي أو تقوي شبكة Deco قائمة في دور آخر",
+  "subtitle_en": "A Wi-Fi 6 Deco unit to run as your main router or to strengthen an existing Deco mesh",
+  "description_ar": "وحدة ميش واحدة من عائلة Deco من TP-Link بواي فاي 6 بفئة AX3000. يمكن استخدامها كراوتر رئيسي في شقة أو بيت صغير، أو إضافتها إلى شبكة Deco موجودة لتقوية الإشارة في دور علوي أو ملحق أو غرفة بعيدة، فتنضم للشبكة نفسها باسم واحد وكلمة مرور واحدة وتتنقل أجهزتك بينها تلقائياً.\n\nفي هذه الفئة تعمل الوحدة على ترددين: 5 GHz بقنوات HE160 للسرعات العالية مع الأجهزة الحديثة، و2.4 GHz للمسافات الأبعد والأجهزة الذكية. تقنيات OFDMA وMU-MIMO تخدم أكثر من جهاز في اللحظة نفسها، وهو ما يهم في البيوت التي فيها هواتف وتلفزيونات وكاميرات مراقبة متصلة معاً.\n\nتوصل الوحدة الرئيسية بجهاز الفايبر (ONT) أو المودم بكيبل شبكة، ويمكن ربط الوحدات ببعضها بكيبل إيثرنت عند وجود جدران خرسانية سميكة بين الأدوار. الإعداد والإدارة كلها من تطبيق Deco: الأجهزة المتصلة، شبكة الضيوف، والرقابة الأبوية من خلال HomeShield.\n\nقبل الشراء: اسأل فريقنا عن الموديل الدقيق لهذه الوحدة لنؤكد لك المواصفات والتوافق مع نظام Deco الموجود عندك.",
+  "description_en": "A single TP-Link Deco mesh unit with AX3000 Wi-Fi 6. Use it as the main router in an apartment or small home, or add it to an existing Deco network to boost signal on an upper floor, an annex or a far room. It joins the same network name and password, and your devices roam between units automatically.\n\nIn this class the unit runs two bands: 5 GHz with HE160 channels for high speed on modern devices, and 2.4 GHz for range and smart-home gear. OFDMA and MU-MIMO serve several devices at once, which matters in homes full of phones, TVs and security cameras.\n\nConnect the main unit to your fibre ONT or modem with a network cable, and link units by Ethernet where thick concrete walls separate floors. Setup and management run in the Deco app, including connected devices, guest network and HomeShield parental controls.\n\nBefore buying, ask our team for the exact model of this unit so we can confirm specifications and compatibility with your existing Deco system.",
+  "highlights_ar": [
+    "وحدة Deco بواي فاي 6 فئة AX3000",
+    "تعمل كراوتر رئيسي أو كوحدة إضافية لشبكة Deco قائمة",
+    "شبكة واحدة باسم واحد مع تنقل تلقائي بين الوحدات",
+    "ربط لاسلكي أو بكابل إيثرنت بين الوحدات",
+    "إعداد وإدارة من تطبيق Deco مع HomeShield"
+  ],
+  "highlights_en": [
+    "Deco unit with AX3000 Wi-Fi 6",
+    "Works as the main router or as an add-on to an existing Deco mesh",
+    "One network name with automatic roaming",
+    "Wireless or Ethernet backhaul between units",
+    "Setup and management in the Deco app with HomeShield"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "ما الموديل الدقيق لهذه الوحدة؟",
+      "answer_ar": "الاسم المعروض يطابق أكثر من موديل Deco (مثل Deco X50 وDeco X55). تواصل معنا لتأكيد الموديل قبل الطلب.",
+      "question_en": "What exact model is this unit?",
+      "answer_en": "The listed name matches more than one Deco model (such as Deco X50 and Deco X55). Contact us to confirm the model before ordering."
+    },
+    {
+      "question_ar": "هل يمكن إضافتها لشبكة Deco عندي؟",
+      "answer_ar": "وحدات Deco تُضاف من تطبيق Deco لتنضم إلى الشبكة نفسها. راجع قائمة التوافق الرسمية من TP-Link عند خلط موديلات مختلفة.",
+      "question_en": "Can I add it to my existing Deco network?",
+      "answer_en": "Deco units are added through the Deco app to join the same network. Check TP-Link's official compatibility list when mixing models."
+    },
+    {
+      "question_ar": "هل تعمل مع خط الفايبر؟",
+      "answer_ar": "نعم، توصل الوحدة الرئيسية بجهاز الفايبر أو المودم بكيبل شبكة، أو تعمل في وضع Access Point خلف راوتر المزود.",
+      "question_en": "Does it work with fibre?",
+      "answer_en": "Yes. Connect the main unit to your ONT or modem with a network cable, or run it in Access Point mode behind the provider's router."
+    }
+  ],
+  "seo_title_ar": "TP-Link Deco وحدة ميش واي فاي 6 AX3000 قطعة واحدة",
+  "seo_title_en": "TP-Link Deco AX3000 Wi-Fi 6 Mesh Unit (1-Pack)",
+  "seo_description_ar": "وحدة ميش TP-Link Deco بواي فاي 6 AX3000 تعمل كراوتر رئيسي أو لتوسيع شبكة Deco قائمة، مع إدارة من تطبيق Deco وحماية HomeShield للبيت.",
+  "seo_description_en": "TP-Link Deco AX3000 Wi-Fi 6 mesh unit, 1-pack: run it as your main router or add it to an existing Deco mesh. Managed in the Deco app with HomeShield.",
+  "mpn": "",
+  "source_url": "https://www.tp-link.com/ae/home-networking/deco/deco-x50/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/deco/deco-x50/",
+    "https://www.tp-link.com/ae/home-networking/deco/deco-x55/"
+  ],
+  "notes": "MODEL UNKNOWN: no MPN/SKU in input and old page gives no model. TP-Link uses the exact title 'AX3000 Whole Home Mesh WiFi 6 Unit' for both Deco X50 and Deco X55 on its AE site (both AX3000, 2402+574 Mbps, 3x Gigabit, 2,500 ft2 per unit). Price 35.9 KWD vs 27.9 for the store's Deco X50 1-pack hints at a different model (possibly X55), but not confirmed, so specs left empty and copy avoids model-specific numbers. Fill specs once the model is confirmed from the physical box."
+}

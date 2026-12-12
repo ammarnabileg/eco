@@ -1,0 +1,75 @@
+{
+  "handle": "5g-outdoor-router-ne200-outdoor",
+  "title_ar": "راوتر 5G خارجي IP66 بمنفذ 2.5 جيجابت PoE من TP-Link NE200-Outdoor",
+  "title_en": "TP-Link NE200-Outdoor 5G Outdoor Router, IP66, 2.5G PoE Port",
+  "subtitle_ar": "ركّبه على السطح أو النافذة لأقوى إشارة 5G، مع كيبل 10 أمتار وحاقن PoE في العلبة",
+  "subtitle_en": "Mount it on a roof or window for the strongest 5G signal; 10 m cable and PoE injector included",
+  "description_ar": "TP-Link NE200-Outdoor راوتر 5G (CPE) يُركّب في الخارج لأن الجدران الخرسانية والزجاج العاكس في كثير من البيوت تضعف إشارة 5G داخل المبنى. تضع شريحة Nano SIM مفعّلة، وتثبته على عمود أو جدار أو نافذة، ثم تمد كيبل الشبكة (10 أمتار مرفق) إلى الداخل، فيحمل الإنترنت والكهرباء معاً، وتوصله براوتر الواي فاي أو نظام الميش.\n\nالسرعة النظرية حسب TP-Link تصل إلى 4.67 جيجابت/ث تنزيلاً و1.46 جيجابت/ث رفعاً على 5G، وحتى 1.6 جيجابت/ث تنزيلاً على 4G من الفئة Cat 19. المنفذ بسرعة 2.5 جيجابت لينقل هذه السرعات للداخل.\n\nالهيكل بحماية IP66 من الغبار ورذاذ الماء، مع حماية من الصواعق ±6kV ومن الكهرباء الساكنة ±15kV، وطرف تأريض في العلبة. يعمل بـPassive PoE أو 802.3af/at.\n\nيعمل كراوتر 5G أو بوضع IP Passthrough لتمرير عنوان الإنترنت إلى راوترك الداخلي، ويدعم خادم VPN بأنواع PPTP وIPSec وOpenVPN وإدارة عن بعد. الجهاز لا يبث واي فاي، فتحتاج راوتر واي فاي في الداخل.",
+  "description_en": "TP-Link NE200-Outdoor is a 5G CPE router that mounts outside, because concrete walls and reflective glass in many homes weaken 5G indoors. Insert an activated Nano SIM, fix it to a pole, wall or window, and run the included 10 m network cable inside. It carries data and power together; connect it to your Wi-Fi router or mesh system.\n\nTP-Link quotes theoretical 5G speeds up to 4.67 Gbps download and 1.46 Gbps upload, and up to 1.6 Gbps download on 4G Cat 19. The 2.5 Gbps port carries those speeds indoors.\n\nThe IP66 enclosure resists dust and water jets, with ±6kV lightning and ±15kV ESD protection and a grounding terminal in the box. It takes passive PoE or 802.3af/at.\n\nIt runs as a 5G router or in IP Passthrough mode to hand the public address to your indoor router, and supports PPTP, IPSec and OpenVPN VPN server plus remote management. It has no Wi-Fi radio, so you need an indoor Wi-Fi router.",
+  "highlights_ar": [
+    "5G نظرياً حتى 4.67 جيجابت/ث تنزيلاً و1.46 جيجابت/ث رفعاً",
+    "4G LTE-Advanced Cat 19 حتى 1.6 جيجابت/ث",
+    "منفذ 2.5 جيجابت PoE مع كيبل 10 أمتار وحاقن PoE",
+    "حماية IP66 وصواعق ±6kV وطرف تأريض",
+    "تركيب على عمود أو جدار أو نافذة، ووضع IP Passthrough"
+  ],
+  "highlights_en": [
+    "Theoretical 5G up to 4.67 Gbps down / 1.46 Gbps up",
+    "4G LTE-Advanced Cat 19 up to 1.6 Gbps",
+    "2.5 Gbps PoE port, 10 m cable and PoE injector included",
+    "IP66, ±6kV lightning protection, grounding terminal",
+    "Pole, wall or window mounting; IP Passthrough mode"
+  ],
+  "specs": {
+    "internet_connection": [
+      "5g",
+      "4g"
+    ],
+    "lan_ports": 1,
+    "mounting": "outdoor",
+    "gaming": false,
+    "poe_powered": true,
+    "vpn": true,
+    "usb_ports": {
+      "ar": "USB-C للصيانة فقط",
+      "en": "USB-C (debug only)"
+    }
+  },
+  "faq": [
+    {
+      "question_ar": "لماذا أركّب راوتر 5G في الخارج؟",
+      "answer_ar": "لأن الإشارة في الخارج أقوى عادةً من داخل المبنى، فتحصل على سرعة أعلى واتصال أثبت، ثم يصل الإنترنت للداخل بكيبل واحد.",
+      "question_en": "Why mount a 5G router outside?",
+      "answer_en": "Signal outside is usually stronger than indoors, giving higher, steadier speeds; one cable then brings the internet inside."
+    },
+    {
+      "question_ar": "هل يبث واي فاي؟",
+      "answer_ar": "لا، يحتاج راوتر واي فاي أو نظام ميش في الداخل يوصل بمنفذ 2.5 جيجابت.",
+      "question_en": "Does it broadcast Wi-Fi?",
+      "answer_en": "No. It needs an indoor Wi-Fi router or mesh system connected to its 2.5 Gbps port."
+    },
+    {
+      "question_ar": "هل يتحمل حرارة الصيف؟",
+      "answer_ar": "جدول المواصفات يذكر حرارة تشغيل من -30 إلى 50 درجة مئوية، مع حماية IP66 من الغبار والماء.",
+      "question_en": "Can it handle summer heat?",
+      "answer_en": "The spec table lists an operating range of -30 °C to 50 °C, with IP66 dust and water protection."
+    },
+    {
+      "question_ar": "هل يحتاج شريحة بدون رمز PIN؟",
+      "answer_ar": "نعم، تذكر TP-Link أنه يحتاج شريحة Nano SIM مفعّلة بدون قفل PIN، أو اتبع دليل التثبيت لفكه.",
+      "question_en": "Does the SIM need to be PIN-free?",
+      "answer_en": "Yes. TP-Link says it needs an activated Nano SIM without a PIN lock, or follow the quick guide to unlock it."
+    }
+  ],
+  "seo_title_ar": "TP-Link NE200-Outdoor راوتر 5G خارجي IP66",
+  "seo_title_en": "TP-Link NE200-Outdoor 5G Outdoor CPE Router IP66",
+  "seo_description_ar": "راوتر 5G خارجي TP-Link NE200-Outdoor بحماية IP66، تنزيل نظري حتى 4.67 جيجابت، منفذ 2.5 جيجابت PoE وكيبل 10 أمتار. يوصل براوتر الواي فاي في الداخل.",
+  "seo_description_en": "TP-Link NE200-Outdoor 5G outdoor CPE: IP66, up to 4.67 Gbps theoretical, 2.5 Gbps PoE port, 10 m cable and mounting kits. Pairs with an indoor router.",
+  "mpn": "NE200-Outdoor",
+  "source_url": "https://www.tp-link.com/ae/home-networking/5g-4g-router/ne200-outdoor/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/5g-4g-router/ne200-outdoor/",
+    "https://www.tp-link.com/ae/home-networking/5g-4g-router/ne200-outdoor/#specifications"
+  ],
+  "notes": "Overview says operating temperature -30~+60 °C, spec table says -30~50 °C; copy uses the spec table. No Wi-Fi radio, so Wi-Fi keys omitted. USB-C is for debug only. wan_speed not set (2.5G port is PoE/LAN; WAN is cellular)."
+}

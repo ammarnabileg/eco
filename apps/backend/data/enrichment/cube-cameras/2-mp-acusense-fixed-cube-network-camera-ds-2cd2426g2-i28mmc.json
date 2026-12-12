@@ -1,0 +1,54 @@
+{
+  "handle": "2-mp-acusense-fixed-cube-network-camera-ds-2cd2426g2-i28mmc",
+  "title_ar": "كاميرا مراقبة مكعبة داخلية 2 ميجا AcuSense عدسة 2.8 مم Hikvision DS-2CD2426G2-I",
+  "title_en": "Hikvision DS-2CD2426G2-I(2.8mm)(C) 2 MP AcuSense Fixed Cube Network Camera",
+  "subtitle_ar": "كاميرا داخلية صغيرة من سلسلة AcuSense لتمييز الإنسان والمركبة",
+  "subtitle_en": "A compact indoor AcuSense cube camera for human and vehicle detection",
+  "description_ar": "Hikvision DS-2CD2426G2-I(2.8mm)(C) كاميرا مراقبة شبكية (IP) مكعبة الشكل بدقة 2 ميجابكسل من سلسلة AcuSense، بعدسة ثابتة 2.8 مم تعطي زاوية رؤية واسعة مناسبة للغرف. صُممت للاستخدام الداخلي في البيوت والمكاتب والمحلات الصغيرة، وتوضع على الرف أو تُثبت على الجدار.\n\nتقنية AcuSense في كاميرات Hikvision تعتمد على التعلم العميق لتمييز الإنسان والمركبة عن الحركات الأخرى، فتقل الإنذارات الكاذبة الناتجة عن الحيوانات الأليفة أو تغير الإضاءة أو الستائر، وتصلك التنبيهات المهمة فقط على الجوال.\n\nتعمل كاميرا شبكية مع جهاز تسجيل NVR من Hikvision أو تطبيق Hik-Connect للمشاهدة عن بعد. لم نتمكن من التحقق من تفاصيل المواصفات الفنية (مدى الرؤية الليلية، الصوت، التخزين، طريقة التشغيل) من مصدر رسمي لهذا الطراز بالتحديد، لذلك لم نذكرها هنا؛ يرجى التواصل معنا لتأكيد أي مواصفة قبل الشراء. ويبدو أن الشركة أوقفت هذا الطراز، فقد يتوفر بديل أحدث.",
+  "description_en": "The Hikvision DS-2CD2426G2-I(2.8mm)(C) is a 2 MP AcuSense indoor cube network camera with a fixed 2.8 mm lens that gives a wide, room-friendly view. It is meant for homes, offices and small shops, on a shelf or wall.\n\nHikvision AcuSense uses deep learning to tell humans and vehicles apart from other motion, so pets, lighting changes or curtains trigger fewer false alarms and you get the alerts that matter on your phone.\n\nIt works as a network camera with a Hikvision NVR or the Hik-Connect app for remote viewing. We could not verify the detailed specifications (night range, audio, storage, power) from an official source for this exact model, so they are not listed; please contact us to confirm any detail before buying. The model appears to be discontinued, so a newer alternative may be offered.",
+  "highlights_ar": [
+    "دقة 2 ميجابكسل",
+    "عدسة ثابتة 2.8 مم",
+    "تقنية AcuSense لتمييز الإنسان والمركبة",
+    "تصميم مكعب للاستخدام الداخلي",
+    "مشاهدة عبر تطبيق Hik-Connect"
+  ],
+  "highlights_en": [
+    "2 MP resolution",
+    "Fixed 2.8 mm lens",
+    "AcuSense human/vehicle classification",
+    "Indoor cube design",
+    "Viewing via Hik-Connect"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "هل تصلح للتركيب الخارجي؟",
+      "answer_ar": "هي كاميرا مكعبة مخصصة للاستخدام الداخلي.",
+      "question_en": "Can it be used outdoors?",
+      "answer_en": "It is an indoor cube camera."
+    },
+    {
+      "question_ar": "هل يمكن مشاهدتها من الجوال؟",
+      "answer_ar": "نعم، عبر تطبيق Hik-Connect من Hikvision.",
+      "question_en": "Can I watch it on my phone?",
+      "answer_en": "Yes, through the Hikvision Hik-Connect app."
+    },
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "لم نتحقق من هذا الرقم من مصدر رسمي لهذا الطراز؛ تواصل معنا للتأكيد.",
+      "question_en": "What is the night range?",
+      "answer_en": "We have not verified this figure from an official source for this model; please contact us."
+    }
+  ],
+  "seo_title_ar": "كاميرا مكعبة 2 ميجا هيكفيجن DS-2CD2426G2-I",
+  "seo_title_en": "Hikvision DS-2CD2426G2-I 2MP AcuSense Cube Camera",
+  "seo_description_ar": "كاميرا مراقبة داخلية مكعبة Hikvision DS-2CD2426G2-I بدقة 2 ميجا وعدسة 2.8 مم، تقنية AcuSense لتمييز الإنسان والمركبة، مشاهدة عبر Hik-Connect.",
+  "seo_description_en": "Hikvision DS-2CD2426G2-I(2.8mm)(C) 2MP indoor cube network camera with AcuSense human and vehicle classification and Hik-Connect viewing.",
+  "mpn": "DS-2CD2426G2-I",
+  "source_url": "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2426g2-i/",
+  "sources": [
+    "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2426g2-i/"
+  ],
+  "notes": "Specs left empty: no official Hikvision datasheet for this exact model could be read. Searches of assets.hikvision.com found none; hikvision.com product pages render empty through WebFetch; the only copies found were on reseller/third-party hosts (securityrussia, axilogi, videor), which are not allowed as sources. A web search summary indicated the hikvision.com product page marks the model as discontinued; not directly confirmed. Copy contains no spec numbers beyond resolution and lens from the store title/official model name."
+}

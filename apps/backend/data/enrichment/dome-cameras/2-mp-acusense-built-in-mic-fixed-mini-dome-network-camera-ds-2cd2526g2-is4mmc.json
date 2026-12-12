@@ -1,0 +1,80 @@
+{
+  "handle": "2-mp-acusense-built-in-mic-fixed-mini-dome-network-camera-ds-2cd2526g2-is4mmc",
+  "title_ar": "كاميرا مراقبة ميني دوم 2 ميجا DarkFighter بميكروفون عدسة 4 مم Hikvision DS-2CD2526G2-IS",
+  "title_en": "Hikvision DS-2CD2526G2-IS 2 MP AcuSense DarkFighter Mini Dome with Mic (4 mm)",
+  "subtitle_ar": "ميني دوم صغيرة بعدسة 4 مم لرؤية أقرب، صورة ملونة حتى 0.002 لوكس، ميكروفون ومنافذ إنذار",
+  "subtitle_en": "Compact mini dome with a 4 mm lens for closer detail, colour to 0.002 lux, mic and alarm I/O",
+  "description_ar": "Hikvision DS-2CD2526G2-IS كاميرا ميني دوم شبكية (IP) بدقة 2 ميجابكسل (1920 × 1080) بحجم صغير يناسب الأسقف المنخفضة والممرات وفوق أبواب الشقق والمحلات. هذه النسخة بعدسة 4 مم بزاوية أفقية 86 درجة، أضيق من عدسة 2.8 مم لكنها تقرّب الوجوه والتفاصيل في الممرات والمداخل الطويلة.\n\nتقنية DarkFighter مع فتحة F1.4 تُبقي الصورة ملونة حتى 0.002 لوكس، وعند الظلام التام تعمل الأشعة تحت الحمراء EXIR حتى 30 متراً. وتوازن تقنية WDR بقوة 120 dB الإضاءة الخلفية عند الأبواب.\n\nفيها ميكروفون مدمج، ومنفذ دخل وخرج للصوت، ومنفذ دخل وخرج للإنذار لربطها بحساس أو صفارة. تقنية AcuSense تميّز الإنسان والمركبة، مع عبور الخط والتسلل ودخول المنطقة والخروج منها والتقاط الوجوه.\n\nالقاعدة من الألمنيوم والغطاء بلاستيكي، مصنفة IP67 ضد الماء والغبار وIK08 ضد الصدمات، وتعمل من -30 إلى 60 درجة. تعمل بكيبل PoE أو 12 فولت، وتسجل على microSD حتى 256 جيجابايت أو على NVR، وتُشاهد عبر Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2526G2-IS is a compact 2 MP (1920 × 1080) mini dome network camera sized for low ceilings, corridors and above flat or shop doors. This version has a 4 mm lens with an 86° horizontal view: narrower than 2.8 mm, but it brings faces and detail closer in long corridors and entrances.\n\nPowered-by-DarkFighter with an F1.4 lens keeps colour down to 0.002 lux, and EXIR infrared reaches 30 m in total darkness. 120 dB WDR balances backlit doorways.\n\nIt has a built-in microphone, audio in/out and alarm in/out to link a sensor or siren. AcuSense classifies humans and vehicles, with line crossing, intrusion, region entrance/exit and face capture.\n\nThe aluminium base and plastic cover are rated IP67 and IK08, and it runs from -30 °C to 60 °C. Power by PoE or 12 VDC, record to microSD up to 256 GB or an NVR, and view on Hik-Connect.",
+  "highlights_ar": [
+    "دقة 2 ميجابكسل بعدسة 4 مم وزاوية 86°",
+    "DarkFighter: صورة ملونة حتى 0.002 لوكس، وEXIR حتى 30 متراً",
+    "ميكروفون مدمج ومنافذ صوت وإنذار",
+    "AcuSense مع حماية المحيط والتقاط الوجوه",
+    "حجم ميني دوم صغير، IP67 وIK08",
+    "PoE أو 12 فولت، وmicroSD حتى 256 جيجابايت"
+  ],
+  "highlights_en": [
+    "2 MP, 4 mm lens, 86° view",
+    "DarkFighter colour to 0.002 lux, EXIR up to 30 m",
+    "Built-in mic plus audio and alarm I/O",
+    "AcuSense perimeter protection and face capture",
+    "Compact mini dome, IP67 and IK08",
+    "PoE or 12 VDC, microSD up to 256 GB"
+  ],
+  "specs": {
+    "resolution_mp": 2,
+    "form_factor": "dome",
+    "lens_type": "fixed",
+    "focal_length": "4 mm",
+    "field_of_view": "86°",
+    "wdr_db": 120,
+    "night_technologies": ["darkfighter", "ir"],
+    "night_range_m": 30,
+    "ai_features": ["human_vehicle", "perimeter", "face"],
+    "audio": "mic",
+    "active_deterrence": false,
+    "power": ["poe", "12v_dc"],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 256 GB",
+    "protection": "IP67, IK08",
+    "vandal_proof": false,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "لماذا أختار عدسة 4 مم بدل 2.8 مم؟",
+      "answer_ar": "عدسة 4 مم زاويتها 86° بدل 107°، فتغطي مساحة أضيق لكنها تُظهر الوجوه والتفاصيل أكبر على مسافة أبعد، وتناسب الممرات والمداخل.",
+      "question_en": "Why choose 4 mm over 2.8 mm?",
+      "answer_en": "The 4 mm lens covers 86° instead of 107°, so the area is narrower but faces and detail appear larger at distance. It suits corridors and entrances."
+    },
+    {
+      "question_ar": "كم مدى الرؤية الليلية؟",
+      "answer_ar": "حتى 30 متراً بالأشعة تحت الحمراء، وتبقى الصورة ملونة في الإضاءة الخافتة حتى 0.002 لوكس.",
+      "question_en": "What is the night range?",
+      "answer_en": "Up to 30 m with IR, and colour holds in dim light down to 0.002 lux."
+    },
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "نعم، فيها ميكروفون مدمج. لا توجد سماعة مدمجة، لكن يمكن توصيل سماعة على منفذ خرج الصوت.",
+      "question_en": "Does it record audio?",
+      "answer_en": "Yes, it has a built-in mic. There is no built-in speaker, but one can be connected to the audio-out port."
+    },
+    {
+      "question_ar": "هل تصلح للخارج؟",
+      "answer_ar": "نعم، مصنفة IP67 وتعمل من -30 إلى 60 درجة. مقاومة الصدمات IK08 وليست IK10.",
+      "question_en": "Is it suitable outdoors?",
+      "answer_en": "Yes. It is IP67 rated and runs from -30 °C to 60 °C. Impact rating is IK08, not IK10."
+    }
+  ],
+  "seo_title_ar": "كاميرا ميني دوم 2 ميجا بميكروفون DS-2CD2526G2-IS",
+  "seo_title_en": "Hikvision DS-2CD2526G2-IS 2MP Mini Dome with Mic 4mm",
+  "seo_description_ar": "كاميرا ميني دوم 2 ميجا من Hikvision بعدسة 4 مم وتقنية DarkFighter، ميكروفون مدمج ومنافذ إنذار، أشعة IR حتى 30 م، IP67، تعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD2526G2-IS 2MP mini dome, 4 mm lens: DarkFighter low light, built-in mic, audio/alarm I/O, 30 m EXIR, AcuSense, IP67, PoE.",
+  "mpn": "DS-2CD2526G2-IS",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000064608/DS-2CD2526G2-IS-D_Datasheet_V5.7.0_20220607.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000064608/DS-2CD2526G2-IS-D_Datasheet_V5.7.0_20220607.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2526G2-I(S) datasheet V5.7.0 dated 2022-06-07 (file name refers to the (D) hardware version). The store item is the (4mm)(C) version; no separate (C) datasheet was found, so (C)-specific differences could not be checked. FOV for 4 mm. IK08 only, so vandal_proof (IK10) is false. Sheet states no specific anti-corrosion protection."
+}

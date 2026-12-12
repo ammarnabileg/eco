@@ -1,0 +1,90 @@
+{
+  "handle": "4k-acusense-fixed-dome-network-camera-ds-2cd2186g2-isu28mmcblack",
+  "title_ar": "كاميرا دوم 4K ‏(8 ميجا) AcuSense بمايك عدسة 2.8 مم Hikvision DS-2CD2186G2-ISU",
+  "title_en": "Hikvision DS-2CD2186G2-ISU 4K (8 MP) AcuSense Fixed Dome with Mic (2.8 mm)",
+  "subtitle_ar": "دقة 4K وزاوية واسعة 111° مع تمييز الإنسان والمركبة ومايك مدمج",
+  "subtitle_en": "4K detail and a wide 111° view, with human/vehicle detection and a built-in mic",
+  "description_ar": "Hikvision DS-2CD2186G2-ISU كاميرا دوم ثابتة بدقة 4K ‏(3840 × 2160، أي 8 ميجابكسل) بعدسة 2.8 مم تعطي زاوية أفقية واسعة 111 درجة. مناسبة للصالات ومداخل المحلات والمستودعات والحوش حيث تحتاج تفاصيل كافية لقراءة الوجوه واللوحات القريبة.\n\nتقنية AcuSense بالتعلم العميق تفرّق بين الإنسان والمركبة وباقي الحركة، فتقل الإنذارات الكاذبة من القطط أو الأشجار أو الظلال، مع عبور الخط والتسلل ودخول المنطقة والخروج منها والتقاط الوجوه. مع Powered by DarkFighter ومستشعر 1/1.8 بوصة تبقى الصورة ملونة حتى 0.003 لوكس، وفي الظلام التام تعمل الأشعة تحت الحمراء حتى 30 متراً. WDR بقوة 120 dB.\n\nالنسخة ISU فيها مايك مدمج، ومنفذ صوت وإنذار لربط سماعة أو حساسات. الهيكل معدني IP67 ومقاوم للتخريب IK10.\n\nتعمل بكيبل PoE ‏(802.3af) أو 12 فولت، وتسجل على microSD حتى 512 جيجابايت أو على NVR يدعم 4K مع قرص صلب، وتُشاهد على Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2186G2-ISU is a 4K (3840 × 2160, 8 MP) fixed dome with a 2.8 mm lens and a wide 111° horizontal view. It suits halls, shop entrances, warehouses and yards where you need enough detail to read faces and nearby plates.\n\nAcuSense deep learning separates people and vehicles from other motion, so cats, trees and shadows trigger fewer alarms. It supports line crossing, intrusion, region entrance/exit and face capture. Powered by DarkFighter and a 1/1.8\" sensor keep colour down to 0.003 lux; IR covers up to 30 m in darkness. WDR is 120 dB.\n\nThe -SU version adds a built-in mic plus audio and alarm interfaces. The metal housing is IP67 and IK10.\n\nPower it by 802.3af PoE or 12 VDC, and record to microSD up to 512 GB or a 4K-capable NVR. View on Hik-Connect.",
+  "highlights_ar": [
+    "دقة 4K ‏(3840 × 2160) بعدسة 2.8 مم وزاوية 111°",
+    "AcuSense لتمييز الإنسان والمركبة والتقاط الوجوه",
+    "DarkFighter وأشعة IR حتى 30 متراً",
+    "مايك مدمج ومنفذ صوت وإنذار",
+    "IP67 وIK10 بهيكل معدني",
+    "PoE أو 12 فولت وmicroSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "4K (3840 × 2160), 2.8 mm lens, 111° view",
+    "AcuSense human/vehicle detection and face capture",
+    "DarkFighter low light, IR up to 30 m",
+    "Built-in mic plus audio and alarm I/O",
+    "Metal IP67 / IK10 housing",
+    "PoE or 12 VDC, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 8,
+    "form_factor": "dome",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "111°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "darkfighter",
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "mic",
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, IK10",
+    "vandal_proof": true,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل 4K هي نفسها 8 ميجا؟",
+      "answer_ar": "نعم، دقة الكاميرا 3840 × 2160 وهي ما يعادل 8 ميجابكسل.",
+      "question_en": "Is 4K the same as 8 MP?",
+      "answer_en": "Yes. The camera records 3840 × 2160, which is 8 megapixels."
+    },
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "حتى 30 متراً بالأشعة تحت الحمراء في الظلام التام، والصورة ملونة في الإضاءة الخافتة حتى 0.003 لوكس.",
+      "question_en": "What is the night range?",
+      "answer_en": "Up to 30 m with IR in darkness; colour holds down to 0.003 lux."
+    },
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "نعم، نسخة ISU فيها مايك مدمج.",
+      "question_en": "Does it record audio?",
+      "answer_en": "Yes, the -ISU version has a built-in microphone."
+    },
+    {
+      "question_ar": "هل تعمل بدون NVR؟",
+      "answer_ar": "نعم، تسجل على بطاقة microSD حتى 512 جيجابايت وتُشاهد عبر Hik-Connect. لعدة كاميرات يُنصح بـ NVR يدعم 4K.",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Yes, it records to microSD up to 512 GB and works with Hik-Connect. For several cameras use a 4K-capable NVR."
+    }
+  ],
+  "seo_title_ar": "كاميرا دوم 4K بمايك هيكفيجن DS-2CD2186G2-ISU",
+  "seo_title_en": "Hikvision DS-2CD2186G2-ISU 4K AcuSense Dome with Mic",
+  "seo_description_ar": "كاميرا دوم 4K من Hikvision بعدسة 2.8 مم وزاوية 111°، تمييز الإنسان والمركبة AcuSense، أشعة IR حتى 30 م، مايك مدمج، IP67 وIK10، PoE.",
+  "seo_description_en": "Hikvision DS-2CD2186G2-ISU 4K AcuSense dome: 2.8 mm lens, 111° view, DarkFighter, IR up to 30 m, built-in mic, IP67/IK10, PoE or 12 VDC.",
+  "mpn": "DS-2CD2186G2-ISU",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000059263/DS-2CD2186G2-ISU-C_Datasheet_V5.5.112_20230217.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000059263/DS-2CD2186G2-ISU-C_Datasheet_V5.5.112_20230217.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2186G2-I(SU) family datasheet V5.5.112 (2023-02-17); -ISU values used (mic, audio/alarm I/O) and the 2.8 mm FOV. The sheet lists DS-2CD2186G2-ISU (2.8 mm)(Black) as an available model. Resolution stored as 8 MP (3840 x 2160). Newer datasheet revision not found; a newer G2H model exists in this line, so check availability."
+}

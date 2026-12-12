@@ -1,0 +1,89 @@
+{
+  "handle": "4k-colorvu-fixed-dome-network-camera-ds-2cd2187g2-lsu28mmcblack",
+  "title_ar": "كاميرا دوم 4K ‏(8 ميجا) ColorVu ملونة ليلاً بمايك 2.8 مم Hikvision DS-2CD2187G2-LSU",
+  "title_en": "Hikvision DS-2CD2187G2-LSU 4K (8 MP) ColorVu Fixed Dome with Mic (2.8 mm)",
+  "subtitle_ar": "صورة ملونة على مدار 24 ساعة بعدسة F1.0 وضوء أبيض حتى 30 متراً",
+  "subtitle_en": "Full colour 24/7 with an F1.0 lens and white light up to 30 m",
+  "description_ar": "Hikvision DS-2CD2187G2-LSU كاميرا دوم ثابتة بدقة 4K ‏(3840 × 2160) من فئة ColorVu، أي أنها تعطي صورة ملونة في الليل بدل الأبيض والأسود. السر في عدسة بفتحة F1.0 ومستشعر 1/1.8 بوصة يلتقطان ضوءاً أكثر، فتبقى الألوان حتى 0.0008 لوكس، ومع الظلام التام يعمل ضوء أبيض دافئ بمدى حتى 30 متراً.\n\nالصورة الملونة ليلاً تفيد في معرفة لون السيارة أو ملابس الشخص، وهذا مهم لمداخل البيوت والفلل والمحلات. العدسة 2.8 مم تعطي زاوية أفقية 109 درجة، وWDR بقوة 130 dB يعالج الإضاءة الخلفية القوية عند الأبواب الزجاجية.\n\nتدعم التنبيه حسب الإنسان والمركبة مع عبور الخط والتسلل ودخول المنطقة والتقاط الوجوه. نسخة LSU فيها مايك مدمج ومنافذ صوت وإنذار. الهيكل معدني IP67 وIK10.\n\nتعمل بكيبل PoE ‏802.3af أو 12 فولت، وتسجل على microSD حتى 512 جيجابايت أو على NVR يدعم 4K، والمشاهدة على Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2187G2-LSU is a 4K (3840 × 2160) ColorVu fixed dome, so it shows colour at night instead of black and white. An F1.0 lens and 1/1.8\" sensor gather more light and keep colour down to 0.0008 lux; in full darkness a warm white light reaches up to 30 m.\n\nColour at night helps identify a car's colour or what someone is wearing, which matters at home, villa and shop entrances. The 2.8 mm lens gives a 109° view, and 130 dB WDR handles bright glass doorways.\n\nIt supports human and vehicle alarm filtering, line crossing, intrusion, region entrance and face capture. The -LSU version adds a built-in mic and audio/alarm I/O. The metal housing is IP67 and IK10.\n\nPower by 802.3af PoE or 12 VDC; record to microSD up to 512 GB or a 4K NVR; view on Hik-Connect.",
+  "highlights_ar": [
+    "4K ‏(3840 × 2160) بعدسة 2.8 مم وزاوية 109°",
+    "ColorVu: صورة ملونة ليلاً بعدسة F1.0",
+    "ضوء أبيض حتى 30 متراً",
+    "WDR بقوة 130 dB",
+    "مايك مدمج ومنافذ صوت وإنذار",
+    "IP67 وIK10، PoE أو 12 فولت"
+  ],
+  "highlights_en": [
+    "4K (3840 × 2160), 2.8 mm, 109° view",
+    "ColorVu colour at night with F1.0 lens",
+    "White light up to 30 m",
+    "130 dB WDR",
+    "Built-in mic and audio/alarm I/O",
+    "IP67 / IK10, PoE or 12 VDC"
+  ],
+  "specs": {
+    "resolution_mp": 8,
+    "form_factor": "dome",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "109°",
+    "wdr_db": 130,
+    "night_technologies": [
+      "colorvu"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "mic",
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, IK10",
+    "vandal_proof": true,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل الصورة ملونة في الليل فعلاً؟",
+      "answer_ar": "نعم، هذه كاميرا ColorVu تعطي صورة ملونة ليلاً بعدسة F1.0 وضوء أبيض بمدى حتى 30 متراً، وليس فيها أشعة تحت حمراء.",
+      "question_en": "Is the night picture really in colour?",
+      "answer_en": "Yes. It is a ColorVu camera with an F1.0 lens and white light up to 30 m; it has no IR."
+    },
+    {
+      "question_ar": "هل يزعج الضوء الأبيض الجيران؟",
+      "answer_ar": "الضوء يعمل عند الحاجة ويمكن ضبطه أو إطفاؤه من الإعدادات بخاصية Smart Supplement Light.",
+      "question_en": "Will the white light bother neighbours?",
+      "answer_en": "The light can be adjusted or switched off in settings; it supports smart supplement light control."
+    },
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "نعم، نسخة LSU فيها مايك مدمج.",
+      "question_en": "Does it record audio?",
+      "answer_en": "Yes, the -LSU version has a built-in mic."
+    },
+    {
+      "question_ar": "هل تعمل بدون NVR؟",
+      "answer_ar": "نعم، على بطاقة microSD حتى 512 جيجابايت مع تطبيق Hik-Connect.",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Yes, with a microSD card up to 512 GB and Hik-Connect."
+    }
+  ],
+  "seo_title_ar": "كاميرا دوم 4K ملونة ليلاً هيكفيجن DS-2CD2187G2-LSU",
+  "seo_title_en": "Hikvision DS-2CD2187G2-LSU 4K ColorVu Dome with Mic",
+  "seo_description_ar": "كاميرا دوم 4K ColorVu من Hikvision تعطي صورة ملونة ليلاً بعدسة F1.0 وضوء أبيض حتى 30 م، WDR 130 dB، مايك مدمج، IP67 وIK10، تعمل بـ PoE.",
+  "seo_description_en": "Hikvision DS-2CD2187G2-LSU 4K ColorVu dome: colour at night with F1.0 lens, white light up to 30 m, 130 dB WDR, built-in mic, IP67/IK10, PoE.",
+  "mpn": "DS-2CD2187G2-LSU",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000058412/DS-2CD2187G2-LSU_Datasheet_V5.7.11.20230418.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000058412/DS-2CD2187G2-LSU_Datasheet_V5.7.11.20230418.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2187G2-L(SU) datasheet V5.7.11 (2023-04-18); -LSU values (mic, audio/alarm I/O) and 2.8 mm FOV used. Sheet lists DS-2CD2187G2-LSU (2.8/4 mm)(Black). A newer 2026-03-20 datasheet exists on assets.hikvision.com but returned HTTP 403, so the 2023 revision was used. Sheet title says 8 MP; store calls it 4K (same 3840 x 2160)."
+}

@@ -1,0 +1,61 @@
+{
+  "handle": "usb-30-7-port-hub-with-2-charging-ports-uh720",
+  "title_ar": "موزع USB 3.0 بسبعة منافذ ومنفذي شحن 2.4 أمبير TP-Link UH720",
+  "title_en": "TP-Link UH720 USB 3.0 7-Port Hub with 2 Charging Ports",
+  "subtitle_ar": "سبعة منافذ USB 3.0 بسرعة 5 جيجابت ومنفذا شحن ذكي مع محول كهرباء خاص",
+  "subtitle_en": "Seven 5 Gbps USB 3.0 ports plus two smart charging ports, with its own power adapter",
+  "description_ar": "TP-Link UH720 موزع (هب) USB 3.0 مكتبي يضيف سبعة منافذ USB-A لنقل البيانات بسرعة تصل إلى 5 جيجابت في الثانية، إضافة إلى منفذين مخصصين للشحن بقوة 5 فولت/2.4 أمبير. مناسب لمن يملك لابتوب أو كمبيوتر فيه منفذ أو منفذان فقط، أو منافذ في مكان صعب الوصول، ويريد توصيل الطابعة والهارد الخارجي والفلاش والماوس ولوحة المفاتيح معاً.\n\nيأتي مع محول كهرباء 12 فولت/3.3 أمبير، فلا يعتمد على طاقة الكمبيوتر وحده، ومنفذا الشحن يتعرفان تلقائياً على أجهزة iOS وAndroid ويشحنانها بأسرع ما يمكن. فيه حماية من الحرارة الزائدة والتيار والجهد الزائد والقصر، ويدعم التوصيل والفصل أثناء تشغيل الكمبيوتر. كل منفذ عليه مؤشر LED يوضح حالة التوصيل.\n\nيتصل بالكمبيوتر عبر منفذ USB 3.0 Micro-B وكيبل USB 3.0 بطول متر مرفق. يعمل بدون تعريفات على Windows وmacOS وLinux، ويتوافق مع أجهزة USB 2.0 و1.1 القديمة.",
+  "description_en": "The TP-Link UH720 is a desktop USB 3.0 hub that adds seven USB-A data ports at up to 5 Gbps, plus two dedicated 5 V/2.4 A charging ports. It suits laptops and PCs with only one or two USB ports, or ports that are hard to reach, so you can keep a printer, external drive, flash drive, mouse and keyboard connected together.\n\nA 12 V/3.3 A power adapter is included, so the hub does not rely on the computer for power, and the charging ports detect iOS and Android devices to charge them at full speed. It protects against over-heating, over-current, over-voltage and short circuits, and supports hot swapping. Each port has its own LED.\n\nIt connects through a USB 3.0 Micro-B input with the included 1 m USB 3.0 cable. No drivers are needed on Windows, macOS or Linux, and it is backward compatible with USB 2.0/1.1.",
+  "highlights_ar": [
+    "7 منافذ USB 3.0 بسرعة حتى 5 جيجابت",
+    "منفذا شحن ذكي 5 فولت/2.4 أمبير",
+    "محول كهرباء 12 فولت مرفق",
+    "حماية من القصر والجهد والتيار والحرارة",
+    "مؤشر LED لكل منفذ",
+    "بدون تعريفات على Windows وmacOS وLinux"
+  ],
+  "highlights_en": [
+    "7 USB 3.0 ports up to 5 Gbps",
+    "2 smart 5 V/2.4 A charging ports",
+    "12 V power adapter included",
+    "Short-circuit, over-voltage, over-current and heat protection",
+    "LED per port",
+    "Driver-free on Windows, macOS and Linux"
+  ],
+  "specs": {
+    "ports_count": 7,
+    "ports": [
+      "usb_a"
+    ]
+  },
+  "faq": [
+    {
+      "question_ar": "هل يحتاج كهرباء خارجية؟",
+      "answer_ar": "يأتي مع محول 12 فولت/3.3 أمبير لتشغيل المنافذ والشحن بثبات.",
+      "question_en": "Does it need external power?",
+      "answer_en": "It comes with a 12 V/3.3 A adapter to power the ports and charging."
+    },
+    {
+      "question_ar": "هل يشحن الجوال بسرعة؟",
+      "answer_ar": "منفذا الشحن يعطيان حتى 2.4 أمبير ويتعرفان على أجهزة iOS وAndroid.",
+      "question_en": "Does it charge phones quickly?",
+      "answer_en": "The two charging ports supply up to 2.4 A and recognise iOS and Android devices."
+    },
+    {
+      "question_ar": "هل يحتاج تعريف؟",
+      "answer_ar": "لا، يعمل مباشرة على Windows وmacOS وLinux.",
+      "question_en": "Does it need drivers?",
+      "answer_en": "No, it works out of the box on Windows, macOS and Linux."
+    }
+  ],
+  "seo_title_ar": "موزع USB 3.0 بسبعة منافذ TP-Link UH720",
+  "seo_title_en": "TP-Link UH720 USB 3.0 7-Port Hub, 2 Charging Ports",
+  "seo_description_ar": "موزع TP-Link UH720 بسبعة منافذ USB 3.0 بسرعة 5 جيجابت ومنفذي شحن 2.4 أمبير، محول كهرباء مرفق وحماية متعددة، بدون تعريفات.",
+  "seo_description_en": "TP-Link UH720 USB 3.0 hub: seven 5 Gbps data ports, two 2.4 A smart charging ports, 12 V adapter included, multiple protections, driver-free.",
+  "mpn": "UH720",
+  "source_url": "https://www.tp-link.com/ae/home-networking/usb-a-hub-and-converter/uh720/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/usb-a-hub-and-converter/uh720/"
+  ],
+  "notes": "Specs from the official TP-Link UAE page (current version UH720 V3). ports_count = 7 data ports; the 2 charging ports are extra (9 USB-A sockets in total). Hub input is USB 3.0 Micro-B; the host-side plug of the included cable is not stated, so connector is left out."
+}

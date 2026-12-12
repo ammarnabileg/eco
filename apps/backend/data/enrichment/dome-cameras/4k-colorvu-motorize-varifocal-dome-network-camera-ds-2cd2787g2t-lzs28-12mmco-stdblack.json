@@ -1,0 +1,47 @@
+{
+  "handle": "4k-colorvu-motorize-varifocal-dome-network-camera-ds-2cd2787g2t-lzs28-12mmco-stdblack",
+  "title_ar": "كاميرا دوم 4K ColorVu زووم بمحرك 2.8-12 مم Hikvision DS-2CD2787G2T-LZS",
+  "title_en": "Hikvision DS-2CD2787G2T-LZS 4K ColorVu Motorized Varifocal Dome (2.8-12 mm)",
+  "subtitle_ar": "صورة ملونة ليلاً مع عدسة زووم بمحرك تُضبط عن بعد",
+  "subtitle_en": "Colour night imaging with a remotely adjusted motorized zoom lens",
+  "description_ar": "Hikvision DS-2CD2787G2T-LZS كاميرا دوم شبكية من فئة ColorVu بدقة 4K وعدسة متغيرة بمحرك من 2.8 إلى 12 مم، حسب اسم الموديل. تقنية ColorVu مصممة لإعطاء صورة ملونة في الليل بدل الأبيض والأسود، والعدسة بمحرك تسمح بضبط الزووم والتركيز من البرنامج بعد التركيب.\n\nتناسب المواقع التي تحتاج زاوية قابلة للتعديل، مثل بوابات الفلل ومواقف المجمعات وواجهات المحلات في الكويت، حيث يفيد اللون في معرفة لون السيارة أو ملابس الشخص.\n\nلم نتمكن من قراءة الداتاشيت الرسمي لهذا الموديل بالكامل، لذلك لم ننشر أرقام المواصفات التفصيلية هنا. يرجى التواصل معنا لتأكيد مدى الإضاءة الليلية وطريقة التشغيل والتسجيل المناسب (NVR أو بطاقة ذاكرة) قبل الشراء.",
+  "description_en": "The Hikvision DS-2CD2787G2T-LZS is a ColorVu dome network camera with 4K resolution and a motorized 2.8–12 mm varifocal lens, as its model name and title indicate. ColorVu is designed to show colour at night instead of black and white, and the motorized lens lets you set zoom and focus from the software after installation.\n\nIt suits places that need an adjustable view, such as villa gates, car parks and shop fronts, where colour helps identify vehicles and clothing.\n\nWe could not read the official datasheet for this exact model, so detailed specifications are not published here. Please contact us to confirm night range, power and recording options (NVR or memory card) before you buy.",
+  "highlights_ar": [
+    "دقة 4K",
+    "ColorVu لصورة ملونة ليلاً",
+    "عدسة زووم بمحرك 2.8-12 مم",
+    "ضبط الزووم والتركيز عن بعد"
+  ],
+  "highlights_en": [
+    "4K resolution",
+    "ColorVu colour at night",
+    "Motorized 2.8–12 mm lens",
+    "Remote zoom and focus"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "هل الصورة ملونة في الليل؟",
+      "answer_ar": "هذه كاميرا من فئة ColorVu المصممة للصورة الملونة ليلاً. تواصل معنا لتأكيد مدى الإضاءة الليلية لهذا الموديل.",
+      "question_en": "Is the night picture in colour?",
+      "answer_en": "It is a ColorVu camera, designed for colour at night. Contact us to confirm the night range for this model."
+    },
+    {
+      "question_ar": "هل يمكن تغيير الزووم بعد التركيب؟",
+      "answer_ar": "نعم، العدسة بمحرك من 2.8 إلى 12 مم وتضبط من البرنامج.",
+      "question_en": "Can I change the zoom after installation?",
+      "answer_en": "Yes, the 2.8–12 mm lens is motorized and set from the software."
+    }
+  ],
+  "seo_title_ar": "كاميرا دوم 4K ColorVu هيكفيجن DS-2CD2787G2T-LZS",
+  "seo_title_en": "Hikvision DS-2CD2787G2T-LZS 4K ColorVu Varifocal Dome",
+  "seo_description_ar": "كاميرا دوم Hikvision DS-2CD2787G2T-LZS بدقة 4K وتقنية ColorVu للصورة الملونة ليلاً مع عدسة زووم بمحرك 2.8-12 مم. تواصل معنا للمواصفات.",
+  "seo_description_en": "Hikvision DS-2CD2787G2T-LZS 4K ColorVu dome with motorized 2.8-12 mm zoom for colour night imaging. Contact us to confirm full specifications.",
+  "mpn": "DS-2CD2787G2T-LZS",
+  "source_url": "",
+  "sources": [
+    "https://www.hikvision.com/content/dam/hikvision/usa/data-sheet/colorvu-ip/DS-2CD2787G2T-LZS_Datasheet_20230708.pdf",
+    "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2787g2t-lzs/"
+  ],
+  "notes": "specs left empty: no official source could be read. No assets.hikvision.com datasheet found; the Hikvision USA datasheet PDF (2023-07-08) and the hikvision.com product page both came back empty via WebFetch (curl to hikvision is blocked). Copy uses only facts from the model name/title (4K, ColorVu, motorized 2.8-12 mm). A search summary says the global page marks the (C) variants discontinued and that the PDF title says 8 MP, but this was not verified; check status before listing. Input MPN field contained the full SKU string 'DS-2CD2787G2T-LZS/2.8-12mm/C/O-STD/BLACK'; mpn set to the base model."
+}

@@ -1,0 +1,80 @@
+{
+  "handle": "16mp-acusense-powered-by-darkfighter-motorized-varifocal-dome-network-camera-ds-2cd27166g3-iptrzsy28-12mm",
+  "title_ar": "كاميرا مراقبة دوم 16 ميجا DarkFighter بعدسة زووم وتحريك عن بُعد PTRZ مقاس 2.8-12 مم Hikvision DS-2CD27166G3-IPTRZSY",
+  "title_en": "Hikvision DS-2CD27166G3-IPTRZSY 16 MP AcuSense DarkFighter PTRZ Varifocal Dome (2.8-12 mm)",
+  "subtitle_ar": "دقة 16 ميجا مع توجيه وزووم من بُعد، صورة ملونة حتى 0.0008 لوكس، وIR حتى 40 متراً",
+  "subtitle_en": "16 MP with remote pan, tilt, rotate and zoom, colour to 0.0008 lux and IR up to 40 m",
+  "description_ar": "Hikvision DS-2CD27166G3-IPTRZSY كاميرا دوم شبكية (IP) بدقة 16 ميجابكسل (4608 × 3456) ومستشعر كبير 1/1.8 بوصة. نسبة الصورة 4:3 تعطي ارتفاعاً أكبر من كاميرات 16:9، وهذا يفيد في المداخل والممرات والساحات حيث تريد رؤية الأرض والوجوه معاً. تناسب مداخل العمارات والفلل الكبيرة ومواقف المجمعات والمستودعات.\n\nأهم ميزة عملية هي PTRZ: يمكن توجيه الكاميرا أفقياً وعمودياً وتدويرها وضبط الزووم من 2.8 إلى 12 مم عن بُعد بعد التركيب، فيضبط الفني الزاوية من الجوال أو المتصفح دون صعود السلم. الزاوية الأفقية من 99 إلى 43 درجة.\n\nبتقنية DarkFighter وفتحة F1.2 تبقى الصورة ملونة حتى 0.0008 لوكس، والأشعة تحت الحمراء تصل إلى 40 متراً. WDR الحقيقي بقوة 130 dB. وتميّز AcuSense الأشخاص والمركبات مع عبور الخط والتسلل ودخول المنطقة والخروج منها والتقاط الوجوه.\n\nالهيكل معدني IP66 وIK10 ومقاوم للتآكل بمعيار NEMA 4X، ويعمل من -30 إلى 60 درجة. تحتاج إلى PoE+ (802.3at) أو 12 فولت، وتسجل على microSD حتى 512 جيجابايت أو على NVR يدعم 16 ميجا. فيها منافذ صوت وإنذار، بدون ميكروفون مدمج.",
+  "description_en": "The Hikvision DS-2CD27166G3-IPTRZSY is a 16 MP (4608 × 3456) dome network camera with a large 1/1.8\" sensor. Its 4:3 image is taller than 16:9 cameras, which helps at entrances, corridors and yards where you want the ground and faces in one frame. It suits building lobbies, large villas, compound car parks and warehouses.\n\nThe key practical feature is PTRZ: pan, tilt, rotate and 2.8-12 mm zoom are all adjusted remotely after installation, so the installer sets the view from a phone or browser without a ladder. Horizontal view runs from 99° to 43°.\n\nPowered-by-DarkFighter with an F1.2 lens keeps colour down to 0.0008 lux, and IR reaches 40 m. True WDR is 130 dB. AcuSense classifies people and vehicles, with line crossing, intrusion, region entrance/exit and face capture.\n\nThe metal housing is IP66, IK10 and NEMA 4X anti-corrosion, running from -30 °C to 60 °C. It needs PoE+ (802.3at) or 12 VDC and records to microSD up to 512 GB or a 16 MP-capable NVR. Audio and alarm terminals are provided; there is no built-in mic.",
+  "highlights_ar": [
+    "دقة 16 ميجابكسل (4608 × 3456) ومستشعر 1/1.8 بوصة",
+    "PTRZ: توجيه وتدوير وزووم 2.8-12 مم عن بُعد",
+    "DarkFighter: صورة ملونة حتى 0.0008 لوكس، وIR حتى 40 متراً",
+    "WDR بقوة 130 dB وAcuSense مع التقاط الوجوه",
+    "معدنية IP66 وIK10 ومقاومة للتآكل NEMA 4X",
+    "PoE+ أو 12 فولت، وmicroSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "16 MP (4608 × 3456), 1/1.8\" sensor",
+    "PTRZ: remote pan, tilt, rotate and 2.8-12 mm zoom",
+    "DarkFighter colour to 0.0008 lux, IR up to 40 m",
+    "130 dB WDR, AcuSense with face capture",
+    "Metal IP66, IK10, NEMA 4X anti-corrosion",
+    "PoE+ or 12 VDC, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 16,
+    "form_factor": "dome",
+    "lens_type": "varifocal_motorized",
+    "focal_length": "2.8-12 mm",
+    "field_of_view": "99° to 43°",
+    "wdr_db": 130,
+    "night_technologies": ["darkfighter", "ir"],
+    "night_range_m": 40,
+    "ai_features": ["human_vehicle", "perimeter", "face"],
+    "audio": "none",
+    "active_deterrence": false,
+    "power": ["poe", "12v_dc"],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP66, NEMA 4X",
+    "vandal_proof": true,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "ما معنى PTRZ؟",
+      "answer_ar": "تحريك أفقي وعمودي وتدوير وزووم بمحرك. تضبط اتجاه الكاميرا (حتى 350° أفقياً و85° عمودياً) والزووم عن بُعد بعد التركيب، وهي للضبط وليست كاميرا PTZ تتحرك باستمرار.",
+      "question_en": "What does PTRZ mean?",
+      "answer_en": "Motorized pan, tilt, rotate and zoom. You aim the camera (up to 350° pan, 85° tilt) and zoom remotely after installation; it is for setup, not a continuously moving PTZ."
+    },
+    {
+      "question_ar": "هل يكفي سويتش PoE عادي؟",
+      "answer_ar": "تحتاج إلى منفذ PoE+ بمعيار 802.3at (Class 4) لأن استهلاكها يصل إلى 15 واط، أو محول 12 فولت.",
+      "question_en": "Will a standard PoE switch do?",
+      "answer_en": "It needs an 802.3at PoE+ (Class 4) port, as it draws up to 15 W, or a 12 VDC supply."
+    },
+    {
+      "question_ar": "هل تصلح قرب البحر؟",
+      "answer_ar": "مصممة بمقاومة تآكل NEMA 4X ومصنفة من Hikvision بمستوى حماية متوسط، أي تناسب المناطق الساحلية على بعد نحو 2 كم من الشاطئ.",
+      "question_en": "Is it suitable near the sea?",
+      "answer_en": "It has a NEMA 4X anti-corrosion design and Hikvision rates it moderate protection, suited to coastal areas about 2 km from the shoreline."
+    },
+    {
+      "question_ar": "أي جهاز تسجيل أحتاج؟",
+      "answer_ar": "جهاز NVR من Hikvision يدعم دقة 16 ميجا، أو التسجيل على بطاقة microSD حتى 512 جيجابايت.",
+      "question_en": "Which recorder do I need?",
+      "answer_en": "A Hikvision NVR that supports 16 MP, or a microSD card up to 512 GB in the camera."
+    }
+  ],
+  "seo_title_ar": "كاميرا دوم 16 ميجا PTRZ هيكفيجن DS-2CD27166G3-IPTRZSY",
+  "seo_title_en": "Hikvision DS-2CD27166G3-IPTRZSY 16MP PTRZ Dome Camera",
+  "seo_description_ar": "كاميرا دوم 16 ميجا من Hikvision بعدسة زووم 2.8-12 مم وتوجيه عن بُعد PTRZ، DarkFighter، IR حتى 40 م، WDR 130 dB، IP66 وIK10 وNEMA 4X.",
+  "seo_description_en": "Hikvision DS-2CD27166G3-IPTRZSY 16MP dome: remote PTRZ 2.8-12 mm zoom, DarkFighter, 40 m IR, 130 dB WDR, AcuSense, IP66, IK10, NEMA 4X.",
+  "mpn": "DS-2CD27166G3-IPTRZSY",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/sm000106851/DS-2CD27166G3-IPTRZSY_Datasheet_20260629.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000106851/DS-2CD27166G3-IPTRZSY_Datasheet_20260629.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD27166G3-IPTRZSY datasheet dated 2026-06-29. FOV is the 2.8-12 mm wide-to-tele range. optical_zoom omitted (no zoom factor in the sheet). No built-in mic (audio terminals only), so audio is 'none'. Sheet rates anti-corrosion as MODERATE (NEMA 4X)."
+}

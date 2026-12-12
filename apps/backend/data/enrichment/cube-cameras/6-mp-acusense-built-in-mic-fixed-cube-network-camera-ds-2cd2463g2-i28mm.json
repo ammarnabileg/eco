@@ -1,0 +1,78 @@
+{
+  "handle": "6-mp-acusense-built-in-mic-fixed-cube-network-camera-ds-2cd2463g2-i28mm",
+  "title_ar": "كاميرا مراقبة مكعب داخلية 6 ميجا بميكروفون وسماعة وحساس PIR عدسة 2.8 مم Hikvision DS-2CD2463G2-I",
+  "title_en": "Hikvision DS-2CD2463G2-I 6 MP AcuSense Cube Camera with Mic and Speaker (2.8 mm)",
+  "subtitle_ar": "كاميرا داخلية بدقة 6 ميجا وتحدث ثنائي الاتجاه وحساس حركة حراري لتنبيهات أدق",
+  "subtitle_en": "Indoor 6 MP camera with two-way talk and a heat-based motion sensor for cleaner alerts",
+  "description_ar": "Hikvision DS-2CD2463G2-I كاميرا شبكية (IP) صغيرة على شكل مكعب للاستخدام الداخلي، بدقة 6 ميجابكسل (3200 × 1800) وعدسة ثابتة 2.8 مم بزاوية أفقية 105 درجات. يمكن وضعها على رف أو تثبيتها على الحائط في غرفة المعيشة أو مكتب الاستقبال أو المستودع الصغير.\n\nأهم ما فيها الصوت: ميكروفون مدمج يلتقط ما يقال في الغرفة، وسماعة بقدرة 1 واط تتيح لك الرد من الجوال، كأن تكلم المندوب أو تنبه الأطفال. ويعمل حساس PIR الحراري بمدى 8 أمتار وزاوية 90 درجة إلى جانب AcuSense لتمييز الإنسان والمركبة، مع عبور الخط والتسلل واكتشاف الوجه، فتقل التنبيهات الناتجة عن الستائر أو تغيّر الإضاءة.\n\nتعطي صورة ملونة حتى إضاءة 0.005 لوكس، وفي الظلام تعمل الأشعة تحت الحمراء حتى 10 أمتار، مع WDR بقوة 120 dB.\n\nتُغذّى بكيبل PoE أو محول 12 فولت، وتسجل على microSD حتى 512 جيجابايت أو على NVR، وتُشاهد عبر Hik-Connect. حرارة التشغيل من -10 إلى 40 درجة.",
+  "description_en": "The Hikvision DS-2CD2463G2-I is a small indoor cube network camera with 6 MP (3200 × 1800) resolution and a fixed 2.8 mm lens covering 105°. It can sit on a shelf or mount on a wall in a living room, reception desk or small store room.\n\nAudio is the main point: a built-in mic picks up what is said in the room and a 1 W speaker lets you answer from your phone, such as speaking to a courier or the children. A PIR heat sensor (8 m, 90°) works alongside AcuSense human/vehicle classification, line crossing, intrusion and face detection, so curtains or light changes trigger fewer alerts.\n\nColour imaging goes down to 0.005 lux, IR covers 10 m in darkness, and WDR is 120 dB.\n\nPower by PoE or 12 VDC, record to microSD up to 512 GB or an NVR, and view on Hik-Connect. Operating range is -10 °C to 40 °C.",
+  "highlights_ar": [
+    "دقة 6 ميجابكسل بعدسة 2.8 مم وزاوية 105°",
+    "ميكروفون مدمج وسماعة 1 واط للتحدث",
+    "حساس PIR بمدى 8 أمتار وزاوية 90°",
+    "AcuSense مع عبور الخط والتسلل واكتشاف الوجه",
+    "أشعة IR حتى 10 أمتار وWDR بقوة 120 dB",
+    "PoE أو 12 فولت، وmicroSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "6 MP, 2.8 mm lens, 105° view",
+    "Built-in mic and 1 W speaker",
+    "PIR sensor, 8 m range, 90° angle",
+    "AcuSense line crossing, intrusion and face detection",
+    "IR up to 10 m, 120 dB WDR",
+    "PoE or 12 VDC, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 6,
+    "form_factor": "cube",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "105°",
+    "wdr_db": 120,
+    "night_technologies": ["ir"],
+    "night_range_m": 10,
+    "ai_features": ["human_vehicle", "perimeter", "face"],
+    "audio": "two_way",
+    "active_deterrence": false,
+    "power": ["poe", "12v_dc"],
+    "video_compression": "H.265+, H.265, MJPEG (sub-stream)",
+    "onboard_storage": "microSD up to 512 GB",
+    "operating_temperature": "-10 °C to 40 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "ما فائدة حساس PIR؟",
+      "answer_ar": "يكتشف حرارة جسم الإنسان حتى 8 أمتار، فيؤكد أن الحركة لشخص حقيقي ويقلل التنبيهات الكاذبة.",
+      "question_en": "What does the PIR sensor do?",
+      "answer_en": "It detects body heat up to 8 m, confirming that motion comes from a person and reducing false alerts."
+    },
+    {
+      "question_ar": "هل فيها سماعة للتحدث؟",
+      "answer_ar": "نعم، سماعة مدمجة بقدرة 1 واط مع ميكروفون، للتحدث في الاتجاهين عبر التطبيق.",
+      "question_en": "Does it have a speaker?",
+      "answer_en": "Yes, a 1 W speaker plus a microphone for two-way talk in the app."
+    },
+    {
+      "question_ar": "هل تصلح للخارج؟",
+      "answer_ar": "لا، هي للداخل فقط بحرارة تشغيل من -10 إلى 40 درجة.",
+      "question_en": "Is it for outdoor use?",
+      "answer_en": "No, indoor only, rated -10 °C to 40 °C."
+    },
+    {
+      "question_ar": "هل تحتاج إلى NVR؟",
+      "answer_ar": "لا، تستطيع التسجيل على بطاقة microSD حتى 512 جيجابايت والمشاهدة من الجوال.",
+      "question_en": "Does it need an NVR?",
+      "answer_en": "No. It can record to a microSD card up to 512 GB and stream to your phone."
+    }
+  ],
+  "seo_title_ar": "كاميرا مكعب 6 ميجا بميكروفون DS-2CD2463G2-I",
+  "seo_title_en": "Hikvision DS-2CD2463G2-I 6MP Cube Camera with Mic",
+  "seo_description_ar": "كاميرا مكعب داخلية 6 ميجا من Hikvision مع ميكروفون وسماعة، حساس PIR حتى 8 م، AcuSense، أشعة IR حتى 10 م، PoE وmicroSD حتى 512 جيجا.",
+  "seo_description_en": "Hikvision DS-2CD2463G2-I indoor 6MP cube with built-in mic and speaker, 8 m PIR, AcuSense detection, 10 m IR, PoE and microSD up to 512 GB.",
+  "mpn": "DS-2CD2463G2-I",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000058863/DS-2CD2463G2-I_Datasheet_20230801.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000058863/DS-2CD2463G2-I_Datasheet_20230801.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2463G2-I datasheet dated 2023-08-01 (covers 2.8/4 mm). FOV for 2.8 mm. Unlike the DS-2CD2466G2-I, this model is not marketed with DarkFighter, so only IR is listed. Indoor: no IP/IK rating."
+}

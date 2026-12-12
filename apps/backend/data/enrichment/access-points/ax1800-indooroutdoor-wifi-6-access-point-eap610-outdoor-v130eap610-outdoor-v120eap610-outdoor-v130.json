@@ -1,0 +1,73 @@
+{
+  "handle": "ax1800-indooroutdoor-wifi-6-access-point-eap610-outdoor-v130eap610-outdoor-v120eap610-outdoor-v130",
+  "title_ar": "أكسس بوينت خارجي وداخلي واي فاي 6 AX1800 مقاوم IP68 TP-Link EAP610-Outdoor",
+  "title_en": "TP-Link Omada EAP610-Outdoor AX1800 Indoor/Outdoor Wi-Fi 6 Access Point",
+  "subtitle_ar": "واي فاي 6 للحدائق والأحواش والمواقف بهيكل IP68 ويتحمل حتى 70 درجة",
+  "subtitle_en": "Wi-Fi 6 for yards, gardens and car parks in an IP68 housing rated to 70 °C",
+  "description_ar": "TP-Link EAP610-Outdoor نقطة وصول بمعيار واي فاي 6 وفئة AX1800 مصممة للأماكن المفتوحة والداخلية معاً. هيكلها مقاوم للماء والغبار بتصنيف IP68 ويعمل من -30 حتى 70 درجة مئوية، وهذا مهم لصيف الكويت. مناسبة لحوش الفيلا والحدائق والمسابح والمزارع والشاليهات ومواقف السيارات والمستودعات.\n\nتعطي حتى 1201 ميجابت على 5 جيجاهرتز، مع مضخم إشارة وهوائيات 4 و5 dBi لتغطية أوسع، وتقنيات OFDMA وMU-MIMO لخدمة عدد كبير من الأجهزة (أكثر من 250 حسب TP-Link). تدعم Omada Mesh لربط النقاط لاسلكياً حيث يصعب تمديد كيبل، والتنقل السلس، وحتى 16 شبكة SSID مع شبكة ضيوف وتشفير WPA3.\n\nتعمل عبر منفذ جيجابت بكيبل PoE 802.3at أو Passive PoE 48 فولت، ومحول Passive PoE مرفق في العلبة مع قطع التركيب على العمود أو الجدار وطقم مقاوم للماء. تُدار من تطبيق Omada أو وحدات التحكم Omada بما فيها السحابية.",
+  "description_en": "The TP-Link EAP610-Outdoor is an AX1800 Wi-Fi 6 access point built for open spaces as well as indoors. Its IP68 housing and -30 °C to 70 °C operating range suit Kuwaiti summers, villa yards, gardens, pools, farms, chalets, car parks and warehouses.\n\nIt delivers up to 1201 Mbps on 5 GHz, uses a high-power amplifier with 4/5 dBi antennas for wider reach, and OFDMA and MU-MIMO for busy areas (250+ clients per TP-Link). Omada Mesh links units wirelessly where cabling is hard, with seamless roaming, up to 16 SSIDs, guest networks and WPA3.\n\nPower comes over its Gigabit port via 802.3at PoE or 48 V passive PoE; a passive PoE adapter, pole/wall mounting kit and waterproof kit are included. Manage it with the Omada app or any Omada controller, including the cloud.",
+  "highlights_ar": [
+    "واي فاي 6 AX1800 للداخل والخارج",
+    "هيكل IP68 ويعمل من -30 حتى 70 °م",
+    "أكثر من 250 جهاز متصل حسب TP-Link",
+    "Omada Mesh والتنقل السلس",
+    "منفذ جيجابت PoE 802.3at أو Passive PoE مع محول مرفق",
+    "تركيب على عمود أو جدار"
+  ],
+  "highlights_en": [
+    "AX1800 Wi-Fi 6, indoor and outdoor",
+    "IP68 housing, -30 °C to 70 °C",
+    "250+ clients (TP-Link rating)",
+    "Omada Mesh and seamless roaming",
+    "Gigabit 802.3at or passive PoE, adapter included",
+    "Pole or wall mounting"
+  ],
+  "specs": {
+    "wifi_standard": "wifi6",
+    "speed_class": "AX1800",
+    "bands": "dual",
+    "max_speed_mbps": 1775,
+    "mesh": [
+      "omada"
+    ],
+    "max_devices": 250,
+    "mounting": "outdoor",
+    "poe_powered": true
+  },
+  "faq": [
+    {
+      "question_ar": "هل تتحمل الحر والغبار في الكويت؟",
+      "answer_ar": "مصنفة IP68 ضد الماء والغبار وتعمل حتى 70 درجة مئوية حسب TP-Link.",
+      "question_en": "Can it handle Kuwaiti heat and dust?",
+      "answer_en": "It is IP68 rated and operates up to 70 °C according to TP-Link."
+    },
+    {
+      "question_ar": "كيف أوصل لها الكهرباء في الحوش؟",
+      "answer_ar": "عبر كيبل شبكة واحد من سويتش PoE 802.3at أو من محول Passive PoE المرفق.",
+      "question_en": "How do I power it outdoors?",
+      "answer_en": "Through one network cable from an 802.3at PoE switch or the included passive PoE adapter."
+    },
+    {
+      "question_ar": "هل يمكن ربطها لاسلكياً بنقطة داخل البيت؟",
+      "answer_ar": "نعم، تدعم Omada Mesh مع نقاط Omada المتوافقة عند استخدام وحدة تحكم Omada.",
+      "question_en": "Can it link wirelessly to an indoor AP?",
+      "answer_en": "Yes, Omada Mesh works with compatible Omada APs under an Omada controller."
+    },
+    {
+      "question_ar": "هل تصلح للاستخدام الداخلي؟",
+      "answer_ar": "نعم، صُممت للاستخدام الداخلي والخارجي.",
+      "question_en": "Can it be used indoors?",
+      "answer_en": "Yes, it is designed for both indoor and outdoor use."
+    }
+  ],
+  "seo_title_ar": "أكسس بوينت خارجي TP-Link EAP610-Outdoor واي فاي 6",
+  "seo_title_en": "TP-Link EAP610-Outdoor AX1800 Wi-Fi 6 Outdoor AP",
+  "seo_description_ar": "نقطة وصول خارجية TP-Link EAP610-Outdoor بواي فاي 6 AX1800، هيكل IP68 يعمل حتى 70 درجة، Omada Mesh، أكثر من 250 جهاز، تعمل بكيبل PoE.",
+  "seo_description_en": "TP-Link EAP610-Outdoor AX1800 Wi-Fi 6 access point: IP68 housing, -30 to 70 °C, Omada Mesh, 250+ clients, 802.3at or passive PoE with adapter.",
+  "mpn": "EAP610-Outdoor",
+  "source_url": "https://www.tp-link.com/ae/business-networking/omada-wifi-outdoor/eap610-outdoor/",
+  "sources": [
+    "https://www.tp-link.com/ae/business-networking/omada-wifi-outdoor/eap610-outdoor/"
+  ],
+  "notes": "Specs from the official TP-Link UAE page. Store title repeats V1.30/V1.20; page specs are not split by version. 2.4 GHz rate not stated as a single figure on this page; 1775 Mbps follows the AX1800 class (1201 + 574) and should be read as the class total. No coverage figure in m², so left out."
+}

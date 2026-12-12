@@ -1,0 +1,52 @@
+{
+  "handle": "8mp-acusense-strobe-light-and-audible-warning-motorized-varifocal-dome-network-camera-ds-2cd2786g3-iptrzs2uysl2812ostdblack",
+  "title_ar": "كاميرا دوم 8 ميجا AcuSense بضوء وامض وإنذار Hikvision DS-2CD2786G3-IPTRZS2UY/SL",
+  "title_en": "Hikvision DS-2CD2786G3-IPTRZS2UY/SL 8 MP AcuSense Strobe & Audible Warning Dome",
+  "subtitle_ar": "كاميرا ردع نشط: تميّز الإنسان والمركبة وتطلق ضوءاً وامضاً وتحذيراً صوتياً",
+  "subtitle_en": "Active deterrence dome: classifies people and vehicles, then fires a strobe and audio warning",
+  "description_ar": "كاميرا Hikvision DS-2CD2786G3-IPTRZS2UY/SL كاميرا دوم شبكية بدقة 8 ميجابكسل من الجيل G3 في سلسلة Pro، بعدسة متغيرة بمحرك (2.8-12 مم حسب رمز المنتج)، مع إمكانية ضبط اتجاه العدسة والتقريب عن بُعد.\n\nتعتمد على تقنية AcuSense التي تستخدم التعلم العميق للتمييز بين الإنسان والمركبة وبقية الحركة، فتقل التنبيهات الكاذبة من الحيوانات والأشجار. وعند رصد متسلل يمكنها إطلاق ضوء أبيض وامض (نسخة /SL) مع تحذير صوتي، لإبعاده قبل أن يقترب من الباب أو السيارة.\n\nمناسبة لبوابات الفلل ومداخل المخازن والمحلات بعد الإغلاق في الكويت. تُربط بجهاز NVR من Hikvision مع قرص صلب، وتُدار من تطبيق Hik-Connect.\n\nتنبيه: لم نجد نشرة مواصفات رسمية من Hikvision لهذا الرمز بالتحديد، لذلك لا نعرض أرقاماً تفصيلية مثل مدى الرؤية الليلية وWDR والحماية واستهلاك الطاقة. الطراز الأساسي DS-2CD2786G3-IPTRZSY له نشرة رسمية، لكن هذه النسخة تختلف عنه في الصوت والضوء الوامض. تواصل معنا لتأكيد المواصفات.",
+  "description_en": "The Hikvision DS-2CD2786G3-IPTRZS2UY/SL is an 8 MP G3 Pro Series dome network camera with a motorized varifocal lens (2.8-12 mm per the SKU) that can be aimed and zoomed remotely.\n\nAcuSense deep learning separates people and vehicles from other motion, so animals and trees trigger fewer false alerts. When an intruder is detected it can fire a white strobe light (the /SL version) and an audible warning to send them away before they reach the door or car.\n\nIt suits villa gates, warehouse entrances and shops after closing. Pair it with a Hikvision NVR and hard drive and manage it in Hik-Connect.\n\nNote: we found no official Hikvision datasheet for this exact model code, so detailed figures such as night range, WDR, protection rating and power draw are not listed. The base DS-2CD2786G3-IPTRZSY has an official datasheet, but this version differs in audio and strobe hardware. Contact us to confirm specifications.",
+  "highlights_ar": [
+    "دقة 8 ميجابكسل من الجيل G3",
+    "AcuSense لتمييز الإنسان والمركبة",
+    "ضوء أبيض وامض وتحذير صوتي للردع",
+    "عدسة متغيرة بمحرك تُضبط عن بُعد",
+    "تعمل مع أجهزة NVR من Hikvision وتطبيق Hik-Connect"
+  ],
+  "highlights_en": [
+    "8 MP, G3 generation",
+    "AcuSense human/vehicle classification",
+    "White strobe light and audible warning",
+    "Motorized varifocal lens adjusted remotely",
+    "Works with Hikvision NVRs and Hik-Connect"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "ما معنى /SL في اسم الكاميرا؟",
+      "answer_ar": "تعني أن الكاميرا مزودة بضوء أبيض وامض للردع، بينما نسخة /SRB تستخدم ضوءاً أحمر وأزرق.",
+      "question_en": "What does /SL mean?",
+      "answer_en": "It denotes the white strobe-light version; /SRB versions use red and blue light."
+    },
+    {
+      "question_ar": "كيف تقلل الإنذارات الكاذبة؟",
+      "answer_ar": "تقنية AcuSense تميّز الإنسان والمركبة عن الحيوانات وحركة الأشجار، فتصلك التنبيهات المهمة فقط.",
+      "question_en": "How does it reduce false alarms?",
+      "answer_en": "AcuSense separates people and vehicles from animals and moving trees, so you get only relevant alerts."
+    },
+    {
+      "question_ar": "أين أجد المواصفات الكاملة؟",
+      "answer_ar": "لم نجد نشرة رسمية لهذا الرمز بالتحديد بعد، تواصل معنا وسنؤكد لك المواصفات من الموزع.",
+      "question_en": "Where are the full specs?",
+      "answer_en": "We have not found an official datasheet for this exact code yet; contact us and we will confirm the specs with the distributor."
+    }
+  ],
+  "seo_title_ar": "كاميرا Hikvision DS-2CD2786G3-IPTRZS2UY/SL دوم 8 ميجا",
+  "seo_title_en": "Hikvision DS-2CD2786G3-IPTRZS2UY/SL 8MP AcuSense Dome",
+  "seo_description_ar": "كاميرا دوم Hikvision DS-2CD2786G3-IPTRZS2UY/SL بدقة 8 ميجا، تمييز AcuSense للإنسان والمركبة، ضوء أبيض وامض وتحذير صوتي، وعدسة زووم بمحرك.",
+  "seo_description_en": "Hikvision DS-2CD2786G3-IPTRZS2UY/SL 8MP G3 dome with AcuSense human/vehicle detection, white strobe light, audible warning and motorized zoom lens.",
+  "mpn": "DS-2CD2786G3-IPTRZS2UY/SL",
+  "source_url": "",
+  "sources": [],
+  "notes": "specs left empty: no official Hikvision datasheet found for DS-2CD2786G3-IPTRZS2UY/SL (only the base DS-2CD2786G3-IPTRZSY sheet and 16MP/6MP siblings exist on assets.hikvision.com; hikvision.com product pages render empty to the fetcher). Not using the base IPTRZSY sheet because the 2UY/SL adds mic/speaker/strobe and likely different power figures. Hikvision UK firmware page lists the model string, so it is a real model. Copy only states features in the official title (8MP, AcuSense, strobe light, audible warning, motorized varifocal; 2.8-12 mm from SKU '2812'). Store SKU suffix OSTDBLACK = black housing."
+}

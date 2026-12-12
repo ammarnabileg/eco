@@ -1,0 +1,73 @@
+{
+  "handle": "5g-outdoor-gateway-router-ip67",
+  "title_ar": "بوابة 5G خارجية مقاومة للماء IP67 بمنفذ 2.5 جيجابت PoE من TP-Link NE211-Outdoor",
+  "title_en": "TP-Link NE211-Outdoor 5G Outdoor Gateway, IP67, 2.5G PoE Port",
+  "subtitle_ar": "التقط إشارة 5G من السطح وأوصلها للداخل بكيبل شبكة واحد للبيانات والكهرباء",
+  "subtitle_en": "Catch 5G signal on the roof and bring it inside over one cable for data and power",
+  "description_ar": "TP-Link NE211-Outdoor بوابة 5G تُركّب خارج المبنى، على السطح أو على عمود أو جدار، حيث تكون إشارة 5G أقوى بكثير من الداخل. تضع فيها شريحة Nano SIM، ثم تمد كيبل شبكة واحداً إلى الداخل يحمل الإنترنت والكهرباء معاً عبر حاقن PoE المرفق، وتوصله براوتر واي فاي أو نظام ميش داخل البيت.\n\nتذكر TP-Link سرعة تنزيل 5G نظرية حتى 3.4 جيجابت/ث، ومع 4G من الفئة LTE-Advanced Cat 19 حتى 1.6 جيجابت/ث. لذلك جاء المنفذ بسرعة 2.5 جيجابت بدلاً من جيجابت عادي، حتى لا يكون الكيبل عنق زجاجة. الهوائيات داخلية ولا تحتاج تركيباً إضافياً.\n\nالهيكل بحماية IP67، أي محكم ضد الغبار ويتحمل الغمر في الماء حتى متر لنصف ساعة، مع حماية من الصواعق 6kV ومن الكهرباء الساكنة 15kV، وهذا يناسب الغبار والحرارة في الكويت. التركيب على عمود أو جدار بالقطع المرفقة.\n\nالإعداد بلا تعقيد: تطبيق Aginet عبر Bluetooth يساعدك في اختيار أفضل مكان للتركيب حسب قوة الإشارة. ملاحظة مهمة: الجهاز لا يبث واي فاي، فتحتاج راوتر واي فاي في الداخل.",
+  "description_en": "TP-Link NE211-Outdoor is a 5G gateway that mounts outside the building, on a roof, pole or wall, where 5G signal is far stronger than indoors. Insert a Nano SIM and run a single network cable inside that carries both data and power through the included PoE injector, then connect it to a Wi-Fi router or mesh system.\n\nTP-Link quotes theoretical 5G downloads up to 3.4 Gbps, and up to 1.6 Gbps on LTE-Advanced Cat 19. That is why the port is 2.5 Gbps rather than Gigabit, so the cable is not the bottleneck. Antennas are internal, with nothing extra to fit.\n\nThe IP67 enclosure is dust-tight and survives immersion up to 1 m for 30 minutes, with 6kV lightning and 15kV ESD protection, suiting Kuwait's dust and heat. Pole and wall mounting kits are included.\n\nThe Aginet app connects over Bluetooth to help you find the best mounting spot by signal strength. Note: it does not broadcast Wi-Fi, so you need a Wi-Fi router indoors.",
+  "highlights_ar": [
+    "5G بسرعة تنزيل نظرية حتى 3.4 جيجابت/ث و4G Cat 19 حتى 1.6 جيجابت/ث",
+    "منفذ 2.5 جيجابت PoE واحد للبيانات والكهرباء، وحاقن PoE مرفق",
+    "حماية IP67 ومقاومة الصواعق 6kV",
+    "تركيب على عمود أو جدار مع هوائيات داخلية",
+    "تطبيق Aginet عبر Bluetooth لاختيار أفضل مكان"
+  ],
+  "highlights_en": [
+    "Theoretical 5G up to 3.4 Gbps; 4G Cat 19 up to 1.6 Gbps",
+    "One 2.5 Gbps PoE port for data and power, injector included",
+    "IP67 enclosure with 6kV lightning protection",
+    "Pole or wall mounting with internal antennas",
+    "Aginet app over Bluetooth to find the best spot"
+  ],
+  "specs": {
+    "internet_connection": [
+      "5g",
+      "4g"
+    ],
+    "lan_ports": 1,
+    "mounting": "outdoor",
+    "gaming": false,
+    "poe_powered": true,
+    "usb_ports": {
+      "ar": "لا يوجد",
+      "en": "None"
+    }
+  },
+  "faq": [
+    {
+      "question_ar": "هل يبث واي فاي؟",
+      "answer_ar": "لا، هو بوابة 5G خارجية بمنفذ شبكة فقط. توصله براوتر واي فاي أو نظام ميش داخل البيت.",
+      "question_en": "Does it broadcast Wi-Fi?",
+      "answer_en": "No. It is an outdoor 5G gateway with a wired port only; connect it to a Wi-Fi router or mesh system indoors."
+    },
+    {
+      "question_ar": "كيف تصله الكهرباء؟",
+      "answer_ar": "عبر كيبل الشبكة نفسه، بحاقن PoE مرفق (48V Passive PoE)، ويدعم أيضاً 802.3at.",
+      "question_en": "How is it powered?",
+      "answer_en": "Over the same network cable via the included PoE injector (48V passive PoE); it also supports 802.3at."
+    },
+    {
+      "question_ar": "هل يتحمل الغبار والأمطار؟",
+      "answer_ar": "نعم، بحماية IP67 مع حماية من الصواعق 6kV ومن الكهرباء الساكنة 15kV.",
+      "question_en": "Can it handle dust and rain?",
+      "answer_en": "Yes. It is IP67 rated with 6kV lightning and 15kV ESD protection."
+    },
+    {
+      "question_ar": "ما نطاقات 5G المدعومة؟",
+      "answer_ar": "منها N1 وN3 وN28 وN41 وN77 وN78، و4G منها B1 وB3 وB7 وB20. تأكد من نطاق مزودك.",
+      "question_en": "Which 5G bands are supported?",
+      "answer_en": "Including N1, N3, N28, N41, N77 and N78, plus 4G bands such as B1, B3, B7 and B20. Check your carrier's band."
+    }
+  ],
+  "seo_title_ar": "TP-Link NE211-Outdoor بوابة 5G خارجية IP67",
+  "seo_title_en": "TP-Link NE211-Outdoor 5G Outdoor Gateway IP67 PoE",
+  "seo_description_ar": "بوابة 5G خارجية TP-Link NE211-Outdoor بحماية IP67، تنزيل نظري حتى 3.4 جيجابت، منفذ 2.5 جيجابت PoE وكيبل واحد للبيانات والكهرباء. للأسطح والمزارع.",
+  "seo_description_en": "TP-Link NE211-Outdoor 5G outdoor gateway: IP67, up to 3.4 Gbps theoretical, one 2.5 Gbps PoE port for data and power, pole/wall mount. Needs indoor router.",
+  "mpn": "NE211-Outdoor",
+  "source_url": "https://www.tp-link.com/uk/products/details/ne211-outdoor.html",
+  "sources": [
+    "https://www.tp-link.com/uk/products/details/ne211-outdoor.html"
+  ],
+  "notes": "Input had no MPN; the store's old product page names the model NE211 OUTDOOR (used only to identify the model, not for specs). Specs from the official TP-Link UK page (no AE page found). Device has no Wi-Fi radio, so Wi-Fi spec keys are left out. The 2.5GE port is a PoE/LAN port; wan_speed not applicable. Some TP-Link regional pages mark NE211-Outdoor as coming soon; confirm availability/version."
+}

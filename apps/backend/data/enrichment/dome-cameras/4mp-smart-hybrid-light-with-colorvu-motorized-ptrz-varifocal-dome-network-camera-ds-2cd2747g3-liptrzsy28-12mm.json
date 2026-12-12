@@ -1,0 +1,46 @@
+{
+  "handle": "4mp-smart-hybrid-light-with-colorvu-motorized-ptrz-varifocal-dome-network-camera-ds-2cd2747g3-liptrzsy28-12mm",
+  "title_ar": "كاميرا دوم 4 ميجا ColorVu هجينة PTRZ زووم 2.8-12 مم Hikvision DS-2CD2747G3-LIPTRZSY",
+  "title_en": "Hikvision DS-2CD2747G3-LIPTRZSY 4 MP ColorVu Hybrid Light PTRZ Dome (2.8-12 mm)",
+  "subtitle_ar": "زاوية وزووم يضبطان عن بعد مع صورة ملونة ليلاً عند الحاجة",
+  "subtitle_en": "Angle and zoom set remotely, with colour at night when it matters",
+  "description_ar": "Hikvision DS-2CD2747G3-LIPTRZSY كاميرا دوم شبكية بدقة 4 ميجابكسل من الجيل G3، بعدسة زووم بمحرك 2.8-12 مم وحامل PTRZ للتحريك والتدوير والزووم عن بعد، حسب اسم الموديل.\n\nتعتمد على الإضاءة الهجينة الذكية مع ColorVu: تعمل بالأشعة تحت الحمراء عادة، وتشغّل الضوء الأبيض للحصول على صورة ملونة عند الحاجة. ميزة PTRZ تريحك من فك الكاميرا أو صعود السلم لتعديل الزاوية، وهذا مفيد للأسقف العالية في المحلات والمستودعات ومداخل المجمعات.\n\nهذه النسخة بدون ضوء تحذيري أو إنذار صوتي (على عكس نسخ /SL). لم نتمكن من قراءة الداتاشيت الرسمي لهذا الموديل، لذا لم ننشر أرقام المدى والطاقة والحماية. تواصل معنا لتأكيدها ولاختيار جهاز التسجيل وسويتش PoE المناسب.",
+  "description_en": "The Hikvision DS-2CD2747G3-LIPTRZSY is a 4 MP G3-generation dome network camera with a motorized 2.8–12 mm lens and a PTRZ mount for remote pan, tilt, rotate and zoom, as the model name indicates.\n\nIt uses Smart Hybrid Light with ColorVu: IR most of the time, with white light switched on for colour images when needed. PTRZ saves you from climbing a ladder to re-aim the camera, which helps with high ceilings in shops, warehouses and building entrances.\n\nThis version has no strobe or audio alarm (unlike the /SL versions). We could not read the official datasheet for this exact model, so range, power and protection figures are not published here. Contact us to confirm them and choose the right recorder and PoE switch.",
+  "highlights_ar": [
+    "4 ميجابكسل بعدسة زووم بمحرك 2.8-12 مم",
+    "تحريك وتدوير وزووم عن بعد PTRZ",
+    "إضاءة هجينة ذكية مع ColorVu",
+    "من الجيل G3"
+  ],
+  "highlights_en": [
+    "4 MP with motorized 2.8–12 mm lens",
+    "Remote PTRZ adjustment",
+    "Smart Hybrid Light with ColorVu",
+    "G3 generation"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "هل فيها ضوء تحذيري؟",
+      "answer_ar": "لا، الضوء التحذيري والإنذار الصوتي موجودان في نسخ /SL فقط.",
+      "question_en": "Does it have a strobe?",
+      "answer_en": "No. The strobe and audio alarm are on the /SL versions only."
+    },
+    {
+      "question_ar": "هل يمكن تعديل الزاوية بعد التركيب؟",
+      "answer_ar": "نعم، الكاميرا من نوع PTRZ وتتحرك وتعمل زووم عن بعد.",
+      "question_en": "Can I adjust the angle after installation?",
+      "answer_en": "Yes. It is PTRZ, so it moves and zooms remotely."
+    }
+  ],
+  "seo_title_ar": "كاميرا PTRZ ‏4 ميجا ColorVu هيكفيجن DS-2CD2747G3-LIPTRZSY",
+  "seo_title_en": "Hikvision DS-2CD2747G3-LIPTRZSY 4MP ColorVu PTRZ Dome",
+  "seo_description_ar": "كاميرا دوم Hikvision بدقة 4 ميجا من الجيل G3 بزووم 2.8-12 مم وتحريك PTRZ عن بعد وإضاءة هجينة ColorVu. تواصل معنا لتأكيد المواصفات.",
+  "seo_description_en": "Hikvision DS-2CD2747G3-LIPTRZSY 4MP G3 dome with motorized 2.8-12 mm PTRZ and ColorVu Smart Hybrid Light. Contact us to confirm full specs.",
+  "mpn": "DS-2CD2747G3-LIPTRZSY",
+  "source_url": "",
+  "sources": [
+    "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2747g3-liptrzsy/"
+  ],
+  "notes": "specs left empty: no official datasheet for DS-2CD2747G3-LIPTRZSY found on assets.hikvision.com, and hikvision.com product pages return empty to WebFetch (the listed URL is the expected page path, not confirmed). The model appears in Hikvision firmware listings per search results. Copy only uses facts from the model name/title. G2H (DS-2CD2747G2H-LIPTRZS) figures not reused since G3 differs."
+}

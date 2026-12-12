@@ -1,0 +1,78 @@
+{
+  "handle": "6-mp-acusense-fixed-cube-network-camera-ds-2cd2466g2-i28mmc",
+  "title_ar": "كاميرا مراقبة مكعب داخلية 6 ميجا DarkFighter بصوت ثنائي عدسة 2.8 مم Hikvision DS-2CD2466G2-I",
+  "title_en": "Hikvision DS-2CD2466G2-I 6 MP AcuSense DarkFighter Cube Camera (2.8 mm)",
+  "subtitle_ar": "دقة 6 ميجا مع DarkFighter للإضاءة الخافتة، ميكروفون وسماعة، وحساس PIR للمراقبة الداخلية",
+  "subtitle_en": "6 MP with DarkFighter for dim rooms, a mic and speaker, and a PIR sensor for indoor use",
+  "description_ar": "Hikvision DS-2CD2466G2-I كاميرا مكعب شبكية (IP) داخلية بدقة 6 ميجابكسل (3200 × 1800)، أعلى من كاميرات 4 ميجا المعتادة، بعدسة 2.8 مم وزاوية أفقية 105 درجات. تناسب الصالات والمكاتب والعيادات والمحلات التي تحتاج تفاصيل أوضح للوجوه والأوراق والنقود على الكاونتر.\n\nتستخدم تقنية DarkFighter، فتبقى الصورة ملونة حتى إضاءة 0.003 لوكس، وهذا مفيد في الغرف التي تُترك فيها إنارة خافتة ليلاً. وفي الظلام التام تعمل الأشعة تحت الحمراء حتى 10 أمتار.\n\nفيها ميكروفون مدمج وسماعة بقدرة 1 واط للتحدث، وحساس PIR يلتقط حرارة جسم الإنسان حتى 8 أمتار. تقنية AcuSense تميّز الإنسان والمركبة، مع عبور الخط والتسلل ودخول المنطقة والخروج منها والتقاط الوجوه، وWDR بقوة 120 dB.\n\nتعمل بكيبل شبكة PoE أو محول 12 فولت، وتسجل على microSD حتى 512 جيجابايت أو على جهاز NVR يدعم 6 ميجا، وتُشاهد من الجوال عبر Hik-Connect. حرارة التشغيل من -10 إلى 40 درجة، فهي للداخل فقط.",
+  "description_en": "The Hikvision DS-2CD2466G2-I is an indoor cube network camera with 6 MP (3200 × 1800) resolution, a step up from typical 4 MP cameras, and a 2.8 mm lens covering 105°. It suits living areas, offices, clinics and shops that want clearer detail of faces, papers and cash at the counter.\n\nPowered-by-DarkFighter keeps colour down to 0.003 lux, useful in rooms left with a dim light at night, and IR covers 10 m in total darkness.\n\nA built-in mic and 1 W speaker give two-way audio, and a PIR sensor picks up body heat up to 8 m. AcuSense classifies humans and vehicles, with line crossing, intrusion, region entrance/exit and face capture, plus 120 dB WDR.\n\nPower it by PoE or 12 VDC, record to microSD up to 512 GB or a 6 MP-capable NVR, and view on Hik-Connect. It operates from -10 °C to 40 °C, so it is indoor only.",
+  "highlights_ar": [
+    "دقة 6 ميجابكسل (3200 × 1800) بعدسة 2.8 مم وزاوية 105°",
+    "DarkFighter: صورة ملونة حتى 0.003 لوكس",
+    "ميكروفون مدمج وسماعة 1 واط",
+    "حساس PIR حتى 8 أمتار وAcuSense مع التقاط الوجوه",
+    "أشعة IR حتى 10 أمتار وWDR بقوة 120 dB",
+    "PoE أو 12 فولت، وmicroSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "6 MP (3200 × 1800), 2.8 mm lens, 105° view",
+    "DarkFighter colour down to 0.003 lux",
+    "Built-in mic and 1 W speaker",
+    "PIR up to 8 m, AcuSense with face capture",
+    "IR up to 10 m, 120 dB WDR",
+    "PoE or 12 VDC, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 6,
+    "form_factor": "cube",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "105°",
+    "wdr_db": 120,
+    "night_technologies": ["darkfighter", "ir"],
+    "night_range_m": 10,
+    "ai_features": ["human_vehicle", "perimeter", "face"],
+    "audio": "two_way",
+    "active_deterrence": false,
+    "power": ["poe", "12v_dc"],
+    "video_compression": "H.265+, H.265, MJPEG (sub-stream)",
+    "onboard_storage": "microSD up to 512 GB",
+    "operating_temperature": "-10 °C to 40 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل تعطي صورة ملونة في الليل؟",
+      "answer_ar": "إذا بقيت إنارة خافتة في المكان تبقى الصورة ملونة حتى 0.003 لوكس. في الظلام التام تنتقل للأبيض والأسود بالأشعة تحت الحمراء حتى 10 أمتار.",
+      "question_en": "Is the image in colour at night?",
+      "answer_en": "With some dim light it stays in colour down to 0.003 lux. In total darkness it switches to black and white with IR up to 10 m."
+    },
+    {
+      "question_ar": "هل تصلح للخارج؟",
+      "answer_ar": "لا، هي كاميرا داخلية بحرارة تشغيل من -10 إلى 40 درجة ولا تحمل تصنيف IP.",
+      "question_en": "Can it be used outdoors?",
+      "answer_en": "No. It is an indoor camera rated -10 °C to 40 °C with no IP rating."
+    },
+    {
+      "question_ar": "هل يلزم جهاز NVR خاص؟",
+      "answer_ar": "تعمل وحدها مع بطاقة microSD حتى 512 جيجابايت. وإن أردت NVR فاختر جهازاً يدعم دقة 6 ميجا.",
+      "question_en": "Do I need a special NVR?",
+      "answer_en": "It works on its own with a microSD card up to 512 GB. If you add an NVR, choose one that supports 6 MP."
+    },
+    {
+      "question_ar": "هل أستطيع التحدث مع من في الغرفة؟",
+      "answer_ar": "نعم، بالميكروفون والسماعة المدمجين عبر تطبيق Hik-Connect.",
+      "question_en": "Can I talk to people in the room?",
+      "answer_en": "Yes, through the built-in mic and speaker in Hik-Connect."
+    }
+  ],
+  "seo_title_ar": "كاميرا مكعب 6 ميجا Hikvision DS-2CD2466G2-I",
+  "seo_title_en": "Hikvision DS-2CD2466G2-I 6MP DarkFighter Cube Camera",
+  "seo_description_ar": "كاميرا مكعب داخلية 6 ميجا من Hikvision بتقنية DarkFighter، صوت ثنائي، حساس PIR، AcuSense والتقاط الوجوه، أشعة IR حتى 10 م، PoE.",
+  "seo_description_en": "Hikvision DS-2CD2466G2-I indoor 6MP cube: DarkFighter low light, two-way audio, PIR sensor, AcuSense with face capture, 10 m IR, PoE, microSD.",
+  "mpn": "DS-2CD2466G2-I",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000059054/DS-2CD2466G2-I-C_Datasheet_20231116.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000059054/DS-2CD2466G2-I-C_Datasheet_20231116.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2466G2-I(C) datasheet dated 2023-11-16; store variant (2.8mm)(C) is listed. FOV for 2.8 mm. Indoor camera: no IP/IK rating, so protection and vandal_proof are omitted. Main stream codecs are H.265/H.265+ only."
+}

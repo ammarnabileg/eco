@@ -1,0 +1,73 @@
+{
+  "handle": "ax1800-ceiling-mount-wifi-6-access-point-eap610-v4eap610-v1eap610-v2eap610-v3",
+  "title_ar": "أكسس بوينت سقفي واي فاي 6 AX1800 بمنفذ جيجابت TP-Link Omada EAP610",
+  "title_en": "TP-Link Omada EAP610 AX1800 Ceiling Mount Wi-Fi 6 Access Point",
+  "subtitle_ar": "واي فاي 6 ثنائي التردد لأكثر من 250 جهاز مع Omada Mesh والتنقل السلس",
+  "subtitle_en": "Dual-band Wi-Fi 6 for 250+ clients with Omada Mesh and seamless roaming",
+  "description_ar": "TP-Link EAP610 نقطة وصول سقفية بمعيار واي فاي 6 (802.11ax) وفئة AX1800: حتى 1201 ميجابت على 5 جيجاهرتز و574 ميجابت على 2.4 جيجاهرتز. تناسب المكاتب والعيادات والفنادق والمقاهي والفلل في الكويت حيث يتصل عدد كبير من الجوالات والأجهزة في وقت واحد.\n\nتقنيات OFDMA وMU-MIMO و1024-QAM ترفع كفاءة الشبكة مع كثرة الأجهزة، وتذكر TP-Link أنها تستوعب أكثر من 250 جهازاً متصلاً. تدعم حتى 16 شبكة SSID، وتشفير WPA3، وشبكة ضيوف مع بوابة تسجيل دخول، وربط النقاط لاسلكياً عبر Omada Mesh، والتنقل السلس بين النقاط.\n\nفيها منفذ جيجابت واحد، وتُركّب على السقف أو الجدار أو علبة الكهرباء. طريقة التشغيل تختلف حسب الإصدار: V2 وV2.2 تعمل بـ PoE 802.3at أو Passive PoE 48 فولت أو محول 12 فولت، وV3 تعمل بـ PoE 802.3af/at أو محول 12 فولت، ومحول الكهرباء مرفق. تُدار عبر تطبيق Omada أو OC200/OC300 أو البرنامج، مع ملاحظة أن الإصدار V3 لا يدعم وحدة التحكم السحابية Omada Cloud.",
+  "description_en": "The TP-Link EAP610 is an AX1800 Wi-Fi 6 (802.11ax) ceiling access point: up to 1201 Mbps on 5 GHz and 574 Mbps on 2.4 GHz. It suits offices, clinics, hotels, cafés and villas where many phones and laptops connect at once.\n\nOFDMA, MU-MIMO and 1024-QAM improve efficiency under load, and TP-Link rates it for 250+ concurrent clients. It supports up to 16 SSIDs, WPA3, guest networks with captive portal, Omada Mesh wireless linking and seamless roaming.\n\nIt has one Gigabit port and mounts on a ceiling, wall or junction box. Power depends on the hardware version: V2/V2.2 take 802.3at PoE, 48 V passive PoE or 12 V DC; V3 takes 802.3af/at PoE or 12 V DC. A power adapter is included. Manage it with the Omada app, OC200/OC300 or software controller; note that V3 does not support the Omada Cloud-Based Controller.",
+  "highlights_ar": [
+    "واي فاي 6 AX1800 (1201 + 574 ميجابت)",
+    "أكثر من 250 جهاز متصل حسب TP-Link",
+    "OFDMA وMU-MIMO وتشفير WPA3",
+    "Omada Mesh والتنقل السلس بين النقاط",
+    "منفذ جيجابت مع PoE أو محول 12 فولت مرفق",
+    "تركيب سقفي أو جداري أو على علبة الكهرباء"
+  ],
+  "highlights_en": [
+    "AX1800 Wi-Fi 6 (1201 + 574 Mbps)",
+    "250+ concurrent clients (TP-Link rating)",
+    "OFDMA, MU-MIMO and WPA3",
+    "Omada Mesh and seamless roaming",
+    "Gigabit port, PoE or included 12 V adapter",
+    "Ceiling, wall or junction box mounting"
+  ],
+  "specs": {
+    "wifi_standard": "wifi6",
+    "speed_class": "AX1800",
+    "bands": "dual",
+    "max_speed_mbps": 1775,
+    "mesh": [
+      "omada"
+    ],
+    "max_devices": 250,
+    "mounting": "ceiling",
+    "poe_powered": true
+  },
+  "faq": [
+    {
+      "question_ar": "كم جهاز تتحمل؟",
+      "answer_ar": "تذكر TP-Link أكثر من 250 جهازاً متصلاً، والسعة الفعلية أقل عادة حسب الاستخدام.",
+      "question_en": "How many devices can it handle?",
+      "answer_en": "TP-Link lists 250+ concurrent clients; real capacity is usually lower depending on traffic."
+    },
+    {
+      "question_ar": "هل تحتاج سويتش PoE؟",
+      "answer_ar": "لا يلزم، فمحول الكهرباء مرفق، ويمكن تشغيلها أيضاً عبر سويتش PoE.",
+      "question_en": "Do I need a PoE switch?",
+      "answer_en": "Not necessarily; a power adapter is included, and it also runs from PoE."
+    },
+    {
+      "question_ar": "هل يمكن ربط أكثر من نقطة لتغطية فيلا؟",
+      "answer_ar": "نعم، تدعم Omada Mesh والتنقل السلس عند إدارتها بوحدة تحكم Omada.",
+      "question_en": "Can I link several units to cover a villa?",
+      "answer_en": "Yes, with Omada Mesh and seamless roaming when managed by an Omada controller."
+    },
+    {
+      "question_ar": "ما الفرق بين الإصدارات؟",
+      "answer_ar": "يختلف دعم الطاقة ووحدة التحكم السحابية؛ الإصدار V3 لا يدعم Omada Cloud-Based Controller.",
+      "question_en": "What differs between hardware versions?",
+      "answer_en": "Power options and cloud controller support; V3 does not support the Omada Cloud-Based Controller."
+    }
+  ],
+  "seo_title_ar": "أكسس بوينت TP-Link EAP610 واي فاي 6 AX1800 سقفي",
+  "seo_title_en": "TP-Link EAP610 AX1800 Wi-Fi 6 Ceiling Access Point",
+  "seo_description_ar": "نقطة وصول سقفية TP-Link Omada EAP610 بواي فاي 6 AX1800 لأكثر من 250 جهاز، OFDMA وMU-MIMO وWPA3، Omada Mesh، تعمل بكيبل PoE أو محول.",
+  "seo_description_en": "TP-Link Omada EAP610 AX1800 Wi-Fi 6 ceiling access point: 250+ clients, OFDMA, MU-MIMO, WPA3, Omada Mesh, Gigabit PoE or 12 V adapter.",
+  "mpn": "EAP610",
+  "source_url": "https://www.tp-link.com/ae/business-networking/omada-wifi-ceiling-mount/eap610/",
+  "sources": [
+    "https://www.tp-link.com/ae/business-networking/omada-wifi-ceiling-mount/eap610/"
+  ],
+  "notes": "Specs from the official TP-Link UAE page. Store title lists V1-V4 in one string; the page details V2/V2.2 and V3 power options and says V3 does not support Omada Cloud-Based Controller. V4 is not described on the page; check stock hardware version. max_speed_mbps = 1201 + 574."
+}

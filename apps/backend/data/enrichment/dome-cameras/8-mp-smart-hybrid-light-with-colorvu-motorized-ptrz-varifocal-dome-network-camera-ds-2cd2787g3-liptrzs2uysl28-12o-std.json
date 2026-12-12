@@ -1,0 +1,91 @@
+{
+  "handle": "8-mp-smart-hybrid-light-with-colorvu-motorized-ptrz-varifocal-dome-network-camera-ds-2cd2787g3-liptrzs2uysl28-12o-std",
+  "title_ar": "كاميرا دوم 8 ميجا ColorVu بضوء ردع وصوت ثنائي PTRZ Hikvision DS-2CD2787G3-LIPTRZS2UY/SL",
+  "title_en": "Hikvision DS-2CD2787G3-LIPTRZS2UY/SL 8 MP ColorVu PTRZ Dome, Strobe & Two-Way Audio",
+  "subtitle_ar": "الجيل G3: صورة ملونة ليلاً، ردع بالضوء والصوت، وهيكل مقاوم للتآكل NEMA 4X",
+  "subtitle_en": "G3 generation: colour at night, light-and-sound deterrence and a NEMA 4X anti-corrosion housing",
+  "description_ar": "كاميرا Hikvision DS-2CD2787G3-LIPTRZS2UY/SL من الجيل الثالث G3 لسلسلة Pro، وهي كاميرا دوم بدقة 8 ميجابكسل (3840 × 2160) بمستشعر 1/1.8 بوصة وعدسة زووم بمحرك 2.8-12 مم بفتحة F1.2، مع تحريك أفقي وعمودي وتدوير عن بُعد (PTRZ).\n\nمقارنة بالجيل السابق G2H، ترتفع الحماية إلى IP67 مع مقاومة التآكل بمعيار NEMA 4X، ويصبح WDR بقوة 130 dB، وتضيف معالجة HikAI-ISP لتقليل التشويش في الصور الليلية. هذا مهم في الأجواء الكويتية الحارة والمغبرة والرطبة قرب الساحل.\n\nنسخة /SL مزودة بضوء أبيض وامض وإنذار صوتي يعملان عند رصد متسلل، وميكروفون مزدوج مدمج وسماعة ذكية للتحدث في الاتجاهين. الإضاءة الهجينة (IR وأبيض) تصل إلى 40 متراً، والصورة ملونة ColorVu. يدعم التعلم العميق تمييز الإنسان والمركبة، وعبور الخط والتسلل، والتقاط الوجوه.\n\nالتشغيل عبر PoE بمعيار 802.3at (حتى 18 واط) أو 12 فولت، والتسجيل على microSD حتى 512 جيجابايت أو NVR من Hikvision، والمشاهدة عبر Hik-Connect. مناسبة لمداخل الفلل ومواقف السيارات والمخازن.",
+  "description_en": "The Hikvision DS-2CD2787G3-LIPTRZS2UY/SL is a third-generation (G3) Pro Series dome: 8 MP (3840 × 2160), 1/1.8\" sensor, 2.8-12 mm F1.2 motorized lens, and remote pan, tilt, rotate and zoom.\n\nOver the G2H generation it moves to IP67 with NEMA 4X anti-corrosion, 130 dB WDR and HikAI-ISP noise reduction, which matters in hot, dusty or humid coastal sites.\n\nThe /SL version adds a white strobe light and audio alarm that trigger on intruders, plus a built-in dual microphone array and smart speaker for two-way talk. Hybrid IR and white light reach 40 m for ColorVu colour. Deep learning classifies people and vehicles for line crossing, intrusion and face capture.\n\nPower by 802.3at PoE (max 18 W) or 12 VDC; record to microSD up to 512 GB or a Hikvision NVR; view with Hik-Connect. A good fit for villa entrances, car parks and stores.",
+  "highlights_ar": [
+    "8 ميجابكسل 4K بعدسة زووم 2.8-12 مم F1.2 وتحريك PTRZ عن بُعد",
+    "ضوء أبيض وامض وإنذار صوتي للردع",
+    "ميكروفون مزدوج وسماعة للصوت الثنائي",
+    "رؤية ليلية ملونة ColorVu وإضاءة هجينة حتى 40 متراً",
+    "WDR بقوة 130 dB، IP67 وIK10 ومقاومة تآكل NEMA 4X",
+    "PoE 802.3at أو 12 فولت، وmicroSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "8 MP 4K, 2.8-12 mm F1.2 motorized PTRZ lens",
+    "White strobe light and audio alarm",
+    "Dual mic and speaker for two-way audio",
+    "ColorVu with hybrid light up to 40 m",
+    "130 dB WDR, IP67, IK10, NEMA 4X",
+    "802.3at PoE or 12 VDC, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 8,
+    "form_factor": "dome",
+    "lens_type": "varifocal_motorized",
+    "focal_length": "2.8-12 mm",
+    "field_of_view": "112.3° to 41.2°",
+    "wdr_db": 130,
+    "night_technologies": [
+      "colorvu",
+      "smart_hybrid",
+      "ir"
+    ],
+    "night_range_m": 40,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "two_way",
+    "active_deterrence": true,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, IK10, NEMA 4X",
+    "vandal_proof": true,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "ما الفرق بين /SL و/SRB؟",
+      "answer_ar": "نسخة /SL تطلق ضوءاً أبيض وامضاً، ونسخة /SRB تطلق ضوءاً أحمر وأزرق. هذا المنتج هو /SL.",
+      "question_en": "What is the difference between /SL and /SRB?",
+      "answer_en": "/SL flashes white light, /SRB flashes red and blue. This product is the /SL."
+    },
+    {
+      "question_ar": "هل تتحمل الجو الخارجي في الكويت؟",
+      "answer_ar": "نعم، هيكلها معدني بحماية IP67 من الماء والغبار وIK10 ضد التخريب ومقاوم للتآكل NEMA 4X، وتعمل من -30 إلى 60 درجة مئوية.",
+      "question_en": "Can it handle outdoor conditions?",
+      "answer_en": "Yes: metal housing, IP67, IK10, NEMA 4X anti-corrosion, and -30 °C to 60 °C operation."
+    },
+    {
+      "question_ar": "هل تعمل بدون NVR؟",
+      "answer_ar": "نعم، تسجل على بطاقة microSD حتى 512 جيجابايت وتُشاهد عبر Hik-Connect، ويمكن ربطها بـ NVR للتسجيل الطويل.",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Yes, it records to microSD up to 512 GB and is viewed in Hik-Connect; add an NVR for long-term recording."
+    },
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "حتى 40 متراً بالأشعة تحت الحمراء أو الإضاءة البيضاء.",
+      "question_en": "Night range?",
+      "answer_en": "Up to 40 m with IR or white light."
+    }
+  ],
+  "seo_title_ar": "كاميرا Hikvision DS-2CD2787G3-LIPTRZS2UY/SL دوم 8 ميجا",
+  "seo_title_en": "Hikvision DS-2CD2787G3-LIPTRZS2UY/SL 8MP PTRZ Dome",
+  "seo_description_ar": "كاميرا دوم Hikvision G3 بدقة 4K وزووم PTRZ، ضوء أبيض وامض وإنذار، صوت ثنائي، ColorVu حتى 40 متراً، وحماية IP67 ومقاومة تآكل NEMA 4X.",
+  "seo_description_en": "Hikvision DS-2CD2787G3-LIPTRZS2UY/SL 8MP G3 PTRZ dome: white strobe, audio alarm, two-way audio, ColorVu to 40 m, IP67, IK10 and NEMA 4X.",
+  "mpn": "DS-2CD2787G3-LIPTRZS2UY/SL",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/sm000106989/DS-2CD2787G3-LIPTRZS2UY_SRBBlack_Datasheet_20260629.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000106989/DS-2CD2787G3-LIPTRZS2UY_SRBBlack_Datasheet_20260629.pdf"
+  ],
+  "notes": "No separate official datasheet found for the /SL SKU. Specs taken from the official DS-2CD2787G3-LIPTRZS2UY/SRB(Black) datasheet (2026-06-29), whose Flashing Light row explicitly covers both '/SRB: red and blue' and '/SL: white light'; all other values are shared. Max. Resolution row says 3840 × 2160 although the main-stream table also lists 4608 × 3456 / 4608 × 2592 modes; resolution_mp set to 8 per the model name and max-resolution row. Datasheet's anti-corrosion text says 'no specific protection' while the spec table lists NEMA 4X; NEMA 4X kept as it appears in the spec table. Optical zoom ratio not stated."
+}

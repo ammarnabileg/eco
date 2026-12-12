@@ -1,0 +1,68 @@
+{
+  "handle": "ax6000-whole-home-mesh-wifi-6-system",
+  "title_ar": "نظام واي فاي ميش AX6000 واي فاي 6 بمنفذ 2.5 جيجا Mercusys Halo H90X",
+  "title_en": "Mercusys Halo H90X AX6000 Whole Home Mesh Wi-Fi 6 System",
+  "subtitle_ar": "سرعة 6 جيجابت مع منفذ 2.5 جيجا في كل قطعة وتغطية حتى 800 م²",
+  "subtitle_en": "6 Gbps Wi-Fi 6 with a 2.5 Gbps port on every unit and coverage up to 800 m²",
+  "description_ar": "Mercusys Halo H90X هو أقوى أنظمة الميش بالواي فاي 6 من Mercusys، بسرعة إجمالية حتى 6000 ميجابت: 4804 ميجابت على 5 جيجاهرتز و1148 على 2.4 جيجاهرتز. هذه السرعة مفيدة لمن لديه اشتراك فايبر عالي السرعة ويريد أن يصل كاملاً إلى الأجهزة في كل غرفة.\n\nالميزة الأبرز هي منفذ 2.5 جيجابت في كل قطعة إلى جانب منفذي جيجابت، وكلها تتعرف تلقائياً على WAN أو LAN. يمكن استخدام منفذ 2.5 جيجا لخط الإنترنت إذا كان الاشتراك أعلى من 1 جيجا، أو لجهاز تخزين NAS أو كمبيوتر سريع.\n\nحسب الشركة تغطي المنظومة حتى 800 م² وتتحمل أكثر من 150 جهازاً، وهذا يناسب الفلل الكبيرة متعددة الأدوار في الكويت. يمكن ربط القطع بكيبل شبكة اختيارياً لأداء أعلى.\n\nالإعداد من تطبيق MERCUSYS خطوة بخطوة، مع الرقابة الأبوية وشبكة الضيوف وتنبيه الأجهزة الجديدة وتحديد الأولوية.",
+  "description_en": "The Mercusys Halo H90X is Mercusys's fastest Wi-Fi 6 mesh, with up to 6000 Mbps combined: 4804 Mbps on 5 GHz and 1148 Mbps on 2.4 GHz. It makes sense for high-speed fibre plans where you want that speed to reach every room.\n\nEach unit has one 2.5 Gbps port plus two Gigabit ports, all auto-sensing WAN/LAN. Use the 2.5 Gbps port for an internet line faster than 1 Gbps, or for a NAS or fast PC.\n\nMercusys rates the system at up to 800 m² and 150+ devices, a fit for large multi-storey villas. Ethernet backhaul is optional for more performance.\n\nSetup runs step by step in the MERCUSYS app, with parental controls, guest network, new-device alerts and device priority.",
+  "highlights_ar": [
+    "واي فاي 6 بسرعة حتى 6000 ميجابت",
+    "منفذ 2.5 جيجابت ومنفذا جيجابت في كل قطعة",
+    "تغطية حتى 800 م²",
+    "أكثر من 150 جهازاً متصلاً",
+    "ربط اختياري بالكيبل بين القطع",
+    "تطبيق MERCUSYS مع رقابة أبوية"
+  ],
+  "highlights_en": [
+    "Wi-Fi 6 up to 6000 Mbps",
+    "1× 2.5 Gbps + 2× Gigabit ports per unit",
+    "Coverage up to 800 m²",
+    "150+ connected devices",
+    "Optional Ethernet backhaul",
+    "MERCUSYS app with parental controls"
+  ],
+  "specs": {
+    "wifi_standard": "wifi6",
+    "speed_class": "AX6000",
+    "bands": "dual",
+    "max_speed_mbps": 6000,
+    "internet_connection": [
+      "fiber"
+    ],
+    "wan_speed": "2_5g",
+    "lan_ports": 2,
+    "max_devices": 150,
+    "mounting": "desktop"
+  },
+  "faq": [
+    {
+      "question_ar": "ما فائدة منفذ 2.5 جيجا؟",
+      "answer_ar": "يسمح بتوصيل خط إنترنت أسرع من 1 جيجابت أو جهاز NAS أو كمبيوتر سريع دون أن يحد المنفذ من السرعة.",
+      "question_en": "Why a 2.5 Gbps port?",
+      "answer_en": "It lets an internet line above 1 Gbps, a NAS or a fast PC connect without the port capping speed."
+    },
+    {
+      "question_ar": "كم المساحة التي يغطيها؟",
+      "answer_ar": "حتى 800 م² حسب Mercusys، والتغطية الفعلية تتأثر بالجدران والأدوار.",
+      "question_en": "How much area does it cover?",
+      "answer_en": "Up to 800 m² per Mercusys; walls and floors affect real coverage."
+    },
+    {
+      "question_ar": "هل يعمل مع راوتر الفايبر الحالي؟",
+      "answer_ar": "نعم، يوصل بكيبل شبكة إلى راوتر أو مودم الفايبر ويعمل كراوتر أو كنقطة وصول.",
+      "question_en": "Does it work with my fibre router?",
+      "answer_en": "Yes, connect it by Ethernet; it runs in router or access point mode."
+    }
+  ],
+  "seo_title_ar": "ميش واي فاي 6 Mercusys Halo H90X AX6000",
+  "seo_title_en": "Mercusys Halo H90X AX6000 Mesh Wi-Fi 6 System",
+  "seo_description_ar": "نظام ميش Mercusys Halo H90X واي فاي 6 بسرعة 6000 ميجابت، منفذ 2.5 جيجا في كل قطعة، تغطية حتى 800 م² وأكثر من 150 جهازاً. مناسب للفلل.",
+  "seo_description_en": "Mercusys Halo H90X AX6000 Wi-Fi 6 mesh: 6000 Mbps, a 2.5 Gbps port on every unit, up to 800 m² and 150+ devices. Built for large villas.",
+  "mpn": "Halo H90X",
+  "source_url": "https://www.mercusys.com/en/product/details/halo-h90x",
+  "sources": [
+    "https://www.mercusys.com/en/product/details/halo-h90x"
+  ],
+  "notes": "Store has no MPN; mapped to Halo H90X, Mercusys's only AX6000 Wi-Fi 6 mesh (2/3-pack, matching store variants). Coverage 800 m² is the headline figure on the official page without a pack size stated; coverage_sqm omitted because store sells 2- and 3-packs. lan_ports=2 assumes one of the 3 auto-sensing ports is WAN on the main unit."
+}

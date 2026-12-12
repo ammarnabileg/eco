@@ -1,0 +1,88 @@
+{
+  "handle": "8-mp-acusense-smart-hybrid-light-fixed-dome-network-camera-ds-2cd2183g2-li28mmtblack",
+  "title_ar": "كاميرا مراقبة دوم 8 ميجا 4K إضاءة هجينة AcuSense عدسة 2.8 مم Hikvision DS-2CD2183G2-LI",
+  "title_en": "Hikvision DS-2CD2183G2-LI 8 MP 4K AcuSense Smart Hybrid Light Fixed Dome (2.8 mm, Black)",
+  "subtitle_ar": "دوم 4K بأشعة IR وضوء أبيض يشتغل عند الحاجة، بهيكل ألمنيوم IK10",
+  "subtitle_en": "4K dome with IR and on-demand white light in an aluminium IK10 housing",
+  "description_ar": "Hikvision DS-2CD2183G2-LI (T) كاميرا دوم ثابتة بدقة 8 ميجابكسل 4K (3840 × 2160) باللون الأسود، بعدسة 2.8 مم وزاوية أفقية 108 درجات. قاعدتها وغطاؤها من سبيكة الألمنيوم، ومصنفة IK10 ضد التخريب وIP67 ضد الماء والغبار، فتناسب المداخل والممرات الخارجية في البيوت والعمارات.\n\nميزة الإضاءة الهجينة الذكية أنها تجمع الأشعة تحت الحمراء والضوء الأبيض مع أربعة أوضاع إضاءة: تبقى بالأشعة غير المرئية ليلاً، وتشغل الضوء الأبيض عند الحاجة لتسجيل صورة ملونة، بمدى يصل إلى 30 متراً.\n\nتقنية AcuSense تميز الإنسان والمركبة في كشف الحركة وعبور الخط والتسلل، فتقل التنبيهات من القطط أو حركة الأشجار. WDR بقوة 120 dB.\n\nهذه النسخة (LI بدون S أو 2U) لا تحتوي على ميكروفون أو منافذ صوت. تعمل بكيبل PoE (802.3af) أو 12 فولت، وفيها microSD حتى 512 جيجابايت، وتعمل مع Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2183G2-LI (T) is a black 8 MP 4K (3840 × 2160) fixed dome with a 2.8 mm lens and a 108° horizontal view. Base and cover are aluminium alloy, rated IK10 and IP67, so it suits outdoor entrances and corridors of homes and buildings.\n\nSmart Hybrid Light combines IR and white light with four lighting modes: invisible IR at night, white light when needed for a colour image, up to 30 m.\n\nAcuSense separates people and vehicles in motion detection, line crossing and intrusion, so cats and swaying trees trigger fewer alerts. WDR is 120 dB.\n\nThis LI version (no S or 2U) has no microphone or audio ports. Power is 802.3af PoE or 12 VDC, with microSD up to 512 GB and Hik-Connect.",
+  "highlights_ar": [
+    "دقة 8 ميجابكسل 4K بعدسة 2.8 مم وزاوية 108°",
+    "إضاءة هجينة ذكية IR وأبيض حتى 30 متراً",
+    "AcuSense لتمييز الإنسان والمركبة",
+    "WDR بقوة 120 dB",
+    "هيكل ألمنيوم IP67 وIK10 باللون الأسود",
+    "PoE أو 12 فولت وmicroSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "8 MP 4K, 2.8 mm, 108° view",
+    "Smart Hybrid Light IR + white up to 30 m",
+    "AcuSense human/vehicle",
+    "120 dB WDR",
+    "Black aluminium IP67/IK10 housing",
+    "PoE or 12 VDC, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 8,
+    "form_factor": "dome",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "108°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "smart_hybrid"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter"
+    ],
+    "audio": "none",
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67",
+    "vandal_proof": true,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل الصورة ملونة في الليل؟",
+      "answer_ar": "عند تشغيل الضوء الأبيض نعم، وإلا فهي بالأبيض والأسود بالأشعة تحت الحمراء. المدى حتى 30 متراً.",
+      "question_en": "Is the image in colour at night?",
+      "answer_en": "Yes when the white light is on; otherwise black and white under IR. Range is up to 30 m."
+    },
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "لا، نسخة LI بدون ميكروفون. اختر نسخة LIS2U إذا تحتاج صوتاً.",
+      "question_en": "Does it record audio?",
+      "answer_en": "No, the LI version has no microphone. Choose the LIS2U for audio."
+    },
+    {
+      "question_ar": "هل تتحمل العبث؟",
+      "answer_ar": "نعم، مصنفة IK10 بهيكل ألمنيوم.",
+      "question_en": "Is it tamper resistant?",
+      "answer_en": "Yes, it is IK10 rated with an aluminium housing."
+    },
+    {
+      "question_ar": "هل تحتاج محول كهرباء؟",
+      "answer_ar": "لا مع سويتش PoE بمعيار 802.3af، ويمكن استخدام 12 فولت.",
+      "question_en": "Do I need a power adapter?",
+      "answer_en": "Not with an 802.3af PoE switch; 12 VDC also works."
+    }
+  ],
+  "seo_title_ar": "كاميرا دوم 4K إضاءة هجينة هيكفيجن DS-2CD2183G2-LI",
+  "seo_title_en": "Hikvision DS-2CD2183G2-LI 8MP Smart Hybrid Light Dome",
+  "seo_description_ar": "كاميرا دوم Hikvision بدقة 4K وإضاءة هجينة ذكية حتى 30 م، تمييز الإنسان والمركبة AcuSense، عدسة 2.8 مم، هيكل ألمنيوم IP67 وIK10، تعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD2183G2-LI 8MP 4K dome: Smart Hybrid Light up to 30 m, AcuSense human/vehicle detection, 2.8 mm lens, aluminium IP67/IK10, PoE.",
+  "mpn": "DS-2CD2183G2-LI",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/sm000080381/DS-2CD2183G2-LI-T_Datasheet_20260603.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000080381/DS-2CD2183G2-LI-T_Datasheet_20260603.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2183G2-LI (T) datasheet dated 2026-06-03 (assets.hikvision.com, WebFetch + pdftotext). Audio/alarm lines in the sheet are for -S/-2U variants only; plain LI -> audio none. Smart event 'face detection' is not face capture, so face left out. Store variant (2.8mm)(T)(BLACK)."
+}

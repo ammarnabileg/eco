@@ -1,0 +1,88 @@
+{
+  "handle": "4-mp-acusense-ptrz-varifocal-dome-network-camera-ds-2cd2746g2h-iptrzs28-12mmo-stdblack",
+  "title_ar": "كاميرا دوم PTRZ زووم 4 ميجا AcuSense عدسة 2.8-12 مم Hikvision DS-2CD2746G2H-IPTRZS أسود",
+  "title_en": "Hikvision DS-2CD2746G2H-IPTRZS 4 MP AcuSense PTRZ Varifocal Dome (2.8-12 mm, Black)",
+  "subtitle_ar": "مستشعر 1/1.8 بوصة وعدسة F1.2 وزووم 2.8-12 مم مع تحريك ودوران عن بُعد",
+  "subtitle_en": "1/1.8\" sensor, F1.2 lens and 2.8-12 mm zoom with remote pan, tilt and rotate",
+  "description_ar": "كاميرا Hikvision DS-2CD2746G2H-IPTRZS هي كاميرا دوم شبكية بدقة 4 ميجابكسل (2688 × 1520) من سلسلة Pro، تجمع بين عدسة زووم بمحرك من 2.8 إلى 12 مم وآلية PTRZ لتحريك الكاميرا أفقياً وعمودياً وتدويرها عن بُعد. زاوية الرؤية الأفقية من 114.6 درجة حتى 41.8 درجة، فتغطي ساحة كاملة أو تقترب من بوابة.\n\nمستشعرها الكبير 1/1.8 بوصة مع عدسة F1.2 وتقنية Powered-by-DarkFighter يعطي صورة ملونة حتى 0.0008 لوكس، والأشعة تحت الحمراء تصل إلى 40 متراً. تقنية WDR بقوة 120 dB.\n\nتعتمد على AcuSense لتمييز الإنسان والمركبة، مع حماية المحيط والتقاط الوجوه. حرف S يعني منافذ صوت وإنذار: مدخل ومخرج صوت، ومدخل ومخرج إنذار يتحمل حتى 24 فولت و1 أمبير. الهيكل مصنف IP66 وIK10، ويعمل من -30 إلى 60 درجة مئوية.\n\nمناسبة للمستودعات ومواقف المجمعات والفلل الكبيرة في الكويت. تحتاج PoE بمعيار 802.3at (حتى 15 واط) أو 12 فولت، وتسجل على NVR أو microSD حتى 512 جيجابايت، مع Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2746G2H-IPTRZS is a 4 MP (2688 × 1520) Pro Series dome that pairs a motorized 2.8-12 mm zoom with PTRZ, so pan, tilt and rotation are also set remotely. The horizontal view runs from 114.6° to 41.8°, covering a whole yard or closing in on a gate.\n\nA large 1/1.8\" sensor, an F1.2 lens and powered-by-DarkFighter keep colour down to 0.0008 lux, and IR reaches 40 m. WDR is 120 dB.\n\nAcuSense classifies humans and vehicles with perimeter protection and face capture. The S means audio and alarm terminals: audio in/out and an alarm output rated up to 24 V, 1 A. The housing is IP66 and IK10, from -30 °C to 60 °C.\n\nIt suits warehouses, compound car parks and large villas. It needs 802.3at PoE (up to 15 W) or 12 VDC, and records to an NVR or microSD up to 512 GB with Hik-Connect.",
+  "highlights_ar": [
+    "زووم بمحرك 2.8-12 مم مع PTRZ عن بُعد",
+    "زاوية أفقية 114.6° إلى 41.8°",
+    "مستشعر 1/1.8 بوصة وF1.2: ألوان حتى 0.0008 لوكس",
+    "أشعة IR حتى 40 متراً",
+    "AcuSense مع حماية المحيط والتقاط الوجوه",
+    "IP66 وIK10، ومنافذ صوت وإنذار"
+  ],
+  "highlights_en": [
+    "Motorized 2.8-12 mm zoom with remote PTRZ",
+    "114.6° to 41.8° horizontal view",
+    "1/1.8\" sensor, F1.2: colour to 0.0008 lux",
+    "IR up to 40 m",
+    "AcuSense perimeter protection and face capture",
+    "IP66, IK10, audio and alarm I/O"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "form_factor": "dome",
+    "lens_type": "varifocal_motorized",
+    "focal_length": "2.8-12 mm",
+    "field_of_view": "114.6° to 41.8°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "darkfighter",
+      "ir"
+    ],
+    "night_range_m": 40,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP66, IK10",
+    "vandal_proof": true,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "ما الفائدة من PTRZ مع الزووم؟",
+      "answer_ar": "تستطيع تغيير اتجاه الكاميرا (تحريك حتى 350° وإمالة حتى 85° ودوران) والزووم من التطبيق دون فك الكاميرا.",
+      "question_en": "Why PTRZ plus zoom?",
+      "answer_en": "You can re-aim (pan to 350°, tilt to 85°, rotate) and zoom from the app without touching the camera."
+    },
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "حتى 40 متراً بالأشعة تحت الحمراء، وتبقى ملونة في الإضاءة الضعيفة حتى 0.0008 لوكس.",
+      "question_en": "What is the night range?",
+      "answer_en": "IR up to 40 m; colour holds down to 0.0008 lux."
+    },
+    {
+      "question_ar": "هل فيها ميكروفون؟",
+      "answer_ar": "لا تذكر النشرة ميكروفوناً مدمجاً، لكن فيها مدخل صوت لتوصيل ميكروفون خارجي.",
+      "question_en": "Does it have a microphone?",
+      "answer_en": "The sheet lists no built-in mic, but there is an audio input for an external one."
+    },
+    {
+      "question_ar": "ما نوع PoE المطلوب؟",
+      "answer_ar": "PoE+ بمعيار 802.3at لأن استهلاكها يصل إلى 15 واط، أو محول 12 فولت.",
+      "question_en": "What PoE is required?",
+      "answer_en": "802.3at PoE+, as it draws up to 15 W, or a 12 VDC adapter."
+    }
+  ],
+  "seo_title_ar": "كاميرا دوم PTRZ زووم هيكفيجن DS-2CD2746G2H-IPTRZS",
+  "seo_title_en": "Hikvision DS-2CD2746G2H-IPTRZS 4MP PTRZ Varifocal Dome",
+  "seo_description_ar": "كاميرا دوم 4 ميجا من Hikvision بزووم 2.8-12 مم وتحريك PTRZ عن بُعد، مستشعر 1/1.8، ألوان حتى 0.0008 لوكس، IR حتى 40 م، IP66 وIK10.",
+  "seo_description_en": "Hikvision DS-2CD2746G2H-IPTRZS 4MP dome: 2.8-12 mm zoom with remote PTRZ, 1/1.8\" sensor, colour to 0.0008 lux, IR 40 m, IP66 and IK10.",
+  "mpn": "DS-2CD2746G2H-IPTRZS",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/sm000072121/DS-2CD2746G2H-IPTRZS-Black_Datasheet_20260629.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000072121/DS-2CD2746G2H-IPTRZS-Black_Datasheet_20260629.pdf"
+  ],
+  "notes": "Official DS-2CD2746G2H-IPTRZS (Black) datasheet dated 2026-06-29. Audio left out: audio in/out terminals only, no built-in mic listed. Linkage includes 'audible warning' but no built-in speaker/strobe is listed, so active_deterrence left out. Optical zoom ratio not stated."
+}

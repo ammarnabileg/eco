@@ -1,0 +1,67 @@
+{
+  "handle": "ac1350-wireless-mu-mimo-gigabit-ceiling-mount-access-point-eap225",
+  "title_ar": "أكسس بوينت سقفي ثنائي التردد AC1350 بمنفذ جيجابت TP-Link Omada EAP225",
+  "title_en": "TP-Link Omada EAP225 AC1350 MU-MIMO Gigabit Ceiling Mount Access Point",
+  "subtitle_ar": "واي فاي 5 ثنائي التردد مع MU-MIMO ومنفذ جيجابت يعمل بكيبل PoE",
+  "subtitle_en": "Dual-band Wi-Fi 5 with MU-MIMO and a Gigabit PoE port for growing offices",
+  "description_ar": "TP-Link EAP225 نقطة وصول سقفية من سلسلة Omada تعمل بمعيار واي فاي 5 (802.11ac) على ترددين: حتى 867 ميجابت على 5 جيجاهرتز وحتى 450 ميجابت على 2.4 جيجاهرتز. خيار عملي للمكاتب والمطاعم والفنادق الصغيرة والفلل الكبيرة في الكويت التي تحتاج تغطية أسرع من أجهزة Wireless N.\n\nتدعم تقنية MU-MIMO لخدمة أكثر من جهاز في الوقت نفسه، مع توجيه الأجهزة تلقائياً إلى التردد الأنسب (Band Steering) وتوزيع الحمل والتنقل السلس بين النقاط للأجهزة التي تدعم 802.11k/v. تتيح حتى 16 شبكة SSID (8 لكل تردد)، وشبكة ضيوف مع بوابة تسجيل دخول.\n\nفيها منفذ جيجابت واحد يدعم PoE 802.3af/at، ويأتي معها محول Passive PoE بقدرة 24 فولت إذا لم يتوفر سويتش PoE. تُركّب على السقف أو الجدار وتُدار من تطبيق Omada أو وحدة التحكم السحابية أو OC200/OC300. تنبيه: ميزات MU-MIMO وسرعة 450 ميجابت على 2.4 جيجاهرتز ودعم Passive PoE خاصة بالإصدار V3 حسب TP-Link.",
+  "description_en": "The TP-Link EAP225 is an Omada ceiling access point with dual-band Wi-Fi 5 (802.11ac): up to 867 Mbps on 5 GHz and up to 450 Mbps on 2.4 GHz. It suits offices, restaurants, small hotels and larger villas that have outgrown Wireless N.\n\nMU-MIMO serves several devices at once, band steering moves clients to the better band, and load balancing and seamless roaming (for 802.11k/v clients) keep users connected between APs. It offers up to 16 SSIDs (8 per band) and a guest network with captive portal.\n\nA single Gigabit port accepts 802.3af/at PoE, and a 24 V passive PoE adapter is included for sites without a PoE switch. Mount it on a ceiling or wall and manage it with the Omada app, the cloud controller or OC200/OC300. TP-Link notes that MU-MIMO, 450 Mbps on 2.4 GHz and passive PoE apply to hardware version V3.",
+  "highlights_ar": [
+    "واي فاي 5 ثنائي التردد AC1350: 867 + 450 ميجابت",
+    "تقنية MU-MIMO وتوجيه الأجهزة Band Steering",
+    "منفذ جيجابت يدعم PoE 802.3af/at مع محول Passive PoE مرفق",
+    "حتى 16 شبكة SSID وشبكة ضيوف",
+    "تنقل سلس وإدارة عبر Omada"
+  ],
+  "highlights_en": [
+    "AC1350 dual-band Wi-Fi 5: 867 + 450 Mbps",
+    "MU-MIMO and band steering",
+    "Gigabit 802.3af/at PoE port, passive PoE adapter included",
+    "Up to 16 SSIDs and guest network",
+    "Seamless roaming and Omada management"
+  ],
+  "specs": {
+    "wifi_standard": "wifi5",
+    "speed_class": "AC1350",
+    "bands": "dual",
+    "max_speed_mbps": 1317,
+    "mounting": "ceiling",
+    "poe_powered": true
+  },
+  "faq": [
+    {
+      "question_ar": "هل يأتي معه محول كهرباء؟",
+      "answer_ar": "يأتي معه محول Passive PoE يوصل الكهرباء عبر كيبل الشبكة، ويمكن أيضاً تشغيله من سويتش PoE 802.3af/at.",
+      "question_en": "Is a power adapter included?",
+      "answer_en": "A passive PoE adapter is included; it also runs from an 802.3af/at PoE switch."
+    },
+    {
+      "question_ar": "هل يدعم التنقل بين عدة نقاط في الفيلا؟",
+      "answer_ar": "نعم، يدعم التنقل السلس للأجهزة التي تدعم 802.11k/v عند إدارة النقاط بنظام Omada.",
+      "question_en": "Does it support roaming across several APs in a villa?",
+      "answer_en": "Yes, seamless roaming works for 802.11k/v clients when the APs are managed with Omada."
+    },
+    {
+      "question_ar": "ما سرعة المنفذ السلكي؟",
+      "answer_ar": "منفذ واحد بسرعة جيجابت.",
+      "question_en": "What is the wired port speed?",
+      "answer_en": "One Gigabit Ethernet port."
+    },
+    {
+      "question_ar": "هل أحتاج وحدة تحكم Omada؟",
+      "answer_ar": "ليست إلزامية، لكنها تسهّل إدارة عدة نقاط والتنقل السلس وشبكة الضيوف.",
+      "question_en": "Do I need an Omada controller?",
+      "answer_en": "Not required, but it makes multi-AP management, roaming and guest portals easier."
+    }
+  ],
+  "seo_title_ar": "أكسس بوينت TP-Link EAP225 AC1350 سقفي جيجابت",
+  "seo_title_en": "TP-Link EAP225 AC1350 Gigabit Ceiling Access Point",
+  "seo_description_ar": "نقطة وصول سقفية TP-Link Omada EAP225 بواي فاي 5 ثنائي التردد AC1350 ومنفذ جيجابت PoE وتقنية MU-MIMO، مناسبة للمكاتب والمطاعم والفلل.",
+  "seo_description_en": "TP-Link Omada EAP225 AC1350 ceiling access point: dual-band Wi-Fi 5, MU-MIMO, Gigabit PoE port, band steering and Omada cloud management.",
+  "mpn": "EAP225",
+  "source_url": "https://www.tp-link.com/ae/business-networking/omada-wifi-ceiling-mount/eap225/",
+  "sources": [
+    "https://www.tp-link.com/ae/business-networking/omada-wifi-ceiling-mount/eap225/"
+  ],
+  "notes": "Specs from the official TP-Link UAE page. max_speed_mbps = 867 + 450; TP-Link says MU-MIMO, 450 Mbps on 2.4 GHz and passive PoE are only supported by EAP225 v3. Store title does not state the hardware version. No coverage or client figure on the page, so left out."
+}

@@ -1,0 +1,66 @@
+{
+  "handle": "usb-type-c-6-port-hub-uh6120c",
+  "title_ar": "موزع USB-C سداسي مع منفذ إنترنت جيجابت وHDMI 4K وشحن 100 واط TP-Link UH6120C",
+  "title_en": "TP-Link UH6120C USB Type-C 6-in-1 Hub (Gigabit Ethernet, 4K HDMI, 100W PD)",
+  "subtitle_ar": "يضيف للابتوب منفذ كيبل شبكة جيجابت وشاشة 4K وثلاثة منافذ USB مع الشحن",
+  "subtitle_en": "Adds Gigabit Ethernet, a 4K screen and three USB ports to your laptop while it charges",
+  "description_ar": "TP-Link UH6120C موزع USB-C ستة في واحد، أهم ما يميزه منفذ إنترنت سلكي RJ45 بسرعة 1 جيجابت. كثير من اللابتوبات النحيفة لا تحتوي منفذ كيبل شبكة، وهذا الموزع يحل المشكلة لمن يريد اتصالاً ثابتاً للاجتماعات عن بعد أو الألعاب أو نقل الملفات الكبيرة من الراوتر مباشرة.\n\nإلى جانبه منفذ HDMI بدقة 4K عند 60 هرتز، ومنفذ شحن Power Delivery يمرر حتى 100 واط إلى الجهاز، ومنفذ USB-C ومنفذا USB-A للبيانات بسرعة 5 جيجابت. هيكله من الألمنيوم مع كيبل مضفر بطول 180 ملم.\n\nيعمل دون تعريفات على macOS (من El Capitan 10.11.6 وأحدث) وWindows 11/10/8.1 وLinux وiPadOS وiOS وAndroid وChrome OS، كما تذكر TP-Link دعم Nintendo. لإخراج الصورة يجب أن يدعم منفذ USB-C في الجهاز الفيديو، وللشحن تحتاج شاحن USB-C مناسب. قد تحتاج تحديث تعريف الموزع بعد تحديث نظام التشغيل، وتجده في مركز التحميل لدى TP-Link.",
+  "description_en": "The TP-Link UH6120C is a 6-in-1 USB-C hub whose key feature is a Gigabit RJ45 Ethernet port. Many thin laptops have no network socket, and this hub gives them a stable wired link for video calls, gaming or moving large files straight from the router.\n\nIt also has HDMI at 4K 60 Hz, a Power Delivery input passing up to 100 W, and one USB-C plus two USB-A data ports at 5 Gbps. Aluminium case with a 180 mm braided cable.\n\nIt is driver-free on macOS (El Capitan 10.11.6 and later), Windows 11/10/8.1, Linux, iPadOS, iOS, Android and Chrome OS, and TP-Link lists Nintendo support. Video needs a USB-C port that carries video, and charging needs a suitable USB-C charger. TP-Link notes the hub driver may need updating after an OS update.",
+  "highlights_ar": [
+    "منفذ إنترنت RJ45 بسرعة 1 جيجابت",
+    "HDMI بدقة 4K عند 60 هرتز",
+    "شحن PD حتى 100 واط",
+    "منفذ USB-C ومنفذا USB-A بسرعة 5 جيجابت",
+    "هيكل ألمنيوم وكيبل مضفر 180 ملم"
+  ],
+  "highlights_en": [
+    "Gigabit RJ45 Ethernet",
+    "HDMI up to 4K 60 Hz",
+    "Up to 100 W PD pass-through",
+    "1 USB-C + 2 USB-A at 5 Gbps",
+    "Aluminium case, 180 mm braided cable"
+  ],
+  "specs": {
+    "connector": "usb_c",
+    "ports_count": 6,
+    "ports": [
+      "hdmi",
+      "ethernet",
+      "usb_a",
+      "usb_c",
+      "pd"
+    ],
+    "max_video": "4K@60Hz",
+    "pd_watts": 100
+  },
+  "faq": [
+    {
+      "question_ar": "ما سرعة منفذ الإنترنت؟",
+      "answer_ar": "منفذ RJ45 بسرعة حتى 1 جيجابت في الثانية.",
+      "question_en": "What speed is the Ethernet port?",
+      "answer_en": "Up to 1 Gbps over RJ45."
+    },
+    {
+      "question_ar": "هل يعمل مع MacBook؟",
+      "answer_ar": "نعم، مع macOS من الإصدار 10.11.6 وأحدث حسب TP-Link.",
+      "question_en": "Does it work with a MacBook?",
+      "answer_en": "Yes, on macOS 10.11.6 and later according to TP-Link."
+    },
+    {
+      "question_ar": "هل يشحن اللابتوب؟",
+      "answer_ar": "نعم عند توصيل شاحن USB-C بمنفذ PD، حتى 100 واط.",
+      "question_en": "Will it charge my laptop?",
+      "answer_en": "Yes, with a USB-C charger on the PD port, up to 100 W."
+    }
+  ],
+  "seo_title_ar": "موزع USB-C سداسي TP-Link UH6120C مع إنترنت جيجابت",
+  "seo_title_en": "TP-Link UH6120C USB-C 6-in-1 Hub, Gigabit LAN, 4K",
+  "seo_description_ar": "موزع TP-Link UH6120C ستة في واحد: منفذ إنترنت جيجابت، HDMI بدقة 4K عند 60 هرتز، شحن PD حتى 100 واط، وثلاثة منافذ USB بسرعة 5 جيجابت.",
+  "seo_description_en": "TP-Link UH6120C USB-C 6-in-1 hub: Gigabit Ethernet, 4K 60 Hz HDMI, 100 W Power Delivery and three 5 Gbps USB ports in an aluminium case.",
+  "mpn": "UH6120C",
+  "source_url": "https://www.tp-link.com/ae/home-networking/usb-c-hub-and-converter/uh6120c/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/usb-c-hub-and-converter/uh6120c/"
+  ],
+  "notes": "Specs from the official TP-Link UAE page. Store title says \"6-Port Hub\"; TP-Link calls it \"USB Type-C 6 in 1 Hub\" (6 ports incl. HDMI, RJ45 and PD). The page lists OS support slightly differently in the summary vs spec table; copy follows the summary line."
+}

@@ -1,0 +1,61 @@
+{
+  "handle": "usb-type-c-to-hdmi-adapter-ua520c",
+  "title_ar": "محول USB-C إلى HDMI بدقة 4K عند 60 هرتز TP-Link UA520C",
+  "title_en": "TP-Link UA520C USB Type-C to HDMI Adapter (4K 60Hz)",
+  "subtitle_ar": "وصلة صغيرة لعرض شاشة اللابتوب أو الجوال على تلفزيون أو بروجكتور بدقة 4K",
+  "subtitle_en": "A pocket adapter to show your laptop or phone on a TV or projector in 4K",
+  "description_ar": "TP-Link UA520C محول صغير يحوّل منفذ USB-C في اللابتوب أو التابلت أو الجوال إلى منفذ HDMI، لعرض الشاشة على تلفزيون أو شاشة كمبيوتر أو بروجكتور بدقة تصل إلى 4K عند 60 هرتز. مفيد للعروض في الاجتماعات والصفوف، ولمشاهدة الأفلام على التلفزيون، ولإضافة شاشة ثانية للعمل.\n\nيعمل بالتوصيل المباشر دون تثبيت برامج على Windows وmacOS وiPadOS وiOS وAndroid وLinux وChrome OS، ويتوافق مع أجهزة مثل MacBook Pro وiPad Pro. الشرط الأساسي أن يدعم منفذ USB-C في جهازك إخراج الفيديو (DP Alt Mode)؛ تحقق من ذلك في مواصفات جهازك قبل الشراء.\n\nكيبله مضفر بطول 100 ملم فلا يغطي المنافذ المجاورة، وهيكله من الألمنيوم مع حجم صغير (49.7 × 22.5 × 10.5 ملم) يسهل حمله في الجيب أو الحقيبة. تحتاج أيضاً كيبل HDMI لتوصيل المحول بالشاشة.",
+  "description_en": "The TP-Link UA520C turns the USB-C port on a laptop, tablet or phone into HDMI, so you can show your screen on a TV, monitor or projector at up to 4K 60 Hz. It is handy for presentations, classrooms, watching films on the TV or adding a second work screen.\n\nIt is plug-and-play with no software on Windows, macOS, iPadOS, iOS, Android, Linux and Chrome OS, and works with devices such as MacBook Pro and iPad Pro. Your device's USB-C port must support video output (DP Alt Mode); check this before buying.\n\nA 100 mm braided cable keeps it clear of neighbouring ports, and the aluminium body is small (49.7 × 22.5 × 10.5 mm) enough for a pocket. You also need an HDMI cable to reach the display.",
+  "highlights_ar": [
+    "HDMI بدقة حتى 4K عند 60 هرتز",
+    "توصيل مباشر بدون برامج",
+    "يتطلب منفذ USB-C يدعم DP Alt Mode",
+    "كيبل مضفر 100 ملم وهيكل ألمنيوم",
+    "حجم صغير سهل الحمل"
+  ],
+  "highlights_en": [
+    "HDMI up to 4K 60 Hz",
+    "Plug and play, no software",
+    "Needs a USB-C port with DP Alt Mode",
+    "100 mm braided cable, aluminium body",
+    "Compact and portable"
+  ],
+  "specs": {
+    "connector": "usb_c",
+    "ports_count": 1,
+    "ports": [
+      "hdmi"
+    ],
+    "max_video": "4K@60Hz"
+  },
+  "faq": [
+    {
+      "question_ar": "هل يعمل مع جوالي؟",
+      "answer_ar": "يعمل إذا كان منفذ USB-C في الجوال يدعم إخراج الفيديو DP Alt Mode.",
+      "question_en": "Will it work with my phone?",
+      "answer_en": "Yes if the phone's USB-C port supports DP Alt Mode video output."
+    },
+    {
+      "question_ar": "هل يشحن الجهاز أثناء العرض؟",
+      "answer_ar": "لا، فيه منفذ HDMI فقط. للشحن مع العرض اختر موزعاً مثل UH3020C.",
+      "question_en": "Does it charge the device while in use?",
+      "answer_en": "No, it has HDMI only. For charging plus video choose a hub such as the UH3020C."
+    },
+    {
+      "question_ar": "هل يأتي معه كيبل HDMI؟",
+      "answer_ar": "لا، العلبة تحتوي المحول ودليل التركيب فقط.",
+      "question_en": "Is an HDMI cable included?",
+      "answer_en": "No, the box contains the adapter and a quick guide only."
+    }
+  ],
+  "seo_title_ar": "محول USB-C إلى HDMI بدقة 4K TP-Link UA520C",
+  "seo_title_en": "TP-Link UA520C USB-C to HDMI Adapter 4K 60Hz",
+  "seo_description_ar": "محول TP-Link UA520C من USB-C إلى HDMI بدقة 4K عند 60 هرتز، توصيل مباشر، كيبل مضفر وهيكل ألمنيوم، يتطلب منفذ يدعم DP Alt Mode.",
+  "seo_description_en": "TP-Link UA520C USB-C to HDMI adapter: up to 4K 60 Hz, plug and play, 100 mm braided cable, aluminium body. Requires DP Alt Mode USB-C.",
+  "mpn": "UA520C",
+  "source_url": "https://www.tp-link.com/ae/home-networking/bluetooth-music-receiver/ua520c/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/bluetooth-music-receiver/ua520c/"
+  ],
+  "notes": "Specs from the official TP-Link UAE page (URL path is under bluetooth-music-receiver on TP-Link's own site). ports_count 1 (HDMI output)."
+}

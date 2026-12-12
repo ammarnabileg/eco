@@ -1,0 +1,91 @@
+{
+  "handle": "8-mp-smart-hybrid-light-with-colorvu-motorized-ptrz-varifocal-dome-network-camera-ds-2cd2787g2h-liptrzs28-12mmostdblack",
+  "title_ar": "كاميرا دوم 8 ميجا ColorVu زووم PTRZ 2.8-12 مم Hikvision DS-2CD2787G2H-LIPTRZS",
+  "title_en": "Hikvision DS-2CD2787G2H-LIPTRZS 8 MP ColorVu PTRZ Dome Camera (2.8-12 mm)",
+  "subtitle_ar": "دقة 4K مع زووم بمحرك وتوجيه العدسة عن بُعد وإضاءة هجينة حتى 40 متراً",
+  "subtitle_en": "4K dome with motorized zoom, remote pan/tilt/rotate and Smart Hybrid Light up to 40 m",
+  "description_ar": "كاميرا Hikvision DS-2CD2787G2H-LIPTRZS كاميرا دوم شبكية بدقة 8 ميجابكسل (3840 × 2160) من سلسلة Pro، والميزة التي تفرقها عن كاميرات الدوم العادية هي آلية PTRZ: يمكن تحريك العدسة أفقياً (0 إلى 350°) وعمودياً (0 إلى 85°) وتدويرها، مع زووم بمحرك من 2.8 إلى 12 مم، كل ذلك عن بُعد من الجوال أو جهاز التسجيل دون الصعود إلى السقف.\n\nهذا يجعلها مناسبة للفلل والمستودعات والمحلات في الكويت حيث يُركَّب الجهاز عالياً ويحتاج الفني لضبط الزاوية بدقة بعد التركيب. الزاوية الأفقية تتراوح بين 112.3° في الوضع الواسع و41.2° عند التقريب.\n\nفي الليل تعمل الإضاءة الهجينة الذكية: أشعة IR بشكل افتراضي، وعند رصد إنسان أو مركبة تُشغَّل الإضاءة البيضاء لتصبح الصورة ملونة (ColorVu)، بمدى حتى 40 متراً. تميّز الكاميرا الإنسان والمركبة بالتعلم العميق، وتدعم عبور الخط والتسلل والتقاط الوجوه. WDR بقوة 120 dB، وهيكل مصنف IP66 وIK10 ضد التخريب.\n\nتعمل بكيبل شبكة PoE (802.3at) أو محول 12 فولت، وتسجل على بطاقة microSD حتى 512 جيجابايت أو على جهاز NVR يدعم 4K، والمشاهدة عبر Hik-Connect. لا تحتوي على ميكروفون مدمج، لكن فيها مداخل صوت وإنذار خارجية.",
+  "description_en": "The Hikvision DS-2CD2787G2H-LIPTRZS is an 8 MP (3840 × 2160) Pro Series dome network camera. What sets it apart is PTRZ: the module pans 0-350°, tilts 0-85° and rotates, and the 2.8-12 mm motorized lens zooms, all remotely from the app or NVR, so the installer can aim it without a ladder.\n\nThat suits villas, warehouses and shops where cameras sit high and the view needs fine-tuning after mounting. Horizontal field of view runs from 112.3° wide to 41.2° tele.\n\nAt night Smart Hybrid Light keeps IR on by default and switches to white light for full ColorVu colour when a person or vehicle is detected, up to 40 m. Deep-learning human/vehicle classification drives line crossing, intrusion and face capture. 120 dB WDR, IP66 and IK10.\n\nPower by PoE (802.3at) or 12 VDC; record to microSD up to 512 GB or a 4K NVR, and view in Hik-Connect. No built-in microphone; external audio and alarm terminals are provided.",
+  "highlights_ar": [
+    "دقة 8 ميجابكسل 4K (3840 × 2160)",
+    "عدسة زووم بمحرك 2.8-12 مم مع تحريك وتدوير عن بُعد PTRZ",
+    "إضاءة هجينة ذكية ColorVu وIR حتى 40 متراً",
+    "تمييز الإنسان والمركبة مع عبور الخط والتسلل والتقاط الوجوه",
+    "WDR بقوة 120 dB، وحماية IP66 وIK10",
+    "PoE أو 12 فولت، وmicroSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "8 MP 4K (3840 × 2160)",
+    "2.8-12 mm motorized zoom with remote pan/tilt/rotate",
+    "Smart Hybrid Light: ColorVu white light and IR up to 40 m",
+    "Human/vehicle classification, line crossing, intrusion, face capture",
+    "120 dB WDR, IP66 and IK10",
+    "PoE or 12 VDC, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 8,
+    "form_factor": "dome",
+    "lens_type": "varifocal_motorized",
+    "focal_length": "2.8-12 mm",
+    "field_of_view": "112.3° to 41.2°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "colorvu",
+      "smart_hybrid",
+      "ir"
+    ],
+    "night_range_m": 40,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "none",
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP66, IK10",
+    "vandal_proof": true,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "ماذا تعني PTRZ؟",
+      "answer_ar": "تعني أن العدسة تتحرك أفقياً وعمودياً وتدور وتقرّب بمحرك، ويتم ضبطها عن بُعد من التطبيق أو جهاز التسجيل بعد التركيب.",
+      "question_en": "What does PTRZ mean?",
+      "answer_en": "Pan, tilt, rotate and zoom are motorized, so the view is set remotely from the app or NVR after mounting."
+    },
+    {
+      "question_ar": "هل الصورة ملونة في الليل؟",
+      "answer_ar": "نعم، عند رصد إنسان أو مركبة تُشغَّل الإضاءة البيضاء فتصبح الصورة ملونة حتى 40 متراً، وباقي الوقت تعمل أشعة IR.",
+      "question_en": "Is the night image in colour?",
+      "answer_en": "Yes. When a person or vehicle is detected the white light turns on for colour up to 40 m; otherwise IR is used."
+    },
+    {
+      "question_ar": "هل تحتاج جهاز NVR؟",
+      "answer_ar": "ليست إلزامية، فهي تسجل على بطاقة microSD حتى 512 جيجابايت. للتسجيل المستمر لمدة طويلة يُفضَّل NVR يدعم 8 ميجا مع قرص صلب.",
+      "question_en": "Does it need an NVR?",
+      "answer_en": "No, it can record to a microSD card up to 512 GB. For long continuous recording use an 8 MP-capable NVR with a hard drive."
+    },
+    {
+      "question_ar": "هل فيها ميكروفون؟",
+      "answer_ar": "لا، هذه النسخة بدون ميكروفون مدمج، لكن فيها مدخل ومخرج صوت لتوصيل ميكروفون أو سماعة خارجية.",
+      "question_en": "Does it have a microphone?",
+      "answer_en": "No built-in microphone; it has audio line in and line out for an external mic or speaker."
+    }
+  ],
+  "seo_title_ar": "كاميرا دوم 8 ميجا PTRZ Hikvision DS-2CD2787G2H-LIPTRZS",
+  "seo_title_en": "Hikvision DS-2CD2787G2H-LIPTRZS 8MP PTRZ Dome Camera",
+  "seo_description_ar": "كاميرا Hikvision DS-2CD2787G2H-LIPTRZS بدقة 4K، زووم 2.8-12 مم بمحرك وتحريك عن بُعد، رؤية ليلية ملونة ColorVu حتى 40 متراً وتمييز الإنسان والمركبة.",
+  "seo_description_en": "Hikvision DS-2CD2787G2H-LIPTRZS 8MP 4K dome: 2.8-12 mm motorized PTRZ lens, ColorVu Smart Hybrid Light up to 40 m, human/vehicle detection, IP66.",
+  "mpn": "DS-2CD2787G2H-LIPTRZS",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000068449/DS-2CD2787G2H-LIPTRZS_Datasheet_20240529.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000068449/DS-2CD2787G2H-LIPTRZS_Datasheet_20240529.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2787G2H-LIPTRZS datasheet (2024-05-29). Store SKU suffix (2.8-12mm)O-STD/BLACK is the black housing; datasheet lists only DS-2CD2787G2H-LIPTRZS(2.8-12mm). audio set to 'none' because there is no built-in mic or speaker; the camera has 1 line-in/1 line-out terminal. 'Audible warning' appears as a linkage action but there is no speaker, so active_deterrence=false. Optical zoom ratio not stated in the datasheet, left out. Datasheet anti-corrosion section says no specific protection."
+}

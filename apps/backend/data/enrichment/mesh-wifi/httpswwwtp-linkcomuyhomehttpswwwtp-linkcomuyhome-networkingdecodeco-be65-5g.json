@@ -1,0 +1,80 @@
+{
+  "handle": "httpswwwtp-linkcomuyhomehttpswwwtp-linkcomuyhome-networkingdecodeco-be65-5g",
+  "title_ar": "راوتر ميش 5G واي فاي 7 ثلاثي التردد BE9300 من TP-Link Deco BE65-5G",
+  "title_en": "TP-Link Deco BE65-5G BE9300 Tri-Band 5G Mesh Wi-Fi 7 Router",
+  "subtitle_ar": "ركّب شريحة 5G واحصل على إنترنت حتى 3.4 جيجابت مع واي فاي 7 لكامل البيت",
+  "subtitle_en": "Insert a 5G SIM for up to 3.4 Gbps internet, shared over whole-home Wi-Fi 7 mesh",
+  "description_ar": "Deco BE65-5G يجمع في جهاز واحد مودم 5G ونظام ميش بواي فاي 7. تضع فيه شريحة Nano SIM من شركة الاتصالات فيعطيك إنترنت 5G بسرعة تنزيل تصل إلى 3.4 جيجابت حسب TP-Link، مع رجوع تلقائي إلى 4G أو 3G عند ضعف التغطية. هذا مناسب للشاليهات والمزارع والمخازن والبيوت التي لا يصلها الفايبر، أو كبديل سريع بدون تمديدات.\n\nالواي فاي ثلاثي التردد بفئة BE9300: حتى 5765 ميجابت/ث على 6 GHz و2882 على 5 GHz و574 على 2.4 GHz، مع قنوات 320 MHz و4K-QAM وMulti-Link Operation. تذكر TP-Link أنه يربط أكثر من 200 جهاز، ويمكن إضافة وحدات Deco أخرى لتوسيع التغطية في الفلل متعددة الأدوار.\n\nفي الجهاز 3 منافذ 2.5 جيجابت تتعرف تلقائياً على الإنترنت، فيعمل أيضاً مع خط فايبر إن وُجد، إضافة إلى منفذ USB ومنفذين SMA لتركيب هوائيات 5G/4G خارجية عند ضعف الإشارة داخل المبنى.\n\nالإعداد من تطبيق Deco، مع حماية HomeShield ورقابة أبوية وشبكة ضيوف على كل تردد ودعم Alexa وGoogle Assistant. الشريحة غير مرفقة.",
+  "description_en": "Deco BE65-5G combines a 5G modem and a Wi-Fi 7 mesh router in one unit. Insert a Nano SIM from your carrier and TP-Link quotes 5G downloads up to 3.4 Gbps, with fallback to 4G or 3G where coverage is weaker. It suits chalets, farms, warehouses and homes without fibre, or anyone who wants fast internet without cabling.\n\nWi-Fi is tri-band BE9300: up to 5765 Mbps on 6 GHz, 2882 Mbps on 5 GHz and 574 Mbps on 2.4 GHz, with 320 MHz channels, 4K-QAM and Multi-Link Operation. TP-Link rates it for over 200 devices, and you can add more Deco units to cover a multi-floor villa.\n\nThree 2.5 Gbps auto-sensing ports also let it run on a fibre line, and it adds a USB port and two SMA connectors for external 5G/4G antennas when indoor signal is weak.\n\nSetup runs in the Deco app with HomeShield, parental controls, guest Wi-Fi on every band and Alexa/Google Assistant support. SIM card not included.",
+  "highlights_ar": [
+    "مودم 5G مدمج بسرعة تنزيل حتى 3.4 جيجابت ورجوع إلى 4G/3G",
+    "واي فاي 7 ثلاثي التردد BE9300 مع قنوات 320 MHz وMLO",
+    "3 منافذ 2.5 جيجابت تعمل أيضاً مع خط الفايبر",
+    "منفذان SMA لهوائيات 5G/4G خارجية ومنفذ USB",
+    "أكثر من 200 جهاز وإدارة من تطبيق Deco مع HomeShield"
+  ],
+  "highlights_en": [
+    "Built-in 5G modem, up to 3.4 Gbps download, 4G/3G fallback",
+    "BE9300 tri-band Wi-Fi 7 with 320 MHz channels and MLO",
+    "Three 2.5 Gbps ports that also work with fibre",
+    "Two SMA ports for external 5G/4G antennas, plus USB",
+    "200+ devices, managed in the Deco app with HomeShield"
+  ],
+  "specs": {
+    "wifi_standard": "wifi7",
+    "speed_class": "BE9300",
+    "bands": "tri",
+    "max_speed_mbps": 9221,
+    "internet_connection": [
+      "5g",
+      "4g",
+      "fiber"
+    ],
+    "wan_speed": "2_5g",
+    "lan_ports": 2,
+    "mesh": [
+      "deco"
+    ],
+    "max_devices": 200,
+    "mounting": "desktop",
+    "poe_powered": false,
+    "usb_ports": "1× USB"
+  },
+  "faq": [
+    {
+      "question_ar": "هل يعمل مع شرائح شركات الاتصال في الكويت؟",
+      "answer_ar": "يدعم نطاقات 5G منها n1 وn3 وn28 وn41 وn78، ونطاقات 4G منها B1 وB3 وB7 وB20. تأكد من نطاقات مزودك وأن الشريحة غير مقفلة.",
+      "question_en": "Will it work with Kuwaiti carrier SIMs?",
+      "answer_en": "It supports 5G bands including n1, n3, n28, n41 and n78 and 4G bands including B1, B3, B7 and B20. Check your carrier's bands and that the SIM is unlocked."
+    },
+    {
+      "question_ar": "هل يمكن استخدامه مع خط فايبر بدل الشريحة؟",
+      "answer_ar": "نعم، منافذ 2.5 جيجابت الثلاثة تتعرف تلقائياً على منفذ الإنترنت ويدعم Dynamic IP وStatic IP وPPPoE.",
+      "question_en": "Can I use it with fibre instead of a SIM?",
+      "answer_en": "Yes. Its three 2.5 Gbps ports auto-sense WAN, with Dynamic IP, Static IP and PPPoE support."
+    },
+    {
+      "question_ar": "الإشارة ضعيفة داخل البيت، ما الحل؟",
+      "answer_ar": "في الجهاز منفذان SMA-F لتركيب هوائيات 5G/4G خارجية، وتطبيق Deco يساعدك في اختيار أفضل مكان.",
+      "question_en": "Indoor signal is weak. What can I do?",
+      "answer_en": "It has two SMA-F ports for external 5G/4G antennas, and the Deco app helps you find the best placement."
+    },
+    {
+      "question_ar": "هل الشريحة مرفقة؟",
+      "answer_ar": "لا، تحتاج شريحة Nano SIM مع باقة بيانات من مزود الخدمة.",
+      "question_en": "Is a SIM included?",
+      "answer_en": "No. You need a Nano SIM with a data plan from your carrier."
+    }
+  ],
+  "seo_title_ar": "TP-Link Deco BE65-5G راوتر ميش 5G واي فاي 7",
+  "seo_title_en": "TP-Link Deco BE65-5G BE9300 5G Wi-Fi 7 Mesh Router",
+  "seo_description_ar": "راوتر TP-Link Deco BE65-5G بشريحة 5G حتى 3.4 جيجابت وواي فاي 7 ثلاثي التردد BE9300، 3 منافذ 2.5 جيجابت وهوائيات خارجية اختيارية لأكثر من 200 جهاز.",
+  "seo_description_en": "TP-Link Deco BE65-5G: 5G SIM router up to 3.4 Gbps with BE9300 tri-band Wi-Fi 7 mesh, three 2.5 Gbps ports and external antenna ports. 200+ devices.",
+  "mpn": "Deco BE65-5G",
+  "source_url": "https://www.tp-link.com/ae/home-networking/deco/deco-be65-5g/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/deco/deco-be65-5g/",
+    "https://www.tp-link.com/ae/home-networking/deco/deco-be65-5g/#specifications"
+  ],
+  "notes": "Handle is a mangled URL. AE page lists EU V1/V2. Headline says 9214 Mbps (5760+2880+574) but the spec table says 5765+2882+574 = 9221; spec table value used. 5G download up to 3.4 Gbps is a theoretical max. Official package lists 1-pack only. Spec sheet lists no VPN server/client, so vpn omitted. lan_ports=2 = free ports when one is WAN. No coverage figure on AE page."
+}

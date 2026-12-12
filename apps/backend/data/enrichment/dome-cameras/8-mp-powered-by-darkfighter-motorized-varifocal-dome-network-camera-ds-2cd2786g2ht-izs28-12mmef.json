@@ -1,0 +1,89 @@
+{
+  "handle": "8-mp-powered-by-darkfighter-motorized-varifocal-dome-network-camera-ds-2cd2786g2ht-izs28-12mmef",
+  "title_ar": "كاميرا مراقبة دوم 8 ميجا 4K DarkFighter عدسة زووم 2.8-12 مم Hikvision DS-2CD2786G2HT-IZS",
+  "title_en": "Hikvision DS-2CD2786G2HT-IZS 8 MP 4K DarkFighter Motorized Varifocal Dome (2.8-12 mm)",
+  "subtitle_ar": "دقة 4K مع زووم كهربائي وأداء ليلي قوي وأشعة IR حتى 40 متراً",
+  "subtitle_en": "4K detail with a motorized zoom, strong low-light imaging and IR up to 40 m",
+  "description_ar": "Hikvision DS-2CD2786G2HT-IZS كاميرا دوم شبكية بدقة 8 ميجابكسل 4K (3840 × 2160)، وهي الخيار المناسب عندما تحتاج تفاصيل أدق مثل قراءة ملامح الأشخاص عند بوابة فيلا أو مراقبة مدخل محل أو ممر مخزن. عدستها متغيرة بمحرك من 2.8 إلى 12 مم، فتختار الزاوية المناسبة بعد التركيب من 112.3 درجة للمساحات الواسعة حتى 41.2 درجة للتقريب.\n\nمستشعر 1/1.8 بوصة مع فتحة F1.2 وتقنية DarkFighter يعطي صورة ملونة حتى 0.0008 لوكس، وعند انعدام الضوء تشتغل الأشعة تحت الحمراء الذكية بمدى يصل إلى 40 متراً. تقنية WDR بقوة 120 dB تخفف تأثير الإضاءة الخلفية.\n\nفيها تصنيف الإنسان والمركبة بالتعلم العميق، وعبور الخط والتسلل ودخول المنطقة والخروج منها، والتقاط الوجوه. الهيكل مصنف IP67 وIK10، ويعمل من -30 إلى 60 درجة مئوية.\n\nتحتاج كيبل شبكة من سويتش PoE أو محول 12 فولت، ويمكن التسجيل على microSD حتى 512 جيجابايت أو على جهاز NVR يدعم 4K، مع المشاهدة عبر Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2786G2HT-IZS is an 8 MP 4K (3840 × 2160) dome network camera for when you need finer detail: faces at a villa gate, a shop entrance or a warehouse aisle. Its motorized 2.8-12 mm lens is set after mounting, from a 112.3° wide view to 41.2° zoomed in.\n\nA 1/1.8\" sensor, F1.2 aperture and DarkFighter give colour down to 0.0008 lux, and smart IR reaches up to 40 m in darkness. 120 dB WDR tames backlight.\n\nIt offers deep-learning human/vehicle classification, line crossing, intrusion, region entrance/exit and face capture. The housing is IP67 and IK10 rated, for -30 °C to 60 °C.\n\nIt needs a PoE switch or a 12 VDC adapter, records to microSD up to 512 GB or a 4K-capable NVR, and works with Hik-Connect.",
+  "highlights_ar": [
+    "دقة 8 ميجابكسل 4K (3840 × 2160)",
+    "زووم بمحرك 2.8-12 مم بزاوية 112.3° إلى 41.2°",
+    "DarkFighter حتى 0.0008 لوكس وأشعة IR حتى 40 متراً",
+    "تمييز الإنسان والمركبة والتقاط الوجوه",
+    "IP67 وIK10 للتركيب الخارجي",
+    "PoE أو 12 فولت وmicroSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "8 MP 4K (3840 × 2160)",
+    "Motorized 2.8-12 mm, 112.3° to 41.2°",
+    "DarkFighter to 0.0008 lux, IR up to 40 m",
+    "Human/vehicle classification and face capture",
+    "IP67 and IK10",
+    "PoE or 12 VDC, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 8,
+    "form_factor": "dome",
+    "lens_type": "varifocal_motorized",
+    "focal_length": "2.8-12 mm",
+    "field_of_view": "112.3° to 41.2°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "darkfighter",
+      "ir"
+    ],
+    "night_range_m": 40,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67",
+    "vandal_proof": true,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "ما الفرق بينها وبين نسخة 6 ميجا؟",
+      "answer_ar": "هذه بدقة 8 ميجا 4K (3840 × 2160) بينما نسخة DS-2CD2766G2HT-IZS بدقة 6 ميجا، والعدسة والمدى الليلي متشابهان.",
+      "question_en": "How does it differ from the 6 MP version?",
+      "answer_en": "This one is 8 MP 4K (3840 × 2160); the DS-2CD2766G2HT-IZS is 6 MP. Lens and night range are similar."
+    },
+    {
+      "question_ar": "هل تعمل بدون NVR؟",
+      "answer_ar": "نعم، تسجل على بطاقة microSD حتى 512 جيجابايت وتُشاهد عبر Hik-Connect. لحفظ أطول استخدم NVR يدعم 4K.",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Yes, it records to microSD up to 512 GB and works with Hik-Connect. For longer retention use a 4K-capable NVR."
+    },
+    {
+      "question_ar": "هل تصلح قرب البحر؟",
+      "answer_ar": "الداتاشيت يصنفها بدون حماية خاصة من التآكل، لذلك يفضل تركيبها بعيداً عن رذاذ البحر المباشر رغم أنها IP67.",
+      "question_en": "Is it suitable near the sea?",
+      "answer_en": "The datasheet lists no specific anti-corrosion protection, so avoid direct sea spray even though it is IP67."
+    },
+    {
+      "question_ar": "كيف أوصل الكهرباء؟",
+      "answer_ar": "بكيبل شبكة واحد من سويتش PoE (802.3af)، أو بمحول 12 فولت DC.",
+      "question_en": "How is it powered?",
+      "answer_en": "One network cable from an 802.3af PoE switch, or a 12 VDC adapter."
+    }
+  ],
+  "seo_title_ar": "كاميرا دوم 8 ميجا 4K زووم هيكفيجن DS-2CD2786G2HT-IZS",
+  "seo_title_en": "Hikvision DS-2CD2786G2HT-IZS 8MP 4K Varifocal Dome",
+  "seo_description_ar": "كاميرا مراقبة دوم 4K من Hikvision بعدسة زووم 2.8-12 مم وDarkFighter وأشعة IR حتى 40 م، تمييز الإنسان والمركبة، IP67 وIK10 وتعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD2786G2HT-IZS 8MP 4K dome: motorized 2.8-12 mm lens, DarkFighter, IR up to 40 m, human/vehicle detection, IP67, IK10, PoE.",
+  "mpn": "DS-2CD2786G2HT-IZS",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000059079/DS-2CD2786G2HT-IZS_Datasheet_20230719.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000059079/DS-2CD2786G2HT-IZS_Datasheet_20230719.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2786G2HT-IZS datasheet dated 2023-07-19 (assets.hikvision.com, WebFetch + pdftotext). Audio key left out: line in/out terminals only, no built-in mic listed. No specific anti-corrosion protection per sheet. optical_zoom not stated, left out."
+}

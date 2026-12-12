@@ -1,0 +1,84 @@
+{
+  "handle": "5g-ax1800-wireless-dual-band-gigabit-router-archer-nx200",
+  "title_ar": "راوتر شريحة 5G بواي فاي 6 AX1800 ثنائي التردد من TP-Link Archer NX200",
+  "title_en": "TP-Link Archer NX200 5G AX1800 Wireless Dual-Band Gigabit Router",
+  "subtitle_ar": "إنترنت 5G بسرعة تنزيل نظرية حتى 4.67 جيجابت مع واي فاي 6 ودعم EasyMesh",
+  "subtitle_en": "5G internet with theoretical downloads up to 4.67 Gbps, Wi-Fi 6 and EasyMesh support",
+  "description_ar": "TP-Link Archer NX200 راوتر منزلي بمودم 5G مدمج: تضع شريحة Nano SIM فيتصل بشبكة 5G، وتذكر TP-Link سرعة تنزيل قصوى نظرية حتى 4.67 جيجابت/ث، مع دعم شبكات 4G LTE-Advanced و3G احتياطياً. فكرته أن يعطيك إنترنت سريعاً في البيت أو الشاليه أو المحل المؤقت بدون انتظار تمديد خط فايبر.\n\nالواي فاي من الجيل السادس بفئة AX1800: حتى 1201 ميجابت/ث على 5 GHz و574 ميجابت/ث على 2.4 GHz، مع شبكة ضيوف على كل تردد. داخل الجهاز 8 هوائيات 5G/LTE وهوائيان للواي فاي، وفي الخلف منفذان SMA لتركيب هوائيات 5G/4G خارجية إذا كانت الإشارة داخل المبنى ضعيفة.\n\nفيه منفذ جيجابت LAN/WAN ومنفذا جيجابت LAN، فيمكن استخدامه كراوتر عادي مع خط فايبر أو كيبل، مع ميزة WAN Failover للتحويل بين الخط والشريحة. يدعم EasyMesh لبناء شبكة ميش مع أجهزة متوافقة، وخادم VPN بأنواع PPTP وIPSec وOpenVPN، ورقابة أبوية وأولوية للأجهزة (QoS).\n\nالإعداد من تطبيق Tether أو المتصفح. الشريحة غير مرفقة.",
+  "description_en": "TP-Link Archer NX200 is a home router with a built-in 5G modem. Insert a Nano SIM and it connects to 5G, with TP-Link quoting a theoretical maximum download of 4.67 Gbps, and falls back to 4G LTE-Advanced or 3G. It gives a home, chalet or pop-up shop fast internet without waiting for a fibre installation.\n\nWi-Fi is AX1800 Wi-Fi 6: up to 1201 Mbps on 5 GHz and 574 Mbps on 2.4 GHz, with a guest network on each band. Inside are 8 5G/LTE antennas and 2 Wi-Fi antennas, and two SMA ports accept external 5G/4G antennas where indoor signal is weak.\n\nOne Gigabit LAN/WAN port and two Gigabit LAN ports let it act as a normal router on fibre or cable, with WAN failover between line and SIM. It supports EasyMesh with compatible devices, PPTP, IPSec and OpenVPN VPN, parental controls and QoS.\n\nSet it up in the Tether app or a browser. SIM card not included.",
+  "highlights_ar": [
+    "مودم 5G مدمج بسرعة تنزيل نظرية حتى 4.67 جيجابت/ث",
+    "واي فاي 6 AX1800: حتى 1201 + 574 ميجابت/ث",
+    "منفذا SMA لهوائيات 5G/4G خارجية",
+    "منفذ جيجابت LAN/WAN ومنفذا LAN مع WAN Failover",
+    "متوافق مع EasyMesh ويدعم VPN"
+  ],
+  "highlights_en": [
+    "Built-in 5G modem, theoretical downloads up to 4.67 Gbps",
+    "AX1800 Wi-Fi 6: up to 1201 + 574 Mbps",
+    "Two SMA ports for external 5G/4G antennas",
+    "Gigabit LAN/WAN plus two LAN ports, with WAN failover",
+    "EasyMesh compatible, with VPN support"
+  ],
+  "specs": {
+    "wifi_standard": "wifi6",
+    "speed_class": "AX1800",
+    "bands": "dual",
+    "max_speed_mbps": 1775,
+    "internet_connection": [
+      "5g",
+      "4g",
+      "fiber"
+    ],
+    "wan_speed": "1g",
+    "lan_ports": 2,
+    "mesh": [
+      "easymesh"
+    ],
+    "mounting": "desktop",
+    "gaming": false,
+    "poe_powered": false,
+    "vpn": true,
+    "usb_ports": {
+      "ar": "لا يوجد",
+      "en": "None"
+    }
+  },
+  "faq": [
+    {
+      "question_ar": "هل سأحصل فعلاً على 4.67 جيجابت؟",
+      "answer_ar": "هذه أقصى سرعة نظرية يدعمها المودم. السرعة الفعلية تعتمد على تغطية 5G وباقتك وازدحام الشبكة.",
+      "question_en": "Will I really get 4.67 Gbps?",
+      "answer_en": "That is the modem's theoretical maximum. Real speed depends on 5G coverage, your plan and network load."
+    },
+    {
+      "question_ar": "هل يعمل مع خط فايبر؟",
+      "answer_ar": "نعم، وصّل الخط بمنفذ LAN/WAN الجيجابت ليعمل كراوتر عادي، ويمكن استخدام الشريحة كخط احتياطي عبر WAN Failover.",
+      "question_en": "Does it work with fibre?",
+      "answer_en": "Yes. Connect the line to the Gigabit LAN/WAN port to use it as a normal router, with the SIM as backup via WAN failover."
+    },
+    {
+      "question_ar": "ما نطاقات 5G المدعومة؟",
+      "answer_ar": "منها N1 وN3 وN28 وN41 وN77 وN78، إضافة إلى نطاقات 4G منها B1 وB3 وB7 وB20. تأكد من نطاق مزودك.",
+      "question_en": "Which 5G bands are supported?",
+      "answer_en": "Including N1, N3, N28, N41, N77 and N78, plus 4G bands such as B1, B3, B7 and B20. Check your carrier's band."
+    },
+    {
+      "question_ar": "هل يمكن توسيع التغطية؟",
+      "answer_ar": "نعم، يدعم EasyMesh فيمكن إضافة مقوي أو راوتر متوافق مع EasyMesh لشبكة واحدة باسم واحد.",
+      "question_en": "Can I extend coverage?",
+      "answer_en": "Yes. It supports EasyMesh, so you can add a compatible extender or router under one network name."
+    }
+  ],
+  "seo_title_ar": "TP-Link Archer NX200 راوتر شريحة 5G واي فاي 6",
+  "seo_title_en": "TP-Link Archer NX200 5G AX1800 Wi-Fi 6 SIM Router",
+  "seo_description_ar": "راوتر شريحة TP-Link Archer NX200 بمودم 5G حتى 4.67 جيجابت نظرياً، واي فاي 6 AX1800، هوائيات خارجية اختيارية، منافذ جيجابت ودعم EasyMesh وVPN.",
+  "seo_description_en": "TP-Link Archer NX200 5G SIM router: up to 4.67 Gbps theoretical, AX1800 Wi-Fi 6, external antenna ports, Gigabit ports, EasyMesh and VPN. For homes.",
+  "mpn": "Archer NX200",
+  "source_url": "https://www.tp-link.com/ae/home-networking/5g-4g-router/archer-nx200/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/5g-4g-router/archer-nx200/",
+    "https://www.tp-link.com/ae/home-networking/5g-4g-router/archer-nx200/#specifications"
+  ],
+  "notes": "max_speed_mbps = 1201+574 (Wi-Fi). 4.67 Gbps is the theoretical 5G downlink. Spec table lists only WEP/WPA/WPA2 security (no WPA3). Max device count not stated on AE page, left out. No USB port on spec sheet."
+}

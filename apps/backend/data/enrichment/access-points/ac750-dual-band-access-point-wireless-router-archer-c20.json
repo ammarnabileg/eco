@@ -1,0 +1,71 @@
+{
+  "handle": "ac750-dual-band-access-point-wireless-router-archer-c20",
+  "title_ar": "راوتر واي فاي ثنائي التردد AC750 مع وضع أكسس بوينت TP-Link Archer C20",
+  "title_en": "TP-Link Archer C20 AC750 Dual-Band Wi-Fi Router / Access Point",
+  "subtitle_ar": "راوتر منزلي بسيط بثلاث هوائيات ويعمل أيضاً كأكسس بوينت أو مقوي",
+  "subtitle_en": "A simple dual-band home router that also works as an access point or extender",
+  "description_ar": "TP-Link Archer C20 راوتر واي فاي منزلي ثنائي التردد بفئة AC750: حتى 433 ميجابت على 5 جيجاهرتز و300 ميجابت على 2.4 جيجاهرتز. يناسب الشقق والبيوت الصغيرة (تصنفه TP-Link لبيوت من غرفتي نوم) ومن يريد جهازاً اقتصادياً للتصفح والمشاهدة.\n\nيعمل بثلاثة أوضاع: راوتر، أو أكسس بوينت تضيفه إلى شبكة قائمة لنقل الواي فاي إلى غرفة أخرى، أو مقوي (Range Extender). فيه ثلاث هوائيات ثابتة، ومنفذ WAN وأربعة منافذ LAN بسرعة 10/100 ميجابت.\n\nيوفر شبكة ضيوف على كل تردد، ورقابة أبوية بحجب المواقع وتحديد الأوقات، وجدار حماية SPI، وتحكم بالجودة حسب الجهاز، ويدعم IPv6 وIPTV. يُدار من تطبيق Tether أو من المتصفح. لاحظ أن المنافذ السلكية بسرعة 100 ميجابت، فإذا كان اشتراك الفايبر عندك أعلى من 100 ميجابت فالأفضل اختيار راوتر بمنافذ جيجابت. يحتاج مودم أو ONT من مزود الخدمة عند استخدامه كراوتر.",
+  "description_en": "The TP-Link Archer C20 is an AC750 dual-band home router: up to 433 Mbps on 5 GHz and 300 Mbps on 2.4 GHz. TP-Link sizes it for two-bedroom homes, so it suits apartments and small houses that need affordable Wi-Fi for browsing and streaming.\n\nIt has three modes: router, access point (to add Wi-Fi to an existing network in another room) and range extender. Three fixed antennas, one WAN and four LAN ports, all 10/100 Mbps.\n\nFeatures include a guest network on each band, parental controls with URL filtering and time limits, SPI firewall, per-device QoS, IPv6 and IPTV support. Set it up with the Tether app or a browser. The wired ports are 100 Mbps, so for fibre plans above 100 Mbps choose a Gigabit router. As a router it needs your provider's modem or ONT.",
+  "highlights_ar": [
+    "واي فاي 5 ثنائي التردد AC750 (433 + 300 ميجابت)",
+    "أوضاع راوتر وأكسس بوينت ومقوي",
+    "3 هوائيات ثابتة",
+    "منفذ WAN و4 منافذ LAN بسرعة 100 ميجابت",
+    "شبكة ضيوف ورقابة أبوية",
+    "إدارة عبر تطبيق Tether"
+  ],
+  "highlights_en": [
+    "AC750 dual-band Wi-Fi 5 (433 + 300 Mbps)",
+    "Router, access point and range extender modes",
+    "3 fixed antennas",
+    "1 WAN + 4 LAN 10/100 Mbps ports",
+    "Guest network and parental controls",
+    "Tether app management"
+  ],
+  "specs": {
+    "wifi_standard": "wifi5",
+    "speed_class": "AC750",
+    "bands": "dual",
+    "max_speed_mbps": 733,
+    "wan_speed": "100m",
+    "lan_ports": 4,
+    "mounting": "desktop",
+    "poe_powered": false
+  },
+  "faq": [
+    {
+      "question_ar": "هل يناسب اشتراك فايبر 500 ميجا؟",
+      "answer_ar": "منافذه بسرعة 100 ميجابت، فلن تستفيد من كامل سرعة اشتراك أعلى من ذلك.",
+      "question_en": "Is it suitable for a 500 Mbps fibre plan?",
+      "answer_en": "Its ports are 100 Mbps, so it cannot pass the full speed of faster plans."
+    },
+    {
+      "question_ar": "هل يمكن استخدامه كأكسس بوينت؟",
+      "answer_ar": "نعم، يدعم وضع Access Point ووضع المقوي إلى جانب وضع الراوتر.",
+      "question_en": "Can it be used as an access point?",
+      "answer_en": "Yes, it supports access point and range extender modes as well as router mode."
+    },
+    {
+      "question_ar": "كم مساحة يغطي؟",
+      "answer_ar": "تصنفه TP-Link لبيوت من غرفتي نوم تقريباً، والتغطية الفعلية تعتمد على الجدران.",
+      "question_en": "How much area does it cover?",
+      "answer_en": "TP-Link rates it for about a two-bedroom home; walls affect real coverage."
+    },
+    {
+      "question_ar": "هل يوجد تطبيق للتحكم؟",
+      "answer_ar": "نعم، تطبيق TP-Link Tether أو واجهة المتصفح.",
+      "question_en": "Is there an app?",
+      "answer_en": "Yes, TP-Link Tether, or the web interface."
+    }
+  ],
+  "seo_title_ar": "راوتر TP-Link Archer C20 AC750 ثنائي التردد",
+  "seo_title_en": "TP-Link Archer C20 AC750 Dual-Band Router & AP",
+  "seo_description_ar": "راوتر واي فاي TP-Link Archer C20 بفئة AC750 ثنائي التردد مع 3 هوائيات ووضع أكسس بوينت ومقوي، شبكة ضيوف ورقابة أبوية، مناسب للشقق.",
+  "seo_description_en": "TP-Link Archer C20 AC750 dual-band Wi-Fi router with access point and extender modes, 3 antennas, guest network, parental controls and Tether app.",
+  "mpn": "Archer C20",
+  "source_url": "https://www.tp-link.com/ae/home-networking/wifi-router/archer-c20/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/wifi-router/archer-c20/"
+  ],
+  "notes": "Specs from the official TP-Link UAE page (current hardware version). The store files this under access points; it is a home Wi-Fi router with an AP mode. All Ethernet ports are 10/100 Mbps. No VPN listed on the page, so vpn left out. Hardware version of store stock unknown; older versions may differ."
+}

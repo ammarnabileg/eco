@@ -1,0 +1,64 @@
+{
+  "handle": "usb-type-c-3-in-1-hub-uh3020c",
+  "title_ar": "موزع USB-C ثلاثي المنافذ مع HDMI 4K وشحن 100 واط TP-Link UH3020C",
+  "title_en": "TP-Link UH3020C USB Type-C 3-in-1 Hub (4K HDMI, 100W PD)",
+  "subtitle_ar": "شاشة خارجية 4K وشحن اللابتوب ومنفذ USB-A من منفذ USB-C واحد",
+  "subtitle_en": "A 4K screen, laptop charging and a USB-A port from one USB-C port",
+  "description_ar": "TP-Link UH3020C محول صغير يحوّل منفذ USB-C واحداً في اللابتوب أو التابلت إلى ثلاثة منافذ: HDMI لشاشة خارجية بدقة 4K عند 60 هرتز، ومنفذ شحن Power Delivery يمرر حتى 100 واط إلى الجهاز، ومنفذ USB-A بسرعة 5 جيجابت للفلاش أو الماوس أو الهارد.\n\nمناسب لأصحاب أجهزة MacBook والأجهزة النحيفة التي فيها منافذ USB-C فقط، ولمن يحتاج عرض شاشة في الاجتماعات أو الصف مع إبقاء اللابتوب مشحوناً. هيكله من الألمنيوم وكيبله مضفر بطول 180 ملم، وحجمه صغير يسهل حمله في الحقيبة مع اللابتوب أينما ذهبت.\n\nيعمل بالتوصيل المباشر دون تعريفات على macOS وWindows 11/10/8.1/8/7 وLinux وiPadOS وiOS وAndroid وChrome OS. لعرض الصورة عبر HDMI يجب أن يدعم منفذ USB-C في جهازك إخراج الفيديو (DP Alt Mode)، ولشحن 100 واط تحتاج شاحن USB-C بالقدرة المناسبة.",
+  "description_en": "The TP-Link UH3020C turns one USB-C port on a laptop or tablet into three: HDMI for an external display at 4K 60 Hz, a USB-C Power Delivery input that passes up to 100 W to your device, and a 5 Gbps USB-A port for a flash drive, mouse or disk.\n\nIt suits MacBooks and thin laptops with only USB-C ports, and anyone who presents in meetings or class while keeping the laptop charged. The aluminium case and 180 mm braided cable keep it compact and portable.\n\nIt is plug-and-play on macOS, Windows 11/10/8.1/8/7, Linux, iPadOS, iOS, Android and Chrome OS. For HDMI output your device's USB-C port must support video (DP Alt Mode), and 100 W charging needs a suitable USB-C charger.",
+  "highlights_ar": [
+    "HDMI بدقة 4K عند 60 هرتز",
+    "شحن Power Delivery حتى 100 واط",
+    "منفذ USB-A بسرعة 5 جيجابت",
+    "هيكل ألمنيوم وكيبل مضفر 180 ملم",
+    "بدون تعريفات على معظم الأنظمة"
+  ],
+  "highlights_en": [
+    "HDMI up to 4K 60 Hz",
+    "Up to 100 W Power Delivery pass-through",
+    "5 Gbps USB-A port",
+    "Aluminium case, 180 mm braided cable",
+    "Driver-free on most systems"
+  ],
+  "specs": {
+    "connector": "usb_c",
+    "ports_count": 3,
+    "ports": [
+      "hdmi",
+      "usb_a",
+      "pd"
+    ],
+    "max_video": "4K@60Hz",
+    "pd_watts": 100
+  },
+  "faq": [
+    {
+      "question_ar": "هل يعمل مع أي منفذ USB-C؟",
+      "answer_ar": "البيانات والشحن نعم، أما HDMI فيحتاج منفذاً يدعم إخراج الفيديو DP Alt Mode.",
+      "question_en": "Does it work with any USB-C port?",
+      "answer_en": "Data and charging yes; HDMI needs a port with DP Alt Mode video output."
+    },
+    {
+      "question_ar": "هل يشحن اللابتوب أثناء الاستخدام؟",
+      "answer_ar": "نعم، عند توصيل شاحن USB-C يمرر حتى 100 واط إلى الجهاز.",
+      "question_en": "Can it charge my laptop while in use?",
+      "answer_en": "Yes, with a USB-C charger connected it passes up to 100 W."
+    },
+    {
+      "question_ar": "هل يدعم 4K؟",
+      "answer_ar": "نعم، حتى 4K عند 60 هرتز عبر HDMI.",
+      "question_en": "Does it support 4K?",
+      "answer_en": "Yes, up to 4K 60 Hz over HDMI."
+    }
+  ],
+  "seo_title_ar": "موزع USB-C ثلاثي TP-Link UH3020C مع HDMI 4K",
+  "seo_title_en": "TP-Link UH3020C USB-C 3-in-1 Hub, 4K HDMI, 100W PD",
+  "seo_description_ar": "موزع TP-Link UH3020C يحوّل USB-C إلى HDMI بدقة 4K عند 60 هرتز وشحن PD حتى 100 واط ومنفذ USB-A بسرعة 5 جيجابت، هيكل ألمنيوم.",
+  "seo_description_en": "TP-Link UH3020C USB-C 3-in-1 hub: 4K 60 Hz HDMI, 100 W Power Delivery pass-through and a 5 Gbps USB-A port in an aluminium case.",
+  "mpn": "UH3020C",
+  "source_url": "https://www.tp-link.com/ae/home-networking/usb-c-hub-and-converter/uh3020c/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/usb-c-hub-and-converter/uh3020c/"
+  ],
+  "notes": "Specs from the official TP-Link UAE page. HDMI needs a host USB-C port with DP Alt Mode (general TP-Link note on its USB-C adapters)."
+}

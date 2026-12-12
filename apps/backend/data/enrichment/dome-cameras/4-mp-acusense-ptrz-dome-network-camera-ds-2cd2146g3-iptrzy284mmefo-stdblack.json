@@ -1,0 +1,89 @@
+{
+  "handle": "4-mp-acusense-ptrz-dome-network-camera-ds-2cd2146g3-iptrzy284mmefo-stdblack",
+  "title_ar": "كاميرا دوم PTRZ بمحرك 4 ميجا AcuSense عدسة 2.8-4 مم Hikvision DS-2CD2146G3-IPTRZY أسود",
+  "title_en": "Hikvision DS-2CD2146G3-IPTRZY 4 MP AcuSense PTRZ Dome Camera (2.8-4 mm, Black)",
+  "subtitle_ar": "تحريك وإمالة ودوران وزووم عن بُعد، مع DarkFighter وWDR 130 dB وحماية من التآكل NEMA 4X",
+  "subtitle_en": "Remote pan, tilt, rotate and zoom with DarkFighter, 130 dB WDR and NEMA 4X anti-corrosion",
+  "description_ar": "كاميرا Hikvision DS-2CD2146G3-IPTRZY هي كاميرا دوم شبكية بدقة 4 ميجابكسل (2688 × 1520) من الجيل الثالث G3 في سلسلة Pro، بتقنية PTRZ: يمكن تحريك العدسة أفقياً وعمودياً وتدويرها وتغيير الزووم كلها بمحرك عن بُعد. هذا يوفر وقت الفني، فتُركّب الكاميرا ثم يُضبط اتجاهها من الجوال أو المتصفح، ويمكن تعديله لاحقاً إذا تغير ترتيب المكان.\n\nالعدسة متغيرة من 2.8 إلى 4 مم بزاوية أفقية من 99.1 إلى 79.9 درجة. تقنية Powered-by-DarkFighter تعطي ألواناً حتى 0.001 لوكس، والأشعة تحت الحمراء تصل إلى 30 متراً، وWDR بقوة 130 dB.\n\nتعتمد على AcuSense لتمييز الإنسان والمركبة، مع عبور الخط والتسلل والتقاط الوجوه. الهيكل مصنف IP67 وIK10، ومقاوم للتآكل بمعيار NEMA 4X، وهذا مفيد للمناطق القريبة من البحر في الكويت. حرف Y يعني هذه الميزة المقاومة للتآكل، وهذه النسخة بدون ميكروفون أو منافذ صوت.\n\nتحتاج PoE بمعيار 802.3at (حتى 16 واط) أو محول 12 فولت، وتسجل على NVR أو بطاقة microSD حتى 512 جيجابايت، مع تطبيق Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2146G3-IPTRZY is a 4 MP (2688 × 1520) third-generation Pro Series dome with PTRZ: pan, tilt, rotate and zoom are all motorized and set remotely. The installer mounts it and aims it from a phone or browser, and you can re-aim it later if the room changes.\n\nThe 2.8-4 mm lens covers 99.1° to 79.9° horizontally. Powered-by-DarkFighter keeps colour to 0.001 lux, IR reaches 30 m, and WDR is 130 dB.\n\nAcuSense classifies humans and vehicles with line crossing, intrusion and face capture. The housing is IP67, IK10 and NEMA 4X anti-corrosion, useful near the sea. This Y version has no microphone or audio terminals.\n\nIt needs 802.3at PoE (up to 16 W) or 12 VDC. Record to an NVR or a microSD card up to 512 GB, and view with Hik-Connect.",
+  "highlights_ar": [
+    "PTRZ: تحريك وإمالة ودوران وزووم بمحرك عن بُعد",
+    "عدسة 2.8-4 مم (99.1° إلى 79.9°)",
+    "DarkFighter: ألوان حتى 0.001 لوكس، IR حتى 30 متراً",
+    "WDR بقوة 130 dB",
+    "IP67 وIK10 ومقاومة تآكل NEMA 4X",
+    "AcuSense مع حماية المحيط والتقاط الوجوه"
+  ],
+  "highlights_en": [
+    "PTRZ: motorized pan, tilt, rotate and zoom",
+    "2.8-4 mm lens (99.1° to 79.9°)",
+    "DarkFighter colour to 0.001 lux, IR up to 30 m",
+    "130 dB WDR",
+    "IP67, IK10, NEMA 4X anti-corrosion",
+    "AcuSense perimeter protection and face capture"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "form_factor": "dome",
+    "lens_type": "varifocal_motorized",
+    "focal_length": "2.8-4 mm",
+    "field_of_view": "99.1° to 79.9°",
+    "wdr_db": 130,
+    "night_technologies": [
+      "darkfighter",
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "none",
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, IK10, NEMA 4X",
+    "vandal_proof": true,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "ما معنى PTRZ؟",
+      "answer_ar": "Pan وTilt وRotate وZoom: تحريك أفقي حتى 346° وإمالة حتى 75° ودوران حتى 344° وزووم، كلها بمحرك تُضبط عن بُعد.",
+      "question_en": "What does PTRZ mean?",
+      "answer_en": "Pan (0-346°), tilt (0-75°), rotate (0-344°) and zoom, all motorized and set remotely."
+    },
+    {
+      "question_ar": "هل تتحرك وتتابع الأشخاص تلقائياً؟",
+      "answer_ar": "لا، المحركات لضبط الاتجاه عند التركيب أو عند الحاجة، وليست كاميرا PTZ للتتبع المستمر.",
+      "question_en": "Does it track people automatically?",
+      "answer_en": "No. The motors are for aiming during setup or when needed; it is not a tracking PTZ."
+    },
+    {
+      "question_ar": "هل تصلح قرب البحر؟",
+      "answer_ar": "نعم، مصنفة IP67 ولها تصميم مقاوم للتآكل بمعيار NEMA 4X.",
+      "question_en": "Is it suitable near the sea?",
+      "answer_en": "Yes. It is IP67 and has a NEMA 4X anti-corrosion design."
+    },
+    {
+      "question_ar": "هل يكفي سويتش PoE عادي؟",
+      "answer_ar": "تحتاج منفذ PoE بمعيار 802.3at (PoE+) لأن استهلاكها يصل إلى 16 واط، أو محول 12 فولت.",
+      "question_en": "Will a standard PoE switch work?",
+      "answer_en": "It needs an 802.3at (PoE+) port as it draws up to 16 W, or a 12 VDC adapter."
+    }
+  ],
+  "seo_title_ar": "كاميرا دوم PTRZ 4 ميجا هيكفيجن DS-2CD2146G3-IPTRZY",
+  "seo_title_en": "Hikvision DS-2CD2146G3-IPTRZY 4MP PTRZ Dome Camera",
+  "seo_description_ar": "كاميرا دوم 4 ميجا من Hikvision بتحريك وزووم بمحرك PTRZ، DarkFighter، WDR 130 dB، IR حتى 30 م، IP67 وIK10 ومقاومة تآكل NEMA 4X.",
+  "seo_description_en": "Hikvision DS-2CD2146G3-IPTRZY 4MP PTRZ dome: motorized pan/tilt/rotate/zoom, DarkFighter, 130 dB WDR, IR 30 m, IP67, IK10, NEMA 4X.",
+  "mpn": "DS-2CD2146G3-IPTRZY",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/sm000106623/DS-2CD2146G3-IPTRZY_Datasheet_20260525.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000106623/DS-2CD2146G3-IPTRZY_Datasheet_20260525.pdf"
+  ],
+  "notes": "Official DS-2CD2146G3-IPTRZY datasheet dated 2026-05-25. Store SKU suffix (2.8/4mm)eF/O-STD/BLACK is a regional/colour variant of this model. Audio 'none': mic is -2U only and audio/alarm interface -S only. Linkage list mentions audible warning/strobe light, but the sheet says built-in speaker NA, so active_deterrence left out. Optical zoom ratio not stated."
+}

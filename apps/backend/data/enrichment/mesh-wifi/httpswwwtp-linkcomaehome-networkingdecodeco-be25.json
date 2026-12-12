@@ -1,0 +1,82 @@
+{
+  "handle": "httpswwwtp-linkcomaehome-networkingdecodeco-be25",
+  "title_ar": "نظام ميش واي فاي 7 BE3600 من TP-Link Deco BE25 بمنافذ 2.5 جيجابت",
+  "title_en": "TP-Link Deco BE25 BE3600 Whole Home Mesh Wi-Fi 7 System",
+  "subtitle_ar": "مدخل اقتصادي إلى واي فاي 7 مع منفذين 2.5 جيجابت وربط سلكي ولاسلكي معاً بين الوحدات",
+  "subtitle_en": "An affordable step into Wi-Fi 7, with two 2.5 Gbps ports and combined wired-plus-wireless backhaul",
+  "description_ar": "Deco BE25 هو أبسط طريق للانتقال إلى واي فاي 7 في البيت: نظام ميش ثنائي التردد بفئة BE3600، أي حتى 2882 ميجابت/ث على 5 GHz و688 ميجابت/ث على 2.4 GHz. يستخدم تقنيات الجيل السابع مثل 4K-QAM وMulti-Link Operation (MLO) التي تتيح للجهاز المتوافق الإرسال والاستقبال على أكثر من تردد في نفس الوقت، فيقل التقطيع في مكالمات الفيديو والألعاب.\n\nما يميزه عن أنظمة الميش الاقتصادية الأخرى هو المنافذ: كل وحدة فيها منفذان بسرعة 2.5 جيجابت يتعرفان تلقائياً على الإنترنت أو الشبكة المحلية، وهذا مفيد مع باقات الفايبر الأسرع من 1 جيجابت أو لتوصيل كمبيوتر ألعاب أو تلفزيون بكيبل. كما تستطيع الوحدات أن تجمع بين الربط اللاسلكي والربط بالكيبل في الوقت نفسه لرفع السرعة بين الأدوار وتقليل التأخير.\n\nتذكر TP-Link أن النظام يربط أكثر من 150 جهازاً. يدعم خادم وعميل VPN (OpenVPN وPPTP وL2TP/IPSec)، وشبكة للضيوف، وحماية HomeShield مع رقابة أبوية تشمل قيود YouTube وSafeSearch، ويعمل مع Alexa وGoogle Assistant.\n\nالإعداد من تطبيق Deco خطوة بخطوة، ويمكن تشغيله كراوتر رئيسي أو في وضع Access Point خلف راوتر المزود.",
+  "description_en": "Deco BE25 is the simplest way to bring Wi-Fi 7 home: a dual-band BE3600 mesh system with up to 2882 Mbps on 5 GHz and 688 Mbps on 2.4 GHz. It uses Wi-Fi 7 features such as 4K-QAM and Multi-Link Operation (MLO), which lets compatible devices send and receive on more than one band at once for steadier video calls and gaming.\n\nIts ports set it apart from other budget mesh kits: every unit has two 2.5 Gbps WAN/LAN auto-sensing ports, useful for fibre plans above 1 Gbps or for wiring a gaming PC or TV. Units can also combine wireless and wired backhaul at the same time to raise speed between floors and cut latency.\n\nTP-Link quotes over 150 connected devices. It supports OpenVPN, PPTP and L2TP/IPSec VPN server and client, a guest network, HomeShield with parental controls including YouTube restriction and SafeSearch, plus Alexa and Google Assistant. Setup is step by step in the Deco app, in Router or Access Point mode.",
+  "highlights_ar": [
+    "واي فاي 7 ثنائي التردد BE3600: حتى 2882 + 688 ميجابت/ث",
+    "منفذان 2.5 جيجابت في كل وحدة مع تعرف تلقائي على الإنترنت",
+    "ربط سلكي ولاسلكي معاً بين الوحدات",
+    "تقنية MLO و4K-QAM للأجهزة المتوافقة",
+    "أكثر من 150 جهازاً، خادم وعميل VPN وحماية HomeShield"
+  ],
+  "highlights_en": [
+    "BE3600 dual-band Wi-Fi 7: up to 2882 + 688 Mbps",
+    "Two 2.5 Gbps auto-sensing ports per unit",
+    "Combined wired and wireless backhaul",
+    "MLO and 4K-QAM for compatible devices",
+    "150+ devices, VPN server/client and HomeShield"
+  ],
+  "specs": {
+    "wifi_standard": "wifi7",
+    "speed_class": "BE3600",
+    "bands": "dual",
+    "max_speed_mbps": 3570,
+    "internet_connection": [
+      "fiber"
+    ],
+    "wan_speed": "2_5g",
+    "lan_ports": 1,
+    "mesh": [
+      "deco"
+    ],
+    "max_devices": 150,
+    "mounting": "desktop",
+    "poe_powered": false,
+    "vpn": true,
+    "usb_ports": {
+      "ar": "لا يوجد",
+      "en": "None"
+    }
+  },
+  "faq": [
+    {
+      "question_ar": "هل يعمل مع أجهزتي التي لا تدعم واي فاي 7؟",
+      "answer_ar": "نعم، النظام متوافق مع كل أجيال الواي فاي. مزايا مثل MLO و4K-QAM تحتاج جهازاً يدعم واي فاي 7.",
+      "question_en": "Will it work with devices that are not Wi-Fi 7?",
+      "answer_en": "Yes, it is backward compatible with all Wi-Fi generations. MLO and 4K-QAM need a Wi-Fi 7 device."
+    },
+    {
+      "question_ar": "هل يناسب خط فايبر 2 جيجابت؟",
+      "answer_ar": "كل وحدة فيها منفذان 2.5 جيجابت، فيمكن الاستفادة من باقات أسرع من 1 جيجابت عند توفر خدمة ومعدات متوافقة.",
+      "question_en": "Does it suit a 2 Gbps fibre plan?",
+      "answer_en": "Each unit has two 2.5 Gbps ports, so it can carry plans above 1 Gbps with compatible service and equipment."
+    },
+    {
+      "question_ar": "كم جهازاً يمكن توصيله؟",
+      "answer_ar": "تذكر TP-Link أكثر من 150 جهازاً، والعدد الفعلي يعتمد على الاستخدام.",
+      "question_en": "How many devices can connect?",
+      "answer_en": "TP-Link quotes over 150 devices; actual numbers depend on usage."
+    },
+    {
+      "question_ar": "هل يدعم VPN؟",
+      "answer_ar": "نعم، خادم وعميل VPN بأنواع OpenVPN وPPTP وL2TP/IPSec.",
+      "question_en": "Does it support VPN?",
+      "answer_en": "Yes: OpenVPN, PPTP and L2TP/IPSec as both server and client."
+    }
+  ],
+  "seo_title_ar": "TP-Link Deco BE25 ميش واي فاي 7 BE3600 بمنافذ 2.5G",
+  "seo_title_en": "TP-Link Deco BE25 BE3600 Wi-Fi 7 Mesh System",
+  "seo_description_ar": "نظام ميش TP-Link Deco BE25 بواي فاي 7 BE3600، منفذان 2.5 جيجابت لكل وحدة، تقنية MLO وربط سلكي ولاسلكي معاً لأكثر من 150 جهازاً مع VPN.",
+  "seo_description_en": "TP-Link Deco BE25: BE3600 dual-band Wi-Fi 7 mesh with two 2.5 Gbps ports per unit, MLO, combined backhaul, VPN and 150+ devices for home fibre.",
+  "mpn": "Deco BE25",
+  "source_url": "https://www.tp-link.com/ae/home-networking/deco/deco-be25/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/deco/deco-be25/",
+    "https://www.tp-link.com/ae/home-networking/deco/deco-be25/#specifications"
+  ],
+  "notes": "Handle is a mangled URL. Store listing does not state pack size (sold as 1/2/3-pack); AE page gives no ft²/m² coverage figure, so coverage_sqm is omitted. max_speed_mbps = 2882+688. lan_ports=1 = second 2.5G port free when the other is WAN. No USB on spec sheet."
+}

@@ -1,0 +1,80 @@
+{
+  "handle": "300-mbps-wireless-4g-lte-outdoorindoor-router",
+  "title_ar": "راوتر 4G LTE خارجي/داخلي بواي فاي 300 ميجابت مقاوم للماء IP65 من Mercusys MB118-4G",
+  "title_en": "Mercusys MB118-4G 300 Mbps Wireless 4G LTE Outdoor/Indoor Router, IP65",
+  "subtitle_ar": "راوتر شريحة 4G يُركّب في الحوش أو على عمود، بحماية IP65 وتغذية PoE بكيبل واحد",
+  "subtitle_en": "A 4G SIM router for yards and poles, with IP65 protection and single-cable PoE power",
+  "description_ar": "Mercusys MB118-4G راوتر شريحة 4G مصمم ليعمل في الخارج والداخل. تضع فيه شريحة Nano SIM فيعطيك إنترنت 4G LTE من الفئة Cat 4 بسرعة تنزيل حتى 150 ميجابت/ث ورفع حتى 50 ميجابت/ث، ويشاركه عبر واي فاي 2.4 GHz بسرعة حتى 300 ميجابت/ث.\n\nهيكله بحماية IP65 من الغبار والماء، مع حماية من الصواعق حتى ±6kV ومن الكهرباء الساكنة حتى ±15kV، ويعمل في درجات حرارة من -30 إلى 60 درجة مئوية، وهذا مهم في صيف الكويت. يُركّب على الجدار أو على عمود أو عند النافذة، فتضعه حيث تكون إشارة 4G أقوى: على سطح الشاليه أو في المزرعة أو عند مدخل المخزن.\n\nيعمل بالكهرباء عبر كيبل الشبكة (PoE بمعيار 802.3af/at أو Passive PoE)، وحاقن PoE مرفق في العلبة، فيكفي تمديد كيبل واحد من الراوتر إلى الداخل. فيه منفذ جيجابت واحد LAN/WAN، ويمكن تشغيله كراوتر لاسلكي عادي مع خط إنترنت سلكي.\n\nتذكر Mercusys أنه يتسع حتى 32 جهازاً (ويوصي بـ16 جهازاً للأداء الأفضل)، مع شبكة ضيوف ورقابة أبوية وإدارة من تطبيق MERCUSYS أو المتصفح. تأكد أن الشريحة غير مقفلة.",
+  "description_en": "Mercusys MB118-4G is a 4G SIM router built to work outdoors or indoors. Insert a Nano SIM for Cat 4 4G LTE with up to 150 Mbps download and 50 Mbps upload, shared over 2.4 GHz Wi-Fi at up to 300 Mbps.\n\nThe enclosure is IP65 dust- and water-resistant with ±6kV lightning and ±15kV ESD protection, and it operates from -30 °C to 60 °C, which matters in a Kuwaiti summer. Mount it on a wall, pole or window where the 4G signal is strongest: a chalet roof, a farm or a warehouse entrance.\n\nIt is powered over the network cable (802.3af/at or passive PoE) and a PoE injector is in the box, so one cable runs indoors. It has one Gigabit LAN/WAN port and can also act as a wireless router on a wired line.\n\nMercusys quotes up to 32 devices (16 recommended), with guest Wi-Fi, parental controls and management via the MERCUSYS app or web. Make sure your SIM is unlocked.",
+  "highlights_ar": [
+    "4G LTE Cat 4: تنزيل حتى 150 ورفع حتى 50 ميجابت/ث",
+    "واي فاي 2.4 GHz حتى 300 ميجابت/ث",
+    "حماية IP65 ومقاومة الصواعق ±6kV، ويعمل من -30 إلى 60°م",
+    "تغذية PoE مع حاقن مرفق، وتركيب على جدار أو عمود أو نافذة",
+    "حتى 32 جهازاً مع إدارة من تطبيق MERCUSYS"
+  ],
+  "highlights_en": [
+    "Cat 4 4G LTE: up to 150 Mbps down / 50 Mbps up",
+    "2.4 GHz Wi-Fi up to 300 Mbps",
+    "IP65, ±6kV lightning protection, -30 °C to 60 °C",
+    "PoE powered with injector included; wall, pole or window mount",
+    "Up to 32 devices, managed in the MERCUSYS app"
+  ],
+  "specs": {
+    "wifi_standard": "wifi4",
+    "speed_class": "N300",
+    "bands": "single",
+    "max_speed_mbps": 300,
+    "internet_connection": [
+      "4g",
+      "fiber"
+    ],
+    "wan_speed": "1g",
+    "lan_ports": 1,
+    "max_devices": 32,
+    "mounting": "outdoor",
+    "gaming": false,
+    "poe_powered": true,
+    "vpn": false,
+    "usb_ports": {
+      "ar": "لا يوجد",
+      "en": "None"
+    }
+  },
+  "faq": [
+    {
+      "question_ar": "هل يتحمل حرارة الصيف والمطر؟",
+      "answer_ar": "هيكله بحماية IP65 من الغبار والماء ويعمل حسب Mercusys من -30 إلى 60 درجة مئوية، مع حماية من الصواعق ±6kV.",
+      "question_en": "Can it handle summer heat and rain?",
+      "answer_en": "It is IP65 rated and, per Mercusys, operates from -30 °C to 60 °C with ±6kV lightning protection."
+    },
+    {
+      "question_ar": "كيف أوصل الكهرباء له في الخارج؟",
+      "answer_ar": "عن طريق كيبل الشبكة نفسه بتقنية PoE، وحاقن PoE مرفق في العلبة. يدعم أيضاً 802.3af/at وPassive PoE.",
+      "question_en": "How do I power it outdoors?",
+      "answer_en": "Over the same network cable using PoE; an injector is included. It also accepts 802.3af/at and passive PoE."
+    },
+    {
+      "question_ar": "كم جهازاً يمكن توصيله؟",
+      "answer_ar": "حتى 32 جهازاً، وتوصي Mercusys بـ16 جهازاً للأداء الأفضل.",
+      "question_en": "How many devices can connect?",
+      "answer_en": "Up to 32, with 16 recommended by Mercusys for best performance."
+    },
+    {
+      "question_ar": "هل يدعم 5 GHz؟",
+      "answer_ar": "لا، الواي فاي على تردد 2.4 GHz فقط بسرعة حتى 300 ميجابت/ث.",
+      "question_en": "Does it support 5 GHz?",
+      "answer_en": "No. Wi-Fi is 2.4 GHz only, up to 300 Mbps."
+    }
+  ],
+  "seo_title_ar": "Mercusys MB118-4G راوتر 4G خارجي IP65",
+  "seo_title_en": "Mercusys MB118-4G Outdoor 4G LTE Router IP65",
+  "seo_description_ar": "راوتر شريحة 4G خارجي Mercusys MB118-4G بحماية IP65 وتغذية PoE، تنزيل حتى 150 ميجابت وواي فاي 300 ميجابت لحتى 32 جهازاً. للشاليهات والمزارع.",
+  "seo_description_en": "Mercusys MB118-4G outdoor 4G SIM router: IP65, PoE powered, up to 150 Mbps LTE and 300 Mbps Wi-Fi for 32 devices. Ideal for chalets, farms and yards.",
+  "mpn": "MB118-4G",
+  "source_url": "https://www.mercusys.com/ae/product/details/mb118-4g/",
+  "sources": [
+    "https://www.mercusys.com/ae/product/details/mb118-4g/"
+  ],
+  "notes": "Input had no MPN; identified as MB118-4G because the official Mercusys title matches the store title exactly ('300 Mbps Wireless 4G LTE Outdoor/Indoor Router'). Cellular bands listed are the EU version. Overview mentions replaceable external LTE antennas while the spec table says 'Antenna: Internal'; antenna type not stated in copy. VPN not listed in spec sheet (set false). Recommended client limit 16."
+}

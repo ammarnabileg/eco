@@ -1,0 +1,67 @@
+{
+  "handle": "be3600-whole-home-mesh-wi-fi-7-system",
+  "title_ar": "نظام واي فاي ميش BE3600 واي فاي 7 ثنائي التردد Mercusys Halo H3600BE",
+  "title_en": "Mercusys Halo H3600BE BE3600 Whole Home Mesh Wi-Fi 7 System",
+  "subtitle_ar": "مدخل اقتصادي إلى واي فاي 7 مع MLO وتغطية حتى 650 م² بثلاث قطع",
+  "subtitle_en": "An affordable way into Wi-Fi 7, with MLO and up to 650 m² from a 3-pack",
+  "description_ar": "Mercusys Halo H3600BE يجلب تقنيات واي فاي 7 إلى نظام ميش بسعر معقول. السرعة حتى 3.6 جيجابت على ترددين: 2880 ميجابت على 5 جيجاهرتز و688 ميجابت على 2.4 جيجاهرتز، مع تعديل 4K-QAM وتقنية MLO التي تتيح للجهاز استخدام أكثر من تردد في نفس الوقت لتقليل التقطيع وزمن الاستجابة.\n\nحسب Mercusys، قطعتان تغطيان حتى 460 م² (بيت 3 إلى 5 غرف)، وثلاث قطع حتى 650 م² (4 إلى 6 غرف)، والنظام يتحمل أكثر من 150 جهازاً. كل قطعة فيها 3 منافذ جيجابت تتعرف تلقائياً على WAN أو LAN.\n\nهذا النظام مناسب لمن عنده جوالات أو لابتوبات حديثة تدعم واي فاي 7 ويريد تجهيز البيت للسنوات القادمة، مع بقائه متوافقاً مع الأجهزة القديمة. لا يحتوي على تردد 6 جيجاهرتز، فإن كنت تحتاجه فانظر إلى Halo H47BE.\n\nيوصل بمودم أو راوتر الفايبر، ويدار من تطبيق MERCUSYS مع الرقابة الأبوية وشبكة الضيوف.",
+  "description_en": "The Mercusys Halo H3600BE brings Wi-Fi 7 to mesh at an accessible level. It runs up to 3.6 Gbps across two bands, 2880 Mbps on 5 GHz and 688 Mbps on 2.4 GHz, with 4K-QAM and MLO, which lets a device use more than one band at once for steadier, lower-latency links.\n\nMercusys rates a 2-pack at up to 460 m² (3-5 bedrooms) and a 3-pack at up to 650 m² (4-6 bedrooms), with 150+ devices. Each unit has 3 Gigabit auto-sensing WAN/LAN ports.\n\nIt suits homes with newer Wi-Fi 7 phones or laptops that want to be ready for the next few years, while staying compatible with older devices. There is no 6 GHz band; for that, see the Halo H47BE.\n\nConnect it to your fibre modem or router and manage it in the MERCUSYS app with parental controls and a guest network.",
+  "highlights_ar": [
+    "واي فاي 7 بسرعة حتى 3.6 جيجابت على ترددين",
+    "MLO و4K-QAM لاتصال أثبت وأسرع",
+    "تغطية 460 م² بقطعتين و650 م² بثلاث قطع",
+    "أكثر من 150 جهازاً متصلاً",
+    "3 منافذ جيجابت في كل قطعة",
+    "إدارة من تطبيق MERCUSYS"
+  ],
+  "highlights_en": [
+    "Dual-band Wi-Fi 7 up to 3.6 Gbps",
+    "MLO and 4K-QAM",
+    "460 m² (2-pack) / 650 m² (3-pack)",
+    "150+ connected devices",
+    "3 Gigabit ports per unit",
+    "Managed in the MERCUSYS app"
+  ],
+  "specs": {
+    "wifi_standard": "wifi7",
+    "speed_class": "BE3600",
+    "bands": "dual",
+    "max_speed_mbps": 3600,
+    "internet_connection": [
+      "fiber"
+    ],
+    "wan_speed": "1g",
+    "max_devices": 150,
+    "mounting": "desktop"
+  },
+  "faq": [
+    {
+      "question_ar": "هل أستفيد منه إن كانت أجهزتي واي فاي 6؟",
+      "answer_ar": "نعم، النظام متوافق مع الأجهزة الأقدم ويحسن التغطية، لكن مزايا MLO و4K-QAM تحتاج أجهزة تدعم واي فاي 7.",
+      "question_en": "Is it useful with Wi-Fi 6 devices?",
+      "answer_en": "Yes, it is backward compatible and improves coverage, but MLO and 4K-QAM need Wi-Fi 7 clients."
+    },
+    {
+      "question_ar": "هل يدعم تردد 6 جيجاهرتز؟",
+      "answer_ar": "لا، هو ثنائي التردد (2.4 و5 جيجاهرتز) فقط.",
+      "question_en": "Does it support 6 GHz?",
+      "answer_en": "No, it is dual-band (2.4 and 5 GHz) only."
+    },
+    {
+      "question_ar": "كم قطعة في العلبة؟",
+      "answer_ar": "حسب الطلب؛ Mercusys تبيعه بقطعتين أو ثلاث. تأكد من الخيار المعروض قبل الشراء.",
+      "question_en": "How many units are in the box?",
+      "answer_en": "Mercusys sells 2-packs and 3-packs; check the option listed before buying."
+    }
+  ],
+  "seo_title_ar": "ميش واي فاي 7 Mercusys Halo H3600BE BE3600",
+  "seo_title_en": "Mercusys Halo H3600BE BE3600 Mesh Wi-Fi 7 System",
+  "seo_description_ar": "نظام ميش Mercusys Halo H3600BE واي فاي 7 بسرعة 3.6 جيجابت مع MLO، تغطية حتى 650 م² بثلاث قطع، أكثر من 150 جهازاً ومنافذ جيجابت.",
+  "seo_description_en": "Mercusys Halo H3600BE BE3600 Wi-Fi 7 mesh: 3.6 Gbps dual-band with MLO, up to 650 m² with a 3-pack, 150+ devices and Gigabit ports.",
+  "mpn": "Halo H3600BE",
+  "source_url": "https://www.mercusys.com/en/product/details/halo-h3600be",
+  "sources": [
+    "https://www.mercusys.com/en/product/details/halo-h3600be"
+  ],
+  "notes": "Store has no MPN and a single 'Default' variant; mapped to Halo H3600BE, Mercusys's BE3600 Whole Home Mesh Wi-Fi 7 System. Pack size (2- or 3-pack) is not stated by the store; confirm. max_speed_mbps=3600 is the official 'up to 3.6 Gbps' class (band rates 2880 + 688 Mbps). coverage_sqm omitted because it depends on pack size."
+}

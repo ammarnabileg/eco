@@ -1,0 +1,81 @@
+{
+  "handle": "deco-7-pro-be11000-whole-home-mesh-wifi-7-system-unknown",
+  "title_ar": "نظام ميش واي فاي 7 ثلاثي التردد BE11000 من TP-Link Deco 7 Pro (BE65 Pro) – 3 قطع",
+  "title_en": "TP-Link Deco 7 Pro (BE65 Pro) BE11000 Tri-Band Mesh Wi-Fi 7 System (3-Pack)",
+  "subtitle_ar": "واي فاي 7 بسرعة 11 جيجابت، منفذان 5 جيجابت في كل وحدة وحتى 200 جهاز",
+  "subtitle_en": "11 Gbps tri-band Wi-Fi 7 with two 5 Gbps ports per unit and up to 200 devices",
+  "description_ar": "Deco 7 Pro، واسمه الفني Deco BE65 Pro، نظام ميش من الجيل السابع للواي فاي موجه للبيوت الكبيرة التي فيها خط فايبر سريع وعدد كبير من الأجهزة. المجموعة من ثلاث وحدات تعمل كشبكة واحدة باسم واحد، فتتنقل بين الأدوار دون انقطاع.\n\nيعمل على ثلاثة ترددات بسرعة إجمالية BE11000: حتى 5765 ميجابت/ث على 6 GHz و4324 على 5 GHz و688 على 2.4 GHz. تقنيات واي فاي 7 مثل قنوات 320 MHz وتعديل 4K-QAM وMulti-Link Operation (MLO) التي تربط الجهاز بأكثر من تردد في نفس الوقت تعني سرعة أعلى وتأخيراً أقل للألعاب والبث، بشرط أن يدعمها جهازك.\n\nأقوى ما فيه المنافذ: كل وحدة فيها منفذان بسرعة 5 جيجابت ومنفذ 2.5 جيجابت، جميعها تتعرف تلقائياً على الإنترنت، مع منفذ USB لمشاركة الملفات. هذا يسمح بربط الوحدات بكيبل بسرعات عالية وتوصيل جهاز ألعاب أو NAS مباشرة. تذكر TP-Link أن الشبكة تتسع لـ200 جهاز وأن الوحدة الواحدة تغطي حتى 3,000 قدم مربع.\n\nيدعم خادم وعميل VPN (OpenVPN وPPTP وL2TP/IPSec)، وشبكة ضيوف على كل تردد، وحماية HomeShield ورقابة أبوية، ويعمل مع Alexa وGoogle Assistant. الإعداد كاملاً من تطبيق Deco.",
+  "description_en": "Deco 7 Pro, model Deco BE65 Pro, is a Wi-Fi 7 mesh system for large homes with fast fibre and many connected devices. The three units form one network name, so you move between floors without dropping the connection.\n\nIt runs three bands for BE11000 total: up to 5765 Mbps on 6 GHz, 4324 Mbps on 5 GHz and 688 Mbps on 2.4 GHz. Wi-Fi 7 features such as 320 MHz channels, 4K-QAM and Multi-Link Operation, which joins a device to more than one band at once, bring higher speed and lower latency on compatible devices.\n\nThe ports stand out: each unit has two 5 Gbps and one 2.5 Gbps auto-sensing port plus a USB port for file sharing, enabling fast wired backhaul and direct links to a console or NAS. TP-Link quotes 200 devices and up to 3,000 ft² per unit.\n\nIt offers OpenVPN, PPTP and L2TP/IPSec VPN server and client, guest Wi-Fi on every band, HomeShield security and parental controls, Alexa and Google Assistant support, and setup in the Deco app.",
+  "highlights_ar": [
+    "واي فاي 7 ثلاثي التردد BE11000: حتى 5765 + 4324 + 688 ميجابت/ث",
+    "منفذان 5 جيجابت ومنفذ 2.5 جيجابت في كل وحدة",
+    "قنوات 320 MHz و4K-QAM وتقنية MLO",
+    "يتسع حتى 200 جهاز حسب TP-Link",
+    "منفذ USB لمشاركة الملفات وخادم وعميل VPN",
+    "إعداد من تطبيق Deco مع HomeShield ودعم Alexa وGoogle Assistant"
+  ],
+  "highlights_en": [
+    "BE11000 tri-band Wi-Fi 7: up to 5765 + 4324 + 688 Mbps",
+    "Two 5 Gbps ports and one 2.5 Gbps port per unit",
+    "320 MHz channels, 4K-QAM and Multi-Link Operation",
+    "Up to 200 devices, per TP-Link",
+    "USB port for file sharing plus VPN server/client",
+    "Deco app setup, HomeShield, Alexa and Google Assistant"
+  ],
+  "specs": {
+    "wifi_standard": "wifi7",
+    "speed_class": "BE11000",
+    "bands": "tri",
+    "max_speed_mbps": 10777,
+    "internet_connection": [
+      "fiber"
+    ],
+    "wan_speed": "10g",
+    "lan_ports": 2,
+    "mesh": [
+      "deco"
+    ],
+    "max_devices": 200,
+    "mounting": "desktop",
+    "poe_powered": false,
+    "vpn": true,
+    "usb_ports": "1× USB"
+  },
+  "faq": [
+    {
+      "question_ar": "هل Deco 7 Pro هو نفسه Deco BE65 Pro؟",
+      "answer_ar": "نعم، صفحة TP-Link الرسمية تعرض Deco BE65 Pro باسم Deco 7 Pro BE11000.",
+      "question_en": "Is Deco 7 Pro the same as Deco BE65 Pro?",
+      "answer_en": "Yes. TP-Link's official page lists Deco BE65 Pro under the name Deco 7 Pro BE11000."
+    },
+    {
+      "question_ar": "هل أستفيد من واي فاي 7 بأجهزتي الحالية؟",
+      "answer_ar": "النظام يعمل مع كل أجيال الواي فاي، لكن مزايا مثل 320 MHz وMLO تحتاج أجهزة تدعم واي فاي 7. الأجهزة الأقدم تستفيد من التغطية وقوة الإشارة.",
+      "question_en": "Do my current devices benefit from Wi-Fi 7?",
+      "answer_en": "It works with every Wi-Fi generation, but 320 MHz and MLO need Wi-Fi 7 clients. Older devices still gain from the coverage and signal."
+    },
+    {
+      "question_ar": "ما سرعة منافذ الشبكة؟",
+      "answer_ar": "في كل وحدة منفذان 5 جيجابت ومنفذ 2.5 جيجابت، وكلها تتعرف تلقائياً على منفذ الإنترنت.",
+      "question_en": "How fast are the wired ports?",
+      "answer_en": "Each unit has two 5 Gbps ports and one 2.5 Gbps port, all with WAN/LAN auto-sensing."
+    },
+    {
+      "question_ar": "كم جهازاً يتحمل؟",
+      "answer_ar": "حتى 200 جهاز حسب TP-Link، والأداء الفعلي يتأثر بالاستخدام وظروف الشبكة.",
+      "question_en": "How many devices can it handle?",
+      "answer_en": "Up to 200 per TP-Link; real performance depends on usage and conditions."
+    }
+  ],
+  "seo_title_ar": "TP-Link Deco 7 Pro BE65 Pro ميش واي فاي 7 – 3 قطع",
+  "seo_title_en": "TP-Link Deco 7 Pro (BE65 Pro) BE11000 Wi-Fi 7 Mesh 3-Pack",
+  "seo_description_ar": "نظام ميش TP-Link Deco 7 Pro (BE65 Pro) بثلاث وحدات: واي فاي 7 ثلاثي التردد BE11000، منفذان 5 جيجابت لكل وحدة، USB ودعم حتى 200 جهاز.",
+  "seo_description_en": "TP-Link Deco 7 Pro (BE65 Pro) 3-pack: BE11000 tri-band Wi-Fi 7 mesh, two 5 Gbps ports per unit, USB, VPN and up to 200 devices. For large homes.",
+  "mpn": "Deco BE65 Pro",
+  "source_url": "https://www.tp-link.com/us/home-networking/deco/deco-be65-pro/",
+  "sources": [
+    "https://www.tp-link.com/us/home-networking/deco/deco-be65-pro/",
+    "https://www.tp-link.com/us/home-networking/deco/deco-be65-pro/#specifications"
+  ],
+  "notes": "Input had no MPN. TP-Link titles Deco BE65 Pro as 'Deco 7 Pro BE11000 Whole Home Mesh WiFi 7 System', so model = Deco BE65 Pro. No AE/UK page found; source is the US page. Store title says 3-pack; official page gives coverage only for the 1-pack (3,000 ft²), so coverage_sqm is omitted. max_speed_mbps = 5765+4324+688. wan_speed has no 5G option; set to 10g as the nearest bucket above 2.5G (actual port is 5 Gbps), review if the filter should instead use 2_5g. lan_ports=2 = free ports per unit when one is WAN. gaming flag left out."
+}

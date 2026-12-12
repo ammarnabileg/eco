@@ -1,0 +1,79 @@
+{
+  "handle": "5g-mobile-wi-fi-m8550-m8550",
+  "title_ar": "جهاز واي فاي متنقل 5G بواي فاي 6E ثلاثي التردد وشاشة لمس من TP-Link M8550",
+  "title_en": "TP-Link M8550 5G Mobile Wi-Fi, Tri-Band Wi-Fi 6E with Touch Screen",
+  "subtitle_ar": "5G حتى 3.4 جيجابت في جيبك، لحتى 32 جهازاً، مع منفذ جيجابت وبطارية 4680 mAh",
+  "subtitle_en": "Pocket 5G up to 3.4 Gbps for 32 devices, with a Gigabit port and a 4680 mAh battery",
+  "description_ar": "TP-Link M8550 هو الفئة الأعلى من أجهزة الواي فاي المتنقلة: راوتر 5G بحجم الجيب يمكن أن يحل محل راوتر البيت أو المكتب الصغير. مع شريحة 5G تذكر TP-Link سرعة تنزيل نظرية حتى 3.4 جيجابت/ث ورفع حتى 900 ميجابت/ث، ومع 4G حتى 1.6 جيجابت/ث تنزيلاً.\n\nالواي فاي من نوع 6E ثلاثي التردد: حتى 2880 ميجابت/ث على 6 GHz و2880 على 5 GHz و688 على 2.4 GHz، ويخدم حتى 32 جهازاً في الوقت نفسه. الشاشة اللمسية مقاس 2.4 بوصة تعرض استهلاك البيانات والبطارية والإشارة والأجهزة المتصلة، وتسمح بتغيير الإعدادات مباشرة.\n\nمن المزايا العملية: منفذ جيجابت WAN/LAN لتوصيل لابتوب بكيبل أو لاستخدام خط إنترنت سلكي، ومنفذ USB-C للشحن السريع، ومنفذان TS-9 لهوائيات خارجية، وفتحة microSD حتى 2 تيرابايت لمشاركة الملفات، ودعم WireGuard VPN للاتصال الآمن بشبكة العمل. ويمكن فك البطارية وتشغيله على الكهرباء مباشرة عند استخدامه كراوتر ثابت.\n\nالبطارية بسعة 4680 mAh قابلة للإزالة. مناسب لرجال الأعمال كثيري السفر، والرحلات، والفرق الميدانية. الشريحة وبطاقة الذاكرة غير مرفقتين.",
+  "description_en": "TP-Link M8550 is a top-tier mobile Wi-Fi: a pocket 5G router that can stand in for a home or small-office router. On 5G TP-Link quotes theoretical downloads up to 3.4 Gbps and uploads up to 900 Mbps, and up to 1.6 Gbps download on 4G.\n\nWi-Fi is tri-band Wi-Fi 6E: up to 2880 Mbps on 6 GHz, 2880 Mbps on 5 GHz and 688 Mbps on 2.4 GHz, for up to 32 devices at once. A 2.4-inch touch screen shows data usage, battery, signal and connected users, and lets you change settings on the device.\n\nPractical extras include a Gigabit WAN/LAN port for wiring a laptop or using a wired line, USB-C fast charging, two TS-9 external antenna ports, a microSD slot up to 2 TB for file sharing and WireGuard VPN for secure access to work networks. Remove the battery and run it on mains power when using it as a fixed router.\n\nThe 4680 mAh battery is removable. It suits frequent business travellers, trips and field teams. SIM and microSD card not included.",
+  "highlights_ar": [
+    "5G حتى 3.4 جيجابت/ث تنزيلاً و900 ميجابت/ث رفعاً (نظرياً)",
+    "واي فاي 6E ثلاثي التردد: 2880 + 2880 + 688 ميجابت/ث",
+    "حتى 32 جهازاً وشاشة لمس 2.4 بوصة",
+    "منفذ جيجابت WAN/LAN ومنفذان TS-9 لهوائيات خارجية",
+    "بطارية 4680 mAh وشحن USB-C وفتحة microSD حتى 2 تيرابايت",
+    "دعم WireGuard VPN"
+  ],
+  "highlights_en": [
+    "5G up to 3.4 Gbps down / 900 Mbps up (theoretical)",
+    "Tri-band Wi-Fi 6E: 2880 + 2880 + 688 Mbps",
+    "Up to 32 devices and a 2.4-inch touch screen",
+    "Gigabit WAN/LAN port and two TS-9 antenna ports",
+    "4680 mAh battery, USB-C charging, microSD up to 2 TB",
+    "WireGuard VPN"
+  ],
+  "specs": {
+    "wifi_standard": "wifi6e",
+    "speed_class": "AXE3600",
+    "bands": "tri",
+    "max_speed_mbps": 6448,
+    "internet_connection": [
+      "5g",
+      "4g",
+      "fiber"
+    ],
+    "wan_speed": "1g",
+    "max_devices": 32,
+    "gaming": false,
+    "poe_powered": false,
+    "vpn": true,
+    "usb_ports": "1× USB-C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل يمكن استخدامه كراوتر للبيت؟",
+      "answer_ar": "نعم، شغّله على الكهرباء عبر USB-C ويمكن فك البطارية، ويوفر واي فاي 6E لحتى 32 جهازاً ومنفذ جيجابت.",
+      "question_en": "Can I use it as a home router?",
+      "answer_en": "Yes. Run it on USB-C power with the battery removed; it provides Wi-Fi 6E for up to 32 devices plus a Gigabit port."
+    },
+    {
+      "question_ar": "هل يدعم شبكات 5G في الكويت؟",
+      "answer_ar": "النسخة الأوروبية تدعم نطاقات 5G منها N1 وN3 وN28 وN41 وN78. تأكد من نسخة الجهاز ونطاق مزودك.",
+      "question_en": "Does it support 5G in Kuwait?",
+      "answer_en": "The EU version supports 5G bands including N1, N3, N28, N41 and N78. Check the unit's version and your carrier's band."
+    },
+    {
+      "question_ar": "هل يمكن توصيل هوائي خارجي؟",
+      "answer_ar": "نعم، فيه منفذان TS-9 لهوائيات خارجية لتحسين الإشارة.",
+      "question_en": "Can I connect an external antenna?",
+      "answer_en": "Yes. It has two TS-9 ports for external antennas."
+    },
+    {
+      "question_ar": "كم جهازاً يمكن توصيله؟",
+      "answer_ar": "حتى 32 جهازاً في الوقت نفسه حسب TP-Link.",
+      "question_en": "How many devices can connect?",
+      "answer_en": "Up to 32 at once per TP-Link."
+    }
+  ],
+  "seo_title_ar": "TP-Link M8550 واي فاي متنقل 5G بواي فاي 6E",
+  "seo_title_en": "TP-Link M8550 5G Mobile Wi-Fi 6E with Touch Screen",
+  "seo_description_ar": "جهاز واي فاي متنقل TP-Link M8550 بشريحة 5G حتى 3.4 جيجابت، واي فاي 6E ثلاثي التردد لحتى 32 جهازاً، شاشة لمس، منفذ جيجابت وبطارية 4680 mAh.",
+  "seo_description_en": "TP-Link M8550 5G pocket router: up to 3.4 Gbps, tri-band Wi-Fi 6E for 32 devices, touch screen, Gigabit port, WireGuard VPN and 4680 mAh battery.",
+  "mpn": "M8550",
+  "source_url": "https://www.tp-link.com/ae/home-networking/mifi/m8550/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/mifi/m8550/",
+    "https://www.tp-link.com/ae/home-networking/mifi/m8550/#specifications"
+  ],
+  "notes": "TP-Link markets it as AXE3600 although the listed per-band rates sum to 6448 Mbps (2880+2880+688); speed_class kept as the official AXE3600 label, max_speed_mbps = band sum. Spec table wireless security lists WPA-PSK/WPA2-PSK only. Single Gigabit WAN/LAN port, so lan_ports omitted. Portable: mounting not set. US and EU band versions exist."
+}

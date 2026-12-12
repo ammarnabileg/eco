@@ -1,0 +1,90 @@
+{
+  "handle": "8mp-acusense-ptrz-varifocal-dome-network-camera-ds-2cd2786g3-iptrzsy28-12mm",
+  "title_ar": "كاميرا دوم 8 ميجا AcuSense DarkFighter زووم PTRZ 2.8-12 مم Hikvision DS-2CD2786G3-IPTRZSY",
+  "title_en": "Hikvision DS-2CD2786G3-IPTRZSY 8 MP AcuSense DarkFighter PTRZ Dome (2.8-12 mm)",
+  "subtitle_ar": "تمييز دقيق للإنسان والمركبة مع DarkFighter للإضاءة الضعيفة وأشعة IR حتى 40 متراً",
+  "subtitle_en": "Accurate human/vehicle alerts, DarkFighter low-light imaging and IR up to 40 m",
+  "description_ar": "كاميرا Hikvision DS-2CD2786G3-IPTRZSY كاميرا دوم من الجيل G3 في سلسلة Pro، تعتمد على AcuSense لتقليل الإنذارات الكاذبة: التعلم العميق يفرّق بين الإنسان والمركبة وبين حركة القطط وأوراق الشجر والظلال، فلا يصلك تنبيه إلا عندما يهم.\n\nبدلاً من الإضاءة البيضاء، تعتمد على DarkFighter ومستشعر 1/1.8 بوصة مع فتحة F1.2، فتبقى الصورة ملونة حتى 0.001 لوكس، وفي الظلام التام تعمل أشعة IR بمدى 40 متراً. هذا الخيار مناسب لمن لا يريد ضوءاً أبيض يزعج الجيران أو السكان، مثل الممرات الداخلية للعمارات ومواقف السكن.\n\nالدقة 8 ميجابكسل مع عدسة زووم بمحرك 2.8-12 مم (من 112.3° إلى 41.2°)، ويمكن توجيه العدسة وتدويرها عن بُعد (PTRZ). WDR بقوة 130 dB، وحماية IP67 وIK10 ومقاومة تآكل NEMA 4X، وتعمل من -30 إلى 60 درجة مئوية.\n\nتعمل بكيبل PoE أو محول 12 فولت، وتسجل على microSD حتى 512 جيجابايت أو NVR، وتُدار عبر Hik-Connect. هذه النسخة بلا ميكروفون أو سماعة مدمجة.",
+  "description_en": "The Hikvision DS-2CD2786G3-IPTRZSY is a G3 Pro Series dome built around AcuSense: deep learning separates people and vehicles from cats, trees and shadows, so alerts arrive only when they matter.\n\nInstead of white light it uses DarkFighter, a 1/1.8\" sensor and an F1.2 lens to keep colour down to 0.001 lux, with IR covering 40 m in full darkness. It is a good choice where a bright light would bother neighbours or residents, such as building corridors and residential car parks.\n\nResolution is 8 MP with a 2.8-12 mm motorized lens (112.3° to 41.2°) and remote pan, tilt and rotate. 130 dB WDR, IP67, IK10, NEMA 4X anti-corrosion, -30 °C to 60 °C.\n\nPower by PoE or 12 VDC; record to microSD up to 512 GB or an NVR; manage in Hik-Connect. This version has no built-in microphone or speaker.",
+  "highlights_ar": [
+    "AcuSense لتمييز الإنسان والمركبة وتقليل الإنذارات الكاذبة",
+    "DarkFighter: صورة ملونة حتى 0.001 لوكس، وIR حتى 40 متراً",
+    "8 ميجابكسل بعدسة زووم 2.8-12 مم وتحريك PTRZ عن بُعد",
+    "WDR بقوة 130 dB",
+    "IP67 وIK10 ومقاومة تآكل NEMA 4X",
+    "PoE أو 12 فولت، وmicroSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "AcuSense human/vehicle classification",
+    "DarkFighter colour to 0.001 lux, IR up to 40 m",
+    "8 MP, 2.8-12 mm motorized PTRZ lens",
+    "130 dB WDR",
+    "IP67, IK10, NEMA 4X",
+    "PoE or 12 VDC, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 8,
+    "form_factor": "dome",
+    "lens_type": "varifocal_motorized",
+    "focal_length": "2.8-12 mm",
+    "field_of_view": "112.3° to 41.2°",
+    "wdr_db": 130,
+    "night_technologies": [
+      "darkfighter",
+      "ir"
+    ],
+    "night_range_m": 40,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "none",
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, IK10, NEMA 4X",
+    "vandal_proof": true,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل الصورة ملونة في الليل؟",
+      "answer_ar": "تبقى ملونة في الإضاءة الضعيفة حتى 0.001 لوكس بفضل DarkFighter، وفي الظلام التام تتحول إلى أبيض وأسود بأشعة IR حتى 40 متراً.",
+      "question_en": "Is the night image in colour?",
+      "answer_en": "It stays in colour down to 0.001 lux with DarkFighter; in total darkness it switches to black-and-white IR up to 40 m."
+    },
+    {
+      "question_ar": "ما فائدة AcuSense؟",
+      "answer_ar": "تفرز التنبيهات حسب الإنسان أو المركبة فقط، فتقل الإنذارات الناتجة عن الحيوانات أو حركة الأشجار.",
+      "question_en": "What does AcuSense do?",
+      "answer_en": "It filters alerts to people and vehicles, cutting false alarms from animals or moving trees."
+    },
+    {
+      "question_ar": "هل فيها صوت؟",
+      "answer_ar": "لا يوجد ميكروفون أو سماعة مدمجة في هذه النسخة.",
+      "question_en": "Does it have audio?",
+      "answer_en": "No built-in microphone or speaker on this version."
+    },
+    {
+      "question_ar": "هل أحتاج NVR؟",
+      "answer_ar": "ليس ضرورياً؛ تسجل على microSD حتى 512 جيجابايت، ويفضل NVR للتسجيل المستمر الطويل.",
+      "question_en": "Do I need an NVR?",
+      "answer_en": "Not required; it records to microSD up to 512 GB. An NVR is better for long continuous recording."
+    }
+  ],
+  "seo_title_ar": "كاميرا Hikvision DS-2CD2786G3-IPTRZSY دوم 8 ميجا AcuSense",
+  "seo_title_en": "Hikvision DS-2CD2786G3-IPTRZSY 8MP AcuSense PTRZ Dome",
+  "seo_description_ar": "كاميرا دوم Hikvision بدقة 8 ميجا وزووم PTRZ 2.8-12 مم، تمييز الإنسان والمركبة AcuSense، DarkFighter وIR حتى 40 متراً، IP67 وNEMA 4X.",
+  "seo_description_en": "Hikvision DS-2CD2786G3-IPTRZSY 8MP dome: 2.8-12 mm PTRZ lens, AcuSense human/vehicle detection, DarkFighter, IR to 40 m, IP67, IK10, NEMA 4X.",
+  "mpn": "DS-2CD2786G3-IPTRZSY",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/sm000106782/DS-2CD2786G3-IPTRZSY_Datasheet_20251215.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000106782/DS-2CD2786G3-IPTRZSY_Datasheet_20251215.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2786G3-IPTRZSY datasheet (2025-12-15). Max. Resolution row lists '4608 × 3456, 3840 × 2160'; resolution_mp set to 8 per model name (8MP). audio='none': no built-in mic/speaker (line-in/out terminals only). Optical zoom ratio not stated."
+}

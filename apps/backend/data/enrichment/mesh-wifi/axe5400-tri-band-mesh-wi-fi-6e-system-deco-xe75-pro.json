@@ -1,0 +1,85 @@
+{
+  "handle": "axe5400-tri-band-mesh-wi-fi-6e-system-deco-xe75-pro",
+  "title_ar": "نظام ميش واي فاي 6E ثلاثي التردد AXE5400 من TP-Link Deco XE75 Pro",
+  "title_en": "TP-Link Deco XE75 Pro AXE5400 Tri-Band Mesh Wi-Fi 6E System",
+  "subtitle_ar": "تردد 6 GHz جديد خالٍ من الزحام، منفذ 2.5 جيجابت وحتى 200 جهاز على شبكة واحدة",
+  "subtitle_en": "An uncrowded 6 GHz band, a 2.5 Gbps port and up to 200 devices on one network",
+  "description_ar": "Deco XE75 Pro نظام ميش من TP-Link يضيف إلى الترددين المعتادين تردداً ثالثاً بقوة 6 GHz، وهي ميزة واي فاي 6E. هذا التردد الجديد شبه خالٍ من تداخل شبكات الجيران، فيمنح الهواتف والحواسيب الحديثة التي تدعمه سرعة أعلى وتأخيراً أقل في الألعاب والبث بدقة عالية، بينما تبقى الأجهزة القديمة على 5 و2.4 GHz.\n\nالسرعة الإجمالية تصل إلى 5,400 ميجابت/ث: 2402 على 6 GHz و2402 على 5 GHz بقنوات 160 MHz و574 على 2.4 GHz، مع أربعة هوائيات داخلية عالية الكسب في كل وحدة. تذكر TP-Link أن الشبكة تتسع لما يصل إلى 200 جهاز، وأن التغطية تبلغ نحو 270 م² للوحدة الواحدة و500 م² لوحدتين و670 م² لثلاث وحدات، أي أنها تناسب الشقق الكبيرة والفلل.\n\nفي كل وحدة منفذ 2.5 جيجابت ومنفذان جيجابت تتعرف تلقائياً على الإنترنت، فتستفيد من باقات الفايبر السريعة وتربط الوحدات بكيبل عند الحاجة. يدعم الجهاز خادم وعميل VPN (OpenVPN وPPTP وL2TP/IPSec)، وشبكة ضيوف على كل تردد، ووضع Access Point.\n\nالإعداد والإدارة من تطبيق Deco، مع حماية HomeShield للشبكة وأجهزة المنزل الذكي ورقابة أبوية مفصلة (الخطة الأساسية مجانية).",
+  "description_en": "Deco XE75 Pro is a TP-Link mesh system that adds a third band at 6 GHz, the Wi-Fi 6E band. Because it is largely free of interference from neighbouring networks, newer phones and laptops that support it get higher speeds and lower latency for gaming and high-resolution streaming, while older devices stay on 5 GHz and 2.4 GHz.\n\nTotal speed reaches 5,400 Mbps: 2402 Mbps on 6 GHz, 2402 Mbps on 5 GHz (both with 160 MHz channels) and 574 Mbps on 2.4 GHz, from four internal high-gain antennas per unit. TP-Link quotes up to 200 devices and coverage of about 270 m² for one unit, 500 m² for two and 670 m² for three, suiting large apartments and villas.\n\nEach unit has one 2.5 Gbps and two Gigabit auto-sensing ports for fast fibre plans and wired backhaul. It supports OpenVPN, PPTP and L2TP/IPSec VPN server and client, a guest network on every band and Access Point mode. Setup runs in the Deco app with HomeShield protection and parental controls (free Basic plan).",
+  "highlights_ar": [
+    "واي فاي 6E ثلاثي التردد AXE5400 مع تردد 6 GHz جديد",
+    "سرعات حتى 2402 + 2402 + 574 ميجابت/ث",
+    "منفذ 2.5 جيجابت ومنفذان جيجابت في كل وحدة",
+    "يتسع حتى 200 جهاز حسب TP-Link",
+    "خادم وعميل VPN وشبكة ضيوف على الترددات الثلاثة",
+    "إدارة من تطبيق Deco مع حماية HomeShield"
+  ],
+  "highlights_en": [
+    "AXE5400 tri-band Wi-Fi 6E with the new 6 GHz band",
+    "Up to 2402 + 2402 + 574 Mbps",
+    "One 2.5 Gbps and two Gigabit ports per unit",
+    "Up to 200 connected devices, per TP-Link",
+    "VPN server/client and guest networks on all three bands",
+    "Managed in the Deco app with HomeShield"
+  ],
+  "specs": {
+    "wifi_standard": "wifi6e",
+    "speed_class": "AXE5400",
+    "bands": "tri",
+    "max_speed_mbps": 5378,
+    "internet_connection": [
+      "fiber"
+    ],
+    "wan_speed": "2_5g",
+    "lan_ports": 2,
+    "mesh": [
+      "deco"
+    ],
+    "max_devices": 200,
+    "mounting": "desktop",
+    "gaming": false,
+    "poe_powered": false,
+    "vpn": true,
+    "usb_ports": {
+      "ar": "لا يوجد",
+      "en": "None"
+    }
+  },
+  "faq": [
+    {
+      "question_ar": "ما فائدة تردد 6 GHz؟",
+      "answer_ar": "هو تردد إضافي أقل ازدحاماً يمنح الأجهزة الداعمة لواي فاي 6E سرعة أعلى وتأخيراً أقل. الأجهزة التي لا تدعمه تتصل على 5 أو 2.4 GHz بشكل طبيعي.",
+      "question_en": "What does the 6 GHz band give me?",
+      "answer_en": "It is an extra, less crowded band that gives Wi-Fi 6E devices higher speed and lower latency. Devices without 6E simply connect on 5 or 2.4 GHz."
+    },
+    {
+      "question_ar": "كم مساحة يغطي؟",
+      "answer_ar": "تذكر TP-Link نحو 2,900 قدم مربع (270 م²) للوحدة، و5,500 قدم مربع (500 م²) لوحدتين، و7,200 قدم مربع (670 م²) لثلاث وحدات.",
+      "question_en": "How much area does it cover?",
+      "answer_en": "TP-Link quotes about 2,900 ft² (270 m²) for one unit, 5,500 ft² (500 m²) for two and 7,200 ft² (670 m²) for three."
+    },
+    {
+      "question_ar": "هل يناسب خط فايبر أسرع من 1 جيجابت؟",
+      "answer_ar": "نعم، في كل وحدة منفذ 2.5 جيجابت يمكن استخدامه للإنترنت عند توفر باقة ومعدات متوافقة.",
+      "question_en": "Does it suit fibre faster than 1 Gbps?",
+      "answer_en": "Yes. Each unit has a 2.5 Gbps port that can be used for the internet connection with a compatible plan and equipment."
+    },
+    {
+      "question_ar": "كم جهازاً يمكن توصيله؟",
+      "answer_ar": "حتى 200 جهاز حسب TP-Link، والعدد الفعلي يعتمد على الاستخدام وظروف الشبكة.",
+      "question_en": "How many devices can connect?",
+      "answer_en": "Up to 200 per TP-Link; real numbers depend on usage and conditions."
+    }
+  ],
+  "seo_title_ar": "TP-Link Deco XE75 Pro ميش واي فاي 6E ثلاثي التردد",
+  "seo_title_en": "TP-Link Deco XE75 Pro AXE5400 Wi-Fi 6E Mesh System",
+  "seo_description_ar": "نظام ميش TP-Link Deco XE75 Pro بواي فاي 6E ثلاثي التردد AXE5400، تردد 6 GHz، منفذ 2.5 جيجابت ودعم حتى 200 جهاز مع VPN وحماية HomeShield.",
+  "seo_description_en": "TP-Link Deco XE75 Pro: AXE5400 tri-band Wi-Fi 6E mesh with 6 GHz band, a 2.5 Gbps port per unit, up to 200 devices, VPN and HomeShield security.",
+  "mpn": "Deco XE75 Pro",
+  "source_url": "https://www.tp-link.com/ae/home-networking/deco/deco-xe75-pro/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/deco/deco-xe75-pro/",
+    "https://www.tp-link.com/ae/home-networking/deco/deco-xe75-pro/#specifications"
+  ],
+  "notes": "Store listing does not say how many units are in the box (sold as 1/2/3-pack officially), so coverage_sqm is left out and the copy quotes all three pack values from the AE page. Confirm pack size before publishing. max_speed_mbps = 2402+2402+574. lan_ports=2 = free ports when one of the 3 auto-sensing ports is WAN. Device count 200 from AE headline. No USB on spec sheet."
+}

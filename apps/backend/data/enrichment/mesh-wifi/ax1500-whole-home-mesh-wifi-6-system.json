@@ -1,0 +1,73 @@
+{
+  "handle": "ax1500-whole-home-mesh-wifi-6-system",
+  "title_ar": "نظام واي فاي ميش AX1500 واي فاي 6 ثنائي التردد Mercusys Halo H60X",
+  "title_en": "Mercusys Halo H60X AX1500 Whole Home Mesh Wi-Fi 6 System",
+  "subtitle_ar": "ميش واي فاي 6 اقتصادي يغطي حتى 550 م² (3 قطع) ويتحمل أكثر من 100 جهاز",
+  "subtitle_en": "Affordable Wi-Fi 6 mesh covering up to 550 m² (3-pack) for 100+ devices",
+  "description_ar": "نظام Mercusys Halo H60X هو أبسط طريق للتخلص من ضعف الواي فاي في الشقق والبيوت متوسطة الحجم. يعمل بتقنية واي فاي 6 بسرعة حتى 1500 ميجابت (1201 على 5 جيجاهرتز و300 على 2.4 جيجاهرتز)، وتتواصل القطع معاً لتكوين شبكة واحدة باسم وكلمة مرور واحدة، ينتقل بينها الجوال تلقائياً أثناء تنقلك في البيت.\n\nالتغطية حسب عدد القطع: حتى 230 م² للقطعة الواحدة، و350 م² للقطعتين، و550 م² لثلاث قطع، مع اتصال أكثر من 100 جهاز. القطعة الرئيسية (H60XR) فيها 3 منافذ جيجابت، والقطع الإضافية (H60XS) فيها منفذان، مع إمكانية ربطها بكيبل شبكة لأداء أفضل.\n\nيُركَّب على المودم أو راوتر الفايبر الموجود من مزود الخدمة، ويدعم الاتصال بـ PPPoE وIP ديناميكي وثابت. الإعداد والإدارة من تطبيق MERCUSYS، مع الرقابة الأبوية وشبكة الضيوف وتنبيه الأجهزة الجديدة.\n\nملاحظة: سلسلة Halo H لا تعمل مع سلسلة Halo S.",
+  "description_en": "The Mercusys Halo H60X is a simple way to fix weak Wi-Fi in flats and mid-sized homes. Wi-Fi 6 delivers up to 1500 Mbps (1201 Mbps on 5 GHz, 300 Mbps on 2.4 GHz), and the units form one network with a single name and password, handing your phone between them as you move.\n\nCoverage depends on pack size: up to 230 m² for one unit, 350 m² for two and 550 m² for three, with 100+ devices connected. The main unit (H60XR) has 3 Gigabit ports and add-on units (H60XS) have 2, with optional Ethernet backhaul.\n\nIt connects to your existing fibre modem or ISP router and supports PPPoE, dynamic and static IP. Setup and management run in the MERCUSYS app, with parental controls, guest network and new-device alerts.\n\nNote: Halo H series units do not work with Halo S series.",
+  "highlights_ar": [
+    "واي فاي 6 بسرعة حتى 1500 ميجابت",
+    "تغطية 230 / 350 / 550 م² للقطعة والقطعتين والثلاث",
+    "أكثر من 100 جهاز متصل",
+    "شبكة واحدة وتنقل سلس بين القطع",
+    "منافذ جيجابت مع ربط اختياري بالكيبل",
+    "إعداد سهل ورقابة أبوية من تطبيق MERCUSYS"
+  ],
+  "highlights_en": [
+    "Wi-Fi 6 up to 1500 Mbps",
+    "Coverage 230 / 350 / 550 m² for 1 / 2 / 3 units",
+    "100+ connected devices",
+    "One network with seamless roaming",
+    "Gigabit ports, optional Ethernet backhaul",
+    "Easy setup and parental controls in the MERCUSYS app"
+  ],
+  "specs": {
+    "wifi_standard": "wifi6",
+    "speed_class": "AX1500",
+    "bands": "dual",
+    "max_speed_mbps": 1500,
+    "internet_connection": [
+      "fiber"
+    ],
+    "wan_speed": "1g",
+    "max_devices": 100,
+    "mounting": "desktop"
+  },
+  "faq": [
+    {
+      "question_ar": "كم قطعة أحتاج لبيتي؟",
+      "answer_ar": "حسب الشركة: قطعة واحدة حتى 230 م²، قطعتان حتى 350 م²، وثلاث قطع حتى 550 م². في الفلل متعددة الأدوار يفضل قطعة لكل دور.",
+      "question_en": "How many units do I need?",
+      "answer_en": "Per Mercusys: one unit up to 230 m², two up to 350 m², three up to 550 m². In multi-storey villas, one per floor works best."
+    },
+    {
+      "question_ar": "هل يعمل مع الفايبر؟",
+      "answer_ar": "نعم، يوصل بكيبل شبكة إلى مودم أو راوتر الفايبر ويدعم PPPoE وIP ديناميكي وثابت.",
+      "question_en": "Does it work with fibre?",
+      "answer_en": "Yes. Connect it by Ethernet to your fibre modem or router; it supports PPPoE, dynamic and static IP."
+    },
+    {
+      "question_ar": "كم جهاز يمكن توصيله؟",
+      "answer_ar": "أكثر من 100 جهاز حسب Mercusys.",
+      "question_en": "How many devices?",
+      "answer_en": "Over 100, according to Mercusys."
+    },
+    {
+      "question_ar": "هل يعمل مع قطع Halo S؟",
+      "answer_ar": "لا، سلسلة Halo H لا تعمل مع سلسلة Halo S.",
+      "question_en": "Does it work with Halo S units?",
+      "answer_en": "No, Halo H and Halo S series cannot work together."
+    }
+  ],
+  "seo_title_ar": "ميش واي فاي 6 Mercusys Halo H60X AX1500",
+  "seo_title_en": "Mercusys Halo H60X AX1500 Mesh Wi-Fi 6 System",
+  "seo_description_ar": "نظام ميش Mercusys Halo H60X واي فاي 6 بسرعة 1500 ميجابت، تغطية حتى 550 م² بثلاث قطع، أكثر من 100 جهاز، ومنافذ جيجابت وإدارة من التطبيق.",
+  "seo_description_en": "Mercusys Halo H60X AX1500 Wi-Fi 6 mesh: up to 1500 Mbps, 550 m² coverage with a 3-pack, 100+ devices, Gigabit ports and app setup.",
+  "mpn": "Halo H60X",
+  "source_url": "https://www.mercusys.com/en/product/details/halo-h60x",
+  "sources": [
+    "https://www.mercusys.com/en/product/details/halo-h60x"
+  ],
+  "notes": "Store has no MPN; mapped to Halo H60X because it is Mercusys's AX1500 Whole Home Mesh Wi-Fi 6 System sold in 1/2/3-packs (matches store variants). Verify against product photos. coverage_sqm omitted because coverage depends on the pack variant (230/350/550 m²); figures given in copy. lan_ports omitted: router unit has 3 auto-sensing WAN/LAN ports, satellite 2. Mesh standard (EasyMesh) not stated; mesh omitted. All store variants are priced 36 KWD, which looks like a data error."
+}

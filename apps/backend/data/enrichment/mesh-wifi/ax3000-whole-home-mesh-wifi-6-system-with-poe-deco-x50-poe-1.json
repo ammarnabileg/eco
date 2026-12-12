@@ -1,0 +1,83 @@
+{
+  "handle": "ax3000-whole-home-mesh-wifi-6-system-with-poe-deco-x50-poe-1",
+  "title_ar": "نظام ميش واي فاي 6 AX3000 بتغذية PoE من TP-Link Deco X50-PoE – 3 قطع",
+  "title_en": "TP-Link Deco X50-PoE AX3000 Mesh Wi-Fi 6 System with PoE (3-Pack)",
+  "subtitle_ar": "ميش واي فاي 6 يُركّب على السقف أو الجدار ويعمل بكيبل شبكة PoE واحد، مع منافذ 2.5 جيجابت",
+  "subtitle_en": "Ceiling, wall or desk mesh Wi-Fi 6 powered over a single PoE cable, with 2.5 Gbps ports",
+  "description_ar": "Deco X50-PoE نسخة من نظام Deco X50 مصممة للتركيب الاحترافي: كل وحدة يمكن وضعها على الطاولة أو تثبيتها على السقف أو الجدار بالقطع المرفقة، وتعمل بالكهرباء عبر كيبل الشبكة نفسه (PoE بمعيار 802.3at) أو بمحول الطاقة المرفق. هذا يجعلها مناسبة للفلل والمكاتب والمحلات في الكويت حيث يُفضّل إخفاء الأجهزة وتمديد كيبل واحد لكل نقطة.\n\nالمجموعة الثلاثية تغطي حتى 6,500 قدم مربع (نحو 600 م²) حسب TP-Link، وتتسع لأكثر من 150 جهازاً. الواي فاي من الجيل السادس بفئة AX3000: حتى 2402 ميجابت/ث على 5 GHz بقنوات HE160 و574 ميجابت/ث على 2.4 GHz، مع أربعة هوائيات داخلية في كل وحدة.\n\nالفرق المهم عن Deco X50 العادي هو المنافذ: منفذان بسرعة 2.5 جيجابت في كل وحدة يتعرفان تلقائياً على الإنترنت أو الشبكة المحلية، فتستفيد من باقات الفايبر الأسرع من جيجابت ومن ربط الوحدات بكيبل (Ethernet backhaul) بسرعة أعلى. تحتاج سويتش PoE+ أو حاقن PoE إذا أردت التشغيل بدون محولات الطاقة.\n\nالإعداد من تطبيق Deco مع HomeShield (الخطة الأساسية مجانية) ورقابة أبوية وشبكة ضيوف ووضع Access Point. في العلبة 3 وحدات، كابل إيثرنت، 3 محولات طاقة وقطع تثبيت السقف والجدار.",
+  "description_en": "Deco X50-PoE is the installer-friendly version of Deco X50. Each unit sits on a desk or mounts on a ceiling or wall with the included kits, and takes power either over the network cable (802.3at PoE) or from the supplied adapter. That suits villas, offices and shops where you want tidy, hidden access points on a single cable run.\n\nTP-Link rates the 3-pack for up to 6,500 ft² (about 600 m²) and over 150 devices. Wi-Fi is AX3000 Wi-Fi 6: up to 2402 Mbps on 5 GHz with HE160 and 574 Mbps on 2.4 GHz, from four internal antennas per unit.\n\nEach unit has two 2.5 Gbps WAN/LAN auto-sensing ports, so you can use multi-gig fibre plans and faster wired backhaul between units. Use a PoE+ switch or injector to run without the adapters.\n\nSetup is in the Deco app with HomeShield (free Basic plan), parental controls, guest network and Access Point mode. In the box: 3 units, an Ethernet cable, 3 power adapters and ceiling/wall mounting kits.",
+  "highlights_ar": [
+    "تغذية بالكهرباء عبر كيبل الشبكة PoE (802.3at) أو بمحول الطاقة",
+    "تركيب على السقف أو الجدار أو الطاولة بالقطع المرفقة",
+    "منفذان 2.5 جيجابت في كل وحدة مع تعرف تلقائي على الإنترنت",
+    "واي فاي 6 AX3000: حتى 2402 + 574 ميجابت/ث",
+    "تغطية حتى 6,500 قدم مربع (نحو 600 م²) للمجموعة الثلاثية وأكثر من 150 جهازاً"
+  ],
+  "highlights_en": [
+    "Powered over Ethernet (802.3at PoE) or DC adapter",
+    "Ceiling, wall or tabletop mounting kits included",
+    "Two 2.5 Gbps WAN/LAN auto-sensing ports per unit",
+    "AX3000 Wi-Fi 6: up to 2402 + 574 Mbps",
+    "Up to 6,500 ft² (about 600 m²) for the 3-pack and 150+ devices"
+  ],
+  "specs": {
+    "wifi_standard": "wifi6",
+    "speed_class": "AX3000",
+    "bands": "dual",
+    "max_speed_mbps": 2976,
+    "internet_connection": [
+      "fiber"
+    ],
+    "wan_speed": "2_5g",
+    "lan_ports": 1,
+    "mesh": [
+      "deco"
+    ],
+    "coverage_sqm": 604,
+    "max_devices": 150,
+    "mounting": "ceiling",
+    "gaming": false,
+    "poe_powered": true,
+    "usb_ports": {
+      "ar": "لا يوجد",
+      "en": "None"
+    }
+  },
+  "faq": [
+    {
+      "question_ar": "هل أحتاج سويتش PoE؟",
+      "answer_ar": "ليس بالضرورة، فكل وحدة تأتي مع محول طاقة. لكن إذا أردت تشغيلها من كيبل الشبكة فقط فتحتاج سويتش أو حاقن PoE يدعم 802.3at (PoE+).",
+      "question_en": "Do I need a PoE switch?",
+      "answer_en": "Not necessarily, since each unit ships with a power adapter. To run it on the network cable alone you need an 802.3at (PoE+) switch or injector."
+    },
+    {
+      "question_ar": "كم مساحة تغطي المجموعة؟",
+      "answer_ar": "تذكر TP-Link أن المجموعة الثلاثية تغطي حتى 6,500 قدم مربع (نحو 600 م²)، والثنائية 4,500 قدم مربع والوحدة الواحدة 2,500 قدم مربع.",
+      "question_en": "How much area does it cover?",
+      "answer_en": "TP-Link quotes up to 6,500 ft² (about 600 m²) for the 3-pack, 4,500 ft² for a 2-pack and 2,500 ft² for one unit."
+    },
+    {
+      "question_ar": "هل يمكن تركيبها في السقف؟",
+      "answer_ar": "نعم، قطع تثبيت السقف والجدار موجودة في العلبة، ويمكن أيضاً وضعها على الطاولة.",
+      "question_en": "Can it be ceiling mounted?",
+      "answer_en": "Yes. Ceiling and wall mounting kits are in the box, and the units can also sit on a desk."
+    },
+    {
+      "question_ar": "ما فائدة منافذ 2.5 جيجابت؟",
+      "answer_ar": "تسمح باستغلال باقات الإنترنت الأسرع من 1 جيجابت عند توفر خدمة ومعدات متوافقة، وبربط الوحدات بكيبل بسرعة أعلى.",
+      "question_en": "What do the 2.5 Gbps ports give me?",
+      "answer_en": "They let you use internet plans faster than 1 Gbps with compatible service and equipment, and give faster wired links between units."
+    }
+  ],
+  "seo_title_ar": "TP-Link Deco X50-PoE ميش واي فاي 6 بتغذية PoE – 3 قطع",
+  "seo_title_en": "TP-Link Deco X50-PoE AX3000 PoE Mesh Wi-Fi 6, 3-Pack",
+  "seo_description_ar": "نظام ميش TP-Link Deco X50-PoE بثلاث وحدات: واي فاي 6 AX3000، تغذية PoE، تركيب سقفي أو جداري ومنفذان 2.5 جيجابت لكل وحدة. تغطية حتى 600 م² تقريباً.",
+  "seo_description_en": "TP-Link Deco X50-PoE 3-pack: AX3000 Wi-Fi 6 mesh with PoE power, ceiling/wall mounting and two 2.5 Gbps ports per unit. Covers up to about 600 m².",
+  "mpn": "Deco X50-PoE",
+  "source_url": "https://www.tp-link.com/ae/home-networking/deco/deco-x50-poe/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/deco/deco-x50-poe/",
+    "https://www.tp-link.com/ae/home-networking/deco/deco-x50-poe/#specifications"
+  ],
+  "notes": "Variant SKU DECO X50-POE (3-Pack). The AE page headline says '6,000 ft² / 600 m² for 1-pack' but its own footnote gives 6,500 ft² (3-pack), 4,500 ft² (2-pack), 2,500 ft² (1-pack); copy uses the footnote values, coverage_sqm 604 = 6,500 ft² converted. The headline device count of 150 is used. lan_ports=1 = second 2.5G port free when the other is WAN. The AE spec sheet lists no VPN server/client (unlike Deco X50), so vpn is left out. Mounting set to ceiling (also wall/tabletop). No USB on spec sheet."
+}

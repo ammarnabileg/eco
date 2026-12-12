@@ -1,0 +1,86 @@
+{
+  "handle": "2-mp-acusense-built-in-mic-fixed-cube-network-camera-ds-2cd2423g2-i28mm",
+  "title_ar": "كاميرا مراقبة مكعبة داخلية 2 ميجا AcuSense بصوت ثنائي عدسة 2.8 مم Hikvision DS-2CD2423G2-I",
+  "title_en": "Hikvision DS-2CD2423G2-I 2 MP AcuSense Cube Network Camera, Two-Way Audio (2.8 mm)",
+  "subtitle_ar": "كاميرا داخلية صغيرة بميكروفون وسماعة وحساس حركة PIR وتمييز الإنسان والمركبة",
+  "subtitle_en": "Compact indoor camera with mic, speaker, PIR sensor and human/vehicle detection",
+  "description_ar": "Hikvision DS-2CD2423G2-I كاميرا مراقبة شبكية (IP) مكعبة الشكل للاستخدام الداخلي بدقة 2 ميجابكسل (1920 × 1080)، بعدسة 2.8 مم وزاوية رؤية أفقية واسعة 108.8 درجة. حجمها صغير وتوضع على الرف أو تُثبت على الجدار، وتناسب غرف البيت والمكاتب الصغيرة والمحلات ومراقبة الأطفال أو العمالة المنزلية.\n\nأهم ما يميزها الصوت الثنائي: ميكروفون مدمج وسماعة بقدرة 1 واط، فتسمع ما يحدث وتتحدث من الجوال عبر تطبيق Hik-Connect. فيها أيضاً حساس حركة بالأشعة تحت الحمراء السلبية (PIR) يلتقط حرارة جسم الإنسان حتى 8 أمتار، مع تقنية AcuSense التي تميز الإنسان والمركبة لتقليل الإنذارات الكاذبة، وعبور الخط والتسلل واكتشاف الوجه.\n\nفي الليل تعمل الأشعة تحت الحمراء حتى 10 أمتار، وتقنية WDR بقوة 120 dB تحسن الصورة مقابل النوافذ المضيئة. تسجل على بطاقة microSD حتى 512 جيجابايت أو على جهاز NVR، وتعمل بكيبل شبكة PoE أو محول 12 فولت. هيكلها بلاستيكي للاستخدام الداخلي وتعمل من -10 إلى 40 درجة مئوية.",
+  "description_en": "The Hikvision DS-2CD2423G2-I is a 2 MP (1920 × 1080) indoor cube network camera with a 2.8 mm lens and a wide 108.8° horizontal view. It is small enough for a shelf or wall and suits rooms at home, small offices, shops, and keeping an eye on children or domestic staff.\n\nIts standout feature is two-way audio: a built-in microphone and a 1 W speaker let you listen and talk through the Hik-Connect app. A passive infrared (PIR) sensor detects body heat up to 8 m, and AcuSense separates humans and vehicles from other motion to cut false alarms, with line crossing, intrusion and face detection.\n\nIR covers up to 10 m at night and 120 dB WDR handles bright windows. Record to a microSD card up to 512 GB or an NVR, and power it with PoE or 12 VDC. The plastic housing is for indoor use from -10 °C to 40 °C.",
+  "highlights_ar": [
+    "دقة 2 ميجابكسل بعدسة 2.8 مم وزاوية 108.8°",
+    "صوت ثنائي: ميكروفون وسماعة 1 واط",
+    "حساس PIR حتى 8 أمتار وتمييز الإنسان والمركبة AcuSense",
+    "أشعة IR حتى 10 أمتار وWDR بقوة 120 dB",
+    "بطاقة microSD حتى 512 جيجابايت",
+    "تعمل بكيبل PoE أو محول 12 فولت"
+  ],
+  "highlights_en": [
+    "2 MP, 2.8 mm lens, 108.8° view",
+    "Two-way audio: mic and 1 W speaker",
+    "PIR up to 8 m, AcuSense human/vehicle detection",
+    "IR up to 10 m, 120 dB WDR",
+    "microSD up to 512 GB",
+    "PoE or 12 VDC power"
+  ],
+  "specs": {
+    "resolution_mp": 2,
+    "form_factor": "cube",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "108.8°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "ir"
+    ],
+    "night_range_m": 10,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "two_way",
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "operating_temperature": "-10 °C to 40 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل أقدر أتكلم من خلالها؟",
+      "answer_ar": "نعم، فيها ميكروفون وسماعة مدمجة بقدرة 1 واط للتحدث والاستماع عبر تطبيق Hik-Connect.",
+      "question_en": "Can I talk through it?",
+      "answer_en": "Yes. It has a built-in microphone and a 1 W speaker for two-way talk through Hik-Connect."
+    },
+    {
+      "question_ar": "هل تصلح للتركيب الخارجي؟",
+      "answer_ar": "لا، هيكلها بلاستيكي للاستخدام الداخلي وتعمل من -10 إلى 40 درجة مئوية.",
+      "question_en": "Can it be installed outdoors?",
+      "answer_en": "No. It has a plastic indoor housing rated -10 °C to 40 °C."
+    },
+    {
+      "question_ar": "هل تعمل بدون NVR؟",
+      "answer_ar": "نعم، تسجل على بطاقة microSD حتى 512 جيجابايت وتُشاهد من الجوال.",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Yes. It records to a microSD card up to 512 GB and can be viewed on your phone."
+    },
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "حتى 10 أمتار بالأشعة تحت الحمراء، بالأبيض والأسود في الظلام التام.",
+      "question_en": "What is the night range?",
+      "answer_en": "Up to 10 m with IR, in black and white in total darkness."
+    }
+  ],
+  "seo_title_ar": "كاميرا مكعبة 2 ميجا هيكفيجن DS-2CD2423G2-I بصوت",
+  "seo_title_en": "Hikvision DS-2CD2423G2-I 2MP Cube Camera, Two-Way Audio",
+  "seo_description_ar": "كاميرا مراقبة داخلية Hikvision DS-2CD2423G2-I بدقة 2 ميجا، صوت ثنائي، حساس PIR، تمييز الإنسان والمركبة، IR حتى 10 م، microSD وPoE.",
+  "seo_description_en": "Hikvision DS-2CD2423G2-I 2MP indoor cube camera: two-way audio, PIR sensor, AcuSense human/vehicle detection, 10 m IR, microSD and PoE.",
+  "mpn": "DS-2CD2423G2-I",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000058849/DS-2CD2423G2-I_Datasheet_20231116.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000058849/DS-2CD2423G2-I_Datasheet_20231116.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2423G2-I datasheet dated 2023-11-16 (assets.hikvision.com, WebFetch + pdftotext). FOV is for the 2.8 mm variant (store variant). Store title says \"Built-in Mic\"; the datasheet shows mic plus 1 W speaker, so audio = two_way. Indoor plastic housing, no IP rating, so protection left out. Linkage includes \"audible warning\" but no strobe/siren, so active_deterrence left out. Datasheet header lists \"two-way audio\" and PIR."
+}

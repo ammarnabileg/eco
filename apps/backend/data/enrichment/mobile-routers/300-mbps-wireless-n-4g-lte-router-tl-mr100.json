@@ -1,0 +1,81 @@
+{
+  "handle": "300-mbps-wireless-n-4g-lte-router-tl-mr100",
+  "title_ar": "راوتر شريحة 4G LTE بواي فاي 300 ميجابت من TP-Link TL-MR100",
+  "title_en": "TP-Link TL-MR100 300 Mbps Wireless N 4G LTE Router",
+  "subtitle_ar": "ركّب الشريحة وشغّله: إنترنت 4G حتى 150 ميجابت لحتى 32 جهازاً بدون إعدادات",
+  "subtitle_en": "Insert a SIM and switch on: 4G up to 150 Mbps for up to 32 devices, no setup needed",
+  "description_ar": "TP-Link TL-MR100 راوتر بسيط يعمل بشريحة الاتصال، مناسب للبيوت والشقق التي لا يتوفر فيها خط فايبر، وللمحلات المؤقتة والمكاتب الصغيرة والشاليهات. تضع شريحة Nano SIM وتشغله فيبدأ مشاركة إنترنت 4G LTE بسرعة تنزيل حتى 150 ميجابت/ث، دون الحاجة لإعدادات معقدة.\n\nيشارك الاتصال عبر واي فاي 2.4 GHz بسرعة حتى 300 ميجابت/ث، وتذكر TP-Link أنه يخدم حتى 32 جهازاً في الوقت نفسه. فيه هوائيان خارجيان قابلان للفك لتحسين استقبال 4G، ويمكن استبدالهما بهوائيات أقوى عند الحاجة.\n\nفي الخلف منفذان بسرعة 10/100: منفذ LAN ومنفذ LAN/WAN. عند انقطاع 4G أو إذا أردت استخدام خط سلكي، توصل كيبل الإنترنت بمنفذ WAN فيعمل كراوتر واي فاي عادي، مع ميزة WAN Failover للتحويل الاحتياطي.\n\nمن البرامج المدمجة: شبكة ضيوف منفصلة، رقابة أبوية لحجب المواقع وتحديد أوقات الاستخدام، جدار حماية SPI، وإدارة من المتصفح. تأكد أن الشريحة تدعم بيانات 4G وغير مقفلة.",
+  "description_en": "TP-Link TL-MR100 is a simple SIM-card router for homes and flats without fibre, pop-up shops, small offices and chalets. Insert a Nano SIM and power it on to share 4G LTE with downloads up to 150 Mbps, with no complicated setup.\n\nIt shares the connection over 2.4 GHz Wi-Fi at up to 300 Mbps, and TP-Link rates it for up to 32 devices at once. Two detachable external antennas improve 4G reception and can be swapped for stronger ones.\n\nOn the back are two 10/100 ports: one LAN and one LAN/WAN. If 4G drops, or you prefer a wired line, plug the internet cable into the WAN port and it works as a normal Wi-Fi router, with WAN failover for backup.\n\nBuilt-in software includes a separate guest network, parental controls for site blocking and time limits, an SPI firewall and browser-based management. Make sure your SIM has 4G data and is unlocked.",
+  "highlights_ar": [
+    "مودم 4G LTE مدمج بتنزيل حتى 150 ميجابت/ث",
+    "واي فاي 2.4 GHz حتى 300 ميجابت/ث لحتى 32 جهازاً",
+    "هوائيان خارجيان قابلان للفك",
+    "منفذ LAN/WAN للعمل مع خط سلكي ودعم WAN Failover",
+    "شبكة ضيوف ورقابة أبوية"
+  ],
+  "highlights_en": [
+    "Built-in 4G LTE modem, up to 150 Mbps download",
+    "2.4 GHz Wi-Fi up to 300 Mbps for up to 32 devices",
+    "Two detachable external antennas",
+    "LAN/WAN port for a wired line, with WAN failover",
+    "Guest network and parental controls"
+  ],
+  "specs": {
+    "wifi_standard": "wifi4",
+    "speed_class": "N300",
+    "bands": "single",
+    "max_speed_mbps": 300,
+    "internet_connection": [
+      "4g",
+      "fiber"
+    ],
+    "wan_speed": "100m",
+    "lan_ports": 1,
+    "max_devices": 32,
+    "mounting": "desktop",
+    "gaming": false,
+    "poe_powered": false,
+    "vpn": false,
+    "usb_ports": {
+      "ar": "لا يوجد",
+      "en": "None"
+    }
+  },
+  "faq": [
+    {
+      "question_ar": "أي شريحة يحتاج؟",
+      "answer_ar": "شريحة Nano SIM عليها باقة بيانات 4G، ويفضل أن تكون غير مقفلة على جهاز معين.",
+      "question_en": "What SIM does it need?",
+      "answer_en": "A Nano SIM with a 4G data plan, ideally unlocked."
+    },
+    {
+      "question_ar": "كم جهازاً يمكن توصيله؟",
+      "answer_ar": "حتى 32 جهازاً لاسلكياً حسب TP-Link، إضافة إلى الأجهزة السلكية على منفذ LAN.",
+      "question_en": "How many devices can connect?",
+      "answer_en": "Up to 32 wireless devices per TP-Link, plus wired devices on the LAN port."
+    },
+    {
+      "question_ar": "هل يعمل بدون شريحة؟",
+      "answer_ar": "نعم، وصّل كيبل الإنترنت بمنفذ LAN/WAN ليعمل كراوتر واي فاي عادي.",
+      "question_en": "Does it work without a SIM?",
+      "answer_en": "Yes. Plug your internet cable into the LAN/WAN port and it works as a normal Wi-Fi router."
+    },
+    {
+      "question_ar": "هل يدعم 5G أو تردد 5 GHz؟",
+      "answer_ar": "لا، يدعم شبكات 4G و3G، والواي فاي على 2.4 GHz فقط.",
+      "question_en": "Does it support 5G or 5 GHz Wi-Fi?",
+      "answer_en": "No. It supports 4G and 3G networks, with 2.4 GHz Wi-Fi only."
+    }
+  ],
+  "seo_title_ar": "TP-Link TL-MR100 راوتر شريحة 4G LTE واي فاي 300",
+  "seo_title_en": "TP-Link TL-MR100 300 Mbps 4G LTE SIM Router",
+  "seo_description_ar": "راوتر شريحة TP-Link TL-MR100: إنترنت 4G حتى 150 ميجابت، واي فاي 300 ميجابت لحتى 32 جهازاً، هوائيان خارجيان ومنفذ WAN احتياطي. تشغيل فوري بدون إعدادات.",
+  "seo_description_en": "TP-Link TL-MR100 4G LTE SIM router: up to 150 Mbps download, 300 Mbps Wi-Fi for 32 devices, two external antennas and a WAN port for backup. Plug and play.",
+  "mpn": "TL-MR100",
+  "source_url": "https://www.tp-link.com/ae/home-networking/mifi/tl-mr100/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/mifi/tl-mr100/",
+    "https://www.tp-link.com/ae/home-networking/mifi/tl-mr100/#specifications"
+  ],
+  "notes": "AE page covers V1 / V1.20. Overview text mentions '4 LAN ports' and a 'micro SIM', but the spec table lists 1 LAN + 1 LAN/WAN 10/100 port and a Nano SIM slot; spec table used. lan_ports=1 (the LAN/WAN port is counted as WAN). 4G cat not stated beyond 150 Mbps download. No VPN in spec sheet (set false)."
+}

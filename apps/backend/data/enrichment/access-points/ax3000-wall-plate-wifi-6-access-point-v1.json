@@ -1,0 +1,72 @@
+{
+  "handle": "ax3000-wall-plate-wifi-6-access-point-v1",
+  "title_ar": "أكسس بوينت جداري واي فاي 6 AX3000 مع 3 منافذ جيجابت TP-Link EAP655-Wall",
+  "title_en": "TP-Link Omada EAP655-Wall AX3000 Wall Plate Wi-Fi 6 Access Point",
+  "subtitle_ar": "واي فاي 6 بقناة 160 ميجاهرتز داخل علبة الحائط مع منافذ سلكية للتلفزيون والكمبيوتر",
+  "subtitle_en": "HE160 Wi-Fi 6 in a wall box, with wired ports for TV, PC or IP phone",
+  "description_ar": "TP-Link EAP655-Wall نقطة وصول جدارية بمعيار واي فاي 6 وفئة AX3000، تُركّب في علبة الحائط (86 مم أو الأوروبية أو الأمريكية) لتعطي كل غرفة شبكة خاصة وسريعة. تناسب غرف الفنادق والسكن والشقق وغرف الفلل وقاعات الاجتماعات.\n\nبفضل قناة 160 ميجاهرتز (HE160) تصل إلى 2402 ميجابت على 5 جيجاهرتز، و574 ميجابت على 2.4 جيجاهرتز. تغطي نحو 50 متراً مربعاً لأكثر من 100 جهاز حسب TP-Link، مع OFDMA وBSS Coloring وتوجيه الأجهزة بين الترددين وتشفير WPA3، وحتى 16 شبكة SSID مع شبكة ضيوف وبوابة تسجيل دخول.\n\nفيها منفذ جيجابت للتوصيل وثلاثة منافذ جيجابت للأجهزة السلكية، أحدها يوفر PoE لتشغيل هاتف IP مثلاً، بشرط أن تُغذّى النقطة بـ PoE 802.3at. تعمل بـ PoE 802.3af/at فقط، فتحتاج سويتش أو حاقن PoE. تُدار عبر تطبيق Omada أو OC200/OC300 أو البرنامج أو وحدة التحكم السحابية.",
+  "description_en": "The TP-Link EAP655-Wall is an AX3000 Wi-Fi 6 access point that fits a wall junction box (86 mm, EU or US standard), giving each room its own fast network. It suits hotel rooms, dorms, apartments, villa rooms and meeting rooms.\n\nWith 160 MHz channels (HE160) it reaches 2402 Mbps on 5 GHz plus 574 Mbps on 2.4 GHz. TP-Link rates it at about 50 m² and 100+ clients, with OFDMA, BSS Coloring, band steering, WPA3, up to 16 SSIDs and a guest network with captive portal.\n\nIt has one Gigabit uplink and three Gigabit downlink ports; one downlink passes PoE through to an IP phone or similar when the AP is fed by 802.3at. Power is 802.3af/at PoE only, so a PoE switch or injector is needed. Manage it with the Omada app, OC200/OC300, software or cloud controller.",
+  "highlights_ar": [
+    "واي فاي 6 AX3000 (2402 + 574 ميجابت) مع HE160",
+    "تغطية نحو 50 م² وأكثر من 100 جهاز",
+    "3 منافذ جيجابت للأجهزة، أحدها PoE Out",
+    "يناسب علب الحائط 86 مم والأوروبية والأمريكية",
+    "يعمل بـ PoE 802.3af/at",
+    "WPA3 وشبكة ضيوف"
+  ],
+  "highlights_en": [
+    "AX3000 Wi-Fi 6 (2402 + 574 Mbps) with HE160",
+    "About 50 m², 100+ clients",
+    "3 Gigabit downlink ports, one with PoE out",
+    "Fits 86 mm, EU and US wall boxes",
+    "802.3af/at PoE powered",
+    "WPA3 and guest network"
+  ],
+  "specs": {
+    "wifi_standard": "wifi6",
+    "speed_class": "AX3000",
+    "bands": "dual",
+    "max_speed_mbps": 2976,
+    "lan_ports": 3,
+    "coverage_sqm": 50,
+    "max_devices": 100,
+    "mounting": "wall",
+    "poe_powered": true
+  },
+  "faq": [
+    {
+      "question_ar": "هل تحتاج محول كهرباء؟",
+      "answer_ar": "لا يوجد محول؛ تعمل عبر PoE 802.3af/at من سويتش أو حاقن.",
+      "question_en": "Does it need a power adapter?",
+      "answer_en": "There is none; it runs on 802.3af/at PoE from a switch or injector."
+    },
+    {
+      "question_ar": "هل تناسب علبة الحائط عندنا؟",
+      "answer_ar": "تتوافق مع علب 86 مم والعلب الأوروبية والأمريكية القياسية حسب TP-Link.",
+      "question_en": "Will it fit my wall box?",
+      "answer_en": "TP-Link says it fits 86 mm, standard EU and standard US junction boxes."
+    },
+    {
+      "question_ar": "كم جهاز سلكي أقدر أوصل؟",
+      "answer_ar": "ثلاثة أجهزة عبر منافذ جيجابت، وأحدها يدعم PoE Out.",
+      "question_en": "How many wired devices can I connect?",
+      "answer_en": "Three, via Gigabit downlink ports; one supports PoE out."
+    },
+    {
+      "question_ar": "ما الفرق عن EAP615-Wall؟",
+      "answer_ar": "EAP655-Wall من فئة AX3000 مع قناة 160 ميجاهرتز، أي سرعة أعلى على 5 جيجاهرتز.",
+      "question_en": "How does it differ from the EAP615-Wall?",
+      "answer_en": "The EAP655-Wall is AX3000 with 160 MHz channels, so it is faster on 5 GHz."
+    }
+  ],
+  "seo_title_ar": "أكسس بوينت جداري TP-Link EAP655-Wall واي فاي 6 AX3000",
+  "seo_title_en": "TP-Link EAP655-Wall AX3000 Wi-Fi 6 Wall Plate AP",
+  "seo_description_ar": "نقطة وصول جدارية TP-Link EAP655-Wall بواي فاي 6 AX3000 وقناة 160 ميجاهرتز، 3 منافذ جيجابت مع PoE Out، تغطية 50 م²، تعمل بكيبل PoE.",
+  "seo_description_en": "TP-Link EAP655-Wall AX3000 Wi-Fi 6 wall plate access point: HE160, 50 m² coverage, 100+ clients, three Gigabit ports with PoE out, PoE powered.",
+  "mpn": "EAP655-Wall",
+  "source_url": "https://www.tp-link.com/ae/business-networking/omada-wifi-wall-plate/eap655-wall/",
+  "sources": [
+    "https://www.tp-link.com/ae/business-networking/omada-wifi-wall-plate/eap655-wall/"
+  ],
+  "notes": "Store title and input have no model number (\"AX3000 Wall Plate WiFi 6 Access Point (V1)\"); matched to EAP655-Wall, the TP-Link product with that exact official name. Please confirm against stock. Specs from the official TP-Link UAE page. Omada Mesh not clearly listed in the fetched spec text, so mesh left out."
+}

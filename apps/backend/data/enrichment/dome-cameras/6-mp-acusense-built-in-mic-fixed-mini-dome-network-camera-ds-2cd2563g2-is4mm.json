@@ -1,0 +1,88 @@
+{
+  "handle": "6-mp-acusense-built-in-mic-fixed-mini-dome-network-camera-ds-2cd2563g2-is4mm",
+  "title_ar": "كاميرا ميني دوم 6 ميجا AcuSense بمايك مدمج عدسة 4 مم Hikvision DS-2CD2563G2-IS",
+  "title_en": "Hikvision DS-2CD2563G2-IS 6 MP AcuSense Mini Dome with Built-in Mic (4 mm)",
+  "subtitle_ar": "كاميرا صغيرة بدقة 6 ميجا وصوت مدمج وتمييز الإنسان والمركبة",
+  "subtitle_en": "Compact 6 MP dome with built-in audio and human/vehicle detection",
+  "description_ar": "Hikvision DS-2CD2563G2-IS كاميرا ميني دوم صغيرة الحجم بدقة 6 ميجابكسل (3200 × 1800)، تناسب الأماكن الداخلية التي تريد فيها كاميرا غير لافتة: الكاشير، الممرات، المكاتب، العيادات والصالات. العدسة 4 مم تعطي زاوية أفقية 78 درجة، أضيق قليلاً من 2.8 مم، فتعطي تفاصيل أكبر للوجوه على مسافة متوسطة.\n\nفيها مايك مدمج لتسجيل الصوت مع الفيديو، وهذا مفيد لمتابعة التعامل مع العملاء عند الكاونتر. وتوفر نسخة IS أيضاً مدخل صوت ومنفذ إنذار.\n\nAcuSense يفلتر التنبيهات حسب الإنسان والمركبة مع عبور الخط والتسلل. الأشعة تحت الحمراء تغطي حتى 30 متراً في الظلام، وWDR بقوة 120 dB. التصنيف IP67 ومقاومة الصدمات IK08.\n\nتعمل بكيبل PoE ‏802.3af أو 12 فولت، وتسجل على microSD حتى 512 جيجابايت أو على NVR من Hikvision، والمشاهدة عبر Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2563G2-IS is a compact 6 MP (3200 × 1800) mini dome for places where a discreet camera fits best: tills, corridors, offices, clinics and halls. The 4 mm lens gives a 78° view, a little narrower than 2.8 mm, for more face detail at medium distance.\n\nA built-in mic records sound with video, handy for following what happens at a counter. The -IS version also has an audio input and alarm I/O.\n\nAcuSense filters alarms for people and vehicles with line crossing and intrusion. IR covers up to 30 m in darkness and WDR is 120 dB. It is IP67 rated and IK08 impact resistant.\n\nPower it by 802.3af PoE or 12 VDC, record to microSD up to 512 GB or a Hikvision NVR, and view on Hik-Connect.",
+  "highlights_ar": [
+    "6 ميجابكسل (3200 × 1800) بحجم ميني دوم",
+    "عدسة 4 مم وزاوية 78°",
+    "مايك مدمج ومنفذ إنذار",
+    "AcuSense للإنسان والمركبة",
+    "أشعة IR حتى 30 متراً وWDR ‏120 dB",
+    "IP67 وIK08، PoE أو 12 فولت"
+  ],
+  "highlights_en": [
+    "6 MP (3200 × 1800) mini dome",
+    "4 mm lens, 78° view",
+    "Built-in mic and alarm I/O",
+    "AcuSense human/vehicle filtering",
+    "IR up to 30 m, 120 dB WDR",
+    "IP67, IK08, PoE or 12 VDC"
+  ],
+  "specs": {
+    "resolution_mp": 6,
+    "form_factor": "dome",
+    "lens_type": "fixed",
+    "focal_length": "4 mm",
+    "field_of_view": "78°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter"
+    ],
+    "audio": "mic",
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, IK08",
+    "vandal_proof": false,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "نعم، فيها مايك مدمج.",
+      "question_en": "Does it record audio?",
+      "answer_en": "Yes, it has a built-in mic."
+    },
+    {
+      "question_ar": "ما الفرق بين 4 مم و2.8 مم؟",
+      "answer_ar": "عدسة 4 مم أضيق (78 درجة) وتعطي تفاصيل أكبر لمسافة أبعد، بينما 2.8 مم أوسع (105 درجة).",
+      "question_en": "4 mm or 2.8 mm?",
+      "answer_en": "4 mm is narrower (78°) with more detail further away; 2.8 mm is wider (105°)."
+    },
+    {
+      "question_ar": "هل تصلح للخارج؟",
+      "answer_ar": "مصنفة IP67 ضد الماء والغبار، ومقاومة الصدمات IK08 وليست IK10.",
+      "question_en": "Can it be used outdoors?",
+      "answer_en": "It is IP67 rated; impact rating is IK08, not IK10."
+    },
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "حتى 30 متراً بالأشعة تحت الحمراء.",
+      "question_en": "What is the night range?",
+      "answer_en": "Up to 30 m with IR."
+    }
+  ],
+  "seo_title_ar": "كاميرا ميني دوم 6 ميجا بمايك هيكفيجن DS-2CD2563G2-IS",
+  "seo_title_en": "Hikvision DS-2CD2563G2-IS 6MP Mini Dome with Mic",
+  "seo_description_ar": "كاميرا ميني دوم 6 ميجا من Hikvision بعدسة 4 مم ومايك مدمج، تمييز الإنسان والمركبة AcuSense، أشعة IR حتى 30 م، IP67، تعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD2563G2-IS 6MP AcuSense mini dome: 4 mm lens, built-in mic, IR up to 30 m, 120 dB WDR, IP67, IK08, PoE or 12 VDC power.",
+  "mpn": "DS-2CD2563G2-IS",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000058920/DS-2CD2563G2-IS_Datasheet_V5.7.11_20230201.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000058920/DS-2CD2563G2-IS_Datasheet_V5.7.11_20230201.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2563G2-I(S) datasheet V5.7.11 (2023-02-01). 4 mm FOV used per store variant. Built-in mic is listed for the model; -IS adds audio line in and alarm I/O. IK08 so vandal_proof false. Face capture not listed in this sheet."
+}

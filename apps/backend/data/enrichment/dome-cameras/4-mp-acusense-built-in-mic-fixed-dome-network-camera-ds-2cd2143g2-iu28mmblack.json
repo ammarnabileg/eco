@@ -1,0 +1,87 @@
+{
+  "handle": "4-mp-acusense-built-in-mic-fixed-dome-network-camera-ds-2cd2143g2-iu28mmblack",
+  "title_ar": "كاميرا مراقبة دوم 4 ميجا AcuSense بمايك مدمج عدسة 2.8 مم Hikvision DS-2CD2143G2-IU أسود",
+  "title_en": "Hikvision DS-2CD2143G2-IU 4 MP AcuSense Built-in Mic Fixed Dome Camera (2.8 mm, Black)",
+  "subtitle_ar": "صورة 4 ميجا وصوت من المايك المدمج وتمييز الإنسان والمركبة، بهيكل IP67 وIK10",
+  "subtitle_en": "4 MP video with built-in mic audio, human/vehicle detection, IP67 and IK10 housing",
+  "description_ar": "كاميرا Hikvision DS-2CD2143G2-IU هي كاميرا دوم شبكية (IP) بدقة 4 ميجابكسل (2688 × 1520) من سلسلة Pro، بعدسة ثابتة 2.8 مم وزاوية رؤية أفقية 103 درجات، وهذه النسخة باللون الأسود. ميزتها الأساسية الميكروفون المدمج الذي يسجل الصوت مع الفيديو، وهذا مفيد عند الكاشير في المحلات وفي الاستقبال والممرات في المكاتب والعيادات، وفي مداخل البيوت والفلل في الكويت.\n\nتقنية AcuSense بالتعلم العميق تميز الإنسان والمركبة، فتقل التنبيهات الكاذبة من الظلال أو الحيوانات، ويمكن ضبط الإنذار على عبور الخط والتسلل. في الليل تعمل الأشعة تحت الحمراء بمدى يصل إلى 30 متراً، وتقنية WDR بقوة 120 dB توضح الوجوه أمام الأبواب الزجاجية والإضاءة الخلفية.\n\nالهيكل مقاوم للماء والغبار بمعيار IP67 ومقاوم للتخريب والكسر بمعيار IK10، ويعمل من -30 إلى 60 درجة مئوية، لذلك يصلح للداخل والخارج.\n\nتعمل بكيبل شبكة PoE أو بمحول 12 فولت. للتسجيل تحتاج جهاز NVR من Hikvision مع قرص صلب، أو بطاقة microSD حتى 512 جيجابايت داخل الكاميرا، والمشاهدة من الجوال عبر تطبيق Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2143G2-IU is a 4 MP (2688 × 1520) Pro Series fixed dome network camera with a 2.8 mm lens and a 103° horizontal view, here in black. Its built-in microphone records sound with the video, which helps at shop counters, office receptions and corridors, clinics, and home or villa entrances.\n\nAcuSense deep learning classifies humans and vehicles, so shadows and animals trigger fewer false alerts, and you can alarm on line crossing and intrusion. IR covers up to 30 m at night, and 120 dB WDR keeps faces readable against glass doors and backlight.\n\nThe housing is IP67 water and dust resistant and IK10 vandal resistant, and works from -30 °C to 60 °C, so it can go indoors or outdoors.\n\nPower it by PoE or 12 VDC. Record to a Hikvision NVR with a hard drive or to a microSD card up to 512 GB, and watch on your phone with Hik-Connect.",
+  "highlights_ar": [
+    "دقة 4 ميجابكسل (2688 × 1520) بعدسة 2.8 مم وزاوية أفقية 103°",
+    "مايك مدمج لتسجيل الصوت مع الصورة",
+    "تمييز الإنسان والمركبة AcuSense مع عبور الخط والتسلل",
+    "أشعة IR حتى 30 متراً وWDR بقوة 120 dB",
+    "هيكل IP67 ومقاوم للتخريب IK10",
+    "PoE أو 12 فولت، وبطاقة microSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "4 MP (2688 × 1520), 2.8 mm lens, 103° view",
+    "Built-in microphone for audio recording",
+    "AcuSense human/vehicle detection with line crossing and intrusion",
+    "IR up to 30 m, 120 dB WDR",
+    "IP67 and IK10 vandal-resistant housing",
+    "PoE or 12 VDC, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "form_factor": "dome",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "103°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter"
+    ],
+    "audio": "mic",
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, IK10",
+    "vandal_proof": true,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل تسجل الكاميرا الصوت؟",
+      "answer_ar": "نعم، فيها ميكروفون مدمج يسجل الصوت مع الفيديو، ويمكن سماعه عند المشاهدة المباشرة أو التسجيل.",
+      "question_en": "Does it record audio?",
+      "answer_en": "Yes. The built-in microphone records sound together with the video."
+    },
+    {
+      "question_ar": "هل الصورة ملونة في الليل؟",
+      "answer_ar": "لا، في الظلام تتحول إلى الأبيض والأسود بالأشعة تحت الحمراء بمدى يصل إلى 30 متراً.",
+      "question_en": "Is the picture in colour at night?",
+      "answer_en": "No. In darkness it switches to black and white with IR up to 30 m."
+    },
+    {
+      "question_ar": "هل تعمل بدون جهاز NVR؟",
+      "answer_ar": "نعم، يمكن التسجيل على بطاقة microSD حتى 512 جيجابايت والمشاهدة عبر Hik-Connect. لعدة كاميرات يُفضّل جهاز NVR مع قرص صلب.",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Yes, it records to a microSD card up to 512 GB and works with Hik-Connect. For several cameras an NVR with a hard drive is better."
+    },
+    {
+      "question_ar": "هل تحتاج إلى محول كهرباء؟",
+      "answer_ar": "لا يلزم مع سويتش أو NVR يدعم PoE (802.3af)، فكيبل الشبكة ينقل الكهرباء والبيانات. وتقبل أيضاً محول 12 فولت.",
+      "question_en": "Do I need a power adapter?",
+      "answer_en": "Not with an 802.3af PoE switch or NVR. It also accepts 12 VDC."
+    }
+  ],
+  "seo_title_ar": "كاميرا دوم 4 ميجا بمايك هيكفيجن DS-2CD2143G2-IU",
+  "seo_title_en": "Hikvision DS-2CD2143G2-IU 4MP AcuSense Mic Dome Camera",
+  "seo_description_ar": "كاميرا مراقبة دوم 4 ميجا من Hikvision بمايك مدمج وتمييز الإنسان والمركبة AcuSense، أشعة IR حتى 30 م، WDR 120 dB، IP67 وIK10، تعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD2143G2-IU 4MP dome with built-in mic, AcuSense human/vehicle detection, IR up to 30 m, 120 dB WDR, IP67/IK10 and PoE power.",
+  "mpn": "DS-2CD2143G2-IU",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000058856/DS-2CD2143G2-IU_Datasheet_20250716.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000058856/DS-2CD2143G2-IU_Datasheet_20250716.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2143G2-IU datasheet dated 2025-07-16 (lists 2.8/4 mm, white and BLACK). FOV is for the 2.8 mm store variant. Colour night vision not supported (IR, B/W at night). Smart event list has face detection, not face capture, so 'face' is not set. No strobe/speaker, so active_deterrence left out. No optical zoom (fixed lens)."
+}

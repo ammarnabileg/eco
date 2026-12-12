@@ -1,0 +1,79 @@
+{
+  "handle": "2-mp-colorvu-fixed-dome-network-camera-ds-2cd2127g228mmc",
+  "title_ar": "كاميرا مراقبة دوم 2 ميجا ColorVu ملونة ليلاً عدسة F1.0 مقاس 2.8 مم Hikvision DS-2CD2127G2",
+  "title_en": "Hikvision DS-2CD2127G2 2 MP ColorVu Fixed Dome Network Camera (2.8 mm)",
+  "subtitle_ar": "صورة ملونة على مدار الساعة بعدسة F1.0 وحساسية 0.0005 لوكس، بدون أي إضاءة من الكاميرا",
+  "subtitle_en": "24/7 colour from an F1.0 lens and 0.0005 lux sensitivity, with no light from the camera",
+  "description_ar": "Hikvision DS-2CD2127G2 كاميرا دوم شبكية (IP) بدقة 2 ميجابكسل (1920 × 1080) من سلسلة ColorVu، بعدسة 2.8 مم بزاوية أفقية 107 درجات. فكرتها بسيطة: عدسة بفتحة كبيرة جداً F1.0 ومستشعر عالي الحساسية يلتقطان صورة ملونة حتى إضاءة 0.0005 لوكس، فترى لون السيارة والملابس في الليل بدل صورة الأبيض والأسود.\n\nمهم أن تعرف قبل الشراء: هذا الموديل لا يحتوي على أشعة تحت الحمراء ولا على ضوء أبيض. يعتمد على الإضاءة الموجودة في المكان، مثل إنارة الشارع أو الحوش أو المدخل، لذلك يناسب الأماكن التي تبقى فيها إنارة ولو خافتة طوال الليل، ولا يناسب الأماكن المظلمة تماماً.\n\nتدعم تمييز الإنسان والمركبة مع عبور الخط والتسلل ودخول المنطقة والخروج منها والتقاط الوجوه، وWDR بقوة 120 dB. الهيكل والغطاء معدنيان، مصنفة IP67 وIK10، وتعمل من -30 إلى 60 درجة.\n\nتعمل بكيبل PoE أو 12 فولت، وتسجل على microSD حتى 512 جيجابايت أو على NVR، وتُشاهد عبر Hik-Connect. هذه النسخة بدون ميكروفون.",
+  "description_en": "The Hikvision DS-2CD2127G2 is a 2 MP (1920 × 1080) ColorVu dome network camera with a 2.8 mm lens covering 107°. The idea is simple: a very bright F1.0 lens and a sensitive sensor capture colour down to 0.0005 lux, so you see the colour of a car or clothing at night instead of black and white.\n\nWorth knowing before you buy: this model has no IR and no white light. It relies on existing light such as street, yard or entrance lighting, so it suits places that stay at least dimly lit all night, not completely dark areas.\n\nIt supports human/vehicle classification with line crossing, intrusion, region entrance/exit and face capture, plus 120 dB WDR. The metal base and cover are IP67 and IK10 rated, and it runs from -30 °C to 60 °C.\n\nPower by PoE or 12 VDC, record to microSD up to 512 GB or an NVR, and view on Hik-Connect. This version has no microphone.",
+  "highlights_ar": [
+    "ColorVu: صورة ملونة ليلاً حتى 0.0005 لوكس بعدسة F1.0",
+    "دقة 2 ميجابكسل بعدسة 2.8 مم وزاوية 107°",
+    "تمييز الإنسان والمركبة مع حماية المحيط والتقاط الوجوه",
+    "WDR بقوة 120 dB وضغط H.265+",
+    "هيكل معدني IP67 ومقاوم للتخريب IK10",
+    "PoE أو 12 فولت، وmicroSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "ColorVu colour at night down to 0.0005 lux, F1.0 lens",
+    "2 MP, 2.8 mm lens, 107° view",
+    "Human/vehicle classification, perimeter protection, face capture",
+    "120 dB WDR and H.265+",
+    "All-metal IP67 housing, IK10 vandal resistant",
+    "PoE or 12 VDC, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 2,
+    "form_factor": "dome",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "107°",
+    "wdr_db": 120,
+    "night_technologies": ["colorvu"],
+    "ai_features": ["human_vehicle", "perimeter", "face"],
+    "audio": "none",
+    "active_deterrence": false,
+    "power": ["poe", "12v_dc"],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67",
+    "vandal_proof": true,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل ترى في الظلام التام؟",
+      "answer_ar": "لا. لا تحتوي على أشعة تحت الحمراء ولا ضوء أبيض، وتحتاج إلى إضاءة خفيفة في المكان. مع إنارة شارع أو حوش تعطي صورة ملونة حتى 0.0005 لوكس.",
+      "question_en": "Does it see in total darkness?",
+      "answer_en": "No. It has no IR or white light and needs some ambient light. With street or yard lighting it gives colour down to 0.0005 lux."
+    },
+    {
+      "question_ar": "متى أختار ColorVu بدل كاميرا بالأشعة تحت الحمراء؟",
+      "answer_ar": "إذا كان المكان مضاءً ليلاً وتريد معرفة ألوان السيارات والملابس. إذا كان المكان مظلماً تماماً فاختر كاميرا IR أو إضاءة هجينة.",
+      "question_en": "When should I choose ColorVu over an IR camera?",
+      "answer_en": "When the area is lit at night and you want to see colours of cars and clothing. For fully dark areas choose an IR or hybrid-light camera."
+    },
+    {
+      "question_ar": "هل تصلح للخارج؟",
+      "answer_ar": "نعم، مصنفة IP67 وIK10 وتعمل من -30 إلى 60 درجة مئوية.",
+      "question_en": "Is it suitable outdoors?",
+      "answer_en": "Yes, IP67 and IK10 rated, working from -30 °C to 60 °C."
+    },
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "لا، هذه النسخة بدون ميكروفون. نسخة -SU هي التي تحتوي على ميكروفون مدمج.",
+      "question_en": "Does it record audio?",
+      "answer_en": "No. The -SU version adds a built-in microphone."
+    }
+  ],
+  "seo_title_ar": "كاميرا دوم ColorVu ملونة 2 ميجا DS-2CD2127G2",
+  "seo_title_en": "Hikvision DS-2CD2127G2 2MP ColorVu Dome Camera 2.8mm",
+  "seo_description_ar": "كاميرا دوم 2 ميجا ColorVu من Hikvision بعدسة F1.0 وصورة ملونة ليلاً حتى 0.0005 لوكس، تمييز الإنسان والمركبة، هيكل معدني IP67 وIK10، PoE.",
+  "seo_description_en": "Hikvision DS-2CD2127G2 2MP ColorVu dome: F1.0 lens, colour at night to 0.0005 lux with ambient light, human/vehicle detection, IP67, IK10, PoE.",
+  "mpn": "DS-2CD2127G2",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000058343/DS-2CD2127G2-SU-C_Datasheet_V5.5.113_20230418.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000058343/DS-2CD2127G2-SU-C_Datasheet_V5.5.113_20230418.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2127G2(-SU)(C) datasheet V5.5.113 dated 2023-04-18. Store item is the plain DS-2CD2127G2(2.8mm)(C), so -SU audio/alarm features are excluded. The sheet lists no supplement light (no IR, no white light), so night_range_m is left out and night_technologies is colorvu only. FOV for 2.8 mm. Sheet states no specific anti-corrosion protection."
+}

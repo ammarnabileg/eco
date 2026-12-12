@@ -1,0 +1,91 @@
+{
+  "handle": "8-mp-smart-hybrid-light-with-colorvu-motorized-ptrz-varifocal-dome-network-camera-ds-2cd2787g2h-liptrzs2usl2812ostdblk",
+  "title_ar": "كاميرا دوم 8 ميجا PTRZ بضوء ردع وصوت ثنائي Hikvision DS-2CD2787G2H-LIPTRZS2U/SL",
+  "title_en": "Hikvision DS-2CD2787G2H-LIPTRZS2U/SL 8 MP ColorVu PTRZ Dome with Strobe and Two-Way Audio",
+  "subtitle_ar": "ترى بالألوان ليلاً، وتتكلم، وتُطلق ضوءاً وامضاً وإنذاراً صوتياً لإبعاد المتسللين",
+  "subtitle_en": "Colour at night, two-way talk, and a white strobe with audio alarm to warn intruders off",
+  "description_ar": "هذه النسخة /SL من كاميرا Hikvision DS-2CD2787G2H-LIPTRZS2U تجمع المراقبة والردع في جهاز واحد. فهي كاميرا دوم بدقة 8 ميجابكسل (3840 × 2160) بعدسة زووم بمحرك 2.8-12 مم، يمكن تحريكها وتدويرها عن بُعد (PTRZ) لضبط الزاوية من الجوال.\n\nالفرق الأهم عن النسخة العادية: ميكروفون مزدوج مدمج وسماعة بقوة 2 واط، فتسمع ما يحدث وتتحدث مع من أمام الكاميرا، إضافة إلى ضوء أبيض وامض وإنذار صوتي يعملان تلقائياً عند رصد شخص يدخل منطقة محظورة. هذا مفيد عند بوابات الفلل ومداخل المستودعات والمحلات بعد الإغلاق، حيث الهدف منع الحادث قبل وقوعه.\n\nالإضاءة الهجينة الذكية تعطي صورة ملونة ColorVu حتى 40 متراً عند رصد حركة، وWDR بقوة 130 dB يعالج الإضاءة الخلفية القوية. تمييز الإنسان والمركبة يقلل التنبيهات الكاذبة، مع التقاط الوجوه. الهيكل IP66 وIK10.\n\nتحتاج كيبل PoE يدعم 802.3at (حتى 18 واط) أو محول 12 فولت، وتدعم microSD حتى 512 جيجابايت وأجهزة NVR من Hikvision وتطبيق Hik-Connect.",
+  "description_en": "The /SL version of the Hikvision DS-2CD2787G2H-LIPTRZS2U combines watching and deterring. It is an 8 MP (3840 × 2160) dome with a 2.8-12 mm motorized lens and remote pan, tilt, rotate and zoom.\n\nUnlike the standard model it has a built-in dual microphone array and a 2 W speaker, so you can listen and talk, plus a white strobe light and audio alarm that fire automatically when someone enters a protected zone. That suits villa gates, warehouse entrances and shops after hours.\n\nSmart Hybrid Light gives ColorVu colour up to 40 m when motion is detected, and 130 dB WDR handles strong backlight. Human/vehicle classification cuts false alarms; face capture is supported. IP66 and IK10.\n\nNeeds 802.3at PoE (max 18 W) or 12 VDC. Supports microSD up to 512 GB, Hikvision NVRs and Hik-Connect.",
+  "highlights_ar": [
+    "8 ميجابكسل 4K مع زووم بمحرك 2.8-12 مم وتحريك PTRZ عن بُعد",
+    "ضوء أبيض وامض وإنذار صوتي للردع النشط",
+    "ميكروفون مزدوج مدمج وسماعة للتحدث في الاتجاهين",
+    "رؤية ليلية ملونة ColorVu وIR حتى 40 متراً",
+    "WDR بقوة 130 dB، وحماية IP66 وIK10",
+    "PoE 802.3at أو 12 فولت، وmicroSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "8 MP 4K, 2.8-12 mm motorized PTRZ lens",
+    "White strobe light and audio alarm",
+    "Built-in dual mic and speaker for two-way talk",
+    "ColorVu and IR up to 40 m",
+    "130 dB WDR, IP66 and IK10",
+    "802.3at PoE or 12 VDC, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 8,
+    "form_factor": "dome",
+    "lens_type": "varifocal_motorized",
+    "focal_length": "2.8-12 mm",
+    "field_of_view": "112.3° to 41.2°",
+    "wdr_db": 130,
+    "night_technologies": [
+      "colorvu",
+      "smart_hybrid",
+      "ir"
+    ],
+    "night_range_m": 40,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "two_way",
+    "active_deterrence": true,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP66, IK10",
+    "vandal_proof": true,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "ما فائدة الضوء الوامض والإنذار؟",
+      "answer_ar": "عند رصد شخص في المنطقة المحددة تُطلق الكاميرا ضوءاً أبيض وامضاً وصوت تحذير لإبعاده قبل أن يقترب.",
+      "question_en": "What do the strobe and alarm do?",
+      "answer_en": "When a person is detected in a set zone the camera flashes a white strobe and plays a warning sound to deter them."
+    },
+    {
+      "question_ar": "هل أستطيع التحدث عبر الكاميرا؟",
+      "answer_ar": "نعم، فيها ميكروفون مزدوج وسماعة مدمجة، فيمكن الاستماع والتحدث من تطبيق Hik-Connect.",
+      "question_en": "Can I talk through it?",
+      "answer_en": "Yes. It has a built-in dual mic and speaker for two-way audio from Hik-Connect."
+    },
+    {
+      "question_ar": "ما نوع PoE المطلوب؟",
+      "answer_ar": "تحتاج سويتش أو NVR يدعم PoE بمعيار 802.3at (Class 4)، لأن استهلاكها يصل إلى 18 واط.",
+      "question_en": "Which PoE does it need?",
+      "answer_en": "An 802.3at (Class 4) PoE switch or NVR port, since it draws up to 18 W."
+    },
+    {
+      "question_ar": "كم مدى الرؤية الليلية؟",
+      "answer_ar": "حتى 40 متراً بالأشعة تحت الحمراء أو بالإضاءة البيضاء.",
+      "question_en": "What is the night range?",
+      "answer_en": "Up to 40 m with IR or white light."
+    }
+  ],
+  "seo_title_ar": "كاميرا Hikvision DS-2CD2787G2H-LIPTRZS2U/SL دوم 8 ميجا",
+  "seo_title_en": "Hikvision DS-2CD2787G2H-LIPTRZS2U/SL 8MP PTRZ Dome",
+  "seo_description_ar": "كاميرا دوم Hikvision بدقة 4K وزووم PTRZ بمحرك، ضوء وامض وإنذار صوتي، صوت ثنائي ورؤية ليلية ملونة حتى 40 متراً. مناسبة للفلل والمحلات.",
+  "seo_description_en": "Hikvision DS-2CD2787G2H-LIPTRZS2U/SL: 8MP 4K PTRZ dome with strobe light, audio alarm, two-way audio and ColorVu night colour up to 40 m. IP66.",
+  "mpn": "DS-2CD2787G2H-LIPTRZS2U/SL",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000068451/DS-2CD2787G2H-LIPTRZS2U_SLRB_Datasheet_20240830.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000068451/DS-2CD2787G2H-LIPTRZS2U_SLRB_Datasheet_20240830.pdf"
+  ],
+  "notes": "Specs from the official family datasheet DS-2CD2787G2H-LIPTRZS2U/S(L)(RB) (2024-08-30), which lists DS-2CD2787G2H-LIPTRZS2U/SL(2.8-12mm) and Black as available models; /SL = white flashing light. Store suffix (2812)OSTDBLK = black housing. Optical zoom ratio not stated, left out."
+}

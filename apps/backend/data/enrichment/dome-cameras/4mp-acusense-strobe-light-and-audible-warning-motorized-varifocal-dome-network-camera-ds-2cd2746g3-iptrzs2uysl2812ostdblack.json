@@ -1,0 +1,90 @@
+{
+  "handle": "4mp-acusense-strobe-light-and-audible-warning-motorized-varifocal-dome-network-camera-ds-2cd2746g3-iptrzs2uysl2812ostdblack",
+  "title_ar": "كاميرا دوم 4 ميجا بضوء تحذيري وإنذار صوتي PTRZ ‏Hikvision DS-2CD2746G3-IPTRZS2UY/SL",
+  "title_en": "Hikvision DS-2CD2746G3-IPTRZS2UY/SL 4 MP AcuSense Strobe & Audio Alarm PTRZ Dome",
+  "subtitle_ar": "تردع المتسلل بضوء أبيض وامض وسماعة، مع مايك مزدوج وتحريك وزووم عن بعد",
+  "subtitle_en": "Deters intruders with a white strobe and speaker, plus dual mic and remote PTRZ",
+  "description_ar": "Hikvision DS-2CD2746G3-IPTRZS2UY/SL كاميرا دوم 4 ميجابكسل (2688 × 1520) تجمع المراقبة والردع في جهاز واحد. عند رصد شخص يعبر الخط أو يدخل منطقة محددة، تشغّل ضوءاً أبيض وامضاً وتطلق إنذاراً صوتياً من سماعتها المدمجة، ويمكن أيضاً التحدث مع الزائر عبر المايك المزدوج والسماعة.\n\nالعدسة زووم بمحرك 2.8-12 مم بفتحة F1.2، وحامل PTRZ يسمح بتحريكها وتدويرها عن بعد، وزاوية الرؤية من 114.6 إلى 41.8 درجة. مع Powered by DarkFighter تبقى الصورة ملونة حتى 0.0005 لوكس، والأشعة تحت الحمراء تصل إلى 40 متراً، وWDR بقوة 130 dB.\n\nAcuSense يميز الإنسان والمركبة ويقلل الإنذارات الكاذبة، مع التقاط الوجوه. الهيكل IP67 وIK10 ومقاوم للتآكل NEMA 4X، مناسب لمداخل الفلل والمحلات والمستودعات.\n\nتحتاج PoE ‏802.3at أو 12 فولت، ومنفذ microSD حتى 512 جيجابايت، وتعمل مع NVR من Hikvision وتطبيق Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2746G3-IPTRZS2UY/SL is a 4 MP (2688 × 1520) dome that both records and deters. When someone crosses a line or enters a zone, it flashes a white strobe and plays an alarm from its built-in speaker, and you can talk through the dual mic and speaker.\n\nThe motorized 2.8–12 mm F1.2 lens sits on a PTRZ mount that is adjusted remotely, giving 114.6° to 41.8° of view. Powered by DarkFighter keeps colour down to 0.0005 lux, IR reaches 40 m, and WDR is 130 dB.\n\nAcuSense filters for people and vehicles, with face capture. The housing is IP67, IK10 and NEMA 4X anti-corrosion, suited to villa entrances, shops and warehouses.\n\nIt needs 802.3at PoE or 12 VDC, takes microSD up to 512 GB, and works with Hikvision NVRs and Hik-Connect.",
+  "highlights_ar": [
+    "ضوء أبيض وامض وإنذار صوتي للردع",
+    "مايك مزدوج مدمج وسماعة للتحدث",
+    "زووم بمحرك 2.8-12 مم وتحريك PTRZ عن بعد",
+    "DarkFighter وأشعة IR حتى 40 متراً، WDR ‏130 dB",
+    "AcuSense للإنسان والمركبة والتقاط الوجوه",
+    "IP67 وIK10 وNEMA 4X"
+  ],
+  "highlights_en": [
+    "White strobe and audible alarm",
+    "Built-in dual mic and speaker for two-way talk",
+    "Motorized 2.8–12 mm with remote PTRZ",
+    "DarkFighter, IR up to 40 m, 130 dB WDR",
+    "AcuSense human/vehicle and face capture",
+    "IP67, IK10, NEMA 4X"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "form_factor": "dome",
+    "lens_type": "varifocal_motorized",
+    "focal_length": "2.8-12 mm",
+    "field_of_view": "114.6° to 41.8°",
+    "wdr_db": 130,
+    "night_technologies": [
+      "darkfighter",
+      "ir"
+    ],
+    "night_range_m": 40,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "two_way",
+    "active_deterrence": true,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, IK10, NEMA 4X",
+    "vandal_proof": true,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "كيف يعمل الضوء التحذيري؟",
+      "answer_ar": "عند رصد إنسان أو مركبة في منطقة محددة تشغّل الكاميرا ضوءاً أبيض وامضاً وإنذاراً صوتياً من السماعة المدمجة.",
+      "question_en": "How does the strobe work?",
+      "answer_en": "When a person or vehicle is detected in a set zone, it flashes a white strobe and plays an alarm through its speaker."
+    },
+    {
+      "question_ar": "هل أستطيع التحدث عبر الكاميرا؟",
+      "answer_ar": "نعم، فيها مايك مزدوج وسماعة مدمجان للصوت باتجاهين.",
+      "question_en": "Can I talk through the camera?",
+      "answer_en": "Yes, it has a built-in dual mic and speaker for two-way audio."
+    },
+    {
+      "question_ar": "أي PoE تحتاج؟",
+      "answer_ar": "PoE+ ‏802.3at، والاستهلاك يصل إلى 18 واط، أو محول 12 فولت.",
+      "question_en": "What PoE does it need?",
+      "answer_en": "802.3at PoE+, drawing up to 18 W, or 12 VDC."
+    },
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "حتى 40 متراً بالأشعة تحت الحمراء.",
+      "question_en": "What is the night range?",
+      "answer_en": "Up to 40 m with IR."
+    }
+  ],
+  "seo_title_ar": "كاميرا 4 ميجا بضوء تحذيري هيكفيجن DS-2CD2746G3-IPTRZS2UY/SL",
+  "seo_title_en": "Hikvision DS-2CD2746G3-IPTRZS2UY/SL 4MP Strobe PTRZ Dome",
+  "seo_description_ar": "كاميرا دوم 4 ميجا من Hikvision بضوء وامض وإنذار صوتي ومايك وسماعة، زووم 2.8-12 مم PTRZ، أشعة IR حتى 40 م، IP67 وIK10 وNEMA 4X.",
+  "seo_description_en": "Hikvision DS-2CD2746G3-IPTRZS2UY/SL 4MP dome: strobe light, audio alarm, two-way audio, 2.8-12 mm PTRZ, IR up to 40 m, IP67, IK10, NEMA 4X.",
+  "mpn": "DS-2CD2746G3-IPTRZS2UY/SL",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/sm000106856/DS-2CD2746G3-IPTRZS2UY_SL_Datasheet_20251215.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000106856/DS-2CD2746G3-IPTRZS2UY_SL_Datasheet_20251215.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2746G3-IPTRZS2UY/SL datasheet dated 2025-12-15. Audio 'two_way' from built-in arrayed dual mic plus built-in speaker. Store title calls it 'motorized varifocal'; it is also PTRZ per the sheet. Optical zoom ratio not stated."
+}

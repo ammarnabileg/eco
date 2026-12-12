@@ -1,0 +1,90 @@
+{
+  "handle": "6-mp-acusense-motorized-varifocal-dome-network-camera-ds-2cd2766g2-izs28-12mmc",
+  "title_ar": "كاميرا دوم 6 ميجا AcuSense زووم بمحرك 2.8-12 مم Hikvision DS-2CD2766G2-IZS",
+  "title_en": "Hikvision DS-2CD2766G2-IZS 6 MP AcuSense Motorized Varifocal Dome (2.8-12 mm)",
+  "subtitle_ar": "زووم بمحرك من 106° إلى 35° مع أشعة IR حتى 40 متراً",
+  "subtitle_en": "Motorized zoom from 106° to 35°, with IR up to 40 m",
+  "description_ar": "Hikvision DS-2CD2766G2-IZS كاميرا دوم بدقة 6 ميجابكسل (3200 × 1800) مع عدسة متغيرة بمحرك 2.8-12 مم. الزاوية الأفقية تتغير من 106 درجة للتغطية الواسعة إلى 35 درجة لتقريب بوابة أو ممر بعيد، وكل ذلك من البرنامج بعد التركيب.\n\nهي حل متوسط بين كاميرات 4 ميجا و4K، تناسب مواقف المجمعات والمستودعات وأسوار الفلل في الكويت. Powered by DarkFighter مع فتحة F1.6 يحافظ على اللون حتى 0.003 لوكس، والأشعة تحت الحمراء تصل إلى 40 متراً، وWDR بقوة 120 dB.\n\nAcuSense يميز الإنسان والمركبة ويقلل الإنذارات الكاذبة، مع عبور الخط والتسلل ودخول المنطقة والخروج منها والتقاط الوجوه. فيها مدخل ومخرج صوت ومنفذ إنذار، بدون مايك مدمج.\n\nالهيكل معدني IP66 وIK10. تعمل بـ PoE ‏802.3af أو 12 فولت، وتسجل على microSD حتى 512 جيجابايت أو NVR من Hikvision.",
+  "description_en": "The Hikvision DS-2CD2766G2-IZS is a 6 MP (3200 × 1800) dome with a motorized 2.8–12 mm lens. The horizontal view goes from 106° for wide coverage to 35° to close in on a gate or long aisle, all set from the software after mounting.\n\nIt sits between 4 MP and 4K cameras and suits car parks, warehouses and villa perimeters. Powered by DarkFighter with an F1.6 lens holds colour down to 0.003 lux, IR reaches 40 m, and WDR is 120 dB.\n\nAcuSense separates people and vehicles to cut false alarms, with line crossing, intrusion, region entrance/exit and face capture. It has audio in/out and alarm I/O but no built-in mic.\n\nThe metal housing is IP66 and IK10. Power by 802.3af PoE or 12 VDC; record to microSD up to 512 GB or a Hikvision NVR.",
+  "highlights_ar": [
+    "6 ميجابكسل بعدسة زووم بمحرك 2.8-12 مم",
+    "زاوية من 106° إلى 35°",
+    "DarkFighter وأشعة IR حتى 40 متراً",
+    "AcuSense مع التقاط الوجوه",
+    "IP66 وIK10 بهيكل معدني",
+    "PoE ‏802.3af أو 12 فولت"
+  ],
+  "highlights_en": [
+    "6 MP, motorized 2.8–12 mm",
+    "106° to 35° view",
+    "DarkFighter, IR up to 40 m",
+    "AcuSense with face capture",
+    "Metal IP66 / IK10",
+    "802.3af PoE or 12 VDC"
+  ],
+  "specs": {
+    "resolution_mp": 6,
+    "form_factor": "dome",
+    "lens_type": "varifocal_motorized",
+    "focal_length": "2.8-12 mm",
+    "field_of_view": "106° to 35°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "darkfighter",
+      "ir"
+    ],
+    "night_range_m": 40,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "none",
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP66, IK10",
+    "vandal_proof": true,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل أستطيع تقريب الصورة بعد التركيب؟",
+      "answer_ar": "نعم، العدسة بمحرك وتضبط الزووم والتركيز من البرنامج بين 2.8 و12 مم.",
+      "question_en": "Can I zoom after installation?",
+      "answer_en": "Yes, the motorized lens is set remotely between 2.8 and 12 mm."
+    },
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "حتى 40 متراً بالأشعة تحت الحمراء.",
+      "question_en": "What is the night range?",
+      "answer_en": "Up to 40 m with IR."
+    },
+    {
+      "question_ar": "هل فيها مايك؟",
+      "answer_ar": "لا يوجد مايك مدمج، لكن يمكن توصيل مايك خارجي بمدخل الصوت.",
+      "question_en": "Does it have a mic?",
+      "answer_en": "No built-in mic, but an external one can use the audio input."
+    },
+    {
+      "question_ar": "هل تعمل مع سويتش PoE عادي؟",
+      "answer_ar": "نعم، تعمل مع PoE ‏802.3af واستهلاكها حتى 12.5 واط.",
+      "question_en": "Does it work with a standard PoE switch?",
+      "answer_en": "Yes, 802.3af PoE, drawing up to 12.5 W."
+    }
+  ],
+  "seo_title_ar": "كاميرا دوم 6 ميجا زووم هيكفيجن DS-2CD2766G2-IZS",
+  "seo_title_en": "Hikvision DS-2CD2766G2-IZS 6MP AcuSense Varifocal Dome",
+  "seo_description_ar": "كاميرا دوم 6 ميجا من Hikvision بعدسة زووم بمحرك 2.8-12 مم، DarkFighter، أشعة IR حتى 40 م، تمييز الإنسان والمركبة، IP66 وIK10، PoE.",
+  "seo_description_en": "Hikvision DS-2CD2766G2-IZS 6MP dome: motorized 2.8-12 mm lens, DarkFighter, IR up to 40 m, AcuSense face capture, IP66, IK10, PoE or 12 VDC.",
+  "mpn": "DS-2CD2766G2-IZS",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000059039/DS-2CD2766G2-IZS-C_Datasheet_V5.7.11_20230201.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000059039/DS-2CD2766G2-IZS-C_Datasheet_V5.7.11_20230201.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2766G2-IZS datasheet V5.7.11 (2023-02-01). Audio 'none' = no built-in mic (audio in/out interface present). Optical zoom ratio not stated."
+}

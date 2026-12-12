@@ -1,0 +1,69 @@
+{
+  "handle": "usb-type-c-9-in-1-hub-uh9120c",
+  "title_ar": "موزع USB-C تساعي مع إنترنت جيجابت وقارئ SD وHDMI 4K وشحن 100 واط TP-Link UH9120C",
+  "title_en": "TP-Link UH9120C USB Type-C 9-in-1 Hub (Gigabit LAN, SD/microSD, 4K HDMI, 100W PD)",
+  "subtitle_ar": "محطة متكاملة للابتوب: كيبل شبكة وشاشة 4K وبطاقات وأربعة منافذ USB",
+  "subtitle_en": "An all-in-one laptop dock: Ethernet, 4K display, card readers and four USB ports",
+  "description_ar": "TP-Link UH9120C هو الأكثر منافذ بين موزعات USB-C من TP-Link، ويجمع كل ما يحتاجه اللابتوب على المكتب في قطعة واحدة: منفذ إنترنت RJ45 بسرعة 1 جيجابت لاتصال ثابت، ومنفذ HDMI بدقة 4K عند 60 هرتز، وقارئ SD وmicroSD بمعيار UHS-I حتى 104 ميجابايت/ث، ومنفذ شحن Power Delivery حتى 100 واط.\n\nأما للأجهزة الطرفية ففيه منفذ USB-C وثلاثة منافذ USB-A للبيانات بسرعة 5 جيجابت، تكفي للماوس ولوحة المفاتيح والهارد الخارجي والفلاش. مناسب للموظفين والطلاب ومن يعمل من البيت ويريد توصيل كل شيء بكيبل واحد إلى اللابتوب. هيكله من الألمنيوم مع كيبل مضفر بطول 180 ملم.\n\nيعمل دون تعريفات على macOS (من 10.11.6 وأحدث) وWindows 11/10/8.1 وLinux وiPadOS وiOS وAndroid وChrome OS ومع Nintendo حسب TP-Link. لإخراج الصورة يجب أن يدعم منفذ USB-C في جهازك الفيديو، وللشحن تحتاج شاحن USB-C مناسب.",
+  "description_en": "The TP-Link UH9120C is the most complete of TP-Link's USB-C hubs, putting a whole desk setup into one piece: Gigabit RJ45 Ethernet for a stable connection, HDMI at 4K 60 Hz, SD and microSD UHS-I readers up to 104 MB/s, and a Power Delivery input passing up to 100 W.\n\nFor peripherals it has one USB-C and three USB-A data ports at 5 Gbps, enough for a mouse, keyboard, external disk and flash drive. It suits office workers, students and home workers who want everything on one cable to the laptop. Aluminium case, 180 mm braided cable.\n\nTP-Link lists driver-free support for macOS 10.11.6 and later, Windows 11/10/8.1, Linux, iPadOS, iOS, Android, Chrome OS and Nintendo. Video needs a USB-C port that carries video, and charging needs a suitable USB-C charger.",
+  "highlights_ar": [
+    "منفذ إنترنت RJ45 بسرعة 1 جيجابت",
+    "HDMI بدقة 4K عند 60 هرتز",
+    "قارئ SD وmicroSD حتى 104 ميجابايت/ث",
+    "شحن PD حتى 100 واط",
+    "منفذ USB-C وثلاثة منافذ USB-A بسرعة 5 جيجابت",
+    "هيكل ألمنيوم وكيبل مضفر"
+  ],
+  "highlights_en": [
+    "Gigabit RJ45 Ethernet",
+    "HDMI up to 4K 60 Hz",
+    "SD and microSD readers up to 104 MB/s",
+    "Up to 100 W PD pass-through",
+    "1 USB-C + 3 USB-A at 5 Gbps",
+    "Aluminium case, braided cable"
+  ],
+  "specs": {
+    "connector": "usb_c",
+    "ports_count": 9,
+    "ports": [
+      "hdmi",
+      "ethernet",
+      "sd",
+      "usb_a",
+      "usb_c",
+      "pd"
+    ],
+    "max_video": "4K@60Hz",
+    "pd_watts": 100
+  },
+  "faq": [
+    {
+      "question_ar": "ما الفرق بينه وبين UH7020C؟",
+      "answer_ar": "UH9120C يضيف منفذ إنترنت جيجابت ومنفذ USB-A إضافياً، بينما قارئ البطاقات فيه حتى 104 ميجابايت/ث.",
+      "question_en": "How does it differ from the UH7020C?",
+      "answer_en": "The UH9120C adds Gigabit Ethernet and one more USB-A port; its card reader is rated up to 104 MB/s."
+    },
+    {
+      "question_ar": "هل يكفي لتوصيل شاشة وكيبل شبكة وشاحن معاً؟",
+      "answer_ar": "نعم، كلها تعمل في الوقت نفسه عبر منفذ USB-C واحد في اللابتوب.",
+      "question_en": "Can I use a monitor, Ethernet and charger together?",
+      "answer_en": "Yes, all work at the same time through one laptop USB-C port."
+    },
+    {
+      "question_ar": "هل يحتاج تعريف؟",
+      "answer_ar": "لا يحتاج عادة، وقد يلزم تحديث التعريف بعد تحديث نظام التشغيل حسب TP-Link.",
+      "question_en": "Does it need drivers?",
+      "answer_en": "Usually not; TP-Link notes a driver update may be needed after an OS update."
+    }
+  ],
+  "seo_title_ar": "موزع USB-C تساعي TP-Link UH9120C مع إنترنت جيجابت",
+  "seo_title_en": "TP-Link UH9120C USB-C 9-in-1 Hub, Gigabit LAN, 4K",
+  "seo_description_ar": "موزع TP-Link UH9120C تسعة في واحد: إنترنت جيجابت، HDMI بدقة 4K عند 60 هرتز، قارئ SD وmicroSD، شحن PD حتى 100 واط، وأربعة منافذ USB.",
+  "seo_description_en": "TP-Link UH9120C USB-C 9-in-1 hub: Gigabit Ethernet, 4K 60 Hz HDMI, SD/microSD readers, 100 W Power Delivery and four 5 Gbps USB ports.",
+  "mpn": "UH9120C",
+  "source_url": "https://www.tp-link.com/ae/home-networking/usb-c-hub-and-converter/uh9120c/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/usb-c-hub-and-converter/uh9120c/"
+  ],
+  "notes": "Specs from the official TP-Link UAE page."
+}

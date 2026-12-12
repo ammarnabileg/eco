@@ -1,0 +1,90 @@
+{
+  "handle": "6-mp-acusense-built-in-mic-fixed-mini-dome-network-camera-ds-2cd2566g2-is4mmc",
+  "title_ar": "كاميرا ميني دوم 6 ميجا AcuSense DarkFighter بمايك عدسة 4 مم Hikvision DS-2CD2566G2-IS",
+  "title_en": "Hikvision DS-2CD2566G2-IS 6 MP AcuSense DarkFighter Mini Dome with Mic (4 mm)",
+  "subtitle_ar": "ميني دوم 6 ميجا بإضاءة منخفضة أفضل، مايك مدمج والتقاط الوجوه",
+  "subtitle_en": "6 MP mini dome with better low light, a built-in mic and face capture",
+  "description_ar": "Hikvision DS-2CD2566G2-IS كاميرا ميني دوم بدقة 6 ميجابكسل (3200 × 1800) من فئة EXIR، وهي الأخت الأعلى للموديل 2563G2: تضيف Powered by DarkFighter فتبقى الصورة ملونة حتى 0.003 لوكس، وتضيف التقاط الوجوه ودخول المنطقة والخروج منها إلى جانب عبور الخط والتسلل.\n\nالعدسة 4 مم بزاوية أفقية 78 درجة، مناسبة لمتابعة كاونتر أو باب أو ممر في محل أو مكتب أو عيادة في الكويت، مع تفاصيل جيدة للوجوه. المايك المدمج يسجل الصوت مع الصورة، ونسخة IS فيها أيضاً مدخل صوت ومنفذ إنذار.\n\nAcuSense يفرّق بين الإنسان والمركبة، والأشعة تحت الحمراء تصل إلى 30 متراً، وWDR بقوة 120 dB. الهيكل صغير ومصنف IP67، ومقاومة الصدمات IK08.\n\nتعمل بكيبل PoE ‏802.3af أو 12 فولت، مع منفذ microSD حتى 512 جيجابايت، وتتوافق مع NVR من Hikvision وتطبيق Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2566G2-IS is a 6 MP (3200 × 1800) EXIR mini dome and the step-up from the 2563G2. It adds Powered by DarkFighter, holding colour down to 0.003 lux, and adds face capture and region entrance/exit to line crossing and intrusion.\n\nThe 4 mm lens gives a 78° view, good for a counter, door or corridor in a shop, office or clinic, with solid face detail. The built-in mic records sound with video, and the -IS version adds an audio input and alarm I/O.\n\nAcuSense separates people and vehicles, IR reaches 30 m, and WDR is 120 dB. The small housing is IP67 rated and IK08 impact resistant.\n\nPower it by 802.3af PoE or 12 VDC, record to microSD up to 512 GB, and use it with Hikvision NVRs and Hik-Connect.",
+  "highlights_ar": [
+    "6 ميجابكسل ميني دوم بعدسة 4 مم وزاوية 78°",
+    "DarkFighter: ألوان حتى 0.003 لوكس",
+    "مايك مدمج ومنفذ إنذار",
+    "AcuSense مع التقاط الوجوه وحماية المحيط",
+    "أشعة IR حتى 30 متراً",
+    "IP67 وIK08، PoE أو 12 فولت"
+  ],
+  "highlights_en": [
+    "6 MP mini dome, 4 mm, 78° view",
+    "DarkFighter colour to 0.003 lux",
+    "Built-in mic and alarm I/O",
+    "AcuSense with face capture and perimeter rules",
+    "IR up to 30 m",
+    "IP67, IK08, PoE or 12 VDC"
+  ],
+  "specs": {
+    "resolution_mp": 6,
+    "form_factor": "dome",
+    "lens_type": "fixed",
+    "focal_length": "4 mm",
+    "field_of_view": "78°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "darkfighter",
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "mic",
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, IK08",
+    "vandal_proof": false,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "ما الفرق بينها وبين DS-2CD2563G2-IS؟",
+      "answer_ar": "هذه تضيف DarkFighter لإضاءة منخفضة أفضل (0.003 لوكس مقابل 0.005) والتقاط الوجوه.",
+      "question_en": "How is it different from the DS-2CD2563G2-IS?",
+      "answer_en": "It adds DarkFighter for better low light (0.003 vs 0.005 lux) and face capture."
+    },
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "نعم، فيها مايك مدمج.",
+      "question_en": "Does it record audio?",
+      "answer_en": "Yes, it has a built-in mic."
+    },
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "حتى 30 متراً بالأشعة تحت الحمراء.",
+      "question_en": "What is the night range?",
+      "answer_en": "Up to 30 m with IR."
+    },
+    {
+      "question_ar": "هل تحتاج محول كهرباء؟",
+      "answer_ar": "لا مع PoE ‏802.3af، وتقبل أيضاً 12 فولت.",
+      "question_en": "Do I need a power adapter?",
+      "answer_en": "Not with 802.3af PoE; it also accepts 12 VDC."
+    }
+  ],
+  "seo_title_ar": "ميني دوم 6 ميجا بمايك هيكفيجن DS-2CD2566G2-IS",
+  "seo_title_en": "Hikvision DS-2CD2566G2-IS 6MP DarkFighter Mini Dome",
+  "seo_description_ar": "كاميرا ميني دوم 6 ميجا من Hikvision بعدسة 4 مم، DarkFighter، مايك مدمج، التقاط الوجوه وتمييز الإنسان والمركبة، أشعة IR حتى 30 م، IP67.",
+  "seo_description_en": "Hikvision DS-2CD2566G2-IS 6MP mini dome: 4 mm lens, DarkFighter, built-in mic, face capture, AcuSense, IR up to 30 m, IP67, PoE or 12 VDC.",
+  "mpn": "DS-2CD2566G2-IS",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000059285/DS-2CD2566G2-IS-C_Datasheet_V5.7.11_20230201.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000059285/DS-2CD2566G2-IS-C_Datasheet_V5.7.11_20230201.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2566G2-I(S) datasheet V5.7.11 (2023-02-01). 4 mm FOV used per store variant. IK08 so vandal_proof false. Store suffix (C) is a hardware revision code not distinguished in the sheet."
+}

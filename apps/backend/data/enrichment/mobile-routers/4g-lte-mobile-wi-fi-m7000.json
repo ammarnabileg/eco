@@ -1,0 +1,76 @@
+{
+  "handle": "4g-lte-mobile-wi-fi-m7000",
+  "title_ar": "جهاز واي فاي متنقل 4G LTE ببطارية 2000 mAh من TP-Link M7000",
+  "title_en": "TP-Link M7000 4G LTE Mobile Wi-Fi with 2000 mAh Battery",
+  "subtitle_ar": "إنترنت 4G في جيبك لحتى 10 أجهزة وبطارية تدوم حتى 8 ساعات",
+  "subtitle_en": "Pocket 4G internet for up to 10 devices, with up to 8 hours of battery",
+  "description_ar": "TP-Link M7000 جهاز واي فاي متنقل (MiFi) بحجم الكف، تضع فيه شريحة البيانات وتضغط زر التشغيل فيصبح عندك نقطة اتصال 4G خلال نصف دقيقة تقريباً. مناسب للسفر والرحلات البرية والمخيمات، وللسيارة، وللموظفين الذين يحتاجون إنترنت للابتوب خارج المكتب.\n\nيدعم شبكات 4G LTE بنوعيها FDD وTDD بسرعة تنزيل حتى 150 ميجابت/ث ورفع حتى 50 ميجابت/ث، مع رجوع إلى 3G عند ضعف التغطية. يشارك الاتصال عبر واي فاي 2.4 GHz بسرعة حتى 300 ميجابت/ث مع ما يصل إلى 10 أجهزة في الوقت نفسه: هواتف، تابلت، لابتوب.\n\nالبطارية الداخلية بسعة 2000 mAh وتمنح حسب TP-Link حتى 8 ساعات استخدام، ويُشحن عبر منفذ micro USB بكيبل مرفق. شاشة المؤشرات تعرض حالة الواي فاي والاتصال والبطارية.\n\nالإدارة من تطبيق tpMiFi على أندرويد وiOS: تحديد حد للبيانات، التحكم في الأجهزة المسموح لها بالاتصال، وقراءة الرسائل. تأكد أن الشريحة تدعم 4G وغير مقفلة.",
+  "description_en": "TP-Link M7000 is a palm-sized mobile Wi-Fi (MiFi). Insert a data SIM, press the power button and you have a 4G hotspot in about half a minute. It suits travel, desert trips and camping, the car, and anyone who needs laptop internet away from the office.\n\nIt supports FDD and TDD 4G LTE with up to 150 Mbps download and 50 Mbps upload, falling back to 3G where coverage is weaker. It shares the connection over 2.4 GHz Wi-Fi at up to 300 Mbps with up to 10 devices at once.\n\nThe internal 2000 mAh battery gives up to 8 hours of use per TP-Link, and charges over micro USB with the included cable. LED indicators show Wi-Fi, connection and battery status.\n\nManage it in the tpMiFi app for Android and iOS to set data limits, control which devices can join and read messages. Make sure your SIM supports 4G and is unlocked.",
+  "highlights_ar": [
+    "4G LTE بتنزيل حتى 150 ورفع حتى 50 ميجابت/ث",
+    "يشارك الإنترنت مع حتى 10 أجهزة",
+    "بطارية 2000 mAh حتى 8 ساعات استخدام",
+    "تشغيل سريع: شريحة وزر تشغيل فقط",
+    "إدارة من تطبيق tpMiFi"
+  ],
+  "highlights_en": [
+    "4G LTE up to 150 Mbps down / 50 Mbps up",
+    "Shares internet with up to 10 devices",
+    "2000 mAh battery for up to 8 hours",
+    "Quick start: insert SIM and press power",
+    "Managed in the tpMiFi app"
+  ],
+  "specs": {
+    "wifi_standard": "wifi4",
+    "bands": "single",
+    "max_speed_mbps": 300,
+    "internet_connection": [
+      "4g"
+    ],
+    "max_devices": 10,
+    "gaming": false,
+    "poe_powered": false,
+    "vpn": false,
+    "usb_ports": {
+      "ar": "micro USB للشحن",
+      "en": "Micro USB (power only)"
+    }
+  },
+  "faq": [
+    {
+      "question_ar": "كم تدوم البطارية؟",
+      "answer_ar": "حتى 8 ساعات حسب TP-Link ببطارية 2000 mAh، وتختلف حسب الاستخدام والظروف.",
+      "question_en": "How long does the battery last?",
+      "answer_en": "Up to 8 hours from the 2000 mAh battery per TP-Link; it varies with use and conditions."
+    },
+    {
+      "question_ar": "كم جهازاً يمكن توصيله؟",
+      "answer_ar": "حتى 10 أجهزة في الوقت نفسه.",
+      "question_en": "How many devices can connect?",
+      "answer_en": "Up to 10 devices at the same time."
+    },
+    {
+      "question_ar": "هل يمكن توصيله باللابتوب بالكيبل؟",
+      "answer_ar": "لا، صفحة المواصفات تذكر أن RNDIS غير مدعوم، ومنفذ micro USB للشحن. الاتصال يكون عبر الواي فاي.",
+      "question_en": "Can I tether it to a laptop by cable?",
+      "answer_en": "No. The spec sheet says RNDIS is not supported and the micro USB port is for power; connect over Wi-Fi."
+    },
+    {
+      "question_ar": "هل يعمل مع شرائح الكويت؟",
+      "answer_ar": "يدعم نطاقات 4G منها B1 وB3 وB7 وB20 وB38 وB40. تأكد أن نطاق مزودك مدعوم وأن الشريحة غير مقفلة.",
+      "question_en": "Does it work with Kuwaiti SIMs?",
+      "answer_en": "It supports 4G bands including B1, B3, B7, B20, B38 and B40. Check your carrier's band and that the SIM is unlocked."
+    }
+  ],
+  "seo_title_ar": "TP-Link M7000 واي فاي متنقل 4G LTE ببطارية",
+  "seo_title_en": "TP-Link M7000 4G LTE Mobile Wi-Fi Pocket Hotspot",
+  "seo_description_ar": "جهاز واي فاي متنقل TP-Link M7000 بشريحة 4G حتى 150 ميجابت، يشارك الإنترنت مع 10 أجهزة وبطارية 2000 mAh حتى 8 ساعات. مثالي للسفر والرحلات.",
+  "seo_description_en": "TP-Link M7000 pocket 4G LTE hotspot: up to 150 Mbps, shares with 10 devices and runs up to 8 hours on a 2000 mAh battery. Ideal for travel and trips.",
+  "mpn": "M7000",
+  "source_url": "https://www.tp-link.com/ae/home-networking/mifi/m7000/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/mifi/m7000/",
+    "https://www.tp-link.com/ae/home-networking/mifi/m7000/#specifications"
+  ],
+  "notes": "Portable MiFi: mounting, wan_speed and lan_ports not applicable and left out. speed_class not stated officially (300 Mbps 802.11n), left out. RNDIS not supported per spec sheet. VPN not listed (set false)."
+}

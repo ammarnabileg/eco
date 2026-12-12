@@ -1,0 +1,54 @@
+{
+  "handle": "4-mp-acusense-built-in-mic-fixed-cube-network-camera-ds-2cd2443g2-i2mm",
+  "title_ar": "كاميرا مراقبة مكعبة داخلية 4 ميجا AcuSense بميكروفون عدسة 2 مم Hikvision DS-2CD2443G2-I",
+  "title_en": "Hikvision DS-2CD2443G2-I(2mm) 4 MP AcuSense Built-in Mic Fixed Cube Network Camera",
+  "subtitle_ar": "كاميرا داخلية بدقة 4 ميجا وعدسة واسعة 2 مم وميكروفون مدمج",
+  "subtitle_en": "4 MP indoor cube camera with an extra-wide 2 mm lens and built-in mic",
+  "description_ar": "Hikvision DS-2CD2443G2-I(2mm) كاميرا مراقبة شبكية (IP) مكعبة الشكل بدقة 4 ميجابكسل من سلسلة AcuSense، بعدسة ثابتة 2 مم وهي من أوسع العدسات في هذه الفئة، فتغطي معظم الغرفة من زاوية واحدة. تناسب الصالات وغرف الجلوس والمكاتب ونقاط البيع داخل المحلات.\n\nفيها ميكروفون مدمج لتسجيل الصوت مع الصورة، وتقنية AcuSense بالتعلم العميق لتمييز الإنسان والمركبة وتقليل الإنذارات الكاذبة من الحيوانات الأليفة وتغير الإضاءة، فتصلك التنبيهات المهمة على الجوال.\n\nتُستخدم مع جهاز تسجيل NVR من Hikvision يدعم 4 ميجا، وتُشاهد عبر تطبيق Hik-Connect. لم نتمكن من قراءة نشرة مواصفات رسمية باللغة الإنجليزية لهذا الطراز من موقع Hikvision، لذلك لم نذكر أرقاماً مثل مدى الرؤية الليلية أو سعة البطاقة أو طريقة التشغيل؛ يرجى التواصل معنا لتأكيد أي مواصفة قبل الشراء.",
+  "description_en": "The Hikvision DS-2CD2443G2-I(2mm) is a 4 MP AcuSense indoor cube network camera with a fixed 2 mm lens, one of the widest in its class, so one camera can cover most of a room. It suits living rooms, majlis areas, offices and shop counters.\n\nA built-in microphone records audio with video, and AcuSense deep learning separates humans and vehicles from other motion to cut false alarms from pets or lighting changes, so the alerts on your phone matter.\n\nUse it with a 4 MP-capable Hikvision NVR and view it in Hik-Connect. We could not read an official English datasheet for this model from Hikvision, so figures such as night range, card capacity and power options are not listed; please contact us to confirm any detail before buying.",
+  "highlights_ar": [
+    "دقة 4 ميجابكسل",
+    "عدسة واسعة جداً 2 مم",
+    "ميكروفون مدمج",
+    "تقنية AcuSense لتمييز الإنسان والمركبة",
+    "تصميم مكعب للاستخدام الداخلي"
+  ],
+  "highlights_en": [
+    "4 MP resolution",
+    "Extra-wide 2 mm lens",
+    "Built-in microphone",
+    "AcuSense human/vehicle classification",
+    "Indoor cube design"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "نعم، فيها ميكروفون مدمج حسب اسم الطراز الرسمي.",
+      "question_en": "Does it record audio?",
+      "answer_en": "Yes, it has a built-in microphone per the official model name."
+    },
+    {
+      "question_ar": "لماذا عدسة 2 مم؟",
+      "answer_ar": "كلما صغر رقم العدسة اتسعت الزاوية، فتغطي مساحة أكبر من الغرفة بتفاصيل أقل للأشياء البعيدة.",
+      "question_en": "Why a 2 mm lens?",
+      "answer_en": "A shorter focal length gives a wider view, covering more of the room with less detail at distance."
+    },
+    {
+      "question_ar": "هل تصلح للخارج؟",
+      "answer_ar": "هي كاميرا مكعبة مخصصة للاستخدام الداخلي.",
+      "question_en": "Is it for outdoor use?",
+      "answer_en": "It is an indoor cube camera."
+    }
+  ],
+  "seo_title_ar": "كاميرا مكعبة 4 ميجا هيكفيجن DS-2CD2443G2-I عدسة 2 مم",
+  "seo_title_en": "Hikvision DS-2CD2443G2-I 4MP Cube Camera 2mm, Mic",
+  "seo_description_ar": "كاميرا مراقبة داخلية مكعبة Hikvision DS-2CD2443G2-I بدقة 4 ميجا وعدسة واسعة 2 مم، ميكروفون مدمج، تقنية AcuSense لتمييز الإنسان والمركبة.",
+  "seo_description_en": "Hikvision DS-2CD2443G2-I(2mm) 4MP indoor cube network camera with extra-wide 2 mm lens, built-in mic and AcuSense human/vehicle detection.",
+  "mpn": "DS-2CD2443G2-I",
+  "source_url": "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2443g2-i/",
+  "sources": [
+    "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2443g2-i/"
+  ],
+  "notes": "Specs left empty: no official Hikvision datasheet for this exact model could be read. Searches of assets.hikvision.com found none; hikvision.com product pages render empty through WebFetch; the only copies found were on reseller/third-party hosts (securityrussia, axilogi, videor), which are not allowed as sources. A Polish-language datasheet exists on hikvision.com (content/dam/hikvision/pl/firmware/DS-2CD2443G2-I_Datasheet_20231116-PL.pdf) but WebFetch returned it empty. Search snippets also disagreed on the 2 mm aperture (F2.25 vs F2.0), another reason not to guess."
+}

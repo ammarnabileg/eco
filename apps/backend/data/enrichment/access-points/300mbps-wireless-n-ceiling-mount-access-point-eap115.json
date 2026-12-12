@@ -1,0 +1,71 @@
+{
+  "handle": "300mbps-wireless-n-ceiling-mount-access-point-eap115",
+  "title_ar": "أكسس بوينت سقفي واي فاي N300 بسرعة 300 ميجابت TP-Link Omada EAP115",
+  "title_en": "TP-Link Omada EAP115 300Mbps Wireless N Ceiling Mount Access Point",
+  "subtitle_ar": "نقطة وصول اقتصادية للمكاتب الصغيرة تعمل بكيبل PoE وتُدار مركزياً عبر Omada",
+  "subtitle_en": "An affordable 2.4 GHz business access point powered over PoE and managed with Omada",
+  "description_ar": "TP-Link EAP115 نقطة وصول (أكسس بوينت) سقفية من سلسلة Omada للأعمال، تعمل على تردد 2.4 جيجاهرتز بمعيار Wireless N وسرعة تصل إلى 300 ميجابت في الثانية. صُممت للمكاتب الصغيرة والمحلات والعيادات والاستراحات في الكويت التي تحتاج واي فاي ثابت لعدد معقول من المستخدمين دون تكلفة عالية.\n\nتغطي حسب الشركة نحو 60 متراً مربعاً وتستوعب أكثر من 100 جهاز متصل، مع هوائيين داخليين بقوة 4 dBi. تدعم حتى 8 شبكات SSID، وشبكة ضيوف معزولة مع بوابة تسجيل دخول (Captive Portal) بالرسائل أو القسائم، وتحديد عدد المستخدمين على كل نقطة لتوزيع الحمل، وجدولة إعادة التشغيل وتشغيل الواي فاي وإيقافه.\n\nتُركّب على السقف أو الجدار بالقطع المرفقة، وتأخذ الكهرباء والإنترنت من كيبل شبكة واحد عبر منفذ Fast Ethernet يدعم PoE 802.3af، أو من محول 9 فولت منفصل. للإدارة المركزية لعدة نقاط استخدم تطبيق Omada أو وحدة التحكم Omada (OC200 أو OC300 أو البرنامج أو السحابة). لاحظ أن المنفذ بسرعة 100 ميجابت، فهي مناسبة للاستخدام الأساسي وليست للسرعات العالية.",
+  "description_en": "The TP-Link EAP115 is an Omada business ceiling access point that delivers 2.4 GHz Wireless N at up to 300 Mbps. It fits small offices, shops, clinics and guest areas that need dependable Wi-Fi at a low cost.\n\nTP-Link rates coverage at about 60 m² and more than 100 concurrent clients, using two internal 4 dBi antennas. It supports up to 8 SSIDs, an isolated guest network with captive portal login (SMS, voucher and more), per-AP client limits for load balancing, and scheduled reboots or Wi-Fi on/off.\n\nMount it on a ceiling or wall with the included kit. A single network cable on its Fast Ethernet port supplies data and 802.3af PoE power, or use a separate 9 V adapter. Manage several units with the Omada app or an Omada controller (OC200, OC300, software or cloud). The 100 Mbps port makes it a basic-use AP rather than a high-speed one.",
+  "highlights_ar": [
+    "واي فاي N على 2.4 جيجاهرتز حتى 300 ميجابت",
+    "تغطية نحو 60 م² وأكثر من 100 جهاز متصل",
+    "يعمل بكيبل PoE 802.3af أو محول 9 فولت",
+    "حتى 8 شبكات SSID وشبكة ضيوف مع Captive Portal",
+    "إدارة مركزية عبر تطبيق Omada ووحدات التحكم",
+    "تركيب سقفي أو جداري بالقطع المرفقة"
+  ],
+  "highlights_en": [
+    "2.4 GHz Wireless N up to 300 Mbps",
+    "About 60 m² coverage, 100+ clients",
+    "802.3af PoE or 9 V DC power",
+    "Up to 8 SSIDs, guest network with captive portal",
+    "Central management with Omada app and controllers",
+    "Ceiling or wall mount, kit included"
+  ],
+  "specs": {
+    "wifi_standard": "wifi4",
+    "speed_class": "N300",
+    "bands": "single",
+    "max_speed_mbps": 300,
+    "coverage_sqm": 60,
+    "max_devices": 100,
+    "mounting": "ceiling",
+    "poe_powered": true
+  },
+  "faq": [
+    {
+      "question_ar": "هل يحتاج إلى محول كهرباء؟",
+      "answer_ar": "لا إذا وصلته بسويتش أو حاقن يدعم PoE 802.3af، ويمكن أيضاً تشغيله بمحول 9 فولت.",
+      "question_en": "Does it need a power adapter?",
+      "answer_en": "Not with an 802.3af PoE switch or injector; it can also run from a 9 V adapter."
+    },
+    {
+      "question_ar": "كم جهاز يتحمل؟",
+      "answer_ar": "تذكر TP-Link أكثر من 100 جهاز متصل، والعدد الفعلي يعتمد على الاستخدام والبيئة.",
+      "question_en": "How many devices can it handle?",
+      "answer_en": "TP-Link lists 100+ concurrent clients; real capacity depends on usage and environment."
+    },
+    {
+      "question_ar": "هل يدعم 5 جيجاهرتز؟",
+      "answer_ar": "لا، يعمل على تردد 2.4 جيجاهرتز فقط.",
+      "question_en": "Does it support 5 GHz?",
+      "answer_en": "No, it is 2.4 GHz only."
+    },
+    {
+      "question_ar": "هل أحتاج وحدة تحكم؟",
+      "answer_ar": "يمكن إعداده من المتصفح أو تطبيق Omada، ووحدة التحكم مفيدة عند إدارة عدة نقاط معاً.",
+      "question_en": "Do I need a controller?",
+      "answer_en": "You can set it up from a browser or the Omada app; a controller helps when managing several APs."
+    }
+  ],
+  "seo_title_ar": "أكسس بوينت سقفي TP-Link EAP115 بسرعة 300 ميجابت",
+  "seo_title_en": "TP-Link EAP115 300Mbps Ceiling Mount Access Point",
+  "seo_description_ar": "نقطة وصول سقفية TP-Link Omada EAP115 بواي فاي N حتى 300 ميجابت، تغطية 60 م²، أكثر من 100 جهاز، تعمل بكيبل PoE وتدعم شبكة الضيوف وإدارة Omada.",
+  "seo_description_en": "TP-Link Omada EAP115 ceiling access point: 300 Mbps Wireless N, about 60 m² coverage, 100+ clients, PoE powered, guest portal and Omada management.",
+  "mpn": "EAP115",
+  "source_url": "https://www.tp-link.com/ae/business-networking/omada-wifi-ceiling-mount/eap115/",
+  "sources": [
+    "https://www.tp-link.com/ae/business-networking/omada-wifi-ceiling-mount/eap115/"
+  ],
+  "notes": "Specs from the official TP-Link UAE product page specifications. Single Fast Ethernet (100 Mbps) port. Coverage and client counts are TP-Link lab figures. Hardware version not stated in the store title; the page covers current versions."
+}

@@ -1,0 +1,89 @@
+{
+  "handle": "4-mp-acusense-built-in-mic-fixed-mini-dome-network-camera-ds-2cd2546g2-is28mmcblack",
+  "title_ar": "كاميرا ميني دوم 4 ميجا AcuSense DarkFighter بمايك 2.8 مم Hikvision DS-2CD2546G2-IS أسود",
+  "title_en": "Hikvision DS-2CD2546G2-IS(C) 4 MP AcuSense Mini Dome with Mic (2.8 mm, Black)",
+  "subtitle_ar": "ميني دوم بإضاءة منخفضة DarkFighter ومايك مدمج والتقاط الوجوه، بعدسة F1.4",
+  "subtitle_en": "Mini dome with DarkFighter low light, built-in mic and face capture through an F1.4 lens",
+  "description_ar": "كاميرا Hikvision DS-2CD2546G2-IS(C) هي ميني دوم شبكية بدقة 4 ميجابكسل (2688 × 1520) من سلسلة Pro، باللون الأسود وعدسة ثابتة 2.8 مم بزاوية أفقية 102.7 درجة. تختلف عن موديلات 2543 بعدسة أوسع فتحة F1.4 وتقنية Powered-by-DarkFighter، فتعطي صورة ملونة حتى 0.003 لوكس، وهذا مفيد في المواقف والممرات والمخازن قليلة الإضاءة.\n\nتعتمد على AcuSense لتمييز الإنسان والمركبة، مع عبور الخط والتسلل، وتدعم التقاط الوجوه. فيها ميكروفون مدمج، ومنافذ صوت وإنذار (مدخل ومخرج) لربط حساس أو صفارة.\n\nفي الظلام التام تعمل الأشعة تحت الحمراء حتى 30 متراً، وتقنية WDR بقوة 120 dB تتعامل مع الإضاءة الخلفية. الهيكل مصنف IP67 وIK08، ويعمل من -30 إلى 60 درجة مئوية.\n\nحجمها الصغير يناسب المحلات والمكاتب والشقق في الكويت. تعمل بكيبل PoE أو محول 12 فولت، وتسجل على NVR أو بطاقة microSD حتى 512 جيجابايت، مع تطبيق Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2546G2-IS(C) is a 4 MP (2688 × 1520) Pro Series mini dome in black, with a fixed 2.8 mm lens and a 102.7° horizontal view. Compared with the 2543 models it has a brighter F1.4 lens and powered-by-DarkFighter imaging, keeping colour down to 0.003 lux in dim car parks, corridors and stores.\n\nAcuSense classifies humans and vehicles with line crossing and intrusion detection, and it supports face capture. It has a built-in microphone plus audio and alarm terminals (one in, one out) for a sensor or siren.\n\nIn total darkness IR reaches up to 30 m, and 120 dB WDR handles backlight. The housing is IP67 and IK08 rated, from -30 °C to 60 °C.\n\nIts small size suits shops, offices and apartments. Power it by PoE or 12 VDC and record to an NVR or a microSD card up to 512 GB, with Hik-Connect.",
+  "highlights_ar": [
+    "4 ميجابكسل بعدسة 2.8 مم F1.4 وزاوية 102.7°",
+    "Powered-by-DarkFighter: ألوان حتى 0.003 لوكس",
+    "AcuSense مع حماية المحيط والتقاط الوجوه",
+    "مايك مدمج ومنافذ صوت وإنذار",
+    "IR حتى 30 متراً وWDR بقوة 120 dB",
+    "IP67 وIK08، PoE أو 12 فولت"
+  ],
+  "highlights_en": [
+    "4 MP, 2.8 mm F1.4 lens, 102.7° view",
+    "Powered-by-DarkFighter: colour to 0.003 lux",
+    "AcuSense with perimeter protection and face capture",
+    "Built-in mic, audio and alarm I/O",
+    "IR up to 30 m, 120 dB WDR",
+    "IP67 and IK08, PoE or 12 VDC"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "form_factor": "dome",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "102.7°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "darkfighter",
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "mic",
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, IK08",
+    "vandal_proof": false,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل الصورة ملونة في الليل؟",
+      "answer_ar": "تبقى ملونة في الإضاءة الخافتة حتى 0.003 لوكس، وفي الظلام التام تتحول إلى الأبيض والأسود بالأشعة تحت الحمراء حتى 30 متراً.",
+      "question_en": "Is the picture in colour at night?",
+      "answer_en": "It stays in colour down to 0.003 lux; in total darkness it switches to black and white with IR up to 30 m."
+    },
+    {
+      "question_ar": "هل تلتقط الوجوه؟",
+      "answer_ar": "نعم، النشرة الرسمية تذكر دعم التقاط الوجوه إلى جانب تمييز الإنسان والمركبة.",
+      "question_en": "Does it capture faces?",
+      "answer_en": "Yes, the official sheet lists face capture alongside human/vehicle classification."
+    },
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "نعم، فيها ميكروفون مدمج، ويمكن أيضاً توصيل مصدر صوت خارجي أو سماعة عبر منافذ الصوت.",
+      "question_en": "Does it record audio?",
+      "answer_en": "Yes, it has a built-in mic, and audio in/out terminals for an external source or speaker."
+    },
+    {
+      "question_ar": "هل تعمل بدون جهاز تسجيل؟",
+      "answer_ar": "نعم، تسجل على بطاقة microSD حتى 512 جيجابايت وتعمل مع Hik-Connect، والـ NVR أفضل لعدة كاميرات.",
+      "question_en": "Does it work without a recorder?",
+      "answer_en": "Yes, on a microSD card up to 512 GB with Hik-Connect; an NVR is better for several cameras."
+    }
+  ],
+  "seo_title_ar": "ميني دوم 4 ميجا DarkFighter هيكفيجن DS-2CD2546G2-IS",
+  "seo_title_en": "Hikvision DS-2CD2546G2-IS 4MP DarkFighter Mini Dome",
+  "seo_description_ar": "كاميرا ميني دوم 4 ميجا من Hikvision بتقنية DarkFighter وعدسة F1.4، مايك مدمج، التقاط الوجوه، IR حتى 30 م، IP67، تعمل بكيبل PoE أو 12 فولت.",
+  "seo_description_en": "Hikvision DS-2CD2546G2-IS(C) 4MP mini dome: DarkFighter low light, F1.4 lens, built-in mic, face capture, IR up to 30 m, IP67 and PoE power.",
+  "mpn": "DS-2CD2546G2-IS",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000059009/DS-2CD2546G2-IWS-C_Datasheet_V5.5.115_20230217.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000059009/DS-2CD2546G2-IWS-C_Datasheet_V5.5.115_20230217.pdf"
+  ],
+  "notes": "Family datasheet DS-2CD2546G2-I(WS) (C), V5.5.115, 2023-02-17; lists DS-2CD2546G2-IS (2.8/4 mm) and IS (2.8 mm)(Black). -IS and 2.8 mm values used. IK08 only, so vandal_proof=false. A European distributor lists this model as discontinued; Hikvision's own status was not confirmed, check availability."
+}

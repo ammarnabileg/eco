@@ -1,0 +1,86 @@
+{
+  "handle": "3mp-ir-mini-dome-network-camera",
+  "title_ar": "كاميرا مراقبة دوم صغيرة 3 ميجا بأشعة IR وصوت ثنائي TP-Link VIGI C230I Mini",
+  "title_en": "TP-Link VIGI C230I Mini 3 MP IR Mini Dome Network Camera (2.8 mm)",
+  "subtitle_ar": "كاميرا داخلية صغيرة بعدسة 2.8 مم واسعة، رؤية ليلية 30 متراً وصوت في الاتجاهين",
+  "subtitle_en": "Compact indoor dome with a wide 2.8 mm lens, 30 m night vision and two-way audio",
+  "description_ar": "كاميرا TP-Link VIGI C230I Mini كاميرا دوم شبكية صغيرة الحجم (114 × 114 × 58 مم) بدقة 3 ميجابكسل (2304 × 1296)، مصممة للأماكن الضيقة التي تحتاج زاوية واسعة: الممرات والمصاعد والمخازن الصغيرة والبقالات وكاونترات المحاسبة. عدستها الثابتة 2.8 مم تعطي زاوية أفقية 106.9°.\n\nفيها ميكروفون وسماعة مدمجان، فيمكن الاستماع والتحدث مع الموجودين، وتطلق تحذيراً صوتياً عند وقوع حدث. تميّز الإنسان والمركبة، وتدعم عبور الخط ودخول المنطقة والخروج منها واكتشاف الأغراض المتروكة أو المنقولة. وضع الممر يقلب الصورة إلى 9:16 لمراقبة الممرات الطويلة.\n\nفي الظلام تعمل أشعة IR بمدى 30 متراً. غطاؤها مقاوم للتخريب بمعيار IK08، وهي مخصصة للاستخدام الداخلي (لا يوجد تصنيف IP للماء والغبار).\n\nتعمل بكيبل PoE (802.3af/at) أو محول 12 فولت، وتسجل على بطاقة microSD حتى 256 جيجابايت أو على جهاز VIGI NVR، وتُدار من تطبيق VIGI أو برنامج VIGI Security Manager. ضغط H.265+ يوفر مساحة التخزين.",
+  "description_en": "The TP-Link VIGI C230I Mini is a compact (114 × 114 × 58 mm) 3 MP (2304 × 1296) dome network camera for tight spaces that need a wide view: corridors, lifts, small stockrooms, grocery stores and checkout counters. Its fixed 2.8 mm lens covers 106.9° horizontally.\n\nA built-in microphone and speaker allow listening and talking back, and it can sound an audible warning on events. It classifies humans and vehicles and supports line crossing, region entry/exit, and abandoned or removed object detection. Corridor mode flips the image to 9:16 for long, narrow areas.\n\nIR covers 30 m in darkness. The dome is IK08 vandal resistant and intended for indoor use (no IP water/dust rating).\n\nPower by PoE (802.3af/at) or 12 VDC; record to microSD up to 256 GB or a VIGI NVR, and manage via the VIGI app or VIGI Security Manager. H.265+ saves storage.",
+  "highlights_ar": [
+    "دقة 3 ميجابكسل (2304 × 1296) وعدسة 2.8 مم بزاوية 106.9°",
+    "ميكروفون وسماعة مدمجان للصوت الثنائي",
+    "تمييز الإنسان والمركبة وعبور الخط واكتشاف الأغراض",
+    "رؤية ليلية IR حتى 30 متراً",
+    "غطاء مقاوم للتخريب IK08 وحجم صغير",
+    "PoE أو 12 فولت، وmicroSD حتى 256 جيجابايت"
+  ],
+  "highlights_en": [
+    "3 MP (2304 × 1296), 2.8 mm lens, 106.9° view",
+    "Built-in mic and speaker for two-way audio",
+    "Human/vehicle classification, line crossing, object detection",
+    "IR night vision up to 30 m",
+    "Compact IK08 vandal-resistant dome",
+    "PoE or 12 VDC, microSD up to 256 GB"
+  ],
+  "specs": {
+    "resolution_mp": 3,
+    "form_factor": "dome",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "106.9°",
+    "night_technologies": [
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter"
+    ],
+    "audio": "two_way",
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 256 GB",
+    "protection": "IK08",
+    "vandal_proof": true,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل تصلح للخارج؟",
+      "answer_ar": "هي مصممة للداخل، فلا يوجد لها تصنيف IP للماء والغبار، لكن غطاءها مقاوم للتخريب IK08.",
+      "question_en": "Can it go outdoors?",
+      "answer_en": "It is designed for indoor use with no IP water/dust rating, though the dome is IK08 vandal resistant."
+    },
+    {
+      "question_ar": "هل تعمل بدون NVR؟",
+      "answer_ar": "نعم، تسجل على بطاقة microSD حتى 256 جيجابايت وتُشاهد من تطبيق VIGI، ويمكن ربطها بـ VIGI NVR.",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Yes, it records to microSD up to 256 GB and is viewed in the VIGI app; a VIGI NVR is optional."
+    },
+    {
+      "question_ar": "هل يمكنني التحدث عبرها؟",
+      "answer_ar": "نعم، فيها ميكروفون وسماعة مدمجان للصوت في الاتجاهين.",
+      "question_en": "Can I talk through it?",
+      "answer_en": "Yes, it has a built-in microphone and speaker for two-way audio."
+    },
+    {
+      "question_ar": "كم مدى الرؤية الليلية؟",
+      "answer_ar": "حتى 30 متراً بالأشعة تحت الحمراء، والصورة الليلية بالأبيض والأسود.",
+      "question_en": "Night range?",
+      "answer_en": "Up to 30 m with IR, in black and white."
+    }
+  ],
+  "seo_title_ar": "كاميرا TP-Link VIGI C230I Mini دوم 3 ميجا",
+  "seo_title_en": "TP-Link VIGI C230I Mini 3MP IR Mini Dome Camera",
+  "seo_description_ar": "كاميرا VIGI C230I Mini من TP-Link بدقة 3 ميجا وعدسة 2.8 مم، صوت ثنائي، تمييز الإنسان والمركبة، IR حتى 30 متراً، PoE وmicroSD حتى 256 جيجا.",
+  "seo_description_en": "TP-Link VIGI C230I Mini 3MP indoor dome: 2.8 mm wide lens, two-way audio, human/vehicle detection, 30 m IR, PoE and microSD up to 256 GB. IK08.",
+  "mpn": "VIGI C230I Mini",
+  "source_url": "https://www.tp-link.com/ae/business-networking/vigi-network-camera/vigi-c230i-mini/",
+  "sources": [
+    "https://www.tp-link.com/ae/business-networking/vigi-network-camera/vigi-c230i-mini/"
+  ],
+  "notes": "Specs from the official TP-Link UAE product page. WDR is DWDR (digital) with no dB figure, so wdr_db omitted. active_deterrence omitted: page lists 'Audible Warning' as an alarm linkage via the built-in speaker but no light deterrent; not claiming full active deterrence. No IP rating is listed, only IK08; treated as indoor. Store SKU 'VIGI C230I Mini(2.8mm)' matches."
+}

@@ -1,0 +1,80 @@
+{
+  "handle": "2-mp-acusense-varifocal-dome-network-camera-ds-2cd2726g2-izs28-12mmc",
+  "title_ar": "كاميرا مراقبة دوم 2 ميجا زووم بمحرك 2.8-12 مم DarkFighter Hikvision DS-2CD2726G2-IZS",
+  "title_en": "Hikvision DS-2CD2726G2-IZS 2 MP AcuSense Motorized Varifocal Dome (2.8-12 mm)",
+  "subtitle_ar": "عدسة زووم بمحرك تضبطها من الجوال أو المتصفح، صورة ملونة حتى 0.002 لوكس وأشعة IR حتى 40 متراً",
+  "subtitle_en": "Motorized zoom lens set remotely, colour down to 0.002 lux and IR up to 40 m",
+  "description_ar": "Hikvision DS-2CD2726G2-IZS كاميرا دوم شبكية (IP) بدقة 2 ميجابكسل (1920 × 1080) بعدسة متغيرة بمحرك من 2.8 إلى 12 مم. تتغير الزاوية الأفقية من 113 درجة للمنظر الواسع إلى 31 درجة للتقريب، وتضبط الزووم والتركيز عن بُعد دون صعود السلم. هذا يجعلها مناسبة لمواقف السيارات وبوابات الفلل وساحات المستودعات والمداخل البعيدة.\n\nبتقنية DarkFighter وفتحة F1.4 تبقى الصورة ملونة حتى 0.002 لوكس، وفي الظلام التام تعمل الأشعة تحت الحمراء حتى 40 متراً. وWDR الحقيقي بقوة 120 dB يعالج الإضاءة الخلفية القوية.\n\nتقنية AcuSense تميّز الإنسان والمركبة، مع عبور الخط والتسلل ودخول المنطقة والخروج منها والتقاط الوجوه. فيها منفذ صوت (دخل وخرج) ومنفذ إنذار (دخل وخرج)، لكن بدون ميكروفون مدمج.\n\nالهيكل معدني مصنف IP66 وIK10، ويعمل من -30 إلى 60 درجة. تعمل بكيبل PoE أو 12 فولت، وتسجل على microSD حتى 256 جيجابايت أو على NVR، وتُشاهد عبر Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2726G2-IZS is a 2 MP (1920 × 1080) dome network camera with a 2.8-12 mm motorized varifocal lens. The horizontal view runs from 113° wide to 31° zoomed, and zoom and focus are set remotely, with no ladder needed. That makes it a good fit for car parks, villa gates, warehouse yards and distant entrances.\n\nPowered-by-DarkFighter with an F1.4 lens keeps colour down to 0.002 lux, and IR reaches 40 m in total darkness. 120 dB true WDR handles strong backlight.\n\nAcuSense classifies humans and vehicles, with line crossing, intrusion, region entrance/exit and face capture. It has audio in/out and alarm in/out terminals, but no built-in microphone.\n\nThe metal housing is IP66 and IK10 rated and runs from -30 °C to 60 °C. Power by PoE or 12 VDC, record to microSD up to 256 GB or an NVR, and view on Hik-Connect.",
+  "highlights_ar": [
+    "عدسة زووم بمحرك 2.8-12 مم، زاوية من 113° إلى 31°",
+    "DarkFighter: صورة ملونة حتى 0.002 لوكس",
+    "أشعة IR حتى 40 متراً",
+    "AcuSense مع حماية المحيط والتقاط الوجوه",
+    "هيكل معدني IP66 ومقاوم للتخريب IK10",
+    "منافذ صوت وإنذار، وmicroSD حتى 256 جيجابايت"
+  ],
+  "highlights_en": [
+    "2.8-12 mm motorized zoom, 113° to 31° view",
+    "DarkFighter colour to 0.002 lux",
+    "IR up to 40 m",
+    "AcuSense perimeter protection and face capture",
+    "Metal IP66 housing, IK10 vandal resistant",
+    "Audio and alarm I/O, microSD up to 256 GB"
+  ],
+  "specs": {
+    "resolution_mp": 2,
+    "form_factor": "dome",
+    "lens_type": "varifocal_motorized",
+    "focal_length": "2.8-12 mm",
+    "field_of_view": "113° to 31°",
+    "wdr_db": 120,
+    "night_technologies": ["darkfighter", "ir"],
+    "night_range_m": 40,
+    "ai_features": ["human_vehicle", "perimeter", "face"],
+    "audio": "none",
+    "active_deterrence": false,
+    "power": ["poe", "12v_dc"],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 256 GB",
+    "protection": "IP66",
+    "vandal_proof": true,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "ما فائدة العدسة بمحرك؟",
+      "answer_ar": "تضبط الزووم من 2.8 إلى 12 مم والتركيز من التطبيق أو المتصفح بعد التركيب، فتختار بين منظر واسع 113° أو تقريب 31° دون فك الكاميرا.",
+      "question_en": "Why a motorized lens?",
+      "answer_en": "You set zoom (2.8-12 mm) and focus from the app or browser after installation, choosing between a 113° wide view and a 31° close view without touching the camera."
+    },
+    {
+      "question_ar": "كم مدى الرؤية الليلية؟",
+      "answer_ar": "حتى 40 متراً بالأشعة تحت الحمراء، والصورة ملونة في الإضاءة الخافتة حتى 0.002 لوكس.",
+      "question_en": "What is the night range?",
+      "answer_en": "IR up to 40 m, with colour in dim light down to 0.002 lux."
+    },
+    {
+      "question_ar": "هل فيها ميكروفون؟",
+      "answer_ar": "لا يوجد ميكروفون مدمج، لكن يمكن توصيل ميكروفون خارجي بمنفذ دخل الصوت.",
+      "question_en": "Does it have a microphone?",
+      "answer_en": "No built-in mic, but an external mic can be connected to the audio-in port."
+    },
+    {
+      "question_ar": "هل تحتاج إلى محول كهرباء؟",
+      "answer_ar": "لا مع سويتش أو NVR يدعم PoE (802.3af). وتقبل أيضاً 12 فولت DC.",
+      "question_en": "Do I need a power adapter?",
+      "answer_en": "Not with an 802.3af PoE switch or NVR. It also accepts 12 VDC."
+    }
+  ],
+  "seo_title_ar": "كاميرا دوم زووم 2 ميجا Hikvision DS-2CD2726G2-IZS",
+  "seo_title_en": "Hikvision DS-2CD2726G2-IZS 2MP Varifocal Dome 2.8-12mm",
+  "seo_description_ar": "كاميرا دوم 2 ميجا من Hikvision بعدسة زووم بمحرك 2.8-12 مم، DarkFighter، أشعة IR حتى 40 م، AcuSense، هيكل معدني IP66 وIK10، PoE.",
+  "seo_description_en": "Hikvision DS-2CD2726G2-IZS 2MP dome with 2.8-12 mm motorized zoom, DarkFighter, 40 m IR, AcuSense, audio/alarm I/O, IP66 and IK10, PoE.",
+  "mpn": "DS-2CD2726G2-IZS",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000059134/DS-2CD2726G2-IZS-D_Datasheet_V5.7.0_20220607.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000059134/DS-2CD2726G2-IZS-D_Datasheet_V5.7.0_20220607.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2726G2-IZS datasheet V5.7.0 dated 2022-06-07 (file name refers to the (D) hardware version). The store item is the (C) version; no separate (C) datasheet was found. optical_zoom left out: the sheet gives 2.8-12 mm but no zoom factor. No built-in mic (audio terminals only), so audio is 'none'. Sheet states no specific anti-corrosion protection."
+}

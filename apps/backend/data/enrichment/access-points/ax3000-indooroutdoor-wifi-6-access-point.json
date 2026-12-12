@@ -1,0 +1,72 @@
+{
+  "handle": "ax3000-indooroutdoor-wifi-6-access-point",
+  "title_ar": "أكسس بوينت خارجي وداخلي واي فاي 6 AX3000 TP-Link Omada EAP650-Outdoor",
+  "title_en": "TP-Link Omada EAP650-Outdoor AX3000 Indoor/Outdoor Wi-Fi 6 Access Point",
+  "subtitle_ar": "واي فاي 6 AX3000 للمساحات المفتوحة بهوائيات ذكية ومضخم إشارة ويتحمل حتى 70 درجة",
+  "subtitle_en": "AX3000 Wi-Fi 6 for open areas with smart antennas, high-power amplifier and a 70 °C rating",
+  "description_ar": "TP-Link EAP650-Outdoor نقطة وصول بمعيار واي فاي 6 وفئة AX3000 للاستخدام الخارجي والداخلي. موجهة للمساحات الواسعة مثل ساحات الفلل والحدائق والمسابح والمزارع والمواقف والملاعب والمخازن المفتوحة، حيث تحتاج إشارة قوية لعدد كبير من الأجهزة.\n\nتستخدم مضخم إشارة عالي القدرة وهوائيات TP-Link الذكية (Smart Antenna) باستقطاب أفقي وعمودي لتقليل التداخل وزيادة المدى، مع OFDMA وMU-MIMO و1024-QAM، وتذكر TP-Link أنها تستوعب أكثر من 250 جهازاً. تدعم Omada Mesh لربط النقاط لاسلكياً والتنقل السلس وشبكة الضيوف وتشفير WPA3.\n\nهيكلها مقاوم للطقس ويعمل من -30 حتى 70 درجة مئوية. تعمل عبر منفذ جيجابت بكيبل PoE 802.3at أو Passive PoE 48 فولت، ومحول Passive PoE مرفق مع قطع التركيب على العمود أو الجدار. تُدار من تطبيق Omada أو وحدات التحكم Omada بما فيها السحابية؛ والإعداد بدون لمس يتطلب وحدة التحكم السحابية ولا يدعمه الإصدار V1.0.",
+  "description_en": "The TP-Link EAP650-Outdoor is an AX3000 Wi-Fi 6 access point for outdoor and indoor use. It targets large open areas such as villa yards, gardens, pools, farms, car parks, sports grounds and open warehouses where many devices need a strong signal.\n\nA high-power amplifier and TP-Link Smart Antennas with horizontal and vertical polarisation cut interference and extend range, alongside OFDMA, MU-MIMO and 1024-QAM; TP-Link rates it for 250+ clients. Omada Mesh, seamless roaming, guest networks and WPA3 are supported.\n\nThe weatherproof housing operates from -30 °C to 70 °C. Power it over the Gigabit port with 802.3at PoE or 48 V passive PoE; a passive PoE adapter and pole/wall kit are included. Manage it with the Omada app or any Omada controller including the cloud; zero-touch provisioning needs the cloud controller and is not supported on V1.0.",
+  "highlights_ar": [
+    "واي فاي 6 AX3000 للداخل والخارج",
+    "هوائيات ذكية ومضخم إشارة عالي القدرة",
+    "أكثر من 250 جهاز حسب TP-Link",
+    "يعمل من -30 حتى 70 °م",
+    "PoE 802.3at أو Passive PoE مع محول مرفق",
+    "Omada Mesh والتنقل السلس"
+  ],
+  "highlights_en": [
+    "AX3000 Wi-Fi 6, indoor and outdoor",
+    "Smart antennas and high-power amplifier",
+    "250+ clients (TP-Link rating)",
+    "Operates from -30 °C to 70 °C",
+    "802.3at or passive PoE, adapter included",
+    "Omada Mesh and seamless roaming"
+  ],
+  "specs": {
+    "wifi_standard": "wifi6",
+    "speed_class": "AX3000",
+    "bands": "dual",
+    "mesh": [
+      "omada"
+    ],
+    "max_devices": 250,
+    "mounting": "outdoor",
+    "poe_powered": true
+  },
+  "faq": [
+    {
+      "question_ar": "هل تتحمل حرارة الصيف؟",
+      "answer_ar": "تعمل حتى 70 درجة مئوية حسب مواصفات TP-Link، بهيكل مقاوم للطقس.",
+      "question_en": "Can it handle summer heat?",
+      "answer_en": "TP-Link rates it to operate up to 70 °C in a weatherproof housing."
+    },
+    {
+      "question_ar": "كيف أشغلها؟",
+      "answer_ar": "بكيبل شبكة من سويتش PoE 802.3at أو عبر محول Passive PoE المرفق.",
+      "question_en": "How is it powered?",
+      "answer_en": "By a network cable from an 802.3at PoE switch or the included passive PoE adapter."
+    },
+    {
+      "question_ar": "هل تناسب تغطية حوش فيلا كبير؟",
+      "answer_ar": "نعم، صُممت للمساحات المفتوحة ويمكن إضافة نقاط أخرى بربط Omada Mesh.",
+      "question_en": "Is it suitable for a large villa yard?",
+      "answer_en": "Yes, it is built for open areas, and more units can be added with Omada Mesh."
+    },
+    {
+      "question_ar": "هل يمكن إدارتها من الجوال؟",
+      "answer_ar": "نعم، عبر تطبيق Omada أو وحدة تحكم Omada السحابية.",
+      "question_en": "Can I manage it from my phone?",
+      "answer_en": "Yes, with the Omada app or the Omada cloud controller."
+    }
+  ],
+  "seo_title_ar": "أكسس بوينت خارجي TP-Link EAP650-Outdoor AX3000",
+  "seo_title_en": "TP-Link EAP650-Outdoor AX3000 Wi-Fi 6 Outdoor AP",
+  "seo_description_ar": "نقطة وصول خارجية TP-Link EAP650-Outdoor بواي فاي 6 AX3000، هوائيات ذكية، أكثر من 250 جهاز، تعمل حتى 70 درجة، PoE ومحول مرفق، Omada Mesh.",
+  "seo_description_en": "TP-Link EAP650-Outdoor AX3000 Wi-Fi 6 outdoor access point: smart antennas, 250+ clients, -30 to 70 °C, 802.3at or passive PoE, Omada Mesh.",
+  "mpn": "EAP650-Outdoor",
+  "source_url": "https://www.tp-link.com/ae/business-networking/omada-wifi-outdoor/eap650-outdoor/",
+  "sources": [
+    "https://www.tp-link.com/ae/business-networking/omada-wifi-outdoor/eap650-outdoor/"
+  ],
+  "notes": "Store title and input have no model number; matched to EAP650-Outdoor because it is the TP-Link product officially named \"AX3000 Indoor/Outdoor WiFi 6 Access Point\". Please confirm against stock. The official page is inconsistent on ingress rating (overview says IP67, spec table says IP68), so no IP rating is stated in the copy. Spec table signal rates list 802.11ax up to 1201 Mbps, which does not add up to the AX3000 class, so max_speed_mbps is left out. No m² coverage figure."
+}

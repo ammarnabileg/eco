@@ -1,0 +1,66 @@
+{
+  "handle": "usb-type-c-7-in-1-hub-uh7020c",
+  "title_ar": "موزع USB-C سباعي مع قارئ SD وmicroSD وHDMI 4K وشحن 100 واط TP-Link UH7020C",
+  "title_en": "TP-Link UH7020C USB Type-C 7-in-1 Hub (SD/microSD, 4K HDMI, 100W PD)",
+  "subtitle_ar": "قارئ بطاقات SD وmicroSD حتى 200 ميجابايت/ث مع شاشة 4K وثلاثة منافذ USB",
+  "subtitle_en": "SD and microSD reader up to 200 MB/s plus 4K HDMI and three USB ports",
+  "description_ar": "TP-Link UH7020C موزع USB-C سبعة في واحد مناسب للمصورين وصناع المحتوى ومن ينقل الصور والفيديو من الكاميرا أو الدرون. فيه قارئ بطاقات SD وقارئ microSD بمعيار UHS-I، وتذكر TP-Link سرعة قراءة تصل إلى 200 ميجابايت في الثانية مع الأجهزة المتوافقة، ويمكن القراءة والكتابة على البطاقتين في الوقت نفسه.\n\nيضم أيضاً منفذ HDMI بدقة 4K عند 60 هرتز لتوصيل شاشة أو تلفزيون، ومنفذ شحن Power Delivery يمرر حتى 100 واط للابتوب، ومنفذ USB-C ومنفذي USB-A للبيانات بسرعة 5 جيجابت. هيكله من الألمنيوم بكيبل مضفر طوله 180 ملم.\n\nيعمل بالتوصيل المباشر على macOS وWindows 11/10/8.1/8/7 وLinux وiPadOS وiOS وAndroid وChrome OS ومع Nintendo. لا يحتوي منفذ إنترنت سلكي؛ إذا كنت تحتاجه فاختر UH9120C. لإخراج الصورة يجب أن يدعم منفذ USB-C في جهازك الفيديو، والسرعات الفعلية تعتمد على الجهاز والبطاقة.",
+  "description_en": "The TP-Link UH7020C is a 7-in-1 USB-C hub aimed at photographers, creators and anyone offloading camera or drone footage. It has SD and microSD UHS-I readers; TP-Link quotes reads up to 200 MB/s with compatible devices and simultaneous read/write on both cards.\n\nIt also offers HDMI at 4K 60 Hz for a monitor or TV, a Power Delivery input passing up to 100 W to the laptop, and one USB-C plus two USB-A data ports at 5 Gbps. Aluminium case with a 180 mm braided cable.\n\nIt is plug-and-play on macOS, Windows 11/10/8.1/8/7, Linux, iPadOS, iOS, Android, Chrome OS and Nintendo. There is no Ethernet port; choose the UH9120C if you need one. Video requires a USB-C port that carries video, and real speeds depend on the device and card.",
+  "highlights_ar": [
+    "قارئ SD وmicroSD بمعيار UHS-I حتى 200 ميجابايت/ث",
+    "HDMI بدقة 4K عند 60 هرتز",
+    "شحن PD حتى 100 واط",
+    "منفذ USB-C ومنفذا USB-A بسرعة 5 جيجابت",
+    "هيكل ألمنيوم وكيبل مضفر"
+  ],
+  "highlights_en": [
+    "SD and microSD UHS-I readers up to 200 MB/s",
+    "HDMI up to 4K 60 Hz",
+    "Up to 100 W PD pass-through",
+    "1 USB-C + 2 USB-A at 5 Gbps",
+    "Aluminium case, braided cable"
+  ],
+  "specs": {
+    "connector": "usb_c",
+    "ports_count": 7,
+    "ports": [
+      "hdmi",
+      "sd",
+      "usb_a",
+      "usb_c",
+      "pd"
+    ],
+    "max_video": "4K@60Hz",
+    "pd_watts": 100
+  },
+  "faq": [
+    {
+      "question_ar": "هل يقرأ بطاقة الكاميرا وبطاقة الجوال معاً؟",
+      "answer_ar": "نعم، فيه منفذ SD ومنفذ microSD ويدعم القراءة والكتابة عليهما في الوقت نفسه.",
+      "question_en": "Can it read a camera card and a phone card together?",
+      "answer_en": "Yes, it has SD and microSD slots with simultaneous read/write."
+    },
+    {
+      "question_ar": "هل فيه منفذ إنترنت؟",
+      "answer_ar": "لا، لمنفذ إنترنت جيجابت مع قارئ بطاقات اختر UH9120C.",
+      "question_en": "Does it have Ethernet?",
+      "answer_en": "No; for Gigabit Ethernet plus card readers choose the UH9120C."
+    },
+    {
+      "question_ar": "ما سرعة قارئ البطاقات؟",
+      "answer_ar": "حتى 200 ميجابايت/ث مع البطاقات والأجهزة المتوافقة، حسب TP-Link.",
+      "question_en": "How fast is the card reader?",
+      "answer_en": "Up to 200 MB/s with compatible cards and devices, per TP-Link."
+    }
+  ],
+  "seo_title_ar": "موزع USB-C سباعي TP-Link UH7020C مع قارئ SD",
+  "seo_title_en": "TP-Link UH7020C USB-C 7-in-1 Hub, SD Reader, 4K HDMI",
+  "seo_description_ar": "موزع TP-Link UH7020C سبعة في واحد: قارئ SD وmicroSD حتى 200 ميجابايت/ث، HDMI بدقة 4K عند 60 هرتز، شحن PD حتى 100 واط، وثلاثة منافذ USB.",
+  "seo_description_en": "TP-Link UH7020C USB-C 7-in-1 hub: SD and microSD readers up to 200 MB/s, 4K 60 Hz HDMI, 100 W Power Delivery and three 5 Gbps USB ports.",
+  "mpn": "UH7020C",
+  "source_url": "https://www.tp-link.com/ae/home-networking/usb-c-hub-and-converter/uh7020c/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/usb-c-hub-and-converter/uh7020c/"
+  ],
+  "notes": "Specs from the official TP-Link UAE page. 200 MB/s card speed is TP-Link's figure and requires compatible devices (beyond standard UHS-I 104 MB/s)."
+}

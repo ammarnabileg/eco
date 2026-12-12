@@ -1,0 +1,78 @@
+{
+  "handle": "4-mp-acusense-fixed-cube-network-camera-ds-2cd2446g2-i2mmc",
+  "title_ar": "كاميرا مراقبة مكعب داخلية 4 ميجا بزاوية واسعة 128° وصوت ثنائي عدسة 2 مم Hikvision DS-2CD2446G2-I",
+  "title_en": "Hikvision DS-2CD2446G2-I 4 MP AcuSense Cube Camera, Two-Way Audio, Ultra-Wide 2 mm",
+  "subtitle_ar": "عدسة 2 مم تغطي الغرفة كاملة بزاوية 128.4°، مع ميكروفون وسماعة وحساس حرارة PIR",
+  "subtitle_en": "A 2 mm lens covers a whole room at 128.4°, with mic, speaker and a PIR body-heat sensor",
+  "description_ar": "Hikvision DS-2CD2446G2-I(2mm)(C) كاميرا مكعب شبكية (IP) داخلية بدقة 4 ميجابكسل (2688 × 1520). ما يميز هذه النسخة هو العدسة 2 مم بزاوية أفقية 128.4 درجة، فتغطي غرفة أو صالة أو محلاً صغيراً من زاوية واحدة تقريباً دون نقاط عمياء كبيرة، وهي مناسبة لمراقبة الأطفال أو العمالة المنزلية أو كاونتر المحل.\n\nفيها ميكروفون مدمج وسماعة بقدرة 1 واط للتحدث عبر التطبيق، وحساس PIR يكتشف حرارة جسم الإنسان حتى 8 أمتار ليقلل الإنذارات الكاذبة. تقنية AcuSense تميّز الإنسان والمركبة، وتدعم عبور الخط والتسلل ودخول المنطقة والخروج منها والتقاط الوجوه.\n\nالأشعة تحت الحمراء تعمل حتى 10 أمتار في الظلام، وWDR بقوة 120 dB يوازن الصورة أمام النوافذ.\n\nتعمل بكيبل PoE أو محول 12 فولت، وتسجل على microSD حتى 512 جيجابايت أو على NVR من Hikvision، وتُشاهد عبر Hik-Connect. هيكلها بلاستيكي وحرارة تشغيلها من -10 إلى 40 درجة، أي للداخل فقط.",
+  "description_en": "The Hikvision DS-2CD2446G2-I(2mm)(C) is an indoor 4 MP (2688 × 1520) cube network camera. What sets this version apart is the 2 mm lens with a 128.4° horizontal view, so one camera can cover most of a room, living area or small shop with few blind spots. It suits watching children, home staff or a shop counter.\n\nA built-in microphone and 1 W speaker let you talk through the app, and a PIR sensor detects body heat up to 8 m to cut false alarms. AcuSense classifies humans and vehicles, with line crossing, intrusion, region entrance/exit and face capture.\n\nIR reaches 10 m in the dark and 120 dB WDR balances bright windows.\n\nPower it by PoE or 12 VDC, record to microSD up to 512 GB or a Hikvision NVR, and view on Hik-Connect. The body is plastic and rated -10 °C to 40 °C, so it is for indoor use only.",
+  "highlights_ar": [
+    "دقة 4 ميجابكسل بعدسة 2 مم وزاوية أفقية 128.4°",
+    "صوت ثنائي: ميكروفون مدمج وسماعة 1 واط",
+    "حساس PIR لحرارة الجسم حتى 8 أمتار",
+    "AcuSense مع عبور الخط والتسلل والتقاط الوجوه",
+    "أشعة IR حتى 10 أمتار وWDR بقوة 120 dB",
+    "PoE أو 12 فولت، وmicroSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "4 MP, 2 mm lens, 128.4° horizontal view",
+    "Two-way audio: built-in mic and 1 W speaker",
+    "PIR body-heat sensor up to 8 m",
+    "AcuSense line crossing, intrusion and face capture",
+    "IR up to 10 m, 120 dB WDR",
+    "PoE or 12 VDC, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "form_factor": "cube",
+    "lens_type": "fixed",
+    "focal_length": "2 mm",
+    "field_of_view": "128.4°",
+    "wdr_db": 120,
+    "night_technologies": ["darkfighter", "ir"],
+    "night_range_m": 10,
+    "ai_features": ["human_vehicle", "perimeter", "face"],
+    "audio": "two_way",
+    "active_deterrence": false,
+    "power": ["poe", "12v_dc"],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "operating_temperature": "-10 °C to 40 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "ما الفرق بين عدسة 2 مم و2.8 مم؟",
+      "answer_ar": "عدسة 2 مم أوسع: 128.4° أفقياً مقابل 102.7° لعدسة 2.8 مم، فتغطي مساحة أكبر لكن الأشياء البعيدة تظهر أصغر.",
+      "question_en": "What is the difference between the 2 mm and 2.8 mm lens?",
+      "answer_en": "The 2 mm lens is wider: 128.4° versus 102.7° for 2.8 mm. It covers more area but distant objects look smaller."
+    },
+    {
+      "question_ar": "هل أستطيع التحدث من خلالها؟",
+      "answer_ar": "نعم، فيها ميكروفون وسماعة 1 واط، وتتكلم وتسمع عبر تطبيق Hik-Connect.",
+      "question_en": "Can I talk through it?",
+      "answer_en": "Yes. It has a mic and a 1 W speaker for two-way audio in Hik-Connect."
+    },
+    {
+      "question_ar": "هل تصلح للخارج؟",
+      "answer_ar": "لا، هي داخلية بهيكل بلاستيكي وحرارة تشغيل من -10 إلى 40 درجة.",
+      "question_en": "Is it suitable outdoors?",
+      "answer_en": "No. It is an indoor camera with a plastic body rated -10 °C to 40 °C."
+    },
+    {
+      "question_ar": "كم مدى الرؤية الليلية؟",
+      "answer_ar": "حتى 10 أمتار بالأشعة تحت الحمراء، وهو كافٍ لغرفة عادية.",
+      "question_en": "What is the night range?",
+      "answer_en": "Up to 10 m with IR, enough for a typical room."
+    }
+  ],
+  "seo_title_ar": "كاميرا مكعب 4 ميجا عدسة 2 مم Hikvision DS-2CD2446G2-I",
+  "seo_title_en": "Hikvision DS-2CD2446G2-I 4MP Cube Camera 2mm Two-Way Audio",
+  "seo_description_ar": "كاميرا مكعب داخلية 4 ميجا من Hikvision بعدسة 2 مم وزاوية 128°، صوت ثنائي، حساس PIR، AcuSense، أشعة IR حتى 10 م، PoE وmicroSD.",
+  "seo_description_en": "Hikvision DS-2CD2446G2-I indoor 4MP cube with ultra-wide 2 mm lens (128.4°), two-way audio, PIR sensor, AcuSense, 10 m IR, PoE and microSD.",
+  "mpn": "DS-2CD2446G2-I",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000059207/DS-2CD2446G2-I-C_Datasheet_20231116.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000059207/DS-2CD2446G2-I-C_Datasheet_20231116.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2446G2-I(C) datasheet dated 2023-11-16; the store variant DS-2CD2446G2-I(2mm)(C) is listed there. FOV 128.4° is for 2 mm. The sheet headlines powered-by-DarkFighter, but the 2 mm lens is F2.25 with colour min. illumination 0.008 lux (vs 0.003 lux at F1.4 for 2.8/4 mm), so low-light performance is weaker on this variant; copy avoids DarkFighter claims. Indoor: no IP rating."
+}

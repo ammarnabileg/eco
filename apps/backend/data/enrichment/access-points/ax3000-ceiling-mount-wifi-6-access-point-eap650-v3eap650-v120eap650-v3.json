@@ -1,0 +1,66 @@
+{
+  "handle": "ax3000-ceiling-mount-wifi-6-access-point-eap650-v3eap650-v120eap650-v3",
+  "title_ar": "أكسس بوينت سقفي واي فاي 6 AX3000 بقناة 160 ميجاهرتز TP-Link Omada EAP650",
+  "title_en": "TP-Link Omada EAP650 AX3000 Ceiling Mount Wi-Fi 6 Access Point",
+  "subtitle_ar": "حتى 2402 ميجابت على 5 جيجاهرتز بفضل HE160 للمكاتب والفلل المزدحمة",
+  "subtitle_en": "Up to 2402 Mbps on 5 GHz with HE160 for busy offices and villas",
+  "description_ar": "TP-Link EAP650 نقطة وصول سقفية بمعيار واي فاي 6 وفئة AX3000، أسرع من فئة AX1800 بفضل دعم قناة 160 ميجاهرتز (HE160) على تردد 5 جيجاهرتز: حتى 2402 ميجابت على 5 جيجاهرتز و574 ميجابت على 2.4 جيجاهرتز. مناسبة للمكاتب والشركات والفنادق والمستشفيات والفلل التي فيها أجهزة كثيرة واستخدام كثيف للفيديو والاجتماعات.\n\nتجمع OFDMA وMU-MIMO و1024-QAM لرفع الكفاءة، مع حتى 16 شبكة SSID وتشفير WPA3 وشبكة ضيوف مع بوابة تسجيل دخول، وتدعم Omada Mesh والتنقل السلس بين النقاط عند استخدام وحدة تحكم Omada.\n\nفيها منفذ جيجابت واحد يدعم PoE 802.3at، أو تعمل بمحول 12 فولت المرفق في العلبة. تُركّب على السقف أو الجدار أو علبة الكهرباء، وتُدار من تطبيق Omada أو OC200/OC300 أو البرنامج أو وحدة التحكم السحابية مع دعم الإعداد بدون لمس (ZTP). ملاحظة: الاستفادة من HE160 تتطلب أجهزة تدعمها، وقد لا تتوفر قناة 160 ميجاهرتز في كل الدول.",
+  "description_en": "The TP-Link EAP650 is an AX3000 Wi-Fi 6 ceiling access point. Support for 160 MHz channels (HE160) on 5 GHz lifts it above AX1800 models: up to 2402 Mbps on 5 GHz and 574 Mbps on 2.4 GHz. It suits offices, hotels, hospitals and villas with many devices and heavy video or conferencing use.\n\nOFDMA, MU-MIMO and 1024-QAM raise efficiency, with up to 16 SSIDs, WPA3, guest networks with captive portal, Omada Mesh and seamless roaming under an Omada controller.\n\nIt has one Gigabit port with 802.3at PoE, or runs from the included 12 V adapter. Mount it on a ceiling, wall or junction box and manage it from the Omada app, OC200/OC300, software or cloud controller with zero-touch provisioning. HE160 needs clients that support it, and 160 MHz may be restricted in some countries.",
+  "highlights_ar": [
+    "واي فاي 6 AX3000 (2402 + 574 ميجابت)",
+    "قناة 160 ميجاهرتز HE160 على 5 جيجاهرتز",
+    "OFDMA وMU-MIMO وWPA3",
+    "Omada Mesh والتنقل السلس",
+    "منفذ جيجابت PoE 802.3at أو محول 12 فولت مرفق",
+    "إدارة سحابية مع ZTP"
+  ],
+  "highlights_en": [
+    "AX3000 Wi-Fi 6 (2402 + 574 Mbps)",
+    "HE160 160 MHz channels on 5 GHz",
+    "OFDMA, MU-MIMO, WPA3",
+    "Omada Mesh and seamless roaming",
+    "Gigabit 802.3at PoE or included 12 V adapter",
+    "Cloud management with ZTP"
+  ],
+  "specs": {
+    "wifi_standard": "wifi6",
+    "speed_class": "AX3000",
+    "bands": "dual",
+    "max_speed_mbps": 2976,
+    "mesh": [
+      "omada"
+    ],
+    "mounting": "ceiling",
+    "poe_powered": true
+  },
+  "faq": [
+    {
+      "question_ar": "ما الفرق بينها وبين EAP610؟",
+      "answer_ar": "EAP650 تدعم قناة 160 ميجاهرتز فتصل إلى 2402 ميجابت على 5 جيجاهرتز مقابل 1201 في EAP610.",
+      "question_en": "How does it differ from the EAP610?",
+      "answer_en": "The EAP650 supports 160 MHz channels for up to 2402 Mbps on 5 GHz, versus 1201 Mbps on the EAP610."
+    },
+    {
+      "question_ar": "هل تحتاج سويتش PoE؟",
+      "answer_ar": "لا يلزم، يأتي معها محول 12 فولت، وتعمل أيضاً بـ PoE 802.3at.",
+      "question_en": "Do I need a PoE switch?",
+      "answer_en": "No, a 12 V adapter is included; it also runs on 802.3at PoE."
+    },
+    {
+      "question_ar": "هل يدعم الجوال سرعة 2402 ميجابت؟",
+      "answer_ar": "فقط إذا كان يدعم واي فاي 6 بقناة 160 ميجاهرتز، والسرعة الفعلية أقل من القصوى النظرية.",
+      "question_en": "Will my phone get 2402 Mbps?",
+      "answer_en": "Only if it supports Wi-Fi 6 with 160 MHz, and real throughput is below the theoretical maximum."
+    }
+  ],
+  "seo_title_ar": "أكسس بوينت TP-Link EAP650 واي فاي 6 AX3000 سقفي",
+  "seo_title_en": "TP-Link EAP650 AX3000 Wi-Fi 6 Ceiling Access Point",
+  "seo_description_ar": "نقطة وصول سقفية TP-Link Omada EAP650 بواي فاي 6 AX3000 وقناة 160 ميجاهرتز، OFDMA وMU-MIMO وWPA3، Omada Mesh، PoE أو محول مرفق.",
+  "seo_description_en": "TP-Link Omada EAP650 AX3000 Wi-Fi 6 ceiling access point with HE160, OFDMA, MU-MIMO, WPA3, Omada Mesh and 802.3at PoE or 12 V adapter.",
+  "mpn": "EAP650",
+  "source_url": "https://www.tp-link.com/ae/business-networking/omada-wifi-ceiling-mount/eap650/",
+  "sources": [
+    "https://www.tp-link.com/ae/business-networking/omada-wifi-ceiling-mount/eap650/"
+  ],
+  "notes": "Specs from the official TP-Link UAE page. Store title repeats V3/V1.20; page specs not split by version. Concurrent client count and coverage not listed on the page, so left out. max_speed_mbps = 2402 + 574."
+}

@@ -1,0 +1,75 @@
+{
+  "handle": "ax1800-wall-plate-wifi-6-access-point-eap615-wall-v120eap615-wall-v1eap615-wall-v120",
+  "title_ar": "أكسس بوينت جداري واي فاي 6 AX1800 مع 3 منافذ جيجابت TP-Link EAP615-Wall",
+  "title_en": "TP-Link Omada EAP615-Wall AX1800 Wall Plate Wi-Fi 6 Access Point",
+  "subtitle_ar": "واي فاي 6 لكل غرفة يُركّب مكان مقبس الشبكة ويضيف 3 منافذ سلكية",
+  "subtitle_en": "Room-by-room Wi-Fi 6 that fits a wall box and adds three wired ports",
+  "description_ar": "TP-Link EAP615-Wall نقطة وصول جدارية بمعيار واي فاي 6 وفئة AX1800، تُركّب في علبة الحائط مكان مقبس الشبكة لتعطي كل غرفة واي فاي خاصاً بها. مناسبة للفنادق والشقق الفندقية والسكن والغرف في الفلل الكبيرة وغرف الاجتماعات.\n\nتعطي حتى 1201 ميجابت على 5 جيجاهرتز و574 ميجابت على 2.4 جيجاهرتز، وتغطي نحو 50 متراً مربعاً لأكثر من 120 جهازاً حسب TP-Link، مع MU-MIMO وBeamforming وتشفير WPA3. تدعم Omada Mesh والتنقل السلس بين النقاط وحتى 16 شبكة SSID وشبكة ضيوف.\n\nإلى جانب الواي فاي فيها منفذ جيجابت للتوصيل (Uplink) وثلاثة منافذ جيجابت للأجهزة مثل التلفزيون أو الكمبيوتر أو الطابعة، وأحدها يخرج PoE لتشغيل هاتف IP أو كاميرا صغيرة (حتى 13 واط في النسخة الأوروبية) بشرط تغذية النقطة بـ PoE 802.3at. تعمل فقط عبر PoE 802.3af/at، فتحتاج سويتش أو حاقن PoE، ولا يأتي معها محول. تُدار من تطبيق Omada أو وحدات التحكم.",
+  "description_en": "The TP-Link EAP615-Wall is an AX1800 Wi-Fi 6 access point that replaces a network wall socket, giving each room its own Wi-Fi. It suits hotels, serviced apartments, dorms, large villas and meeting rooms.\n\nIt delivers up to 1201 Mbps on 5 GHz and 574 Mbps on 2.4 GHz, covering about 50 m² for 120+ clients per TP-Link, with MU-MIMO, beamforming and WPA3. Omada Mesh, seamless roaming, up to 16 SSIDs and guest networks are supported.\n\nBeside Wi-Fi it has one Gigabit uplink and three Gigabit downlink ports for a TV, PC or printer; one downlink offers PoE pass-through (up to 13 W on the EU version) when the AP itself is fed by 802.3at. It is powered only by 802.3af/at PoE, so you need a PoE switch or injector; no adapter is included. Manage it with the Omada app or controllers.",
+  "highlights_ar": [
+    "واي فاي 6 AX1800 (1201 + 574 ميجابت)",
+    "تغطية نحو 50 م² وأكثر من 120 جهاز",
+    "3 منافذ جيجابت للأجهزة، أحدها PoE Out",
+    "تُركّب في علبة الحائط",
+    "تعمل بـ PoE 802.3af/at فقط",
+    "Omada Mesh والتنقل السلس"
+  ],
+  "highlights_en": [
+    "AX1800 Wi-Fi 6 (1201 + 574 Mbps)",
+    "About 50 m², 120+ clients",
+    "3 Gigabit downlink ports, one with PoE out",
+    "Fits a wall junction box",
+    "802.3af/at PoE powered only",
+    "Omada Mesh and seamless roaming"
+  ],
+  "specs": {
+    "wifi_standard": "wifi6",
+    "speed_class": "AX1800",
+    "bands": "dual",
+    "max_speed_mbps": 1775,
+    "lan_ports": 3,
+    "mesh": [
+      "omada"
+    ],
+    "coverage_sqm": 50,
+    "max_devices": 120,
+    "mounting": "wall",
+    "poe_powered": true
+  },
+  "faq": [
+    {
+      "question_ar": "هل يأتي معها محول كهرباء؟",
+      "answer_ar": "لا، تعمل فقط عبر PoE 802.3af/at من سويتش أو حاقن PoE.",
+      "question_en": "Is a power adapter included?",
+      "answer_en": "No. It is powered only by 802.3af/at PoE from a switch or injector."
+    },
+    {
+      "question_ar": "هل يمكن توصيل تلفزيون أو كمبيوتر بكيبل؟",
+      "answer_ar": "نعم، فيها ثلاثة منافذ جيجابت للأجهزة السلكية.",
+      "question_en": "Can I connect a TV or PC by cable?",
+      "answer_en": "Yes, it has three Gigabit downlink ports."
+    },
+    {
+      "question_ar": "كيف يعمل منفذ PoE Out؟",
+      "answer_ar": "أحد المنافذ يغذي جهازاً صغيراً مثل هاتف IP بقدرة حتى 13 واط (النسخة الأوروبية) بشرط تغذية النقطة بـ 802.3at.",
+      "question_en": "How does PoE out work?",
+      "answer_en": "One port can power a small device such as an IP phone, up to 13 W (EU version), when the AP is fed with 802.3at."
+    },
+    {
+      "question_ar": "كم تغطي؟",
+      "answer_ar": "نحو 50 متراً مربعاً حسب TP-Link، أي غرفة أو غرفتين.",
+      "question_en": "How much does it cover?",
+      "answer_en": "About 50 m² per TP-Link, roughly one or two rooms."
+    }
+  ],
+  "seo_title_ar": "أكسس بوينت جداري TP-Link EAP615-Wall واي فاي 6",
+  "seo_title_en": "TP-Link EAP615-Wall AX1800 Wi-Fi 6 Wall Plate AP",
+  "seo_description_ar": "نقطة وصول جدارية TP-Link EAP615-Wall بواي فاي 6 AX1800، تغطية 50 م²، 3 منافذ جيجابت أحدها PoE Out، Omada Mesh، تعمل بكيبل PoE.",
+  "seo_description_en": "TP-Link EAP615-Wall AX1800 Wi-Fi 6 wall plate AP: 50 m² coverage, 120+ clients, three Gigabit ports with PoE out, Omada Mesh, PoE powered.",
+  "mpn": "EAP615-Wall",
+  "source_url": "https://www.tp-link.com/ae/business-networking/omada-wifi-wall-plate/eap615-wall/",
+  "sources": [
+    "https://www.tp-link.com/ae/business-networking/omada-wifi-wall-plate/eap615-wall/"
+  ],
+  "notes": "Specs from the official TP-Link UAE page. Store title repeats V1/V1.20; page specs not split by version. lan_ports counts the 3 downlink ports (plus 1 uplink). PoE pass-through 13 W EU / 12 W US. Power is PoE only; no adapter in box."
+}

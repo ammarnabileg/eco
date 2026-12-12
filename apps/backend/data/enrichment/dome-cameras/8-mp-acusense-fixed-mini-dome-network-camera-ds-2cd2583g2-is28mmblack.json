@@ -1,0 +1,88 @@
+{
+  "handle": "8-mp-acusense-fixed-mini-dome-network-camera-ds-2cd2583g2-is28mmblack",
+  "title_ar": "كاميرا ميني دوم 8 ميجا 4K AcuSense عدسة 2.8 مم أسود Hikvision DS-2CD2583G2-IS",
+  "title_en": "Hikvision DS-2CD2583G2-IS 8 MP 4K AcuSense Fixed Mini Dome Camera (2.8 mm, Black)",
+  "subtitle_ar": "كاميرا 4K صغيرة الحجم بلون أسود مع مايك مدمج ومنافذ صوت وإنذار",
+  "subtitle_en": "Compact black 4K mini dome with built-in mic and audio/alarm terminals",
+  "description_ar": "Hikvision DS-2CD2583G2-IS كاميرا ميني دوم بحجم صغير (قطر 113.6 مم تقريباً) ولون أسود، تناسب الأماكن التي تريد فيها كاميرا غير لافتة للنظر مثل الكافيهات والمحلات والمكاتب والممرات الداخلية. دقتها 8 ميجابكسل 4K (3840 × 2160) بعدسة 2.8 مم وزاوية أفقية 106.4 درجة.\n\nتعتمد على AcuSense بالتعلم العميق لتمييز الإنسان والمركبة، مع عبور الخط والتسلل. تقنية WDR بقوة 120 dB تساعد عند الواجهات الزجاجية والمداخل المضيئة، وفي الليل تعمل الأشعة تحت الحمراء بمدى يصل إلى 30 متراً.\n\nحرف S في الموديل يعني وجود منافذ دخل وخرج صوت ومنفذ إنذار، وفيها أيضاً مايك مدمج حسب الداتاشيت. حمايتها IP67 ضد الماء والغبار وIK08 ضد الصدمات، وتعمل من -30 إلى 60 درجة مئوية.\n\nتعمل بكيبل شبكة PoE (802.3af) أو 12 فولت، مع منفذ microSD حتى 512 جيجابايت، وتُشاهد عبر Hik-Connect أو تُربط بجهاز NVR يدعم 4K.",
+  "description_en": "The Hikvision DS-2CD2583G2-IS is a small black mini dome (about 113.6 mm across) for places where a camera should not stand out: cafés, shops, offices and corridors. It records 8 MP 4K (3840 × 2160) through a 2.8 mm lens with a 106.4° horizontal view.\n\nAcuSense deep learning separates people and vehicles, with line crossing and intrusion. 120 dB WDR helps at bright glass fronts, and IR reaches up to 30 m at night.\n\nThe S means audio line in/out and an alarm port, and the datasheet also lists a built-in microphone. It is IP67 and IK08 rated and runs from -30 °C to 60 °C.\n\nPower it by 802.3af PoE or 12 VDC, record to microSD up to 512 GB, and view with Hik-Connect or a 4K NVR.",
+  "highlights_ar": [
+    "دقة 8 ميجابكسل 4K في حجم ميني دوم أسود",
+    "عدسة 2.8 مم بزاوية 106.4°",
+    "AcuSense لتمييز الإنسان والمركبة",
+    "WDR بقوة 120 dB وأشعة IR حتى 30 متراً",
+    "مايك مدمج ومنافذ صوت وإنذار",
+    "IP67 وIK08 وPoE"
+  ],
+  "highlights_en": [
+    "8 MP 4K in a black mini dome",
+    "2.8 mm lens, 106.4° view",
+    "AcuSense human/vehicle",
+    "120 dB WDR, IR up to 30 m",
+    "Built-in mic plus audio/alarm ports",
+    "IP67, IK08, PoE"
+  ],
+  "specs": {
+    "resolution_mp": 8,
+    "form_factor": "dome",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "106.4°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter"
+    ],
+    "audio": "mic",
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, IK08",
+    "vandal_proof": false,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل تصلح للخارج؟",
+      "answer_ar": "نعم، مصنفة IP67 ضد الماء والغبار، لكن مقاومتها للصدمات IK08 وليست IK10.",
+      "question_en": "Can it be used outdoors?",
+      "answer_en": "Yes, it is IP67 rated, though impact resistance is IK08 rather than IK10."
+    },
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "نعم، الداتاشيت يذكر مايك مدمجاً، ومعه منافذ لميكروفون وسماعة خارجية.",
+      "question_en": "Does it record audio?",
+      "answer_en": "Yes, the datasheet lists a built-in mic, plus line in/out for external devices."
+    },
+    {
+      "question_ar": "كم مدى الرؤية الليلية؟",
+      "answer_ar": "حتى 30 متراً بالأشعة تحت الحمراء، بالأبيض والأسود.",
+      "question_en": "What is the night range?",
+      "answer_en": "Up to 30 m with IR, in black and white."
+    },
+    {
+      "question_ar": "هل تحتاج NVR؟",
+      "answer_ar": "لا إلزامياً، فهي تسجل على microSD حتى 512 جيجابايت. لعدة كاميرات استخدم NVR يدعم 4K.",
+      "question_en": "Do I need an NVR?",
+      "answer_en": "Not necessarily; it records to microSD up to 512 GB. For several cameras use a 4K NVR."
+    }
+  ],
+  "seo_title_ar": "كاميرا ميني دوم 4K هيكفيجن DS-2CD2583G2-IS أسود",
+  "seo_title_en": "Hikvision DS-2CD2583G2-IS 8MP 4K Mini Dome Camera",
+  "seo_description_ar": "كاميرا ميني دوم Hikvision بدقة 8 ميجا 4K ولون أسود، عدسة 2.8 مم، تمييز الإنسان والمركبة، أشعة IR حتى 30 م، مايك مدمج، IP67 وتعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD2583G2-IS 8MP 4K black mini dome: 2.8 mm lens, AcuSense human/vehicle detection, IR up to 30 m, built-in mic, IP67, PoE.",
+  "mpn": "DS-2CD2583G2-IS",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000058904/DS-2CD2583G2-IS_Datasheet_20250228.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000058904/DS-2CD2583G2-IS_Datasheet_20250228.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2583G2-I(S) family datasheet dated 2025-02-28 (assets.hikvision.com, WebFetch + pdftotext). -IS values used (audio/alarm interface). Sheet lists 'Built-in Microphone: Yes' without variant restriction. IK08, so vandal_proof (IK10) = false. Smart events: line crossing, intrusion, face detection (not 'face capture', so face left out). Store variant (2.8mm)(BLACK)."
+}

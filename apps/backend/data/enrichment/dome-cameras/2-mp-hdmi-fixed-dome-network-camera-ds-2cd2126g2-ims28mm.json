@@ -1,0 +1,79 @@
+{
+  "handle": "2-mp-hdmi-fixed-dome-network-camera-ds-2cd2126g2-ims28mm",
+  "title_ar": "كاميرا مراقبة دوم 2 ميجا بمخرج HDMI للعرض المباشر على الشاشة عدسة 2.8 مم Hikvision DS-2CD2126G2-IMS",
+  "title_en": "Hikvision DS-2CD2126G2-IMS 2 MP HDMI Fixed Dome Network Camera (2.8 mm)",
+  "subtitle_ar": "اعرض البث مباشرة على تلفزيون أو شاشة عبر HDMI، مع AcuSense ومنافذ صوت وإنذار وهيكل معدني IK10",
+  "subtitle_en": "Show live video straight on a TV or monitor via HDMI, with AcuSense, audio/alarm I/O and an IK10 metal body",
+  "description_ar": "Hikvision DS-2CD2126G2-IMS كاميرا دوم شبكية (IP) بدقة 2 ميجابكسل (1920 × 1080) تتميز بمنفذ HDMI يتيح توصيلها مباشرة بتلفزيون أو شاشة لعرض البث الحي دون جهاز تسجيل أو كمبيوتر. هذا مفيد في كاونتر المحل لتعرض للزبائن أنهم مراقَبون، أو في غرفة الحارس أو استقبال العيادة.\n\nالعدسة 2.8 مم بفتحة F1.4 وزاوية أفقية 106 درجات، وتعطي صورة ملونة حتى 0.002 لوكس، ثم الأشعة تحت الحمراء حتى 30 متراً في الظلام. وتقنية WDR الحقيقية بقوة 120 dB توازن الإضاءة الخلفية.\n\nتدعم تمييز الإنسان والمركبة مع عبور الخط والتسلل ودخول المنطقة والخروج منها والتقاط الوجوه. وفيها منفذ دخل وخرج للصوت ومنفذ دخل وخرج للإنذار، لكن بدون ميكروفون مدمج.\n\nالهيكل معدني بالكامل ومقاوم للتخريب IK10، لكن حرارة تشغيلها من -10 إلى 40 درجة ولا تحمل تصنيف IP، لذلك هي للاستخدام الداخلي. تعمل بكيبل PoE أو 12 فولت، وتسجل على microSD حتى 512 جيجابايت أو على NVR، وتُشاهد عبر Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2126G2-IMS is a 2 MP (1920 × 1080) dome network camera with an HDMI output, so you can connect it straight to a TV or monitor and show live video without a recorder or PC. That is useful at a shop counter to show customers they are on camera, or in a guard room or clinic reception.\n\nThe 2.8 mm F1.4 lens covers 106° and gives colour down to 0.002 lux, then IR up to 30 m in the dark. 120 dB true WDR balances backlight.\n\nIt supports human/vehicle classification with line crossing, intrusion, region entrance/exit and face capture. It has audio in/out and alarm in/out terminals, but no built-in microphone.\n\nThe all-metal body is IK10 vandal resistant, but it is rated -10 °C to 40 °C with no IP rating, so it is for indoor use. Power by PoE or 12 VDC, record to microSD up to 512 GB or an NVR, and view on Hik-Connect.",
+  "highlights_ar": [
+    "مخرج HDMI للعرض المباشر على تلفزيون أو شاشة حتى 1080p",
+    "دقة 2 ميجابكسل بعدسة 2.8 مم F1.4 وزاوية 106°",
+    "أشعة IR حتى 30 متراً وWDR بقوة 120 dB",
+    "تمييز الإنسان والمركبة مع التقاط الوجوه",
+    "هيكل معدني مقاوم للتخريب IK10، للداخل",
+    "منافذ صوت وإنذار، وmicroSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "HDMI output for direct live view on a TV or monitor, up to 1080p",
+    "2 MP, 2.8 mm F1.4 lens, 106° view",
+    "IR up to 30 m, 120 dB WDR",
+    "Human/vehicle classification and face capture",
+    "All-metal IK10 vandal-resistant body, indoor",
+    "Audio and alarm I/O, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 2,
+    "form_factor": "dome",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "106°",
+    "wdr_db": 120,
+    "night_technologies": ["ir"],
+    "night_range_m": 30,
+    "ai_features": ["human_vehicle", "perimeter", "face"],
+    "audio": "none",
+    "active_deterrence": false,
+    "power": ["poe", "12v_dc"],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "vandal_proof": true,
+    "operating_temperature": "-10 °C to 40 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل أستطيع توصيلها بالتلفزيون مباشرة؟",
+      "answer_ar": "نعم، عبر منفذ HDMI من نوع D (يحتاج كيبل micro HDMI إلى HDMI)، ويدعم حتى 1080p بمعدل 60 إطاراً.",
+      "question_en": "Can I connect it straight to a TV?",
+      "answer_en": "Yes, through its type D (micro) HDMI port, up to 1080p at 60 fps. You need a micro-HDMI to HDMI cable."
+    },
+    {
+      "question_ar": "هل تصلح للتركيب الخارجي؟",
+      "answer_ar": "لا يُنصح بذلك. هي مقاومة للتخريب IK10 لكن بدون تصنيف IP وحرارة تشغيلها من -10 إلى 40 درجة.",
+      "question_en": "Can it be installed outdoors?",
+      "answer_en": "Not recommended. It is IK10 but has no IP rating and is rated -10 °C to 40 °C."
+    },
+    {
+      "question_ar": "هل فيها ميكروفون؟",
+      "answer_ar": "لا يوجد ميكروفون مدمج، لكن فيها منفذ دخل صوت لتوصيل ميكروفون خارجي.",
+      "question_en": "Does it have a microphone?",
+      "answer_en": "No built-in mic, but there is an audio-in terminal for an external one."
+    },
+    {
+      "question_ar": "كم مدى الرؤية الليلية؟",
+      "answer_ar": "حتى 30 متراً بالأشعة تحت الحمراء.",
+      "question_en": "What is the night range?",
+      "answer_en": "Up to 30 m with IR."
+    }
+  ],
+  "seo_title_ar": "كاميرا دوم 2 ميجا بمخرج HDMI DS-2CD2126G2-IMS",
+  "seo_title_en": "Hikvision DS-2CD2126G2-IMS 2MP HDMI Dome Camera",
+  "seo_description_ar": "كاميرا دوم 2 ميجا من Hikvision بمخرج HDMI للعرض المباشر على الشاشة، أشعة IR حتى 30 م، AcuSense، هيكل معدني IK10، PoE وmicroSD.",
+  "seo_description_en": "Hikvision DS-2CD2126G2-IMS 2MP dome with HDMI output for direct monitor view, 30 m IR, human/vehicle detection, IK10 metal body, PoE.",
+  "mpn": "DS-2CD2126G2-IMS",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/m000123260/DS-2CD2126G2-IMS_Datasheet_20240409.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/m000123260/DS-2CD2126G2-IMS_Datasheet_20240409.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2126G2-IMS datasheet dated 2024-04-09 (only model: (2.8mm)). Protection lists IK10 only, no IP rating, and operating range -10 to 40 °C, so the copy presents it as indoor and the protection field is omitted. No built-in mic (audio terminals only), so audio is 'none'. DarkFighter is not claimed in this sheet."
+}

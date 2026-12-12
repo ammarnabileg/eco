@@ -1,0 +1,71 @@
+{
+  "handle": "4g-ax3000-whole-home-mesh-wifi-6-gateway-availability-based-on-region-deco-x20-4g",
+  "title_ar": "راوتر ميش 4G+ بشريحة واي فاي 6 AX1800 قطعة واحدة TP-Link Deco X20-4G",
+  "title_en": "TP-Link Deco X20-4G 4G+ AX1800 Whole Home Mesh Wi-Fi 6 Gateway (1-Pack)",
+  "subtitle_ar": "ضع الشريحة واحصل على إنترنت 4G+ وواي فاي 6 ميش، مع منافذ جيجابت للفايبر",
+  "subtitle_en": "Insert a SIM for 4G+ internet over Wi-Fi 6 mesh, with Gigabit ports for fibre too",
+  "description_ar": "TP-Link Deco X20-4G راوتر ميش بمودم 4G+ مدمج (CAT6)، يكفي أن تضع شريحة البيانات لتحصل على إنترنت في المكان الذي لا يصله الفايبر: الشاليه، المزرعة، الجاخور، أو بيت جديد بانتظار التمديد. وعند توفر الفايبر يمكن توصيله بأحد منافذه الثلاثة بسرعة جيجابت، مع تحويل تلقائي إلى 4G عند انقطاع الخط.\n\nالواي فاي 6 بسرعة حتى 1800 ميجابت (1201 على 5 جيجاهرتز و574 على 2.4 جيجاهرتز)، ويتحمل أكثر من 150 جهازاً. لأنه من عائلة Deco، يمكن إضافة قطع Deco أخرى لتوسيع التغطية في البيت بشبكة واحدة.\n\nفيه منفذان لهوائي 4G خارجي لتحسين الإشارة في المناطق البعيدة، وحماية HomeShield للشبكة مع رقابة أبوية وتحديد أولوية الأجهزة، والإدارة من تطبيق Deco.\n\nملاحظة: هذا العرض لقطعة واحدة، وتعلن TP-Link أن هذا الطراز وصل إلى نهاية دورة الإنتاج.",
+  "description_en": "The TP-Link Deco X20-4G is a mesh router with a built-in 4G+ (CAT6) modem: insert a data SIM and get internet where fibre does not reach, such as a chalet, farm or a new home awaiting installation. When fibre is available, plug it into one of the three Gigabit ports, with automatic failover to 4G if the line drops.\n\nWi-Fi 6 runs at up to 1800 Mbps (1201 Mbps on 5 GHz, 574 Mbps on 2.4 GHz) for 150+ devices. As part of the Deco family it can add other Deco units to extend coverage under one network.\n\nTwo external 4G antenna ports help in weak-signal areas. HomeShield adds network protection, parental controls and device priority, all managed in the Deco app.\n\nNote: this listing is a single unit, and TP-Link lists the model as End of Life.",
+  "highlights_ar": [
+    "مودم 4G+ CAT6 مدمج: ضع الشريحة واشتغل",
+    "واي فاي 6 بسرعة حتى 1800 ميجابت",
+    "3 منافذ جيجابت مع تحويل تلقائي بين الفايبر و4G",
+    "أكثر من 150 جهازاً، ويتوسع بقطع Deco أخرى",
+    "منفذا هوائي 4G خارجي",
+    "HomeShield والرقابة الأبوية من تطبيق Deco"
+  ],
+  "highlights_en": [
+    "Built-in 4G+ CAT6 modem, SIM plug-and-play",
+    "Wi-Fi 6 up to 1800 Mbps",
+    "3 Gigabit ports with fibre/4G failover",
+    "150+ devices, expandable with other Decos",
+    "2 external 4G antenna ports",
+    "HomeShield and parental controls in the Deco app"
+  ],
+  "specs": {
+    "wifi_standard": "wifi6",
+    "speed_class": "AX1800",
+    "bands": "dual",
+    "max_speed_mbps": 1800,
+    "internet_connection": [
+      "fiber",
+      "4g"
+    ],
+    "wan_speed": "1g",
+    "mesh": [
+      "deco"
+    ],
+    "max_devices": 150,
+    "mounting": "desktop"
+  },
+  "faq": [
+    {
+      "question_ar": "هل يعمل مع شرائح الشركات في الكويت؟",
+      "answer_ar": "يدعم 4G LTE على نطاقات منها B1 وB3 وB7 وB20 وB28. تأكد من نطاقات شركتك قبل الشراء.",
+      "question_en": "Will it work with Kuwaiti SIMs?",
+      "answer_en": "It supports 4G LTE bands including B1, B3, B7, B20 and B28. Check your carrier's bands before buying."
+    },
+    {
+      "question_ar": "هل يمكن استخدامه مع الفايبر؟",
+      "answer_ar": "نعم، يوصل بكيبل شبكة من راوتر الفايبر، ويتحول تلقائياً إلى 4G عند انقطاع الخط.",
+      "question_en": "Can I use it with fibre?",
+      "answer_en": "Yes, connect it by Ethernet to the fibre router; it fails over to 4G if the line drops."
+    },
+    {
+      "question_ar": "هل يمكن توسيع الشبكة؟",
+      "answer_ar": "نعم، يمكن إضافة قطع Deco أخرى (مثل Deco X20) لتغطية البيت كاملاً بشبكة واحدة.",
+      "question_en": "Can I expand the network?",
+      "answer_en": "Yes, add other Deco units such as Deco X20 for whole-home coverage under one network."
+    }
+  ],
+  "seo_title_ar": "راوتر ميش 4G+ TP-Link Deco X20-4G واي فاي 6",
+  "seo_title_en": "TP-Link Deco X20-4G 4G+ AX1800 Mesh Wi-Fi 6 Router",
+  "seo_description_ar": "راوتر TP-Link Deco X20-4G بمودم 4G+ مدمج وواي فاي 6 بسرعة 1800 ميجابت، 3 منافذ جيجابت، أكثر من 150 جهازاً، ويتوسع بقطع Deco. قطعة واحدة.",
+  "seo_description_en": "TP-Link Deco X20-4G: built-in 4G+ modem, AX1800 Wi-Fi 6 mesh, 3 Gigabit ports, 150+ devices, Deco-expandable. Single unit, SIM plug-and-play.",
+  "mpn": "Deco X20-4G",
+  "source_url": "https://www.tp-link.com/ae/home-networking/deco/deco-x20-4g/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/deco/deco-x20-4g/"
+  ],
+  "notes": "Official TP-Link page names this model 'Deco X20-4G | 4G+ AX1800 Whole Home Mesh WiFi 6 Gateway' and marks it End of Life. The store handle/title says AX3000, which is wrong: the official Wi-Fi class is AX1800 (1201 + 574 Mbps). lan_ports omitted: 3 Gigabit auto-sensing WAN/LAN ports. coverage_sqm not published (only '1-3 bedroom houses' for 1-pack). Store title correctly says AX1800, Pack of 1."
+}

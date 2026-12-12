@@ -1,0 +1,84 @@
+{
+  "handle": "ax3000-whole-home-mesh-wifi-6-system-deco-x50-1",
+  "title_ar": "وحدة ميش واي فاي 6 AX3000 من TP-Link Deco X50 – قطعة واحدة",
+  "title_en": "TP-Link Deco X50 AX3000 Whole Home Mesh Wi-Fi 6 Unit (1-Pack)",
+  "subtitle_ar": "وحدة Deco واحدة بواي فاي 6 تغطي حتى 2,500 قدم مربع وتتوسع لاحقاً بوحدات إضافية",
+  "subtitle_en": "A single Wi-Fi 6 Deco unit covering up to 2,500 ft², ready to grow into a full mesh later",
+  "description_ar": "Deco X50 بقطعة واحدة هو نقطة البداية المناسبة لشبكة ميش من TP-Link: يعمل كراوتر رئيسي في الشقة أو البيت الصغير، أو كوحدة إضافية تضيفها إلى شبكة Deco موجودة لتقوية الإشارة في دور أو غرفة بعيدة. تذكر TP-Link أن الوحدة الواحدة تغطي حتى 2,500 قدم مربع (نحو 230 م²) وتناسب البيوت من غرفة إلى ثلاث غرف نوم.\n\nالجهاز يدعم واي فاي 6 بفئة AX3000، أي حتى 2402 ميجابت/ث على تردد 5 GHz مع قنوات HE160 و574 ميجابت/ث على تردد 2.4 GHz. تقنيات OFDMA وMU-MIMO تسمح بخدمة عدة أجهزة في نفس اللحظة، لذلك يبقى التصفح والبث سلساً حتى مع الهواتف والتلفزيونات وكاميرات المراقبة المتصلة معاً، وتذكر الشركة أنه يتسع لأكثر من 150 جهازاً.\n\nفيه 3 منافذ جيجابت تتعرف تلقائياً على منفذ الإنترنت، فتوصله مباشرة بجهاز الفايبر (ONT) أو بالمودم، ويعمل في وضع الراوتر أو وضع Access Point إذا أردت إبقاء راوتر المزود. الإعداد كله من تطبيق Deco، ومعه حماية HomeShield (الخطة الأساسية مجانية) ورقابة أبوية وشبكة ضيوف، إلى جانب خادم وعميل VPN بأنواع OpenVPN وPPTP وL2TP.\n\nفي العلبة: وحدة Deco X50 واحدة، كابل إيثرنت، محول طاقة ودليل التثبيت.",
+  "description_en": "The single Deco X50 is an easy way into TP-Link mesh Wi-Fi. Use it as the main router in an apartment or small home, or add it to an existing Deco network to strengthen the signal on another floor. TP-Link rates one unit for up to 2,500 ft² (about 230 m²), suited to 1–3 bedroom homes.\n\nIt runs AX3000 Wi-Fi 6: up to 2402 Mbps on 5 GHz with HE160 channels and 574 Mbps on 2.4 GHz. OFDMA and MU-MIMO let it serve many phones, TVs and cameras at once, and TP-Link quotes support for over 150 devices.\n\nThree Gigabit ports auto-sense WAN or LAN, so it plugs straight into a fibre ONT or modem. It works in Router or Access Point mode, sets up through the Deco app, and includes HomeShield (free Basic plan), parental controls, a guest network and OpenVPN/PPTP/L2TP VPN server and client.\n\nIn the box: one Deco X50, an Ethernet cable, a power adapter and a quick installation guide.",
+  "highlights_ar": [
+    "واي فاي 6 AX3000: حتى 2402 ميجابت/ث على 5 GHz و574 ميجابت/ث على 2.4 GHz",
+    "تغطية حتى 2,500 قدم مربع (نحو 230 م²) للوحدة الواحدة",
+    "3 منافذ جيجابت مع تعرف تلقائي على منفذ الإنترنت",
+    "يعمل كراوتر أو Access Point ويتوسع بإضافة وحدات Deco",
+    "خادم وعميل VPN وحماية HomeShield ورقابة أبوية من تطبيق Deco"
+  ],
+  "highlights_en": [
+    "AX3000 Wi-Fi 6: up to 2402 Mbps (5 GHz) + 574 Mbps (2.4 GHz)",
+    "Up to 2,500 ft² (about 230 m²) from a single unit",
+    "3 Gigabit WAN/LAN auto-sensing ports",
+    "Router or Access Point mode; expand by adding more Deco units",
+    "VPN server/client, HomeShield and parental controls in the Deco app"
+  ],
+  "specs": {
+    "wifi_standard": "wifi6",
+    "speed_class": "AX3000",
+    "bands": "dual",
+    "max_speed_mbps": 2976,
+    "internet_connection": [
+      "fiber"
+    ],
+    "wan_speed": "1g",
+    "lan_ports": 2,
+    "mesh": [
+      "deco"
+    ],
+    "coverage_sqm": 232,
+    "max_devices": 150,
+    "mounting": "desktop",
+    "gaming": false,
+    "poe_powered": false,
+    "vpn": true,
+    "usb_ports": {
+      "ar": "لا يوجد",
+      "en": "None"
+    }
+  },
+  "faq": [
+    {
+      "question_ar": "هل تكفي قطعة واحدة لشقتي؟",
+      "answer_ar": "تذكر TP-Link أن الوحدة الواحدة تغطي حتى 2,500 قدم مربع (نحو 230 م²) وتناسب البيوت من غرفة إلى ثلاث غرف. للفلل متعددة الأدوار أضف وحدة Deco في كل دور.",
+      "question_en": "Is one unit enough for my apartment?",
+      "answer_en": "TP-Link rates a single unit for up to 2,500 ft² (about 230 m²), suited to 1–3 bedroom homes. For multi-floor villas, add a Deco unit per floor."
+    },
+    {
+      "question_ar": "هل يمكن إضافتها لشبكة Deco عندي؟",
+      "answer_ar": "نعم، شغّل الوحدة وأضفها من تطبيق Deco لتنضم للشبكة نفسها باسم واحد. للموديلات المختلفة راجع قائمة التوافق الرسمية من TP-Link.",
+      "question_en": "Can I add it to my existing Deco network?",
+      "answer_en": "Yes. Power it on and add it in the Deco app to join the same network name. For mixed models, check TP-Link's official compatibility list."
+    },
+    {
+      "question_ar": "هل يعمل مع خط الفايبر؟",
+      "answer_ar": "نعم، يوصل بجهاز الفايبر أو المودم عبر منفذ جيجابت ويدعم Dynamic IP وStatic IP وPPPoE وPPTP وL2TP، ويمكن تشغيله في وضع Access Point خلف راوتر المزود.",
+      "question_en": "Does it work with my fibre line?",
+      "answer_en": "Yes. It connects to your ONT or modem via a Gigabit port and supports Dynamic IP, Static IP, PPPoE, PPTP and L2TP. It can also run in Access Point mode behind the provider's router."
+    },
+    {
+      "question_ar": "هل يدعم VPN؟",
+      "answer_ar": "نعم، يدعم خادم وعميل VPN بأنواع OpenVPN وPPTP وL2TP حسب صفحة المواصفات الرسمية.",
+      "question_en": "Does it support VPN?",
+      "answer_en": "Yes. The official spec sheet lists OpenVPN, PPTP and L2TP as both VPN server and client."
+    }
+  ],
+  "seo_title_ar": "TP-Link Deco X50 وحدة ميش واي فاي 6 AX3000 قطعة واحدة",
+  "seo_title_en": "TP-Link Deco X50 AX3000 Wi-Fi 6 Mesh Unit (1-Pack)",
+  "seo_description_ar": "وحدة ميش TP-Link Deco X50 بواي فاي 6 AX3000، تغطية حتى 2,500 قدم مربع، 3 منافذ جيجابت ودعم VPN. مناسبة للشقق أو لتوسيع شبكة Deco قائمة.",
+  "seo_description_en": "TP-Link Deco X50 single mesh unit: AX3000 Wi-Fi 6, up to 2,500 ft² coverage, 3 Gigabit ports and VPN. For flats or to extend an existing Deco mesh.",
+  "mpn": "Deco X50",
+  "source_url": "https://www.tp-link.com/ae/home-networking/deco/deco-x50/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/deco/deco-x50/",
+    "https://www.tp-link.com/ae/home-networking/deco/deco-x50/#specifications"
+  ],
+  "notes": "Store title says 1-pack; the input had no MPN but title names DECO X50. Coverage 2,500 ft² (1-3 bedrooms) from the AE page for the 1-pack; coverage_sqm 232 is a unit conversion. max_speed_mbps = 2402 + 574. lan_ports=2 = free ports when one of the 3 auto-sensing Gigabit ports is used as WAN. Antennas: 2 internal (V1-V2) or 3 internal (V3), not stated in copy. No USB on spec sheet. HomeShield Pro is paid."
+}

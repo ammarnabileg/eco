@@ -1,0 +1,87 @@
+{
+  "handle": "4-mp-acusense-fixed-dome-network-camera-ds-2cd2143g2-i28mmblack",
+  "title_ar": "كاميرا مراقبة دوم 4 ميجا AcuSense عدسة 2.8 مم Hikvision DS-2CD2143G2-I أسود",
+  "title_en": "Hikvision DS-2CD2143G2-I 4 MP AcuSense Fixed Dome Network Camera (2.8 mm, Black)",
+  "subtitle_ar": "كاميرا دوم سوداء 4 ميجا تميز الإنسان والمركبة، بأشعة IR حتى 30 متراً ومقاومة للتخريب IK10",
+  "subtitle_en": "Black 4 MP dome with human/vehicle detection, 30 m IR and IK10 vandal resistance",
+  "description_ar": "كاميرا Hikvision DS-2CD2143G2-I باللون الأسود هي كاميرا دوم شبكية بدقة 4 ميجابكسل (2688 × 1520) من سلسلة Pro، مزودة بعدسة ثابتة 2.8 مم تعطي زاوية أفقية 103 درجات، وهي زاوية مناسبة لتغطية غرفة أو ممر أو مدخل كامل. اللون الأسود يناسب الواجهات والأسقف الداكنة في المحلات والمطاعم والفلل الحديثة.\n\nهذه هي النسخة الأساسية بدون ميكروفون وبدون منافذ إنذار، لمن يريد صورة واضحة وتنبيهات دقيقة فقط. تقنية AcuSense تفرق بين الإنسان والمركبة وبقية الحركة، وتدعم عبور الخط والتسلل، فتصلك تنبيهات أقل وأكثر فائدة على الجوال.\n\nفي الليل تتحول إلى الأبيض والأسود بالأشعة تحت الحمراء بمدى يصل إلى 30 متراً، وتقنية WDR بقوة 120 dB تعالج الإضاءة الخلفية القوية. الهيكل مصنف IP67 ضد الماء والغبار وIK10 ضد الكسر، ويعمل من -30 إلى 60 درجة مئوية.\n\nتعمل بكيبل شبكة PoE أو بمحول 12 فولت، وتسجل على جهاز NVR من Hikvision أو على بطاقة microSD حتى 512 جيجابايت، مع المشاهدة عبر تطبيق Hik-Connect.",
+  "description_en": "The black Hikvision DS-2CD2143G2-I is a 4 MP (2688 × 1520) Pro Series dome network camera with a fixed 2.8 mm lens and a 103° horizontal view, wide enough to cover a room, corridor or entrance. The black finish suits dark ceilings and facades in shops, restaurants and modern villas.\n\nThis is the basic version with no microphone and no alarm terminals, for buyers who want a clear picture and accurate alerts. AcuSense separates humans and vehicles from other motion, with line crossing and intrusion detection, so phone alerts are fewer and more useful.\n\nAt night it switches to black and white with IR up to 30 m, and 120 dB WDR handles strong backlight. The housing is IP67 and IK10 rated and runs from -30 °C to 60 °C.\n\nPower it by PoE or 12 VDC, record to a Hikvision NVR or a microSD card up to 512 GB, and view with Hik-Connect.",
+  "highlights_ar": [
+    "دقة 4 ميجابكسل بعدسة 2.8 مم وزاوية أفقية 103°",
+    "لون أسود يناسب الأسقف والواجهات الداكنة",
+    "AcuSense لتمييز الإنسان والمركبة مع عبور الخط والتسلل",
+    "أشعة IR حتى 30 متراً وWDR بقوة 120 dB",
+    "IP67 للخارج ومقاومة للتخريب IK10",
+    "PoE أو 12 فولت، وmicroSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "4 MP, 2.8 mm lens, 103° horizontal view",
+    "Black finish for dark ceilings and facades",
+    "AcuSense human/vehicle detection, line crossing and intrusion",
+    "IR up to 30 m, 120 dB WDR",
+    "IP67 outdoor rating, IK10 vandal resistance",
+    "PoE or 12 VDC, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "form_factor": "dome",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "103°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter"
+    ],
+    "audio": "none",
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, IK10",
+    "vandal_proof": true,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "ما الفرق بينها وبين DS-2CD2143G2-IU؟",
+      "answer_ar": "نسخة -IU فيها ميكروفون مدمج، أما هذه النسخة -I فلا تسجل الصوت. الصورة والعدسة والرؤية الليلية متشابهة حسب النشرات الرسمية.",
+      "question_en": "How does it differ from the DS-2CD2143G2-IU?",
+      "answer_en": "The -IU adds a built-in microphone; this -I version records no audio. Image, lens and IR are similar per the official sheets."
+    },
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "حتى 30 متراً بالأشعة تحت الحمراء، والصورة في الظلام بالأبيض والأسود.",
+      "question_en": "What is the night range?",
+      "answer_en": "Up to 30 m with IR, in black and white."
+    },
+    {
+      "question_ar": "هل تصلح للتركيب الخارجي؟",
+      "answer_ar": "نعم، مصنفة IP67 ضد الماء والغبار وIK10 ضد الكسر، وتعمل حتى 60 درجة مئوية.",
+      "question_en": "Can it be installed outdoors?",
+      "answer_en": "Yes. It is IP67 and IK10 rated and works up to 60 °C."
+    },
+    {
+      "question_ar": "كيف أشاهدها من الجوال؟",
+      "answer_ar": "عبر تطبيق Hik-Connect، سواء كانت متصلة بجهاز NVR أو تسجل على بطاقة microSD داخلها.",
+      "question_en": "How do I view it on my phone?",
+      "answer_en": "With the Hik-Connect app, whether it records to an NVR or to its own microSD card."
+    }
+  ],
+  "seo_title_ar": "كاميرا دوم 4 ميجا أسود هيكفيجن DS-2CD2143G2-I",
+  "seo_title_en": "Hikvision DS-2CD2143G2-I 4MP AcuSense Dome Camera Black",
+  "seo_description_ar": "كاميرا مراقبة دوم 4 ميجا سوداء من Hikvision بعدسة 2.8 مم وتمييز الإنسان والمركبة، أشعة IR حتى 30 متر، WDR 120 dB، IP67 وIK10، تعمل بكيبل PoE.",
+  "seo_description_en": "Black Hikvision DS-2CD2143G2-I 4MP AcuSense dome, 2.8 mm lens, human/vehicle detection, IR up to 30 m, 120 dB WDR, IP67 and IK10, PoE powered.",
+  "mpn": "DS-2CD2143G2-I",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/sm000058937/DS-2CD2143G2-I-Black_Datasheet_20251021.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000058937/DS-2CD2143G2-I-Black_Datasheet_20251021.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2143G2-I (Black) datasheet dated 2025-10-21 (models 2.8 mm and 4 mm, BLACK). Audio 'none': the sheet's audio and alarm interface belongs to the -S variant only, and there is no built-in mic on -I. Face detection only (not face capture), so 'face' not set. No strobe/speaker."
+}
