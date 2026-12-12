@@ -1,0 +1,287 @@
+{
+ "handle": "outdoor-pantilt-security-wifi-camera-tapo-c500",
+ "current_title": "Outdoor Pan/Tilt Security WiFi Camera (TAPO C500)",
+ "category": [
+  "wifi-cameras"
+ ],
+ "brand": "Tapo",
+ "mpn": "Tapo C500",
+ "series": null,
+ "price_on_request": false,
+ "variants": [
+  {
+   "title": "Default",
+   "sku": "Tapo C500",
+   "price_kwd": 13.9
+  }
+ ],
+ "options": [
+  {
+   "title": "Default option",
+   "values": [
+    "Default option value"
+   ]
+  }
+ ],
+ "old_url": "https://brilliant-kw.com/product/outdoor-pantilt-security-wifi-camera-tapo-c500",
+ "spec_fields": [
+  {
+   "key": "resolution_mp",
+   "type": "number",
+   "unit": "MP",
+   "group_ar": "الصورة والعدسة",
+   "group_en": "Image & lens",
+   "label_ar": "الدقة",
+   "label_en": "Resolution",
+   "filterable": true
+  },
+  {
+   "key": "video_resolution",
+   "type": "text",
+   "group_ar": "الصورة والعدسة",
+   "group_en": "Image & lens",
+   "label_ar": "دقة الفيديو",
+   "label_en": "Video resolution"
+  },
+  {
+   "key": "pan_tilt",
+   "type": "boolean",
+   "group_ar": "الصورة والعدسة",
+   "group_en": "Image & lens",
+   "label_ar": "دوران أفقي وعمودي",
+   "label_en": "Pan & tilt",
+   "filterable": true
+  },
+  {
+   "key": "dual_lens",
+   "type": "boolean",
+   "group_ar": "الصورة والعدسة",
+   "group_en": "Image & lens",
+   "label_ar": "عدستين",
+   "label_en": "Dual lens",
+   "filterable": true
+  },
+  {
+   "key": "placement",
+   "type": "select",
+   "options": [
+    {
+     "value": "indoor",
+     "label_ar": "داخلي",
+     "label_en": "Indoor"
+    },
+    {
+     "value": "outdoor",
+     "label_ar": "خارجي",
+     "label_en": "Outdoor"
+    },
+    {
+     "value": "both",
+     "label_ar": "داخلي وخارجي",
+     "label_en": "Indoor & outdoor"
+    }
+   ],
+   "group_ar": "التصميم والحماية",
+   "group_en": "Build & protection",
+   "label_ar": "مكان الاستخدام",
+   "label_en": "Placement",
+   "filterable": true
+  },
+  {
+   "key": "power_source",
+   "type": "multiselect",
+   "options": [
+    {
+     "value": "plug",
+     "label_ar": "كهرباء",
+     "label_en": "Mains adapter"
+    },
+    {
+     "value": "battery",
+     "label_ar": "بطارية",
+     "label_en": "Battery"
+    },
+    {
+     "value": "solar",
+     "label_ar": "طاقة شمسية",
+     "label_en": "Solar"
+    },
+    {
+     "value": "poe",
+     "label_ar": "PoE",
+     "label_en": "PoE"
+    }
+   ],
+   "group_ar": "الاتصال والطاقة",
+   "group_en": "Connectivity & power",
+   "label_ar": "مصدر الطاقة",
+   "label_en": "Power source",
+   "filterable": true
+  },
+  {
+   "key": "connectivity",
+   "type": "multiselect",
+   "options": [
+    {
+     "value": "wifi_2_4",
+     "label_ar": "واي فاي 2.4GHz",
+     "label_en": "2.4 GHz Wi-Fi"
+    },
+    {
+     "value": "wifi_dual",
+     "label_ar": "واي فاي ثنائي النطاق",
+     "label_en": "Dual-band Wi-Fi"
+    },
+    {
+     "value": "ethernet",
+     "label_ar": "كيبل شبكة",
+     "label_en": "Ethernet"
+    },
+    {
+     "value": "4g",
+     "label_ar": "شريحة 4G",
+     "label_en": "4G SIM"
+    }
+   ],
+   "group_ar": "الاتصال والطاقة",
+   "group_en": "Connectivity & power",
+   "label_ar": "الاتصال",
+   "label_en": "Connectivity",
+   "filterable": true
+  },
+  {
+   "key": "night_vision",
+   "type": "multiselect",
+   "options": [
+    {
+     "value": "ir",
+     "label_ar": "أبيض وأسود IR",
+     "label_en": "IR black & white"
+    },
+    {
+     "value": "color",
+     "label_ar": "ملونة",
+     "label_en": "Full colour"
+    }
+   ],
+   "group_ar": "الرؤية الليلية",
+   "group_en": "Night vision",
+   "label_ar": "الرؤية الليلية",
+   "label_en": "Night vision",
+   "filterable": true
+  },
+  {
+   "key": "night_range_m",
+   "type": "number",
+   "unit": "m",
+   "group_ar": "الرؤية الليلية",
+   "group_en": "Night vision",
+   "label_ar": "مدى الرؤية الليلية",
+   "label_en": "Night vision range"
+  },
+  {
+   "key": "smart_detection",
+   "type": "multiselect",
+   "options": [
+    {
+     "value": "person",
+     "label_ar": "الأشخاص",
+     "label_en": "Person"
+    },
+    {
+     "value": "vehicle",
+     "label_ar": "المركبات",
+     "label_en": "Vehicle"
+    },
+    {
+     "value": "pet",
+     "label_ar": "الحيوانات الأليفة",
+     "label_en": "Pet"
+    },
+    {
+     "value": "baby_cry",
+     "label_ar": "بكاء الطفل",
+     "label_en": "Baby crying"
+    },
+    {
+     "value": "package",
+     "label_ar": "الطرود",
+     "label_en": "Package"
+    }
+   ],
+   "group_ar": "الذكاء الاصطناعي",
+   "group_en": "Smart features",
+   "label_ar": "الكشف الذكي",
+   "label_en": "Smart detection",
+   "filterable": true
+  },
+  {
+   "key": "two_way_audio",
+   "type": "boolean",
+   "group_ar": "الذكاء الاصطناعي",
+   "group_en": "Smart features",
+   "label_ar": "صوت باتجاهين",
+   "label_en": "Two-way audio",
+   "filterable": true
+  },
+  {
+   "key": "siren",
+   "type": "boolean",
+   "group_ar": "الذكاء الاصطناعي",
+   "group_en": "Smart features",
+   "label_ar": "سرينة إنذار",
+   "label_en": "Siren",
+   "filterable": false
+  },
+  {
+   "key": "storage_options",
+   "type": "multiselect",
+   "options": [
+    {
+     "value": "microsd",
+     "label_ar": "كارت microSD",
+     "label_en": "microSD card"
+    },
+    {
+     "value": "cloud",
+     "label_ar": "سحابي",
+     "label_en": "Cloud"
+    },
+    {
+     "value": "hub",
+     "label_ar": "هب",
+     "label_en": "Hub / base station"
+    }
+   ],
+   "group_ar": "التخزين",
+   "group_en": "Storage",
+   "label_ar": "التخزين",
+   "label_en": "Storage"
+  },
+  {
+   "key": "max_microsd_gb",
+   "type": "number",
+   "unit": "GB",
+   "group_ar": "التخزين",
+   "group_en": "Storage",
+   "label_ar": "أقصى سعة microSD",
+   "label_en": "Max microSD"
+  },
+  {
+   "key": "protection",
+   "type": "text",
+   "group_ar": "التصميم والحماية",
+   "group_en": "Build & protection",
+   "label_ar": "الحماية من الماء والغبار",
+   "label_en": "Ingress protection"
+  },
+  {
+   "key": "battery",
+   "type": "text",
+   "group_ar": "الاتصال والطاقة",
+   "group_en": "Connectivity & power",
+   "label_ar": "البطارية",
+   "label_en": "Battery"
+  }
+ ]
+}

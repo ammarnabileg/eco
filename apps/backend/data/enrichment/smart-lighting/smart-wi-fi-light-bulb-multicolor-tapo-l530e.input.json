@@ -1,0 +1,246 @@
+{
+ "handle": "smart-wi-fi-light-bulb-multicolor-tapo-l530e",
+ "current_title": "Smart Wi-Fi Light Bulb, Multicolor (TAPO L530E)",
+ "category": [
+  "smart-lighting"
+ ],
+ "brand": "Tapo",
+ "mpn": "Tapo L530E",
+ "series": null,
+ "price_on_request": false,
+ "variants": [
+  {
+   "title": "Default",
+   "sku": "Tapo L530E",
+   "price_kwd": 3.75
+  }
+ ],
+ "options": [
+  {
+   "title": "Default option",
+   "values": [
+    "Default option value"
+   ]
+  }
+ ],
+ "old_url": "https://brilliant-kw.com/product/smart-wi-fi-light-bulb-multicolor-tapo-l530e",
+ "spec_fields": [
+  {
+   "key": "device_type",
+   "type": "select",
+   "options": [
+    {
+     "value": "motion_sensor",
+     "label_ar": "حساس حركة",
+     "label_en": "Motion sensor"
+    },
+    {
+     "value": "contact_sensor",
+     "label_ar": "حساس باب وشباك",
+     "label_en": "Contact sensor"
+    },
+    {
+     "value": "temp_humidity",
+     "label_ar": "حساس حرارة ورطوبة",
+     "label_en": "Temperature & humidity"
+    },
+    {
+     "value": "water_leak",
+     "label_ar": "حساس تسريب ماء",
+     "label_en": "Water leak sensor"
+    },
+    {
+     "value": "button",
+     "label_ar": "زر ذكي",
+     "label_en": "Smart button"
+    },
+    {
+     "value": "hub",
+     "label_ar": "هب",
+     "label_en": "Hub"
+    },
+    {
+     "value": "plug",
+     "label_ar": "مقبس ذكي",
+     "label_en": "Smart plug"
+    },
+    {
+     "value": "power_strip",
+     "label_ar": "مشترك ذكي",
+     "label_en": "Power strip"
+    },
+    {
+     "value": "light_switch",
+     "label_ar": "مفتاح إنارة",
+     "label_en": "Light switch"
+    },
+    {
+     "value": "dimmer",
+     "label_ar": "ديمر",
+     "label_en": "Dimmer"
+    },
+    {
+     "value": "bulb",
+     "label_ar": "لمبة",
+     "label_en": "Bulb"
+    },
+    {
+     "value": "light_strip",
+     "label_ar": "شريط إضاءة",
+     "label_en": "Light strip"
+    },
+    {
+     "value": "spotlight",
+     "label_ar": "سبوت لايت",
+     "label_en": "Spotlight"
+    }
+   ],
+   "group_ar": "عام",
+   "group_en": "General",
+   "label_ar": "نوع الجهاز",
+   "label_en": "Device type",
+   "filterable": true
+  },
+  {
+   "key": "works_with",
+   "type": "multiselect",
+   "options": [
+    {
+     "value": "alexa",
+     "label_ar": "Amazon Alexa",
+     "label_en": "Amazon Alexa"
+    },
+    {
+     "value": "google",
+     "label_ar": "Google Home",
+     "label_en": "Google Home"
+    },
+    {
+     "value": "apple_home",
+     "label_ar": "Apple Home",
+     "label_en": "Apple Home"
+    },
+    {
+     "value": "matter",
+     "label_ar": "Matter",
+     "label_en": "Matter"
+    },
+    {
+     "value": "smartthings",
+     "label_ar": "SmartThings",
+     "label_en": "SmartThings"
+    }
+   ],
+   "group_ar": "الاتصال والطاقة",
+   "group_en": "Connectivity & power",
+   "label_ar": "يعمل مع",
+   "label_en": "Works with",
+   "filterable": true
+  },
+  {
+   "key": "connectivity",
+   "type": "select",
+   "options": [
+    {
+     "value": "wifi",
+     "label_ar": "واي فاي",
+     "label_en": "Wi-Fi"
+    },
+    {
+     "value": "sub_ghz",
+     "label_ar": "عبر الهب (Sub-GHz)",
+     "label_en": "Hub (Sub-GHz)"
+    },
+    {
+     "value": "zigbee",
+     "label_ar": "Zigbee",
+     "label_en": "Zigbee"
+    },
+    {
+     "value": "bluetooth",
+     "label_ar": "بلوتوث",
+     "label_en": "Bluetooth"
+    },
+    {
+     "value": "thread",
+     "label_ar": "Thread",
+     "label_en": "Thread"
+    }
+   ],
+   "group_ar": "الاتصال والطاقة",
+   "group_en": "Connectivity & power",
+   "label_ar": "الاتصال",
+   "label_en": "Connectivity",
+   "filterable": true
+  },
+  {
+   "key": "requires_hub",
+   "type": "boolean",
+   "group_ar": "الاتصال والطاقة",
+   "group_en": "Connectivity & power",
+   "label_ar": "يحتاج هب",
+   "label_en": "Requires hub",
+   "filterable": true
+  },
+  {
+   "key": "energy_monitoring",
+   "type": "boolean",
+   "group_ar": "الذكاء الاصطناعي",
+   "group_en": "Smart features",
+   "label_ar": "قياس استهلاك الكهرباء",
+   "label_en": "Energy monitoring",
+   "filterable": false
+  },
+  {
+   "key": "max_load_w",
+   "type": "number",
+   "unit": "W",
+   "group_ar": "الأداء",
+   "group_en": "Performance",
+   "label_ar": "أقصى حمل",
+   "label_en": "Max load"
+  },
+  {
+   "key": "light_color",
+   "type": "select",
+   "options": [
+    {
+     "value": "white",
+     "label_ar": "أبيض",
+     "label_en": "White"
+    },
+    {
+     "value": "tunable",
+     "label_ar": "أبيض قابل للتعديل",
+     "label_en": "Tunable white"
+    },
+    {
+     "value": "multicolor",
+     "label_ar": "ملون",
+     "label_en": "Multicolour"
+    }
+   ],
+   "group_ar": "عام",
+   "group_en": "General",
+   "label_ar": "لون الإضاءة",
+   "label_en": "Light colour"
+  },
+  {
+   "key": "brightness_lm",
+   "type": "number",
+   "unit": "lm",
+   "group_ar": "الأداء",
+   "group_en": "Performance",
+   "label_ar": "شدة الإضاءة",
+   "label_en": "Brightness"
+  },
+  {
+   "key": "battery",
+   "type": "text",
+   "group_ar": "عام",
+   "group_en": "General",
+   "label_ar": "البطارية",
+   "label_en": "Battery"
+  }
+ ]
+}

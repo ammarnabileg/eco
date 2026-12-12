@@ -1,0 +1,116 @@
+{
+ "handle": "usb-type-c-6-port-hub-uh6120c",
+ "current_title": "USB Type-C 6-Port Hub (UH6120C)",
+ "category": [
+  "computer-accessories"
+ ],
+ "brand": "TP-Link",
+ "mpn": "UH6120C",
+ "series": null,
+ "price_on_request": false,
+ "variants": [
+  {
+   "title": "Default",
+   "sku": "UH6120C",
+   "price_kwd": 11.25
+  }
+ ],
+ "options": [
+  {
+   "title": "Default option",
+   "values": [
+    "Default option value"
+   ]
+  }
+ ],
+ "old_url": "https://brilliant-kw.com/product/usb-type-c-6-port-hub-uh6120c",
+ "spec_fields": [
+  {
+   "key": "connector",
+   "type": "select",
+   "options": [
+    {
+     "value": "usb_a",
+     "label_ar": "USB-A",
+     "label_en": "USB-A"
+    },
+    {
+     "value": "usb_c",
+     "label_ar": "USB-C",
+     "label_en": "USB-C"
+    }
+   ],
+   "group_ar": "المنافذ",
+   "group_en": "Ports",
+   "label_ar": "التوصيل",
+   "label_en": "Connector",
+   "filterable": true
+  },
+  {
+   "key": "ports_count",
+   "type": "number",
+   "group_ar": "المنافذ",
+   "group_en": "Ports",
+   "label_ar": "عدد المنافذ",
+   "label_en": "Number of ports"
+  },
+  {
+   "key": "ports",
+   "type": "multiselect",
+   "options": [
+    {
+     "value": "hdmi",
+     "label_ar": "HDMI",
+     "label_en": "HDMI"
+    },
+    {
+     "value": "usb_a",
+     "label_ar": "USB-A",
+     "label_en": "USB-A"
+    },
+    {
+     "value": "usb_c",
+     "label_ar": "USB-C",
+     "label_en": "USB-C"
+    },
+    {
+     "value": "ethernet",
+     "label_ar": "إيثرنت",
+     "label_en": "Ethernet"
+    },
+    {
+     "value": "sd",
+     "label_ar": "قارئ SD",
+     "label_en": "SD reader"
+    },
+    {
+     "value": "pd",
+     "label_ar": "شحن PD",
+     "label_en": "PD charging"
+    }
+   ],
+   "group_ar": "المنافذ",
+   "group_en": "Ports",
+   "label_ar": "المنافذ",
+   "label_en": "Ports",
+   "filterable": true
+  },
+  {
+   "key": "max_video",
+   "type": "text",
+   "group_ar": "الشاشة",
+   "group_en": "Display",
+   "label_ar": "أعلى دقة عرض",
+   "label_en": "Max video output"
+  },
+  {
+   "key": "pd_watts",
+   "type": "number",
+   "unit": "W",
+   "group_ar": "الاتصال والطاقة",
+   "group_en": "Connectivity & power",
+   "label_ar": "شحن PD",
+   "label_en": "PD pass-through"
+  }
+ ]
+}

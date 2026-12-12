@@ -1,0 +1,135 @@
+{
+ "handle": "kaspersky-premium-security-5-devices",
+ "current_title": "Kaspersky Premium Security (5 Devices)",
+ "category": [
+  "security-software"
+ ],
+ "brand": "Kaspersky",
+ "mpn": null,
+ "series": null,
+ "price_on_request": false,
+ "variants": [
+  {
+   "title": "Default",
+   "sku": null,
+   "price_kwd": 15.1
+  }
+ ],
+ "options": [
+  {
+   "title": "Default option",
+   "values": [
+    "Default option value"
+   ]
+  }
+ ],
+ "old_url": "https://brilliant-kw.com/product/kaspersky-premium-security-5-devices",
+ "spec_fields": [
+  {
+   "key": "devices",
+   "type": "number",
+   "group_ar": "عام",
+   "group_en": "General",
+   "label_ar": "عدد الأجهزة",
+   "label_en": "Devices",
+   "filterable": true
+  },
+  {
+   "key": "duration_months",
+   "type": "number",
+   "unit": "months",
+   "group_ar": "عام",
+   "group_en": "General",
+   "label_ar": "مدة الاشتراك",
+   "label_en": "Subscription",
+   "filterable": true
+  },
+  {
+   "key": "platforms",
+   "type": "multiselect",
+   "options": [
+    {
+     "value": "windows",
+     "label_ar": "Windows",
+     "label_en": "Windows"
+    },
+    {
+     "value": "mac",
+     "label_ar": "macOS",
+     "label_en": "macOS"
+    },
+    {
+     "value": "android",
+     "label_ar": "Android",
+     "label_en": "Android"
+    },
+    {
+     "value": "ios",
+     "label_ar": "iOS",
+     "label_en": "iOS"
+    }
+   ],
+   "group_ar": "عام",
+   "group_en": "General",
+   "label_ar": "الأنظمة",
+   "label_en": "Platforms",
+   "filterable": true
+  },
+  {
+   "key": "features",
+   "type": "multiselect",
+   "options": [
+    {
+     "value": "antivirus",
+     "label_ar": "حماية من الفيروسات",
+     "label_en": "Antivirus"
+    },
+    {
+     "value": "vpn",
+     "label_ar": "VPN",
+     "label_en": "VPN"
+    },
+    {
+     "value": "password_manager",
+     "label_ar": "مدير كلمات المرور",
+     "label_en": "Password manager"
+    },
+    {
+     "value": "parental",
+     "label_ar": "رقابة أبوية",
+     "label_en": "Parental control"
+    },
+    {
+     "value": "identity",
+     "label_ar": "حماية الهوية",
+     "label_en": "Identity protection"
+    }
+   ],
+   "group_ar": "الذكاء الاصطناعي",
+   "group_en": "Smart features",
+   "label_ar": "المزايا",
+   "label_en": "Features",
+   "filterable": true
+  },
+  {
+   "key": "delivery",
+   "type": "select",
+   "options": [
+    {
+     "value": "card",
+     "label_ar": "كرت",
+     "label_en": "Card"
+    },
+    {
+     "value": "digital",
+     "label_ar": "كود رقمي",
+     "label_en": "Digital code"
+    }
+   ],
+   "group_ar": "عام",
+   "group_en": "General",
+   "label_ar": "طريقة التسليم",
+   "label_en": "Delivery"
+  }
+ ]
+}

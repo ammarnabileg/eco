@@ -1,0 +1,177 @@
+{
+ "handle": "tl-sg3452p-tl-sg3452p",
+ "current_title": "52 Port Gigabit POE Managed Switch (TL-SG3452P)",
+ "category": [
+  "switches"
+ ],
+ "brand": "TP-Link",
+ "mpn": "TL-SG3452P",
+ "series": null,
+ "price_on_request": false,
+ "variants": [
+  {
+   "title": "Default",
+   "sku": "TL-SG3452P",
+   "price_kwd": 139.9
+  }
+ ],
+ "options": [
+  {
+   "title": "Default option",
+   "values": [
+    "Default option value"
+   ]
+  }
+ ],
+ "old_url": "https://brilliant-kw.com/product/tl-sg3452p-tl-sg3452p",
+ "spec_fields": [
+  {
+   "key": "ports_total",
+   "type": "number",
+   "group_ar": "المنافذ",
+   "group_en": "Ports",
+   "label_ar": "عدد المنافذ",
+   "label_en": "Ports",
+   "filterable": true
+  },
+  {
+   "key": "port_speed",
+   "type": "select",
+   "options": [
+    {
+     "value": "100m",
+     "label_ar": "100 ميجا",
+     "label_en": "10/100 Mbps"
+    },
+    {
+     "value": "1g",
+     "label_ar": "جيجابت",
+     "label_en": "Gigabit"
+    },
+    {
+     "value": "2_5g",
+     "label_ar": "2.5 جيجابت",
+     "label_en": "2.5 Gigabit"
+    },
+    {
+     "value": "10g",
+     "label_ar": "10 جيجابت",
+     "label_en": "10 Gigabit"
+    }
+   ],
+   "group_ar": "المنافذ",
+   "group_en": "Ports",
+   "label_ar": "سرعة المنافذ",
+   "label_en": "Port speed",
+   "filterable": true
+  },
+  {
+   "key": "poe_ports",
+   "type": "number",
+   "group_ar": "الاتصال والطاقة",
+   "group_en": "Connectivity & power",
+   "label_ar": "منافذ PoE",
+   "label_en": "PoE ports",
+   "filterable": true
+  },
+  {
+   "key": "poe_budget_w",
+   "type": "number",
+   "unit": "W",
+   "group_ar": "الاتصال والطاقة",
+   "group_en": "Connectivity & power",
+   "label_ar": "طاقة PoE الكلية",
+   "label_en": "PoE budget"
+  },
+  {
+   "key": "sfp_ports",
+   "type": "number",
+   "group_ar": "المنافذ",
+   "group_en": "Ports",
+   "label_ar": "منافذ SFP",
+   "label_en": "SFP ports"
+  },
+  {
+   "key": "management",
+   "type": "select",
+   "options": [
+    {
+     "value": "unmanaged",
+     "label_ar": "غير مُدار",
+     "label_en": "Unmanaged"
+    },
+    {
+     "value": "easy_smart",
+     "label_ar": "Easy Smart",
+     "label_en": "Easy Smart"
+    },
+    {
+     "value": "smart",
+     "label_ar": "مُدار ذكي",
+     "label_en": "Smart managed"
+    },
+    {
+     "value": "l2",
+     "label_ar": "مُدار L2/L2+",
+     "label_en": "L2/L2+ managed"
+    },
+    {
+     "value": "l3",
+     "label_ar": "مُدار L3",
+     "label_en": "L3 managed"
+    }
+   ],
+   "group_ar": "عام",
+   "group_en": "General",
+   "label_ar": "الإدارة",
+   "label_en": "Management",
+   "filterable": true
+  },
+  {
+   "key": "form_factor",
+   "type": "select",
+   "options": [
+    {
+     "value": "desktop",
+     "label_ar": "مكتبي",
+     "label_en": "Desktop"
+    },
+    {
+     "value": "rackmount",
+     "label_ar": "راك",
+     "label_en": "Rackmount"
+    },
+    {
+     "value": "desktop_rackmount",
+     "label_ar": "مكتبي / راك",
+     "label_en": "Desktop / rackmount"
+    }
+   ],
+   "group_ar": "التصميم والحماية",
+   "group_en": "Build & protection",
+   "label_ar": "الشكل",
+   "label_en": "Form factor",
+   "filterable": true
+  },
+  {
+   "key": "housing",
+   "type": "select",
+   "options": [
+    {
+     "value": "metal",
+     "label_ar": "معدن",
+     "label_en": "Metal"
+    },
+    {
+     "value": "plastic",
+     "label_ar": "بلاستيك",
+     "label_en": "Plastic"
+    }
+   ],
+   "group_ar": "التصميم والحماية",
+   "group_en": "Build & protection",
+   "label_ar": "الهيكل",
+   "label_en": "Housing"
+  }
+ ]
+}

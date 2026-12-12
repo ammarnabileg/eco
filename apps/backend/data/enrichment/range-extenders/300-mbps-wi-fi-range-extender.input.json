@@ -1,0 +1,302 @@
+{
+ "handle": "300-mbps-wi-fi-range-extender",
+ "current_title": "300 Mbps Wi-Fi Range Extender",
+ "category": [
+  "range-extenders"
+ ],
+ "brand": "Mercusys",
+ "mpn": null,
+ "series": null,
+ "price_on_request": false,
+ "variants": [
+  {
+   "title": "Default",
+   "sku": null,
+   "price_kwd": 3.9
+  }
+ ],
+ "options": [
+  {
+   "title": "Default option",
+   "values": [
+    "Default option value"
+   ]
+  }
+ ],
+ "old_url": "https://brilliant-kw.com/product/300-mbps-wi-fi-range-extender",
+ "spec_fields": [
+  {
+   "key": "wifi_standard",
+   "type": "select",
+   "options": [
+    {
+     "value": "wifi4",
+     "label_ar": "واي فاي 4 (N)",
+     "label_en": "Wi-Fi 4 (N)"
+    },
+    {
+     "value": "wifi5",
+     "label_ar": "واي فاي 5 (AC)",
+     "label_en": "Wi-Fi 5 (AC)"
+    },
+    {
+     "value": "wifi6",
+     "label_ar": "واي فاي 6 (AX)",
+     "label_en": "Wi-Fi 6 (AX)"
+    },
+    {
+     "value": "wifi6e",
+     "label_ar": "واي فاي 6E",
+     "label_en": "Wi-Fi 6E"
+    },
+    {
+     "value": "wifi7",
+     "label_ar": "واي فاي 7 (BE)",
+     "label_en": "Wi-Fi 7 (BE)"
+    }
+   ],
+   "group_ar": "الواي فاي",
+   "group_en": "Wi-Fi",
+   "label_ar": "جيل الواي فاي",
+   "label_en": "Wi-Fi standard",
+   "filterable": true
+  },
+  {
+   "key": "speed_class",
+   "type": "text",
+   "group_ar": "الواي فاي",
+   "group_en": "Wi-Fi",
+   "label_ar": "فئة السرعة",
+   "label_en": "Speed class"
+  },
+  {
+   "key": "bands",
+   "type": "select",
+   "options": [
+    {
+     "value": "single",
+     "label_ar": "تردد واحد",
+     "label_en": "Single-band"
+    },
+    {
+     "value": "dual",
+     "label_ar": "ثنائي التردد",
+     "label_en": "Dual-band"
+    },
+    {
+     "value": "tri",
+     "label_ar": "ثلاثي التردد",
+     "label_en": "Tri-band"
+    },
+    {
+     "value": "quad",
+     "label_ar": "رباعي التردد",
+     "label_en": "Quad-band"
+    }
+   ],
+   "group_ar": "الواي فاي",
+   "group_en": "Wi-Fi",
+   "label_ar": "الترددات",
+   "label_en": "Bands",
+   "filterable": true
+  },
+  {
+   "key": "max_speed_mbps",
+   "type": "number",
+   "unit": "Mbps",
+   "group_ar": "الواي فاي",
+   "group_en": "Wi-Fi",
+   "label_ar": "أقصى سرعة واي فاي",
+   "label_en": "Max Wi-Fi speed"
+  },
+  {
+   "key": "internet_connection",
+   "type": "multiselect",
+   "options": [
+    {
+     "value": "fiber",
+     "label_ar": "فايبر / كيبل",
+     "label_en": "Fibre / Ethernet WAN"
+    },
+    {
+     "value": "4g",
+     "label_ar": "شريحة 4G",
+     "label_en": "4G SIM"
+    },
+    {
+     "value": "5g",
+     "label_ar": "شريحة 5G",
+     "label_en": "5G SIM"
+    },
+    {
+     "value": "dsl",
+     "label_ar": "ADSL / VDSL",
+     "label_en": "ADSL / VDSL"
+    }
+   ],
+   "group_ar": "الاتصال والطاقة",
+   "group_en": "Connectivity & power",
+   "label_ar": "نوع الإنترنت",
+   "label_en": "Internet connection",
+   "filterable": true
+  },
+  {
+   "key": "wan_speed",
+   "type": "select",
+   "options": [
+    {
+     "value": "100m",
+     "label_ar": "100 ميجا",
+     "label_en": "10/100 Mbps"
+    },
+    {
+     "value": "1g",
+     "label_ar": "جيجابت",
+     "label_en": "Gigabit"
+    },
+    {
+     "value": "2_5g",
+     "label_ar": "2.5 جيجابت",
+     "label_en": "2.5 Gigabit"
+    },
+    {
+     "value": "10g",
+     "label_ar": "10 جيجابت",
+     "label_en": "10 Gigabit"
+    }
+   ],
+   "group_ar": "المنافذ",
+   "group_en": "Ports",
+   "label_ar": "سرعة منفذ الإنترنت",
+   "label_en": "WAN port speed",
+   "filterable": true
+  },
+  {
+   "key": "lan_ports",
+   "type": "number",
+   "group_ar": "المنافذ",
+   "group_en": "Ports",
+   "label_ar": "منافذ LAN",
+   "label_en": "LAN ports"
+  },
+  {
+   "key": "mesh",
+   "type": "multiselect",
+   "options": [
+    {
+     "value": "easymesh",
+     "label_ar": "EasyMesh",
+     "label_en": "EasyMesh"
+    },
+    {
+     "value": "onemesh",
+     "label_ar": "OneMesh",
+     "label_en": "OneMesh"
+    },
+    {
+     "value": "deco",
+     "label_ar": "Deco Mesh",
+     "label_en": "Deco Mesh"
+    },
+    {
+     "value": "omada",
+     "label_ar": "Omada Mesh",
+     "label_en": "Omada Mesh"
+    }
+   ],
+   "group_ar": "الواي فاي",
+   "group_en": "Wi-Fi",
+   "label_ar": "دعم الميش",
+   "label_en": "Mesh support",
+   "filterable": true
+  },
+  {
+   "key": "coverage_sqm",
+   "type": "number",
+   "unit": "m²",
+   "group_ar": "الواي فاي",
+   "group_en": "Wi-Fi",
+   "label_ar": "التغطية",
+   "label_en": "Coverage"
+  },
+  {
+   "key": "max_devices",
+   "type": "number",
+   "group_ar": "الواي فاي",
+   "group_en": "Wi-Fi",
+   "label_ar": "عدد الأجهزة",
+   "label_en": "Connected devices"
+  },
+  {
+   "key": "mounting",
+   "type": "select",
+   "options": [
+    {
+     "value": "desktop",
+     "label_ar": "مكتبي",
+     "label_en": "Desktop"
+    },
+    {
+     "value": "ceiling",
+     "label_ar": "سقفي",
+     "label_en": "Ceiling"
+    },
+    {
+     "value": "wall",
+     "label_ar": "جداري",
+     "label_en": "Wall plate"
+    },
+    {
+     "value": "outdoor",
+     "label_ar": "خارجي",
+     "label_en": "Outdoor"
+    },
+    {
+     "value": "plug",
+     "label_ar": "على الفيش",
+     "label_en": "Wall plug"
+    }
+   ],
+   "group_ar": "التصميم والحماية",
+   "group_en": "Build & protection",
+   "label_ar": "التركيب",
+   "label_en": "Mounting",
+   "filterable": true
+  },
+  {
+   "key": "gaming",
+   "type": "boolean",
+   "group_ar": "الأداء",
+   "group_en": "Performance",
+   "label_ar": "مخصص للألعاب",
+   "label_en": "Gaming",
+   "filterable": true
+  },
+  {
+   "key": "poe_powered",
+   "type": "boolean",
+   "group_ar": "الاتصال والطاقة",
+   "group_en": "Connectivity & power",
+   "label_ar": "يعمل بـ PoE",
+   "label_en": "PoE powered",
+   "filterable": false
+  },
+  {
+   "key": "vpn",
+   "type": "boolean",
+   "group_ar": "الأداء",
+   "group_en": "Performance",
+   "label_ar": "VPN مدمج",
+   "label_en": "Built-in VPN",
+   "filterable": false
+  },
+  {
+   "key": "usb_ports",
+   "type": "text",
+   "group_ar": "المنافذ",
+   "group_en": "Ports",
+   "label_ar": "منافذ USB",
+   "label_en": "USB ports"
+  }
+ ]
+}

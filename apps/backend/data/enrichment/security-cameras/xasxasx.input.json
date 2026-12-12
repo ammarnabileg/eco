@@ -1,0 +1,37 @@
+{
+ "handle": "xasxasx",
+ "current_title": "asxcsa",
+ "category": [
+  "security-cameras",
+  "access-control-intercom",
+  "networking",
+  "computers"
+ ],
+ "brand": null,
+ "mpn": null,
+ "series": null,
+ "price_on_request": false,
+ "variants": [
+  {
+   "title": "ssss / asasd",
+   "sku": null,
+   "price_kwd": 33
+  }
+ ],
+ "options": [
+  {
+   "title": "saxas",
+   "values": [
+    "ssss"
+   ]
+  },
+  {
+   "title": "sasdsa",
+   "values": [
+    "asasd"
+   ]
+  }
+ ],
+ "old_url": null,
+ "spec_fields": []
+}

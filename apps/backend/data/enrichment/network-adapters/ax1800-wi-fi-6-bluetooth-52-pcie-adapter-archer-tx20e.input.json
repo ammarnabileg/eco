@@ -1,0 +1,209 @@
+{
+ "handle": "ax1800-wi-fi-6-bluetooth-52-pcie-adapter-archer-tx20e",
+ "current_title": "AX1800 Wi-Fi 6 Bluetooth 5.2 PCIe Adapter (ARCHER TX20E)",
+ "category": [
+  "network-adapters"
+ ],
+ "brand": "TP-Link",
+ "mpn": "Archer TX20E",
+ "series": null,
+ "price_on_request": false,
+ "variants": [
+  {
+   "title": "Default",
+   "sku": "Archer TX20E",
+   "price_kwd": 9.5
+  }
+ ],
+ "options": [
+  {
+   "title": "Default option",
+   "values": [
+    "Default option value"
+   ]
+  }
+ ],
+ "old_url": "https://brilliant-kw.com/product/ax1800-wi-fi-6-bluetooth-52-pcie-adapter-archer-tx20e",
+ "spec_fields": [
+  {
+   "key": "interface",
+   "type": "select",
+   "options": [
+    {
+     "value": "usb2",
+     "label_ar": "USB 2.0",
+     "label_en": "USB 2.0"
+    },
+    {
+     "value": "usb3",
+     "label_ar": "USB 3.0",
+     "label_en": "USB 3.0"
+    },
+    {
+     "value": "usb_c",
+     "label_ar": "USB-C",
+     "label_en": "USB-C"
+    },
+    {
+     "value": "pcie",
+     "label_ar": "PCIe",
+     "label_en": "PCIe"
+    }
+   ],
+   "group_ar": "المنافذ",
+   "group_en": "Ports",
+   "label_ar": "الواجهة",
+   "label_en": "Interface",
+   "filterable": true
+  },
+  {
+   "key": "wifi_standard",
+   "type": "select",
+   "options": [
+    {
+     "value": "wifi4",
+     "label_ar": "واي فاي 4 (N)",
+     "label_en": "Wi-Fi 4 (N)"
+    },
+    {
+     "value": "wifi5",
+     "label_ar": "واي فاي 5 (AC)",
+     "label_en": "Wi-Fi 5 (AC)"
+    },
+    {
+     "value": "wifi6",
+     "label_ar": "واي فاي 6 (AX)",
+     "label_en": "Wi-Fi 6 (AX)"
+    },
+    {
+     "value": "wifi6e",
+     "label_ar": "واي فاي 6E",
+     "label_en": "Wi-Fi 6E"
+    },
+    {
+     "value": "wifi7",
+     "label_ar": "واي فاي 7 (BE)",
+     "label_en": "Wi-Fi 7 (BE)"
+    }
+   ],
+   "group_ar": "الواي فاي",
+   "group_en": "Wi-Fi",
+   "label_ar": "جيل الواي فاي",
+   "label_en": "Wi-Fi standard",
+   "filterable": true
+  },
+  {
+   "key": "max_speed_mbps",
+   "type": "number",
+   "unit": "Mbps",
+   "group_ar": "الأداء",
+   "group_en": "Performance",
+   "label_ar": "أقصى سرعة",
+   "label_en": "Max speed"
+  },
+  {
+   "key": "ethernet_speed",
+   "type": "select",
+   "options": [
+    {
+     "value": "100m",
+     "label_ar": "100 ميجا",
+     "label_en": "10/100 Mbps"
+    },
+    {
+     "value": "1g",
+     "label_ar": "جيجابت",
+     "label_en": "Gigabit"
+    },
+    {
+     "value": "2_5g",
+     "label_ar": "2.5 جيجابت",
+     "label_en": "2.5 Gigabit"
+    },
+    {
+     "value": "10g",
+     "label_ar": "10 جيجابت",
+     "label_en": "10 Gigabit"
+    }
+   ],
+   "group_ar": "المنافذ",
+   "group_en": "Ports",
+   "label_ar": "سرعة الإيثرنت",
+   "label_en": "Ethernet speed"
+  },
+  {
+   "key": "bluetooth",
+   "type": "select",
+   "options": [
+    {
+     "value": "none",
+     "label_ar": "بدون",
+     "label_en": "None"
+    },
+    {
+     "value": "4.2",
+     "label_ar": "4.2",
+     "label_en": "4.2"
+    },
+    {
+     "value": "5.0",
+     "label_ar": "5.0",
+     "label_en": "5.0"
+    },
+    {
+     "value": "5.2",
+     "label_ar": "5.2",
+     "label_en": "5.2"
+    },
+    {
+     "value": "5.3",
+     "label_ar": "5.3",
+     "label_en": "5.3"
+    },
+    {
+     "value": "5.4",
+     "label_ar": "5.4",
+     "label_en": "5.4"
+    }
+   ],
+   "group_ar": "الاتصال والطاقة",
+   "group_en": "Connectivity & power",
+   "label_ar": "البلوتوث",
+   "label_en": "Bluetooth",
+   "filterable": true
+  },
+  {
+   "key": "antenna",
+   "type": "select",
+   "options": [
+    {
+     "value": "internal",
+     "label_ar": "داخلي (نانو)",
+     "label_en": "Internal (nano)"
+    },
+    {
+     "value": "external",
+     "label_ar": "خارجي",
+     "label_en": "External"
+    },
+    {
+     "value": "high_gain",
+     "label_ar": "عالي الكسب",
+     "label_en": "High gain"
+    }
+   ],
+   "group_ar": "الواي فاي",
+   "group_en": "Wi-Fi",
+   "label_ar": "الهوائي",
+   "label_en": "Antenna"
+  },
+  {
+   "key": "os_support",
+   "type": "text",
+   "group_ar": "عام",
+   "group_en": "General",
+   "label_ar": "أنظمة التشغيل",
+   "label_en": "OS support"
+  }
+ ]
+}
