@@ -1,0 +1,75 @@
+{
+  "handle": "vigi-8-channel-poe-network-video-recorder-1",
+  "title_ar": "جهاز تسجيل NVR بـ8 منافذ PoE+ يدعم 8 ميجا VIGI NVR2008H-8MP",
+  "title_en": "VIGI NVR2008H-8MP 8-Channel PoE+ Network Video Recorder",
+  "subtitle_ar": "شغّل وسجّل 8 كاميرات بكيبل شبكة واحد لكل كاميرا مع ميزانية PoE 93 واط وخرج HDMI 4K",
+  "subtitle_en": "Power and record 8 cameras over single cables with a 93 W PoE budget and 4K HDMI",
+  "description_ar": "جهاز VIGI NVR2008H-8MP مسجل فيديو شبكي بـ8 قنوات و8 منافذ PoE+ مدمجة، أي أن كل كاميرا تحتاج كيبل شبكة واحداً فقط للكهرباء والصورة بدون سويتش منفصل أو محولات. ميزانية PoE الإجمالية 93 واط بحد أقصى 30 واط للمنفذ. حل مرتب للبيوت والفلل والمحلات والمكاتب الصغيرة في الكويت.\n\nيسجل بدقة حتى 8 ميجابكسل بعرض نطاق وارد 80 ميجابت/ث، ويفك ترميز قناتين بدقة 8 ميجا أو 4 قنوات 4 ميجا أو 8 قنوات 2 ميجا في وقت واحد. يحتوي على فتحتي SATA تقبل كل منهما قرصاً حتى 10 تيرابايت، ومنفذ eSATA للتوسعة، ومنفذ USB أمامي وآخر خلفي. ضغط H.265+ يوفر مساحة التخزين.\n\nخرج HDMI بدقة حتى 4K مع VGA يعملان معاً لشاشة المراقبة. يدعم أحداث كاميرات VIGI الذكية مثل كشف الإنسان والمركبة وعبور الخط والتسلل، ويعمل مع كاميرات ONVIF أيضاً.\n\nتحتاج إلى قرص صلب (غير مرفق) وكاميرات IP. المشاهدة والتشغيل من الجوال عبر تطبيق VIGI أو من الكمبيوتر عبر VIGI Security Manager.",
+  "description_en": "The VIGI NVR2008H-8MP is an 8-channel recorder with eight built-in PoE+ ports, so each camera needs just one network cable for power and video, with no separate switch or adapters. Total PoE budget is 93 W, up to 30 W per port. A tidy kit for homes, villas, shops and small offices.\n\nIt records up to 8MP with 80 Mbps incoming bandwidth and decodes 2 channels at 8MP, 4 at 4MP or 8 at 2MP at once. It has two SATA bays, each up to 10 TB, an eSATA port for expansion, and front and rear USB 2.0 ports. H.265+ saves storage.\n\nHDMI (up to 4K) and VGA outputs work together for a monitor. It supports VIGI smart events such as human and vehicle detection, line crossing and intrusion, and also works with ONVIF cameras.\n\nYou need a hard drive (not included) and IP cameras. Watch and manage from the VIGI app or VIGI Security Manager on a PC.",
+  "highlights_ar": [
+    "8 قنوات مع 8 منافذ PoE+ مدمجة",
+    "ميزانية PoE 93 واط وحتى 30 واط للمنفذ",
+    "تسجيل حتى 8 ميجابكسل وضغط H.265+",
+    "فتحتا SATA حتى 10 تيرابايت للقرص",
+    "خرج HDMI 4K وVGA",
+    "يدعم كشف الإنسان والمركبة من كاميرات VIGI"
+  ],
+  "highlights_en": [
+    "8 channels with 8 built-in PoE+ ports",
+    "93 W PoE budget, 30 W max per port",
+    "Up to 8MP recording, H.265+",
+    "2 SATA bays, up to 10 TB per drive",
+    "4K HDMI and VGA output",
+    "Human/vehicle events from VIGI cameras"
+  ],
+  "specs": {
+    "recorder_type": "nvr",
+    "channels": 8,
+    "poe_ports": 8,
+    "max_resolution_mp": 8,
+    "incoming_bandwidth_mbps": 80,
+    "hdd_bays": 2,
+    "max_hdd_tb": 10,
+    "video_outputs": "1× HDMI (up to 4K), 1× VGA",
+    "ai_features": {
+      "ar": "كشف الإنسان والمركبة، عبور الخط، التسلل، دخول/خروج المنطقة، الأجسام المتروكة/المأخوذة",
+      "en": "Human & vehicle detection, line crossing, intrusion, region entering/exiting, object abandoned/removed"
+    }
+  },
+  "faq": [
+    {
+      "question_ar": "هل أحتاج سويتش PoE؟",
+      "answer_ar": "لا، الجهاز فيه 8 منافذ PoE+ بميزانية 93 واط تشغّل الكاميرات مباشرة.",
+      "question_en": "Do I need a PoE switch?",
+      "answer_en": "No, its 8 PoE+ ports (93 W budget) power the cameras directly."
+    },
+    {
+      "question_ar": "هل القرص الصلب مرفق؟",
+      "answer_ar": "لا، القرص يُشترى منفصلاً، بسعة حتى 10 تيرابايت لكل فتحة.",
+      "question_en": "Is a hard drive included?",
+      "answer_en": "No, buy it separately; up to 10 TB per bay."
+    },
+    {
+      "question_ar": "هل يدعم كاميرات 8 ميجا 4K؟",
+      "answer_ar": "نعم، يسجل حتى 8 ميجابكسل، ويعرض قناتين 8 ميجا في وقت واحد.",
+      "question_en": "Does it support 8MP 4K cameras?",
+      "answer_en": "Yes, it records up to 8MP and decodes two 8MP channels at once."
+    },
+    {
+      "question_ar": "هل أشاهد الكاميرات من الجوال؟",
+      "answer_ar": "نعم، عبر تطبيق VIGI على أندرويد وiOS.",
+      "question_en": "Can I view from my phone?",
+      "answer_en": "Yes, with the VIGI app on Android and iOS."
+    }
+  ],
+  "seo_title_ar": "جهاز NVR 8 قنوات PoE+ NVR2008H-8MP",
+  "seo_title_en": "VIGI NVR2008H-8MP 8-Channel PoE+ NVR",
+  "seo_description_ar": "مسجل VIGI NVR2008H-8MP بـ8 قنوات و8 منافذ PoE+ بميزانية 93 واط، تسجيل حتى 8 ميجا، خرج HDMI 4K، ومشاهدة عبر تطبيق VIGI.",
+  "seo_description_en": "VIGI NVR2008H-8MP 8-channel NVR with 8 PoE+ ports (93 W budget), up to 8MP recording, 4K HDMI output and VIGI app remote viewing.",
+  "mpn": "VIGI NVR2008H-8MP",
+  "source_url": "https://www.vigi.com/ae/business-networking/vigi-network-video-recorder/vigi-nvr2008h-8mp/",
+  "sources": [
+    "https://www.vigi.com/ae/business-networking/vigi-network-video-recorder/vigi-nvr2008h-8mp/"
+  ],
+  "notes": "Official PoE budget 93 W total, 30 W max per port. The vigi-nvr2008h-8mp page's spec table also contains '1 × 2TB HDD Preinstalled', which belongs to the separate NVR2008H-8MP-2TB SKU (same content on both pages); not claimed here. Confirm whether the stocked unit includes a drive."
+}

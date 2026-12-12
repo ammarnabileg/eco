@@ -1,0 +1,90 @@
+{
+  "handle": "4-mp-smart-hybrid-light-with-colorvu-fixed-turret-network-camera-ds-2cd2347g2h-lisusl28mmef",
+  "title_ar": "كاميرا تريت 4 ميجا ColorVu بإضاءة هجينة ذكية وإنذار عدسة 2.8 مم Hikvision DS-2CD2347G2H-LISU/SL",
+  "title_en": "Hikvision DS-2CD2347G2H-LISU/SL 4 MP Smart Hybrid Light ColorVu Turret Camera (2.8 mm)",
+  "subtitle_ar": "تختار بين IR والإضاءة البيضاء تلقائياً، مع وميض تحذيري وصوت باتجاهين",
+  "subtitle_en": "Switches between IR and white light, with strobe warning and two-way audio",
+  "description_ar": "كاميرا Hikvision DS-2CD2347G2H-LISU/SL كاميرا تريت شبكية بدقة 4 ميجابكسل (2688 × 1520) تجمع ColorVu مع الإضاءة الهجينة الذكية. عدستها 2.8 مم بفتحة F1.0 وزاوية أفقية 111.1 درجة لتغطية واسعة لمدخل الفيلا أو الحوش.\n\nالإضاءة الهجينة تعني وجود أشعة تحت الحمراء وإضاءة بيضاء معاً بمدى حتى 30 متراً: في الوضع العادي تراقب بالأشعة تحت الحمراء دون إزعاج الجيران، وعند اكتشاف إنسان أو مركبة تشغل الإضاءة البيضاء لتسجيل المشهد بالألوان. المستشعر 1/1.8 بوصة يعطي ألواناً حتى 0.0005 لوكس، وWDR بقوة 130 dB.\n\nللردع فيها وميض ضوئي وإنذار صوتي، مع ميكروفون وسماعة للتحدث من التطبيق، ومنافذ صوت وإنذار. وتدعم حماية المحيط والتقاط الوجوه.\n\nتعمل بكيبل PoE أو 12 فولت، وتسجل على microSD حتى 512 جيجابايت أو NVR. مصنفة IP67 وتعمل من -30 إلى 60 درجة مئوية.",
+  "description_en": "The Hikvision DS-2CD2347G2H-LISU/SL is a 4 MP (2688 × 1520) turret camera combining ColorVu with Smart Hybrid Light. Its 2.8 mm F1.0 lens gives a 111.1° horizontal view for a villa entrance or yard.\n\nSmart Hybrid Light means both IR and white light, up to 30 m. It watches quietly in IR, then switches on white light when a person or vehicle appears so the event is recorded in colour. The 1/1.8\" sensor holds colour down to 0.0005 lux, with 130 dB WDR.\n\nFor deterrence it has a strobe light and audible warning, plus a built-in mic and speaker for two-way talk and audio/alarm terminals. Perimeter protection and face capture are supported.\n\nPower by PoE or 12 VDC, record to microSD up to 512 GB or an NVR. IP67, -30 °C to 60 °C.",
+  "highlights_ar": [
+    "4 ميجابكسل بعدسة 2.8 مم F1.0 وزاوية 111.1°",
+    "إضاءة هجينة ذكية: IR وأبيض حتى 30 م",
+    "ColorVu وWDR بقوة 130 dB",
+    "وميض ضوئي وإنذار صوتي",
+    "صوت باتجاهين ومنافذ إنذار",
+    "IP67، PoE أو 12 فولت، microSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "4 MP, 2.8 mm F1.0 lens, 111.1° view",
+    "Smart Hybrid Light: IR and white light up to 30 m",
+    "ColorVu and 130 dB WDR",
+    "Strobe light and audible warning",
+    "Two-way audio and alarm I/O",
+    "IP67, PoE or 12 VDC, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "form_factor": "turret",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "111.1°",
+    "wdr_db": 130,
+    "night_technologies": [
+      "colorvu",
+      "smart_hybrid",
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "two_way",
+    "active_deterrence": true,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "ما فائدة الإضاءة الهجينة؟",
+      "answer_ar": "تراقب ليلاً بالأشعة تحت الحمراء بهدوء، وعند اكتشاف شخص أو سيارة تشغّل الإضاءة البيضاء لتسجيل الحدث بالألوان، بمدى حتى 30 متراً.",
+      "question_en": "What does Smart Hybrid Light do?",
+      "answer_en": "It watches in IR, then turns on white light when a person or vehicle appears so the event is in colour, up to 30 m."
+    },
+    {
+      "question_ar": "هل فيها إنذار للمتسللين؟",
+      "answer_ar": "نعم، وميض ضوئي وصوت تحذير من السماعة المدمجة.",
+      "question_en": "Does it warn intruders?",
+      "answer_en": "Yes, with a strobe light and an audible warning from its speaker."
+    },
+    {
+      "question_ar": "هل أستطيع التحدث عبرها؟",
+      "answer_ar": "نعم، فيها ميكروفون وسماعة للصوت باتجاهين من التطبيق.",
+      "question_en": "Can I talk through it?",
+      "answer_en": "Yes, it has a mic and speaker for two-way audio."
+    },
+    {
+      "question_ar": "هل تصلح للخارج؟",
+      "answer_ar": "نعم، مصنفة IP67 وتعمل من -30 إلى 60 درجة مئوية.",
+      "question_en": "Is it fine outdoors?",
+      "answer_en": "Yes, it is IP67 rated and runs from -30 °C to 60 °C."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 4 ميجا هجينة بإنذار DS-2CD2347G2H-LISU/SL",
+  "seo_title_en": "Hikvision DS-2CD2347G2H-LISU/SL 4MP Hybrid Light Turret",
+  "seo_description_ar": "كاميرا Hikvision تريت 4 ميجا بإضاءة هجينة ذكية وColorVu حتى 30 م، وميض وإنذار صوتي، صوت باتجاهين، WDR 130 dB، IP67، تعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD2347G2H-LISU/SL 4MP turret: Smart Hybrid Light and ColorVu to 30 m, strobe and siren, two-way audio, 130 dB WDR, IP67, PoE.",
+  "mpn": "DS-2CD2347G2H-LISU/SL",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/sm000058454/DS-2CD2347G2H-LISU_SL_Datasheet_20260713.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000058454/DS-2CD2347G2H-LISU_SL_Datasheet_20260713.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2347G2H-LISU/SL datasheet dated 2026-07-13 (assets.hikvision.com). FOV is the 2.8 mm figure. A UK reseller reports this model as end of life; not confirmed on an official page I could read. No IK rating, so vandal_proof omitted."
+}

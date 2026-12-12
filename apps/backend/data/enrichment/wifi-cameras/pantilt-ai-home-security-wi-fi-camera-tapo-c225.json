@@ -1,0 +1,92 @@
+{
+  "handle": "pantilt-ai-home-security-wi-fi-camera-tapo-c225",
+  "title_ar": "كاميرا مراقبة واي فاي متحركة 2K بدقة 4 ميجا مع غطاء خصوصية Tapo C225",
+  "title_en": "Tapo C225 2K QHD 4MP Pan/Tilt AI Home Security Wi-Fi Camera",
+  "subtitle_ar": "دوران 360° وتتبع سريع للحركة مع مستشعر Starlight وغطاء يخفي العدسة بلمسة",
+  "subtitle_en": "360° pan, fast motion tracking, Starlight sensor and a lens-conceal privacy shield",
+  "description_ar": "Tapo C225 كاميرا مراقبة داخلية متحركة من TP-Link بدقة 2K QHD (2688 × 1520 بكسل، 4 ميجا) وعدسة بفتحة F1.6. تدور 360 درجة أفقياً وتغطي 149 درجة رأسياً، فتكفي كاميرا واحدة لغرفة الجلوس أو الصالة أو غرفة الأطفال أو مكتب صغير.\n\nمستشعر Starlight مقاس 1/2.9 بوصة يلتقط صورة أوضح في الإضاءة الضعيفة، وفي الظلام تعمل الرؤية الليلية بالأشعة تحت الحمراء حتى 9 أمتار، ويمكن اختيار وضع IR غير المرئي حتى لا تزعج الأضواء الحمراء أحداً. تتبع الكاميرا الشخص المتحرك بسرعة دوران تصل إلى 120 درجة في الثانية.\n\nالذكاء الاصطناعي على الجهاز يميز الإنسان والمركبة والحيوان الأليف، ويتعرف على بكاء الطفل ونباح الكلب ومواء القطة وصوت كسر الزجاج، مع عبور الخط وكشف العبث. ما يميزها غطاء الخصوصية الذي يخفي العدسة فعلياً بزر على الجسم أو من التطبيق. فيها ميكروفون وسماعة للتحدث في الاتجاهين وصفارة إنذار 98 ديسيبل.\n\nتتصل بشبكة واي فاي 2.4 جيجاهرتز وتعمل بمحول كهرباء 12 فولت. التسجيل على بطاقة microSD حتى 512 جيجابايت (تُشترى منفصلة) أو على سحابة Tapo Care باشتراك، والمشاهدة من تطبيق Tapo. تدعم RTSP وONVIF وتعمل مع Alexa وGoogle Assistant وApple HomeKit.",
+  "description_en": "The Tapo C225 is an indoor pan/tilt camera from TP-Link with 2K QHD video (2688 × 1520, 4MP) and an F1.6 lens. It turns a full 360° and covers 149° vertically, so one camera can watch a living room, hall, nursery or small office.\n\nA 1/2.9\" Starlight sensor keeps the picture clearer in low light, and IR night vision reaches 9 m in the dark, with an invisible-IR option. Motion tracking follows moving people at up to 120°/s.\n\nOn-device AI detects people, vehicles and pets, and recognizes a baby crying, dog barks, cat meows and breaking glass, plus line-crossing and tamper alerts. A physical privacy shield hides the lens, toggled by a button on the body or in the app. Two-way audio and a 98 dB siren are built in.\n\nIt connects over 2.4 GHz Wi-Fi and runs from a 12 V adapter. Record to a microSD card up to 512 GB (sold separately) or Tapo Care cloud (subscription), and watch in the Tapo app. RTSP, ONVIF, Alexa, Google Assistant and Apple HomeKit are supported.",
+  "highlights_ar": [
+    "دقة 2K QHD بـ 4 ميجا (2688 × 1520) مع مستشعر Starlight وعدسة F1.6",
+    "دوران 360° أفقياً و149° رأسياً مع تتبع حركة حتى 120°/ث",
+    "غطاء خصوصية يخفي العدسة بزر أو من التطبيق",
+    "كشف ذكي للإنسان والمركبة والحيوان وبكاء الطفل وكسر الزجاج",
+    "صوت باتجاهين وصفارة 98 ديسيبل ورؤية ليلية IR حتى 9 م",
+    "microSD حتى 512 جيجا وسحابة Tapo Care ودعم Apple HomeKit"
+  ],
+  "highlights_en": [
+    "2K QHD 4MP (2688 × 1520) with Starlight sensor and F1.6 lens",
+    "360° pan and 149° tilt with motion tracking up to 120°/s",
+    "Physical lens-conceal privacy shield via button or app",
+    "AI detection of people, vehicles, pets, baby crying and glass breaking",
+    "Two-way audio, 98 dB siren and IR night vision up to 9 m",
+    "microSD up to 512 GB, Tapo Care cloud, Apple HomeKit support"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "video_resolution": "2688×1520 (2K QHD)",
+    "pan_tilt": true,
+    "dual_lens": false,
+    "placement": "indoor",
+    "power_source": [
+      "plug"
+    ],
+    "connectivity": [
+      "wifi_2_4"
+    ],
+    "night_vision": [
+      "ir"
+    ],
+    "night_range_m": 9,
+    "smart_detection": [
+      "person",
+      "vehicle",
+      "pet",
+      "baby_cry"
+    ],
+    "two_way_audio": true,
+    "siren": true,
+    "storage_options": [
+      "microsd",
+      "cloud"
+    ],
+    "max_microsd_gb": 512
+  },
+  "faq": [
+    {
+      "question_ar": "كم مدى الرؤية الليلية؟",
+      "answer_ar": "حتى 9 أمتار بالأشعة تحت الحمراء حسب المواصفات الرسمية، مع إمكانية التحويل إلى وضع IR غير مرئي.",
+      "question_en": "How far does night vision reach?",
+      "answer_en": "Up to 9 m with infrared per the official specs, with an optional invisible-IR mode."
+    },
+    {
+      "question_ar": "هل تصلح للتركيب خارج البيت؟",
+      "answer_ar": "لا، هي كاميرا داخلية بدون تصنيف مقاومة للماء، وتعمل في حرارة من 0 إلى 40 درجة مئوية. تُركب على طاولة أو سقف.",
+      "question_en": "Can I install it outdoors?",
+      "answer_en": "No. It is an indoor camera with no weather rating and an operating range of 0–40 °C. It mounts on a table or ceiling."
+    },
+    {
+      "question_ar": "هل تحتاج جهاز تسجيل NVR؟",
+      "answer_ar": "لا، تسجل على بطاقة microSD حتى 512 جيجابايت أو على سحابة Tapo Care باشتراك. وتدعم RTSP وONVIF لمن يريد ربطها بجهاز تسجيل متوافق.",
+      "question_en": "Does it need an NVR?",
+      "answer_en": "No. It records to a microSD card up to 512 GB or to Tapo Care cloud with a subscription. RTSP and ONVIF are supported if you want to add it to a compatible recorder."
+    },
+    {
+      "question_ar": "هل تعمل على واي فاي 5 جيجاهرتز؟",
+      "answer_ar": "لا، تتصل بشبكة 2.4 جيجاهرتز فقط.",
+      "question_en": "Does it work on 5 GHz Wi-Fi?",
+      "answer_en": "No, it connects to 2.4 GHz Wi-Fi only."
+    }
+  ],
+  "seo_title_ar": "كاميرا Tapo C225 متحركة 2K واي فاي مع غطاء خصوصية",
+  "seo_title_en": "Tapo C225 2K Pan/Tilt Wi-Fi Security Camera",
+  "seo_description_ar": "كاميرا مراقبة داخلية Tapo C225 بدقة 2K 4 ميجا، دوران 360° وتتبع الحركة، غطاء خصوصية للعدسة، كشف ذكي وصوت باتجاهين، وتسجيل على microSD حتى 512 جيجا.",
+  "seo_description_en": "Tapo C225 indoor camera: 2K 4MP, 360° pan with motion tracking, lens privacy shield, AI detection, two-way audio and microSD recording up to 512 GB.",
+  "mpn": "Tapo C225",
+  "source_url": "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c225/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c225/",
+    "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c225/#specifications"
+  ],
+  "notes": "Specs from the TP-Link UAE page spec table. Night range 9 m per spec table (850 nm and 940 nm IR LEDs, 30 ft each); no full-colour night vision claimed, so night_vision=ir only. Spec lists sound detections (meow, bark, glass breaking) that have no matching smart_detection option. Wi-Fi 802.11b/g/n/ax 2.4 GHz only. Overview images also show '2K 3MP' badges from shared marketing assets; spec table says 2K QHD 4MP 2688×1520, which was used. Hardware version not stated."
+}

@@ -1,0 +1,84 @@
+{
+  "handle": "vigi-4mp-ir-turret-network-camera-poe-unknown",
+  "title_ar": "كاميرا مراقبة تريت 4 ميجا رؤية ليلية 30 متر VIGI C440I",
+  "title_en": "VIGI C440I 4MP IR Turret Network Camera (2.8 mm / 4 mm)",
+  "subtitle_ar": "دقة 4 ميجا مع تمييز الإنسان والمركبة وأشعة IR حتى 30 متراً وتشغيل بكيبل PoE",
+  "subtitle_en": "4MP detail, human and vehicle classification, 30 m IR and PoE power",
+  "description_ar": "كاميرا VIGI C440I كاميرا مراقبة شبكية (IP) من نوع تريت بدقة 4 ميجابكسل (2560 × 1440)، متوفرة بعدستين ثابتتين: 2.8 مم بزاوية أفقية 88.8 درجة لتغطية المساحات القريبة والواسعة، أو 4 مم بزاوية 75.1 درجة لرؤية أبعد قليلاً. خيار مناسب واقتصادي للبيوت والشقق والمحلات الصغيرة والمكاتب في الكويت.\n\nفي الليل تعمل الأشعة تحت الحمراء بطول موجة 850 نانومتر بمدى يصل إلى 30 متراً، مع Smart IR لمنع احتراق الصورة في الأجسام القريبة، و3D DNR لتقليل التشويش.\n\nشريحة الذكاء الاصطناعي تميّز الإنسان والمركبة عن باقي الحركة، فتقل الإشعارات المزعجة، وتدعم عبور الخط ودخول المنطقة والخروج منها والتسلل والأجسام المتروكة أو المأخوذة. ضغط H.265+ يوفر مساحة القرص الصلب. وضع الممر Corridor Mode يقلب الصورة طولياً لمراقبة الممرات الضيقة.\n\nتعمل بكيبل شبكة PoE أو محول 12 فولت (غير مرفق). لا تحتوي على مايكروفون ولا على منفذ بطاقة ذاكرة، لذلك تحتاج إلى جهاز تسجيل VIGI NVR مع قرص صلب، والمشاهدة من الجوال عبر تطبيق VIGI.",
+  "description_en": "The VIGI C440I is a 4MP (2560 × 1440) turret network camera offered with two fixed lenses: 2.8 mm with an 88.8° horizontal view for wide, close coverage, or 4 mm with 75.1° for slightly longer reach. It is a sensible, budget-friendly choice for homes, flats, small shops and offices.\n\nAt night its 850 nm IR reaches up to 30 m, with Smart IR to avoid overexposed close objects and 3D DNR to reduce noise.\n\nOn-camera AI separates humans and vehicles from other motion for fewer false alerts, and supports line crossing, area intrusion, region entering/exiting and object abandoned/removed detection. H.265+ saves disk space, and Corridor Mode turns the image to portrait for long hallways.\n\nPower it by PoE or a 12 V DC adapter (not included). It has no microphone and no memory card slot, so pair it with a VIGI NVR and hard drive, and watch on the VIGI app.",
+  "highlights_ar": [
+    "دقة 4 ميجابكسل (2560 × 1440)",
+    "عدسة 2.8 مم (88.8°) أو 4 مم (75.1°)",
+    "أشعة IR حتى 30 متراً مع Smart IR",
+    "تمييز الإنسان والمركبة وحماية المحيط",
+    "ضغط H.265+ ووضع الممر Corridor Mode",
+    "تشغيل بكيبل PoE أو محول 12 فولت"
+  ],
+  "highlights_en": [
+    "4MP (2560 × 1440)",
+    "2.8 mm (88.8°) or 4 mm (75.1°) lens",
+    "IR up to 30 m with Smart IR",
+    "Human & vehicle classification and perimeter rules",
+    "H.265+ and Corridor Mode",
+    "PoE or 12 V DC power"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "form_factor": "turret",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm / 4 mm",
+    "field_of_view": "88.8° (2.8 mm) / 75.1° (4 mm)",
+    "night_technologies": [
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter"
+    ],
+    "audio": "none",
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "N/A",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "حتى 30 متراً بالأشعة تحت الحمراء، والصورة ليلاً بالأبيض والأسود.",
+      "question_en": "How far does it see at night?",
+      "answer_en": "Up to 30 m with infrared; night footage is black and white."
+    },
+    {
+      "question_ar": "هل تسجل بدون جهاز NVR؟",
+      "answer_ar": "لا تحتوي على منفذ بطاقة ذاكرة، لذلك تحتاج إلى جهاز VIGI NVR مع قرص صلب للتسجيل.",
+      "question_en": "Can it record without an NVR?",
+      "answer_en": "It has no memory card slot, so you need a VIGI NVR with a hard drive to record."
+    },
+    {
+      "question_ar": "أي عدسة أختار؟",
+      "answer_ar": "عدسة 2.8 مم أوسع (88.8°) للغرف والمداخل القريبة، و4 مم أضيق (75.1°) لرؤية تفاصيل أبعد.",
+      "question_en": "Which lens should I choose?",
+      "answer_en": "2.8 mm is wider (88.8°) for rooms and close entrances; 4 mm is narrower (75.1°) for more detail further away."
+    },
+    {
+      "question_ar": "هل تعمل بكيبل PoE؟",
+      "answer_ar": "نعم، تدعم PoE بمعيار 802.3af/at، أو محول 12 فولت.",
+      "question_en": "Does it work with PoE?",
+      "answer_en": "Yes, 802.3af/at PoE, or a 12 V DC adapter."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 4 ميجا VIGI C440I رؤية ليلية 30م",
+  "seo_title_en": "VIGI C440I 4MP IR Turret Network Camera",
+  "seo_description_ar": "كاميرا مراقبة VIGI C440I تريت 4 ميجا بعدسة 2.8 أو 4 مم وأشعة IR حتى 30 متراً وتمييز الإنسان والمركبة، تعمل بكيبل PoE أو 12 فولت.",
+  "seo_description_en": "VIGI C440I 4MP turret IP camera, 2.8 or 4 mm lens, 30 m IR, human and vehicle classification and H.265+. PoE or 12 V DC powered.",
+  "mpn": "VIGI C440I",
+  "source_url": "https://www.vigi.com/ae/business-networking/vigi-network-camera/vigi-c440i/",
+  "sources": [
+    "https://www.vigi.com/ae/business-networking/vigi-network-camera/vigi-c440i/"
+  ],
+  "notes": "Store variants: 2.8mm = VIGI C440I, 4mm = VIGI C440I-2 (SKU naming from store; official page lists one model with 2.8/4 mm options). Official spec table lists 'Protection: N/A' (no IP rating given) and material plastic, so protection/vandal_proof omitted. No onboard storage, no audio. WDR is DWDR only (no dB), so wdr_db omitted."
+}

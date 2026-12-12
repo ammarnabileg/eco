@@ -1,0 +1,72 @@
+{
+  "handle": "be3600-dual-band-wi-fi-7-router-archer-be220",
+  "title_ar": "راوتر واي فاي 7 ثنائي التردد BE3600 من TP-Link موديل Archer BE220",
+  "title_en": "TP-Link Archer BE220 BE3600 Dual-Band Wi-Fi 7 Router",
+  "subtitle_ar": "أسهل طريقة للانتقال إلى واي فاي 7 في الشقة أو البيت المتوسط",
+  "subtitle_en": "A straightforward step up to Wi-Fi 7 for apartments and mid-size homes",
+  "description_ar": "Archer BE220 راوتر من TP-Link بتقنية واي فاي 7 وترددين، بسرعة 2882 ميجابت على 5 جيجاهرتز و688 ميجابت على 2.4 جيجاهرتز. هو خيار عملي لمن يريد تحديث راوتر قديم في شقة أو بيت متوسط في الكويت والاستفادة من مزايا الجيل الجديد.\n\nيدعم Multi-Link Operation الذي يسمح للهاتف أو اللابتوب الداعم بالاتصال على أكثر من تردد معاً لاتصال أثبت، و4K-QAM لنقل بيانات أكثر في كل إشارة. ومع ذلك تعمل كل الأجهزة القديمة عليه بشكل طبيعي.\n\nفيه أربعة هوائيات خارجية مع Beamforming و2×2 MU-MIMO، وتذكر TP-Link أنه يناسب بيتاً من ثلاث غرف نوم. المنافذ: منفذ WAN جيجابت وأربعة منافذ LAN جيجابت لتوصيل التلفزيون أو الرسيفر أو الكمبيوتر بكيبل شبكة. لا يحتوي على منفذ USB.\n\nيتوافق مع EasyMesh لإضافة أجهزة توسعة لاحقاً، ويدعم VPN بأنظمة WireGuard وOpenVPN وPPTP وL2TP، وشبكة منفصلة لأجهزة البيت الذكي. يتصل بجهاز الفايبر أو راوتر المزود بكيبل شبكة ويُضبط من تطبيق Tether.",
+  "description_en": "The Archer BE220 is a dual-band Wi-Fi 7 router rated at 2882 Mbps on 5 GHz and 688 Mbps on 2.4 GHz. It is a practical upgrade from an older router for apartments and mid-size homes in Kuwait.\n\nMulti-Link Operation lets a compatible phone or laptop use both bands at once for a steadier link, and 4K-QAM packs more data into each transmission. Older devices still connect normally.\n\nFour external antennas with Beamforming and 2×2 MU-MIMO are rated by TP-Link for three-bedroom homes. It has one Gigabit WAN port and four Gigabit LAN ports for a TV, receiver or desktop. There is no USB port.\n\nIt is EasyMesh-compatible for adding extenders later, supports WireGuard, OpenVPN, PPTP and L2TP VPN, and offers a separate IoT network for smart-home devices. Connect it to your fibre ONT or ISP router and set it up with the Tether app.",
+  "highlights_ar": [
+    "واي فاي 7 ثنائي التردد BE3600",
+    "Multi-Link Operation و4K-QAM",
+    "4 هوائيات خارجية مع Beamforming",
+    "منفذ WAN جيجابت و4 منافذ LAN جيجابت",
+    "شبكة منفصلة لأجهزة البيت الذكي",
+    "VPN WireGuard وتوافق EasyMesh"
+  ],
+  "highlights_en": [
+    "BE3600 dual-band Wi-Fi 7",
+    "Multi-Link Operation and 4K-QAM",
+    "Four external antennas with Beamforming",
+    "Gigabit WAN and four Gigabit LAN ports",
+    "Separate IoT network",
+    "WireGuard VPN and EasyMesh"
+  ],
+  "specs": {
+    "wifi_standard": "wifi7",
+    "speed_class": "BE3600",
+    "bands": "dual",
+    "max_speed_mbps": 3570,
+    "internet_connection": [
+      "fiber"
+    ],
+    "wan_speed": "1g",
+    "lan_ports": 4,
+    "mesh": [
+      "easymesh"
+    ],
+    "gaming": false,
+    "poe_powered": false,
+    "vpn": true
+  },
+  "faq": [
+    {
+      "question_ar": "هل فيه منفذ USB؟",
+      "answer_ar": "لا، المواصفات الرسمية لا تذكر منفذ USB لهذا الموديل.",
+      "question_en": "Does it have a USB port?",
+      "answer_en": "No. The official specifications list no USB port for this model."
+    },
+    {
+      "question_ar": "هل يعمل مع هاتفي القديم؟",
+      "answer_ar": "نعم، يدعم الأجيال السابقة من الواي فاي، لكن مزايا واي فاي 7 تحتاج جهازاً داعماً.",
+      "question_en": "Will my older phone work?",
+      "answer_en": "Yes, it is backward compatible, but Wi-Fi 7 features need a Wi-Fi 7 client."
+    },
+    {
+      "question_ar": "ما أقصى سرعة إنترنت سلكية؟",
+      "answer_ar": "منفذ WAN جيجابت، لذلك أقصى سرعة من مزود الخدمة هي 1 جيجابت.",
+      "question_en": "What is the maximum wired internet speed?",
+      "answer_en": "The WAN port is Gigabit, so internet speed is capped at 1 Gbps."
+    }
+  ],
+  "seo_title_ar": "راوتر TP-Link Archer BE220 واي فاي 7 BE3600",
+  "seo_title_en": "TP-Link Archer BE220 BE3600 Wi-Fi 7 Router",
+  "seo_description_ar": "راوتر TP-Link Archer BE220 واي فاي 7 ثنائي التردد BE3600 مع MLO، أربعة هوائيات و4 منافذ LAN جيجابت وتوافق EasyMesh. متوفر في الكويت.",
+  "seo_description_en": "TP-Link Archer BE220 BE3600 dual-band Wi-Fi 7 router with MLO, four antennas, four Gigabit LAN ports and EasyMesh support. Available in Kuwait.",
+  "mpn": "Archer BE220",
+  "source_url": "https://www.tp-link.com/ae/home-networking/wifi-router/archer-be220/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/wifi-router/archer-be220/"
+  ],
+  "notes": "Specs from the TP-Link UAE product page. max_speed_mbps = 2882+688. No USB listed in the official spec table, so usb_ports omitted. Power listed per region (12V 2A US / 12V 1.5A EU). Coverage '3 bedroom houses', capacity 'High'; coverage_sqm and max_devices omitted."
+}

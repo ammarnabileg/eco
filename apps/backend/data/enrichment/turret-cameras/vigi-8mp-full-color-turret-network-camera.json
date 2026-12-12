@@ -1,0 +1,84 @@
+{
+  "handle": "vigi-8mp-full-color-turret-network-camera",
+  "title_ar": "كاميرا مراقبة تريت 8 ميجا 4K ملونة ليلاً بصوت ثنائي VIGI C485",
+  "title_en": "VIGI C485 8MP Full-Color Turret Network Camera with Two-Way Audio",
+  "subtitle_ar": "صورة 4K ملونة ليلاً بإضاءة بيضاء حتى 30 متراً مع صوت ثنائي وإنذار ضوئي وصوتي",
+  "subtitle_en": "4K colour at night with 30 m white light, two-way audio and light/sound alerts",
+  "description_ar": "كاميرا VIGI C485 كاميرا شبكية (IP) من نوع تريت بدقة 8 ميجابكسل 4K (3840 × 2160)، بمستشعر 1/2.7 بوصة وعدسة ثابتة بفتحة F1.6، متوفرة بالبعد البؤري 2.8 مم (زاوية أفقية 111.4 درجة) أو 4 مم (91.5 درجة). تناسب مداخل الفلل والحدائق والمحلات والمكاتب في الكويت التي تحتاج تفاصيل واضحة للوجوه ولوحات السيارات.\n\nتحتوي على 4 مصابيح بيضاء و4 مصابيح أشعة تحت الحمراء بمدى 30 متراً لكل منها، فتعطي صورة ملونة في الليل عند تشغيل الإضاءة البيضاء، أو صورة بالأبيض والأسود بالأشعة تحت الحمراء عند الحاجة. WDR بقوة 120 dB يوازن الإضاءة الخلفية القوية.\n\nتميّز الإنسان والمركبة، وتدعم التسلل وعبور الخط ودخول المنطقة والخروج منها والتسكع. عند الإنذار يمكنها إطلاق تنبيه صوتي ووميض ضوء أبيض لردع المتسللين، مع مايكروفون وسماعة مدمجين للتحدث في الاتجاهين.\n\nهيكل معدني مصنف IP67. تعمل بكيبل شبكة PoE أو محول 12 فولت، وتدعم بطاقة microSD حتى 256 جيجابايت، أو التسجيل على جهاز VIGI NVR يدعم 8 ميجا، مع تطبيق VIGI.",
+  "description_en": "The VIGI C485 is an 8MP 4K (3840 × 2160) turret network camera with a 1/2.7\" sensor and an F1.6 fixed lens, available in 2.8 mm (111.4° horizontal) or 4 mm (91.5°). It suits villa entrances, gardens, shops and offices that need clear faces and number plates.\n\nFour white LEDs and four IR LEDs each reach 30 m, so you get colour footage at night with the white light on, or discreet black-and-white IR when preferred. 120 dB WDR handles strong backlight.\n\nIt classifies humans and vehicles and supports intrusion, line crossing, region entering/exiting and loitering detection. On an alarm it can sound an audible warning and flash its white light, and the built-in mic and speaker give two-way audio.\n\nThe metal housing is IP67 rated. Power it by PoE or 12 V DC, record to a microSD card up to 256 GB or to an 8MP-capable VIGI NVR, and view on the VIGI app.",
+  "highlights_ar": [
+    "دقة 8 ميجابكسل 4K (3840 × 2160) وفتحة F1.6",
+    "إضاءة بيضاء وأشعة IR حتى 30 متراً",
+    "تمييز الإنسان والمركبة مع حماية المحيط",
+    "تنبيه صوتي ووميض ضوئي وصوت ثنائي الاتجاه",
+    "هيكل معدني IP67 وWDR 120 dB",
+    "PoE أو 12 فولت وmicroSD حتى 256 جيجابايت"
+  ],
+  "highlights_en": [
+    "8MP 4K (3840 × 2160), F1.6",
+    "White light and IR up to 30 m",
+    "Human & vehicle classification, perimeter rules",
+    "Audible warning, white light flashing, two-way audio",
+    "Metal IP67 housing, 120 dB WDR",
+    "PoE or 12 V DC, microSD up to 256 GB"
+  ],
+  "specs": {
+    "resolution_mp": 8,
+    "form_factor": "turret",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm / 4 mm",
+    "field_of_view": "111.4° (2.8 mm) / 91.5° (4 mm)",
+    "wdr_db": 120,
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter"
+    ],
+    "audio": "two_way",
+    "active_deterrence": true,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 256 GB",
+    "protection": "IP67",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل الصورة ملونة في الليل؟",
+      "answer_ar": "نعم، عند تشغيل الإضاءة البيضاء بمدى حتى 30 متراً، ويمكن التبديل إلى الأشعة تحت الحمراء بالأبيض والأسود.",
+      "question_en": "Is the picture in colour at night?",
+      "answer_en": "Yes, with the white light on, up to 30 m; you can switch to black-and-white IR instead."
+    },
+    {
+      "question_ar": "هل تعمل بدون جهاز NVR؟",
+      "answer_ar": "نعم، تسجل على بطاقة microSD حتى 256 جيجابايت (تُشترى منفصلة) ويمكن مشاهدتها عبر تطبيق VIGI.",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Yes, it records to a microSD card up to 256 GB (sold separately) and can be viewed on the VIGI app."
+    },
+    {
+      "question_ar": "هل يمكن التحدث من خلالها؟",
+      "answer_ar": "نعم، فيها مايكروفون وسماعة مدمجين لصوت ثنائي الاتجاه.",
+      "question_en": "Can I talk through it?",
+      "answer_en": "Yes, it has a built-in microphone and speaker for two-way audio."
+    },
+    {
+      "question_ar": "هل تتحمل الأمطار والغبار؟",
+      "answer_ar": "هيكلها معدني بتصنيف IP67، وتعمل من -30 إلى 60 درجة مئوية.",
+      "question_en": "Can it handle rain and dust?",
+      "answer_en": "Its metal housing is IP67 rated and it operates from -30 °C to 60 °C."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 8 ميجا ملونة ليلاً VIGI C485",
+  "seo_title_en": "VIGI C485 8MP Full-Color Turret Camera",
+  "seo_description_ar": "كاميرا VIGI C485 تريت 4K بدقة 8 ميجا، رؤية ليلية ملونة حتى 30 متراً، صوت ثنائي وردع ضوئي وصوتي، IP67، تعمل بكيبل PoE.",
+  "seo_description_en": "VIGI C485 8MP 4K turret camera with 30 m full-colour night vision, two-way audio, light and sound deterrence, IP67 and PoE power.",
+  "mpn": "VIGI C485",
+  "source_url": "https://www.vigi.com/ae/business-networking/vigi-network-camera/vigi-c485/",
+  "sources": [
+    "https://www.vigi.com/ae/business-networking/vigi-network-camera/vigi-c485/"
+  ],
+  "notes": "Store has a single default variant; official model comes in 2.8 mm and 4 mm, and the store does not say which lens is stocked, so both are listed. night_technologies omitted: camera has IR + white LED dual illumination, which does not match the Hikvision-named options (ColorVu / Smart Hybrid) exactly; 'ir' alone would be incomplete."
+}

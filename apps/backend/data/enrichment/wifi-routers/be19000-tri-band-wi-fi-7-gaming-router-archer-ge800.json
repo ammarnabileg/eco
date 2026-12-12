@@ -1,0 +1,79 @@
+{
+  "handle": "be19000-tri-band-wi-fi-7-gaming-router-archer-ge800",
+  "title_ar": "راوتر ألعاب واي فاي 7 ثلاثي التردد BE19000 من TP-Link موديل Archer GE800",
+  "title_en": "TP-Link Archer GE800 BE19000 Tri-Band Wi-Fi 7 Gaming Router",
+  "subtitle_ar": "منفذان 10 جيجابت وأربعة 2.5 جيجابت مع قناة 320 ميجاهرتز لأعلى أداء في الألعاب",
+  "subtitle_en": "Two 10 Gbps ports, four 2.5 Gbps LAN and 320 MHz Wi-Fi 7 for flagship gaming",
+  "description_ar": "Archer GE800 هو راوتر الألعاب الرائد من TP-Link بتقنية واي فاي 7 وثلاثة ترددات بسرعات 11520 ميجابت على 6 جيجاهرتز و5760 ميجابت على 5 جيجاهرتز و1376 ميجابت على 2.4 جيجاهرتز. موجه للاعبين المحترفين وصناع المحتوى وأصحاب اشتراكات الفايبر العالية في الكويت.\n\nيدعم قنوات بعرض 320 ميجاهرتز على 6 جيجاهرتز و4K-QAM، وهي ميزات تحتاج أن يدعمها الجهاز المتصل أيضاً. للتوصيل السلكي يوفر منفذ 10 جيجابت مزدوج SFP+/RJ45 ومنفذ 10 جيجابت WAN/LAN وأربعة منافذ LAN بسرعة 2.5 جيجابت، أحدها منفذ ألعاب يعطي جهاز اللعب الأولوية تلقائياً.\n\nفي Game Center تسريع لتطبيقات الألعاب عبر QoS، وتسريع الاتصال بخوادم الألعاب عبر GPN، وتسريع ألعاب الجوال، مع تردد مخصص للألعاب. التصميم بثمانية هوائيات وهيكل يشبه المدخنة لتبريد أفضل ومعالج رباعي النواة وإضاءة RGB.\n\nفيه منفذ USB 3.0، وخادم VPN يدعم WireGuard وOpenVPN وPPTP وL2TP، ويتوافق مع EasyMesh. يحتاج كيبل شبكة من جهاز الفايبر، ويُدار من تطبيق Tether.",
+  "description_en": "The Archer GE800 is TP-Link's flagship Wi-Fi 7 gaming router, rated at 11520 Mbps on 6 GHz, 5760 Mbps on 5 GHz and 1376 Mbps on 2.4 GHz. It is aimed at serious gamers, creators and homes in Kuwait on high-tier fibre plans.\n\nIt supports 320 MHz channels on 6 GHz and 4K-QAM, which need matching client support. Wired options are strong: a 10 Gbps SFP+/RJ45 combo WAN/LAN, a second 10 Gbps WAN/LAN and four 2.5 Gbps LAN ports, including a gaming port that prioritises your console or PC.\n\nGame Center adds QoS game acceleration, GPN game-server acceleration, mobile game acceleration and a dedicated gaming band. Eight antennas, a chimney-style cooling structure, a quad-core CPU and RGB lighting complete the build.\n\nThere is a USB 3.0 port, a VPN server with WireGuard, OpenVPN, PPTP and L2TP, and EasyMesh compatibility. Connect it to your fibre ONT by Ethernet and manage it with the Tether app.",
+  "highlights_ar": [
+    "واي فاي 7 ثلاثي التردد BE19000 مع قناة 320 ميجاهرتز",
+    "منفذ 10 جيجابت SFP+/RJ45 ومنفذ 10 جيجابت WAN/LAN",
+    "4 منافذ LAN بسرعة 2.5 جيجابت مع منفذ ألعاب",
+    "تسريع الألعاب عبر QoS وGPN وتردد مخصص للألعاب",
+    "8 هوائيات ومعالج رباعي النواة وإضاءة RGB",
+    "VPN يدعم WireGuard وتوافق EasyMesh"
+  ],
+  "highlights_en": [
+    "BE19000 tri-band Wi-Fi 7 with 320 MHz channels",
+    "10 Gbps SFP+/RJ45 combo and 10 Gbps WAN/LAN",
+    "Four 2.5 Gbps LAN ports including a gaming port",
+    "QoS and GPN game acceleration plus a gaming band",
+    "8 antennas, quad-core CPU, RGB lighting",
+    "WireGuard VPN and EasyMesh compatibility"
+  ],
+  "specs": {
+    "wifi_standard": "wifi7",
+    "speed_class": "BE19000",
+    "bands": "tri",
+    "max_speed_mbps": 18656,
+    "internet_connection": [
+      "fiber"
+    ],
+    "wan_speed": "10g",
+    "lan_ports": 4,
+    "mesh": [
+      "easymesh"
+    ],
+    "gaming": true,
+    "poe_powered": false,
+    "vpn": true,
+    "usb_ports": "1× USB 3.0"
+  },
+  "faq": [
+    {
+      "question_ar": "هل أستفيد من منفذ 10 جيجابت مع اشتراكي الحالي؟",
+      "answer_ar": "يستفيد منه من لديه اشتراك فايبر يتجاوز 1 جيجابت أو جهاز تخزين وكمبيوتر بمنافذ سريعة، وإلا فسيعمل بسرعة اشتراكك.",
+      "question_en": "Will I benefit from the 10 Gbps port?",
+      "answer_en": "Only with a fibre plan above 1 Gbps or fast wired devices such as a NAS or PC; otherwise it runs at your plan's speed."
+    },
+    {
+      "question_ar": "ما هو منفذ الألعاب؟",
+      "answer_ar": "منفذ LAN يعطي الجهاز الموصول به أولوية تلقائية في حركة البيانات.",
+      "question_en": "What is the gaming port?",
+      "answer_en": "A LAN port that automatically gives priority to the device plugged into it."
+    },
+    {
+      "question_ar": "هل يمكن ربطه بشبكة ميش؟",
+      "answer_ar": "نعم، الراوتر متوافق مع EasyMesh ويمكن إضافة أجهزة متوافقة لتوسيع التغطية.",
+      "question_en": "Can I build a mesh with it?",
+      "answer_en": "Yes. It is EasyMesh-compatible, so compatible units can extend coverage."
+    },
+    {
+      "question_ar": "هل تحتاج أجهزتي دعم واي فاي 7؟",
+      "answer_ar": "للاستفادة من 320 ميجاهرتز و4K-QAM نعم، أما الأجهزة الأقدم فتتصل بشكل طبيعي بسرعاتها المعتادة.",
+      "question_en": "Do my devices need Wi-Fi 7?",
+      "answer_en": "To use 320 MHz and 4K-QAM, yes. Older devices still connect at their usual speeds."
+    }
+  ],
+  "seo_title_ar": "راوتر ألعاب TP-Link Archer GE800 واي فاي 7 BE19000",
+  "seo_title_en": "TP-Link Archer GE800 BE19000 Wi-Fi 7 Gaming Router",
+  "seo_description_ar": "راوتر ألعاب TP-Link Archer GE800 واي فاي 7 BE19000 ثلاثي التردد، منفذان 10 جيجابت و4 منافذ 2.5 جيجابت، تسريع ألعاب وإضاءة RGB. في الكويت.",
+  "seo_description_en": "TP-Link Archer GE800 BE19000 tri-band Wi-Fi 7 gaming router with two 10 Gbps ports, four 2.5 Gbps LAN, game acceleration and RGB. In Kuwait.",
+  "mpn": "Archer GE800",
+  "source_url": "https://www.tp-link.com/ae/home-networking/wifi-router/archer-ge800/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/wifi-router/archer-ge800/"
+  ],
+  "notes": "Specs from the TP-Link UAE product page spec table. max_speed_mbps = 11520+5760+1376 (spec table; the overview graphic shows 11528 Mbps for 6 GHz). lan_ports counts the four dedicated 2.5G LAN ports; the two 10G ports are WAN/LAN. The spec table gives no range or device count; coverage_sqm and max_devices omitted. Eight antennas, quad-core CPU and RGB are from the product overview."
+}

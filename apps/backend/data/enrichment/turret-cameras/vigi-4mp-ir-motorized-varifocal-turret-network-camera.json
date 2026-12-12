@@ -1,0 +1,46 @@
+{
+  "handle": "vigi-4mp-ir-motorized-varifocal-turret-network-camera",
+  "title_ar": "كاميرا مراقبة تريت 4 ميجا بعدسة زووم بمحرك VIGI S245ZL",
+  "title_en": "VIGI S245ZL 4MP IR Motorized Varifocal Turret Network Camera",
+  "subtitle_ar": "كاميرا شبكية 4 ميجا بعدسة متغيرة بمحرك ورؤية ليلية بالأشعة تحت الحمراء",
+  "subtitle_en": "4MP network camera with a motorized varifocal lens and infrared night vision",
+  "description_ar": "كاميرا VIGI S245ZL كاميرا مراقبة شبكية (IP) من نوع تريت بدقة 4 ميجابكسل حسب اسم المنتج في المتجر، مع عدسة متغيرة بمحرك تتيح ضبط الزووم والتركيز عن بُعد بدل فك الكاميرا وضبطها يدوياً، ورؤية ليلية بالأشعة تحت الحمراء.\n\nهذا النوع من الكاميرات يناسب المواقع التي تحتاج إلى تقريب الصورة على مدخل أو بوابة أو موقف سيارات بعيد، مثل الفلل والمستودعات والمحلات والمكاتب في الكويت.\n\nلم نتمكن من العثور على صفحة رسمية أو نشرة بيانات من TP-Link / VIGI لهذا الرقم تحديداً (S245ZL)، لذلك لا نعرض أرقاماً تفصيلية للعدسة أو مدى الرؤية الليلية أو الحماية حتى يتم التحقق منها من المصدر الرسمي. يُنصح بالتأكد من رقم الموديل على علبة المنتج قبل الشراء، وسيتم تحديث المواصفات بعد التحقق.\n\nكاميرات VIGI الشبكية تعمل عادة مع أجهزة تسجيل VIGI NVR وتطبيق VIGI، ويحتاج التسجيل إلى قرص صلب داخل جهاز التسجيل.",
+  "description_en": "The VIGI S245ZL is listed in our store as a 4MP IR turret network (IP) camera with a motorized varifocal lens, meaning zoom and focus can be adjusted remotely instead of by hand on the ladder, plus infrared night vision.\n\nThis type of camera suits places where you need to zoom in on a distant gate, entrance or car park, such as villas, warehouses, shops and offices in Kuwait.\n\nWe could not find an official TP-Link / VIGI product page or datasheet for this exact model number (S245ZL), so we are not publishing detailed lens, night range or protection figures until they are verified from the official source. Please check the model number on the box before buying; the specifications will be updated once verified.\n\nVIGI network cameras normally work with VIGI NVRs and the VIGI app, and recording needs a hard drive in the recorder.",
+  "highlights_ar": [
+    "كاميرا شبكية IP من نوع تريت",
+    "دقة 4 ميجابكسل حسب اسم المنتج",
+    "عدسة متغيرة بمحرك لضبط الزووم عن بُعد",
+    "رؤية ليلية بالأشعة تحت الحمراء",
+    "المواصفات التفصيلية قيد التحقق من المصدر الرسمي"
+  ],
+  "highlights_en": [
+    "Turret IP network camera",
+    "4MP per the product name",
+    "Motorized varifocal lens for remote zoom",
+    "Infrared night vision",
+    "Detailed specs pending verification from the official source"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "ما الفرق بين العدسة المتغيرة بمحرك والعدسة الثابتة؟",
+      "answer_ar": "العدسة المتغيرة بمحرك تسمح بتقريب الصورة وضبط التركيز من التطبيق أو جهاز التسجيل، بينما العدسة الثابتة لها زاوية واحدة لا تتغير.",
+      "question_en": "What is the difference between a motorized varifocal and a fixed lens?",
+      "answer_en": "A motorized varifocal lens lets you zoom and refocus from the app or recorder, while a fixed lens has one viewing angle that cannot change."
+    },
+    {
+      "question_ar": "لماذا لا تظهر مواصفات تفصيلية؟",
+      "answer_ar": "لم نجد مصدراً رسمياً من VIGI لهذا الرقم تحديداً، ولا ننشر أرقاماً غير موثقة. تواصل معنا للتأكد قبل الشراء.",
+      "question_en": "Why are detailed specs missing?",
+      "answer_en": "We could not find an official VIGI source for this exact model, and we do not publish unverified numbers. Contact us to confirm before buying."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 4 ميجا زووم بمحرك VIGI S245ZL",
+  "seo_title_en": "VIGI S245ZL 4MP Motorized Varifocal Turret Camera",
+  "seo_description_ar": "كاميرا مراقبة شبكية تريت VIGI S245ZL بدقة 4 ميجا وعدسة زووم بمحرك ورؤية ليلية بالأشعة تحت الحمراء، مناسبة للفلل والمستودعات في الكويت.",
+  "seo_description_en": "VIGI S245ZL 4MP IR turret network camera with a motorized varifocal lens for remote zoom, suited to villas, warehouses and shops in Kuwait.",
+  "mpn": "VIGI S245ZL",
+  "source_url": "",
+  "sources": [],
+  "notes": "No official TP-Link/VIGI page or datasheet found for 'S245ZL' (vigi.com /ae /en /uk /us /in all 404; vigi.com search returns only InSight S245ZI, which is a 4MP IR motorized varifocal DOME camera, 2.7-13.5 mm, not a turret). Model number is likely wrong or a regional/discontinued SKU. specs left empty; copy written generically from store title only. Verify the physical product's model label."
+}

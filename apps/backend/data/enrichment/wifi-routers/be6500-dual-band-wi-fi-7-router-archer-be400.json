@@ -1,0 +1,73 @@
+{
+  "handle": "be6500-dual-band-wi-fi-7-router-archer-be400",
+  "title_ar": "راوتر واي فاي 7 ثنائي التردد BE6500 من TP-Link موديل Archer BE400",
+  "title_en": "TP-Link Archer BE400 BE6500 Dual-Band Wi-Fi 7 Router",
+  "subtitle_ar": "5764 ميجابت على 5 جيجاهرتز ومنفذا 2.5 جيجابت لاشتراكات الفايبر السريعة",
+  "subtitle_en": "5764 Mbps on 5 GHz and two 2.5 Gbps ports for fast fibre plans",
+  "description_ar": "Archer BE400 راوتر واي فاي 7 ثنائي التردد من TP-Link، يتميز بسرعة عالية على تردد 5 جيجاهرتز تصل إلى 5764 ميجابت، و688 ميجابت على 2.4 جيجاهرتز. يناسب من لديه اشتراك فايبر سريع في الكويت ويريد سرعات واي فاي 7 دون الحاجة إلى تردد 6 جيجاهرتز.\n\nمنفذ الإنترنت WAN بسرعة 2.5 جيجابت، ومعه منفذ LAN بسرعة 2.5 جيجابت لجهاز يحتاج سرعة سلكية عالية مثل كمبيوتر أو جهاز تخزين، وثلاثة منافذ LAN جيجابت. ويوجد منفذ USB 3.0 لمشاركة الملفات عبر FTP أو Samba أو خادم وسائط.\n\nيحمل ستة هوائيات خارجية مع Beamforming وMU-MIMO، وتذكر TP-Link أنه لبيت من ثلاث غرف نوم. ويدعم Multi-Link Operation و4K-QAM وMulti-RUs مع الأجهزة الداعمة.\n\nيتوافق مع EasyMesh، ويدعم VPN بأنظمة WireGuard وOpenVPN وPPTP وL2TP، وفيه شبكة منفصلة لأجهزة البيت الذكي ويعمل مع Alexa وGoogle Assistant. يُدار من تطبيق Tether أو صفحة الإعدادات.",
+  "description_en": "The Archer BE400 is a dual-band Wi-Fi 7 router with a strong 5 GHz band rated at 5764 Mbps, plus 688 Mbps on 2.4 GHz. It suits Kuwaiti homes on fast fibre plans that want Wi-Fi 7 speed without paying for a 6 GHz band.\n\nThe WAN port runs at 2.5 Gbps, joined by a 2.5 Gbps LAN port for a PC or NAS and three Gigabit LAN ports. A USB 3.0 port supports FTP, Samba and media server sharing.\n\nSix external antennas with Beamforming and MU-MIMO are rated by TP-Link for three-bedroom homes. Multi-Link Operation, 4K-QAM and Multi-RUs work with compatible clients.\n\nIt is EasyMesh-compatible, supports WireGuard, OpenVPN, PPTP and L2TP VPN, has a separate IoT network and works with Alexa and Google Assistant. Manage it from the Tether app or web interface.",
+  "highlights_ar": [
+    "واي فاي 7 ثنائي التردد BE6500",
+    "حتى 5764 ميجابت على 5 جيجاهرتز",
+    "منفذ WAN ومنفذ LAN بسرعة 2.5 جيجابت",
+    "6 هوائيات خارجية ومنفذ USB 3.0",
+    "MLO و4K-QAM للأجهزة الداعمة",
+    "VPN WireGuard وتوافق EasyMesh"
+  ],
+  "highlights_en": [
+    "BE6500 dual-band Wi-Fi 7",
+    "Up to 5764 Mbps on 5 GHz",
+    "2.5 Gbps WAN and 2.5 Gbps LAN",
+    "Six external antennas and USB 3.0",
+    "MLO and 4K-QAM with compatible clients",
+    "WireGuard VPN and EasyMesh"
+  ],
+  "specs": {
+    "wifi_standard": "wifi7",
+    "speed_class": "BE6500",
+    "bands": "dual",
+    "max_speed_mbps": 6452,
+    "internet_connection": [
+      "fiber"
+    ],
+    "wan_speed": "2_5g",
+    "lan_ports": 4,
+    "mesh": [
+      "easymesh"
+    ],
+    "gaming": false,
+    "poe_powered": false,
+    "vpn": true,
+    "usb_ports": "1× USB 3.0"
+  },
+  "faq": [
+    {
+      "question_ar": "ما الفرق بينه وبين Archer BE220؟",
+      "answer_ar": "BE400 أسرع على 5 جيجاهرتز (5764 مقابل 2882 ميجابت)، وفيه منفذا 2.5 جيجابت ومنفذ USB 3.0 وستة هوائيات.",
+      "question_en": "How does it differ from the Archer BE220?",
+      "answer_en": "The BE400 is faster on 5 GHz (5764 vs 2882 Mbps) and adds two 2.5 Gbps ports, USB 3.0 and six antennas."
+    },
+    {
+      "question_ar": "هل فيه تردد 6 جيجاهرتز؟",
+      "answer_ar": "لا، هو ثنائي التردد: 5 و2.4 جيجاهرتز.",
+      "question_en": "Does it have a 6 GHz band?",
+      "answer_en": "No. It is dual-band: 5 GHz and 2.4 GHz."
+    },
+    {
+      "question_ar": "هل يمكن توصيل هارد ديسك؟",
+      "answer_ar": "نعم، عبر منفذ USB 3.0، ويدعم أنظمة NTFS وexFAT وHFS+ وFAT32.",
+      "question_en": "Can I plug in a hard drive?",
+      "answer_en": "Yes, via USB 3.0, with NTFS, exFAT, HFS+ and FAT32 support."
+    }
+  ],
+  "seo_title_ar": "راوتر TP-Link Archer BE400 واي فاي 7 BE6500",
+  "seo_title_en": "TP-Link Archer BE400 BE6500 Wi-Fi 7 Router",
+  "seo_description_ar": "راوتر TP-Link Archer BE400 واي فاي 7 ثنائي التردد BE6500، منفذا 2.5 جيجابت، 6 هوائيات وUSB 3.0 وتوافق EasyMesh. متوفر في الكويت.",
+  "seo_description_en": "TP-Link Archer BE400 BE6500 dual-band Wi-Fi 7 router with two 2.5 Gbps ports, six antennas, USB 3.0 and EasyMesh. Available in Kuwait.",
+  "mpn": "Archer BE400",
+  "source_url": "https://www.tp-link.com/ae/home-networking/wifi-router/archer-be400/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/wifi-router/archer-be400/"
+  ],
+  "notes": "Specs from the TP-Link UAE product page. max_speed_mbps = 5764+688. lan_ports = 1×2.5G + 3×1G LAN. Coverage '3 bedroom houses', capacity 'High'; coverage_sqm and max_devices omitted."
+}

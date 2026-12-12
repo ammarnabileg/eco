@@ -1,0 +1,92 @@
+{
+  "handle": "pantilt-ai-home-security-wi-fi-camera-tapo-c230",
+  "title_ar": "كاميرا مراقبة واي فاي متحركة بدقة 3K 5 ميجا مع تتبع الحركة Tapo C230",
+  "title_en": "Tapo C230 3K 5MP Pan/Tilt AI Home Security Wi-Fi Camera",
+  "subtitle_ar": "صورة 3K بدقة 5 ميجا ودوران 360° مع كشف ذكي للإنسان والحيوان وبكاء الطفل",
+  "subtitle_en": "Sharp 3K 5MP video, 360° pan coverage and AI alerts for people, pets and crying babies",
+  "description_ar": "Tapo C230 كاميرا داخلية متحركة من TP-Link تسجل بدقة 3K (2880 × 1620 بكسل، 5 ميجا)، أي تفاصيل أكثر من كاميرات 1080p و2K عند التكبير. محرك الدوران يغطي 360 درجة أفقياً وزاوية إمالة 69 درجة، مع تتبع ذكي يلحق بالشخص المتحرك، لذلك تناسب الصالة أو غرفة نوم الأطفال أو مدخل الشقة أو محل صغير.\n\nفيها مستشعر Starlight مقاس 1/3 بوصة ورؤية ليلية بالأشعة تحت الحمراء حتى 12 متراً في الظلام التام. الذكاء الاصطناعي على الكاميرا يميز الإنسان والمركبة والحيوان الأليف، ويرسل تنبيهاً عند بكاء الطفل أو نباح الكلب أو مواء القطة أو كسر الزجاج، إضافة إلى عبور الخط وكشف العبث بالكاميرا.\n\nتستطيع تحديد مناطق خصوصية لا تُصوَّر مثل السرير، وتفعيل وضع الخصوصية متى شئت. ميكروفون وسماعة مدمجان للتحدث مع من في البيت، وصفارة إنذار بقوة 99 ديسيبل.\n\nتحتاج شبكة واي فاي 2.4 جيجاهرتز ومحول الكهرباء المرفق (9 فولت). التسجيل على بطاقة microSD حتى 512 جيجابايت أو سحابة Tapo Care باشتراك، والتحكم من تطبيق Tapo، مع دعم RTSP وONVIF وAlexa وGoogle Assistant.",
+  "description_en": "The Tapo C230 is an indoor pan/tilt camera from TP-Link that records in 3K (2880 × 1620, 5MP), giving more detail than 1080p or 2K when you zoom in. The motor gives 360° horizontal coverage and 69° of tilt, and smart tracking follows a moving person, so it suits a living room, nursery, apartment entrance or small shop.\n\nA 1/3\" Starlight sensor helps in low light, and IR night vision reaches 12 m in total darkness. On-device AI tells people, vehicles and pets apart and alerts you to a baby crying, dog barks, cat meows or breaking glass, plus line-crossing and tamper detection.\n\nPrivacy zones keep areas such as a bed out of the picture, and privacy mode can be switched on any time. A built-in mic and speaker allow two-way talk, and there is a 99 dB siren.\n\nIt needs 2.4 GHz Wi-Fi and the included 9 V adapter. Record to microSD up to 512 GB or Tapo Care cloud (subscription), manage it in the Tapo app, and use RTSP, ONVIF, Alexa or Google Assistant.",
+  "highlights_ar": [
+    "دقة 3K بـ 5 ميجا (2880 × 1620)",
+    "تغطية دوران 360° أفقياً مع تتبع ذكي للحركة",
+    "رؤية ليلية بالأشعة تحت الحمراء حتى 12 متراً",
+    "كشف الإنسان والمركبة والحيوان وبكاء الطفل وكسر الزجاج",
+    "مناطق خصوصية وصوت باتجاهين وصفارة 99 ديسيبل",
+    "تسجيل على microSD حتى 512 جيجا أو سحابة Tapo Care"
+  ],
+  "highlights_en": [
+    "3K 5MP resolution (2880 × 1620)",
+    "360° horizontal pan coverage with smart motion tracking",
+    "IR night vision up to 12 m",
+    "Detects people, vehicles, pets, baby crying and glass breaking",
+    "Privacy zones, two-way audio and 99 dB siren",
+    "microSD up to 512 GB or Tapo Care cloud recording"
+  ],
+  "specs": {
+    "resolution_mp": 5,
+    "video_resolution": "2880×1620 (3K)",
+    "pan_tilt": true,
+    "dual_lens": false,
+    "placement": "indoor",
+    "power_source": [
+      "plug"
+    ],
+    "connectivity": [
+      "wifi_2_4"
+    ],
+    "night_vision": [
+      "ir"
+    ],
+    "night_range_m": 12,
+    "smart_detection": [
+      "person",
+      "vehicle",
+      "pet",
+      "baby_cry"
+    ],
+    "two_way_audio": true,
+    "siren": true,
+    "storage_options": [
+      "microsd",
+      "cloud"
+    ],
+    "max_microsd_gb": 512
+  },
+  "faq": [
+    {
+      "question_ar": "ما الفرق بينها وبين Tapo C210؟",
+      "answer_ar": "C230 بدقة 3K 5 ميجا ورؤية ليلية حتى 12 متراً مع كشف المركبة والحيوان وعبور الخط، بينما C210 بدقة 2K 3 ميجا ورؤية ليلية حتى 9 أمتار.",
+      "question_en": "How is it different from the Tapo C210?",
+      "answer_en": "The C230 records 3K 5MP with 12 m night vision and adds vehicle, pet and line-crossing detection; the C210 is 2K 3MP with 9 m night vision."
+    },
+    {
+      "question_ar": "هل تسجل بدون اشتراك؟",
+      "answer_ar": "نعم، على بطاقة microSD حتى 512 جيجابايت تُشترى منفصلة. سحابة Tapo Care اختيارية باشتراك.",
+      "question_en": "Can it record without a subscription?",
+      "answer_en": "Yes, to a microSD card up to 512 GB (sold separately). Tapo Care cloud is optional and paid."
+    },
+    {
+      "question_ar": "هل تعمل بالبطارية؟",
+      "answer_ar": "لا، تعمل بمحول كهرباء 9 فولت مرفق وتحتاج مقبس كهرباء قريب.",
+      "question_en": "Does it run on battery?",
+      "answer_en": "No. It uses the included 9 V power adapter and needs a nearby socket."
+    },
+    {
+      "question_ar": "هل تناسب الخارج؟",
+      "answer_ar": "لا، هي للاستخدام الداخلي وتعمل بين 0 و40 درجة مئوية، وتركب على طاولة أو سقف.",
+      "question_en": "Is it suitable outdoors?",
+      "answer_en": "No. It is for indoor use, rated 0–40 °C, and mounts on a table or ceiling."
+    }
+  ],
+  "seo_title_ar": "كاميرا Tapo C230 متحركة 3K واي فاي للمنزل",
+  "seo_title_en": "Tapo C230 3K 5MP Pan/Tilt Wi-Fi Camera",
+  "seo_description_ar": "كاميرا مراقبة داخلية Tapo C230 بدقة 3K 5 ميجا، دوران 360° مع تتبع الحركة، رؤية ليلية 12 م، كشف ذكي لبكاء الطفل والحيوان، وتسجيل على microSD.",
+  "seo_description_en": "Tapo C230 indoor camera: 3K 5MP video, 360° pan with tracking, 12 m night vision, AI alerts for people, pets and baby crying, and microSD up to 512 GB.",
+  "mpn": "Tapo C230",
+  "source_url": "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c230/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c230/",
+    "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c230/#specifications"
+  ],
+  "notes": "Specs from the TP-Link UAE spec table. Pan mechanical range 340° (360° coverage), tilt 69°; overview text says 114° vertical view. Night vision 850 nm IR, 12 m; no colour night vision claimed. 2.4 GHz 802.11b/g/n only. Sound detections (meow, bark, glass breaking) have no matching option. Hardware version not stated."
+}

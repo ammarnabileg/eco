@@ -1,0 +1,88 @@
+{
+  "handle": "2-mp-acusense-smart-hybrid-light-fixed-turret-network-camera-ds-2cd2323g2-li2u28mm",
+  "title_ar": "كاميرا مراقبة تريت 2 ميجا إضاءة هجينة ذكية مع مايك عدسة 2.8 مم Hikvision DS-2CD2323G2-LI2U",
+  "title_en": "Hikvision DS-2CD2323G2-LI2U 2 MP AcuSense Smart Hybrid Light Turret with Mic (2.8 mm)",
+  "subtitle_ar": "تصوير ملون عند الحاجة بالإضاءة الهجينة، زاوية 112° وميكروفون مزدوج",
+  "subtitle_en": "Colour on demand with Smart Hybrid Light, a 112° view and dual microphone",
+  "description_ar": "كاميرا Hikvision DS-2CD2323G2-LI2U كاميرا تريت شبكية بدقة 2 ميجابكسل (1920 × 1080) من سلسلة Pro، تجمع بين الأشعة تحت الحمراء والضوء الأبيض في تقنية الإضاءة الهجينة الذكية. في الوضع العادي تراقب ليلاً بالأشعة تحت الحمراء دون إزعاج الجيران، وعند رصد شخص أو سيارة يعمل الضوء الأبيض لتسجيل لقطة ملونة توضح الملابس ولون السيارة. مدى الإضاءة يصل إلى 30 متراً.\n\nالعدسة الثابتة 2.8 مم تعطي زاوية أفقية 112 درجة، وهي من الأوسع في هذه الفئة، فتناسب واجهات البيوت والممرات الجانبية ومداخل المحلات. تقنية WDR بقوة 120 dB تحسن الصورة أمام الإضاءة الخلفية.\n\nفيها ميكروفون مزدوج مدمج لتسجيل الصوت، وتقنية AcuSense لتمييز الإنسان والمركبة مع عبور الخط والتسلل.\n\nتعمل بكيبل PoE (802.3af) أو محول 12 فولت، وتدعم بطاقة microSD حتى 512 جيجابايت أو التسجيل على NVR، والمشاهدة عبر Hik-Connect. معدنية ومصنفة IP67.",
+  "description_en": "The Hikvision DS-2CD2323G2-LI2U is a 2 MP (1920 × 1080) Pro Series turret with Smart Hybrid Light, which pairs IR with white light. It watches quietly in IR at night, and when it detects a person or vehicle it switches on white light to record colour detail such as clothing and car colour. Light range is up to 30 m.\n\nThe fixed 2.8 mm lens gives a very wide 112° horizontal view, good for house fronts, side passages and shop entrances. 120 dB WDR handles backlight.\n\nA built-in dual microphone records sound, and AcuSense separates people and vehicles from other motion, with line crossing and intrusion.\n\nPower by 802.3af PoE or 12 VDC, record to microSD up to 512 GB or an NVR, and view with Hik-Connect. Metal body, IP67.",
+  "highlights_ar": [
+    "دقة 2 ميجابكسل 1080p بزاوية أفقية 112°",
+    "إضاءة هجينة ذكية (IR وضوء أبيض) حتى 30 متراً",
+    "ميكروفون مزدوج مدمج",
+    "AcuSense لتمييز الإنسان والمركبة مع عبور الخط والتسلل",
+    "WDR بقوة 120 dB وضغط H.265+",
+    "معدنية IP67، تعمل بـ PoE أو 12 فولت"
+  ],
+  "highlights_en": [
+    "2 MP 1080p, 112° horizontal view",
+    "Smart Hybrid Light (IR + white) up to 30 m",
+    "Built-in dual microphone",
+    "AcuSense human/vehicle, line crossing and intrusion",
+    "120 dB WDR, H.265+",
+    "Metal IP67; PoE or 12 VDC"
+  ],
+  "specs": {
+    "resolution_mp": 2,
+    "form_factor": "turret",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "112°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "smart_hybrid",
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter"
+    ],
+    "audio": "mic",
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل الصورة ملونة في الليل؟",
+      "answer_ar": "تعمل افتراضياً بالأشعة تحت الحمراء (أبيض وأسود)، وعند رصد إنسان أو مركبة يعمل الضوء الأبيض فتصبح اللقطة ملونة. المدى حتى 30 متراً.",
+      "question_en": "Is night video in colour?",
+      "answer_en": "By default it uses IR (black and white); when a person or vehicle is detected the white light turns on for colour. Range up to 30 m."
+    },
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "نعم، فيها ميكروفون مزدوج مدمج. لا تحتوي على سماعة، فالصوت باتجاه واحد.",
+      "question_en": "Does it record audio?",
+      "answer_en": "Yes, it has a built-in dual microphone. There is no speaker, so audio is one-way."
+    },
+    {
+      "question_ar": "هل تحتاج محول كهرباء؟",
+      "answer_ar": "لا مع سويتش أو NVR يدعم PoE بمعيار 802.3af. وتقبل محول 12 فولت عند الحاجة.",
+      "question_en": "Do I need a power adapter?",
+      "answer_en": "Not with an 802.3af PoE switch or NVR. It also accepts 12 VDC."
+    },
+    {
+      "question_ar": "هل تصلح لواجهة البيت؟",
+      "answer_ar": "نعم، زاويتها 112 درجة ومصنفة IP67 ضد الماء والغبار للتركيب الخارجي.",
+      "question_en": "Is it good for a house front?",
+      "answer_en": "Yes. It has a 112° view and IP67 protection for outdoor mounting."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 2 ميجا إضاءة هجينة DS-2CD2323G2-LI2U",
+  "seo_title_en": "Hikvision DS-2CD2323G2-LI2U 2MP Hybrid Light Turret",
+  "seo_description_ar": "كاميرا مراقبة تريت 2 ميجا من Hikvision بإضاءة هجينة ذكية حتى 30 م، زاوية 112°، ميكروفون مزدوج، تمييز الإنسان والمركبة، IP67، تعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD2323G2-LI2U 2MP turret: Smart Hybrid Light up to 30 m, 112° view, dual mic, AcuSense human/vehicle detection, IP67, PoE power.",
+  "mpn": "DS-2CD2323G2-LI2U",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/sm000064815/fr-fr/DS-2CD2323G2-LI2U_Datasheet_20250715.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000064815/fr-fr/DS-2CD2323G2-LI2U_Datasheet_20250715.pdf"
+  ],
+  "notes": "Specs from Hikvision's official DS-2CD2323G2-LI(2U) datasheet dated 2025-07-15 (assets.hikvision.com, French-language edition; the English edition returned 403). FOV is the 2.8 mm figure. The sheet lists face detection as a smart event but not face capture, so 'face' is not set. No speaker, so audio = mic. Anti-corrosion: the sheet says no specific protection. No IK rating."
+}

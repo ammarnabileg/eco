@@ -1,0 +1,72 @@
+{
+  "handle": "be9300-tri-band-wi-fi-7-gaming-router-archer-ge550",
+  "title_ar": "راوتر ألعاب واي فاي 7 ثلاثي التردد BE9300 من TP-Link موديل Archer GE550",
+  "title_en": "TP-Link Archer GE550 BE9300 Tri-Band Wi-Fi 7 Gaming Router",
+  "subtitle_ar": "منفذا 5 جيجابت وثلاثة 2.5 جيجابت مع تسريع ألعاب وإضاءة RGB",
+  "subtitle_en": "Dual 5 Gbps ports, three 2.5 Gbps LAN, game acceleration and RGB lighting",
+  "description_ar": "Archer GE550 راوتر ألعاب من TP-Link بتقنية واي فاي 7 وثلاثة ترددات، بسرعة إجمالية تصل إلى 9220 ميجابت حسب الشركة: 5764 ميجابت على 6 جيجاهرتز و2882 ميجابت على 5 جيجاهرتز وتردد 2.4 جيجاهرتز. يقع في الفئة المتوسطة العليا بين GE230 وGE800، ويناسب اللاعبين في البيوت الكويتية ذات اشتراكات الفايبر السريعة.\n\nأبرز ما فيه المنافذ: منفذ WAN بسرعة 5 جيجابت ومنفذ LAN بسرعة 5 جيجابت وثلاثة منافذ LAN بسرعة 2.5 جيجابت، فيمكن توصيل الكمبيوتر والبلايستيشن بسرعات أعلى من الجيجابت. ومنفذ ألعاب يعطي جهاز اللعب الأولوية تلقائياً.\n\nيدعم قناة 320 ميجاهرتز و4K-QAM، ويوفر تسريع الألعاب عبر QoS وGPN، ولوحة ألعاب وتقارير استخدام، وتردداً مخصصاً للألعاب. يحمل أربعة هوائيات ومعالجاً رباعي النواة مع فتحات تهوية ومشتت حراري، وإضاءة RGB قابلة للتخصيص.\n\nفيه منفذ USB 3.0، وVPN يدعم WireGuard، ويتوافق مع EasyMesh لتوسيع الشبكة. يُدار من تطبيق Tether.",
+  "description_en": "The Archer GE550 is a tri-band Wi-Fi 7 gaming router that TP-Link rates at up to 9220 Mbps combined: 5764 Mbps on 6 GHz, 2882 Mbps on 5 GHz plus the 2.4 GHz band. It sits between the GE230 and GE800 and suits gamers in Kuwaiti homes with fast fibre.\n\nIts ports stand out: a 5 Gbps WAN, a 5 Gbps LAN and three 2.5 Gbps LAN, so PCs and consoles can link faster than Gigabit. A gaming port gives your game device priority automatically.\n\nIt supports 320 MHz channels and 4K-QAM, with QoS and GPN game acceleration, a game panel with traffic reports and a dedicated gaming band. Four antennas, a quad-core CPU, vents and heatsinks keep it stable, and RGB lighting is customisable.\n\nThere is a USB 3.0 port, WireGuard VPN support and EasyMesh compatibility. Manage it with the Tether app.",
+  "highlights_ar": [
+    "واي فاي 7 ثلاثي التردد BE9300 مع قناة 320 ميجاهرتز",
+    "منفذ WAN ومنفذ LAN بسرعة 5 جيجابت",
+    "3 منافذ LAN بسرعة 2.5 جيجابت ومنفذ ألعاب",
+    "تسريع الألعاب عبر QoS وGPN",
+    "معالج رباعي النواة وإضاءة RGB",
+    "USB 3.0 وVPN WireGuard وتوافق EasyMesh"
+  ],
+  "highlights_en": [
+    "BE9300 tri-band Wi-Fi 7 with 320 MHz",
+    "5 Gbps WAN and 5 Gbps LAN",
+    "Three 2.5 Gbps LAN ports and a gaming port",
+    "QoS and GPN game acceleration",
+    "Quad-core CPU and RGB lighting",
+    "USB 3.0, WireGuard VPN, EasyMesh"
+  ],
+  "specs": {
+    "wifi_standard": "wifi7",
+    "speed_class": "BE9300",
+    "bands": "tri",
+    "max_speed_mbps": 9220,
+    "internet_connection": [
+      "fiber"
+    ],
+    "lan_ports": 4,
+    "mesh": [
+      "easymesh"
+    ],
+    "gaming": true,
+    "poe_powered": false,
+    "vpn": true,
+    "usb_ports": "1× USB 3.0"
+  },
+  "faq": [
+    {
+      "question_ar": "ما فائدة منفذي 5 جيجابت؟",
+      "answer_ar": "يسمحان بالاستفادة من اشتراكات فايبر تتجاوز 2.5 جيجابت وتوصيل جهاز سلكي بسرعة 5 جيجابت.",
+      "question_en": "Why two 5 Gbps ports?",
+      "answer_en": "They let you use fibre plans above 2.5 Gbps and connect one wired device at 5 Gbps."
+    },
+    {
+      "question_ar": "هل فيه تردد مخصص للألعاب؟",
+      "answer_ar": "نعم، المواصفات الرسمية تذكر تردداً مخصصاً للألعاب ضمن Game Center.",
+      "question_en": "Is there a dedicated gaming band?",
+      "answer_en": "Yes. The official specs list a dedicated gaming band in Game Center."
+    },
+    {
+      "question_ar": "هل يمكن توسيع التغطية؟",
+      "answer_ar": "نعم، يتوافق مع EasyMesh ويمكن إضافة راوتر أو مقوي متوافق.",
+      "question_en": "Can I extend coverage?",
+      "answer_en": "Yes. It is EasyMesh-compatible, so you can add a compatible router or extender."
+    }
+  ],
+  "seo_title_ar": "راوتر ألعاب TP-Link Archer GE550 واي فاي 7 BE9300",
+  "seo_title_en": "TP-Link Archer GE550 BE9300 Wi-Fi 7 Gaming Router",
+  "seo_description_ar": "راوتر ألعاب TP-Link Archer GE550 واي فاي 7 ثلاثي التردد BE9300، منفذا 5 جيجابت و3 منافذ 2.5 جيجابت، تسريع ألعاب وإضاءة RGB. في الكويت.",
+  "seo_description_en": "TP-Link Archer GE550 BE9300 tri-band Wi-Fi 7 gaming router with dual 5 Gbps ports, three 2.5 Gbps LAN, game acceleration and RGB. In Kuwait.",
+  "mpn": "Archer GE550",
+  "source_url": "https://www.tp-link.com/ae/home-networking/wifi-router/archer-ge550/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/wifi-router/archer-ge550/"
+  ],
+  "notes": "Specs from the TP-Link UAE product page. Source inconsistency: spec table lists 2.4 GHz as 574 Mbps (802.11ax) while the overview graphic shows 688 Mbps; max_speed_mbps uses the official stated total 9220 (=5764+2882+574). wan_speed omitted because the 5 Gbps WAN has no matching select option. lan_ports = 1×5G + 3×2.5G LAN. Spec table gives no range or device count. Four antennas from the overview."
+}

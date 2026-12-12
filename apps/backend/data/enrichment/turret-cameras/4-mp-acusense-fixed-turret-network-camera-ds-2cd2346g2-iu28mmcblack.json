@@ -1,0 +1,89 @@
+{
+  "handle": "4-mp-acusense-fixed-turret-network-camera-ds-2cd2346g2-iu28mmcblack",
+  "title_ar": "كاميرا مراقبة تريت 4 ميجا AcuSense DarkFighter مع مايك عدسة 2.8 مم Hikvision DS-2CD2346G2-IU أسود",
+  "title_en": "Hikvision DS-2CD2346G2-IU 4 MP AcuSense DarkFighter Turret with Mic (2.8 mm, Black)",
+  "subtitle_ar": "4 ميجا بتقنية DarkFighter للإضاءة الخافتة، زاوية 103° وميكروفون مدمج، بلون أسود",
+  "subtitle_en": "4 MP with DarkFighter low light, a 103° view and built-in mic, in black",
+  "description_ar": "كاميرا Hikvision DS-2CD2346G2-IU كاميرا تريت شبكية بدقة 4 ميجابكسل (2688 × 1520) بلون أسود، مناسبة للواجهات الداكنة والديكورات الحديثة حيث لا تريد كاميرا بيضاء ظاهرة. العدسة الثابتة 2.8 مم بفتحة F1.4 تعطي زاوية أفقية 103 درجات تغطي المداخل والحوش والصالات.\n\nتقنية DarkFighter تحافظ على الصورة الملونة في الإضاءة الضعيفة حتى 0.003 لوكس، وعند الظلام التام تعمل الأشعة تحت الحمراء بمدى يصل إلى 30 متراً. WDR بقوة 120 dB يوازن المشاهد ذات الإضاءة الخلفية القوية.\n\nتقنية AcuSense تصنّف الإنسان والمركبة لتقليل الإنذارات الكاذبة، مع عبور الخط والتسلل ودخول المنطقة والخروج منها والتقاط الوجوه. الميكروفون المدمج يسجل الصوت مع الفيديو.\n\nتعمل بكيبل PoE (802.3af) أو محول 12 فولت، وتسجل على microSD حتى 512 جيجابايت أو على NVR، والمشاهدة عبر Hik-Connect. هيكل معدني مصنف IP67. ملاحظة: Hikvision أوقفت إنتاج هذا الموديل، والبديل الأحدث هو سلسلة DS-2CD2346G2H.",
+  "description_en": "The Hikvision DS-2CD2346G2-IU is a 4 MP (2688 × 1520) turret in black, a good fit for dark façades and modern interiors where a white camera would stand out. The fixed 2.8 mm F1.4 lens covers 103° horizontally for entrances, yards and halls.\n\nDarkFighter keeps colour down to 0.003 lux, and IR covers up to 30 m in darkness. 120 dB WDR balances strong backlight.\n\nAcuSense classifies people and vehicles to reduce false alarms, with line crossing, intrusion, region entrance/exit and face capture. The built-in microphone records sound with video.\n\nPower by 802.3af PoE or 12 VDC, record to microSD up to 512 GB or an NVR, and view in Hik-Connect. Metal housing, IP67. Note: Hikvision has discontinued this model; the newer equivalent is the DS-2CD2346G2H series.",
+  "highlights_ar": [
+    "دقة 4 ميجابكسل (2688 × 1520) بلون أسود",
+    "عدسة 2.8 مم F1.4 بزاوية أفقية 103°",
+    "DarkFighter ألوان حتى 0.003 لوكس وأشعة IR حتى 30 متراً",
+    "AcuSense مع حماية المحيط والتقاط الوجوه",
+    "ميكروفون مدمج",
+    "معدنية IP67، تعمل بـ PoE أو 12 فولت"
+  ],
+  "highlights_en": [
+    "4 MP (2688 × 1520), black finish",
+    "2.8 mm F1.4 lens, 103° view",
+    "DarkFighter colour to 0.003 lux, IR up to 30 m",
+    "AcuSense perimeter protection and face capture",
+    "Built-in microphone",
+    "Metal IP67; PoE or 12 VDC"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "form_factor": "turret",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "103°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "darkfighter",
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "mic",
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل هذا الموديل ما زال يُنتج؟",
+      "answer_ar": "لا، Hikvision أوقفت إنتاجه. البديل الأحدث هو DS-2CD2346G2H-IU، ويمكننا مساعدتك في الاختيار.",
+      "question_en": "Is this model still in production?",
+      "answer_en": "No, Hikvision has discontinued it. The newer equivalent is the DS-2CD2346G2H-IU; we can help you choose."
+    },
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "ألوان في الإضاءة الخافتة حتى 0.003 لوكس، وأبيض وأسود بالأشعة تحت الحمراء حتى 30 متراً.",
+      "question_en": "What is the night range?",
+      "answer_en": "Colour in low light to 0.003 lux, then black and white with IR up to 30 m."
+    },
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "نعم، فيها ميكروفون مدمج (صوت باتجاه واحد).",
+      "question_en": "Does it record sound?",
+      "answer_en": "Yes, it has a built-in microphone (one-way)."
+    },
+    {
+      "question_ar": "هل تعمل بكيبل واحد؟",
+      "answer_ar": "نعم، عبر PoE بمعيار 802.3af والاستهلاك الأقصى 6.8 واط.",
+      "question_en": "Does it run on one cable?",
+      "answer_en": "Yes, via 802.3af PoE; maximum draw is 6.8 W."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 4 ميجا سوداء DS-2CD2346G2-IU",
+  "seo_title_en": "Hikvision DS-2CD2346G2-IU 4MP AcuSense Turret Black",
+  "seo_description_ar": "كاميرا مراقبة تريت 4 ميجا سوداء من Hikvision بتقنية DarkFighter وأشعة IR حتى 30 م، مايك مدمج، تمييز الإنسان والمركبة، IP67، تعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD2346G2-IU 4MP AcuSense turret in black: DarkFighter, IR up to 30 m, built-in mic, human/vehicle detection, 120 dB WDR, IP67, PoE.",
+  "mpn": "DS-2CD2346G2-IU",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000059107/DS-2CD2346G2-IU-C_Datasheet_V5.5.112_20230217.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000059107/DS-2CD2346G2-IU-C_Datasheet_V5.5.112_20230217.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2346G2-I(U) (C) datasheet V5.5.112, 2023-02-17 (assets.hikvision.com). DISCONTINUED: Hikvision's product pages mark DS-2CD2346G2-I(U) as discontinued; successor is DS-2CD2346G2H-I(U). FOV for 2.8 mm. Datasheet does not state anti-corrosion or IK rating."
+}

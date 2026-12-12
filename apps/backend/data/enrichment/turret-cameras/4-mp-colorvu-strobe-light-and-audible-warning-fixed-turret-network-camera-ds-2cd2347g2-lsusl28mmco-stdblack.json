@@ -1,0 +1,88 @@
+{
+  "handle": "4-mp-colorvu-strobe-light-and-audible-warning-fixed-turret-network-camera-ds-2cd2347g2-lsusl28mmco-stdblack",
+  "title_ar": "كاميرا تريت 4 ميجا ColorVu بضوء تحذيري وإنذار صوتي عدسة 2.8 مم Hikvision DS-2CD2347G2-LSU/SL",
+  "title_en": "Hikvision DS-2CD2347G2-LSU/SL 4 MP ColorVu Strobe & Audible Warning Turret Camera (2.8 mm, Black)",
+  "subtitle_ar": "ترى بالألوان ليلاً وتردع المتسلل بوميض ضوئي وصوت تحذير، مع صوت باتجاهين",
+  "subtitle_en": "Colour night video that also warns intruders off with a strobe and siren, plus two-way audio",
+  "description_ar": "كاميرا Hikvision DS-2CD2347G2-LSU/SL كاميرا تريت شبكية بدقة 4 ميجابكسل (2688 × 1520) باللون الأسود، تجمع بين الرؤية الليلية الملونة ColorVu والردع النشط. عدستها ثابتة 2.8 مم بزاوية أفقية 111.9 درجة، وهي زاوية واسعة تغطي الحوش أو الكراج أو واجهة المحل.\n\nبمستشعر 1/1.8 بوصة وعدسة F1.0 تبقى الصورة ملونة حتى 0.0005 لوكس، ومع الإضاءة البيضاء الذكية حتى 30 متراً ترى الألوان في الظلام التام. WDR بقوة 130 dB يوضح المشهد أمام الشمس والأضواء القوية.\n\nعندما تكتشف إنساناً أو مركبة في منطقة محددة (عبور خط، تسلل، دخول منطقة) يمكن أن تشغّل وميضاً ضوئياً وإنذاراً صوتياً من السماعة المدمجة لإبعاد المتسلل قبل أن يقترب. وفيها ميكروفون وسماعة للتحدث مع الزائر من التطبيق، مع منافذ صوت وإنذار.\n\nتعمل بكيبل PoE أو 12 فولت، وتسجل على microSD حتى 512 جيجابايت أو على NVR، وتُدار من Hik-Connect. هيكلها مصنف IP67 للتركيب الخارجي.",
+  "description_en": "The Hikvision DS-2CD2347G2-LSU/SL is a black 4 MP (2688 × 1520) turret network camera that pairs ColorVu colour night vision with active deterrence. Its fixed 2.8 mm lens gives a wide 111.9° horizontal view for a yard, garage or shopfront.\n\nA 1/1.8\" sensor and F1.0 lens keep colour down to 0.0005 lux, and a smart white light up to 30 m shows colour in total darkness. 130 dB WDR handles glare.\n\nWhen it detects a person or vehicle crossing a line or entering a zone, it can fire a strobe light and an audible warning from its built-in speaker. A built-in mic and speaker allow two-way talk from the app, and audio/alarm terminals are provided.\n\nPower by PoE or 12 VDC, record to microSD up to 512 GB or an NVR, and manage it in Hik-Connect. IP67 rated for outdoor use.",
+  "highlights_ar": [
+    "4 ميجابكسل بعدسة 2.8 مم وزاوية 111.9°",
+    "ColorVu بفتحة F1.0 وإضاءة بيضاء حتى 30 م",
+    "وميض ضوئي وإنذار صوتي لردع المتسللين",
+    "صوت باتجاهين: ميكروفون وسماعة مدمجان",
+    "تمييز الإنسان والمركبة والتقاط الوجوه",
+    "IP67، PoE أو 12 فولت، microSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "4 MP, 2.8 mm lens, 111.9° view",
+    "ColorVu with F1.0 lens and white light up to 30 m",
+    "Strobe light and audible warning",
+    "Two-way audio: built-in mic and speaker",
+    "Human/vehicle classification and face capture",
+    "IP67, PoE or 12 VDC, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "form_factor": "turret",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "111.9°",
+    "wdr_db": 130,
+    "night_technologies": [
+      "colorvu"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "two_way",
+    "active_deterrence": true,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "كيف يعمل الضوء التحذيري؟",
+      "answer_ar": "عند اكتشاف إنسان أو مركبة في منطقة الإنذار تشغّل الكاميرا وميضاً ضوئياً وصوت تحذير من سماعتها، ويمكن ضبط ذلك من الإعدادات.",
+      "question_en": "How does the warning work?",
+      "answer_en": "When a person or vehicle triggers a rule, the camera can flash its strobe and play a warning from its speaker; this is configurable."
+    },
+    {
+      "question_ar": "هل أستطيع التحدث مع الزائر؟",
+      "answer_ar": "نعم، فيها ميكروفون وسماعة مدمجان للصوت باتجاهين عبر تطبيق Hik-Connect.",
+      "question_en": "Can I talk to a visitor?",
+      "answer_en": "Yes. It has a built-in mic and speaker for two-way audio through Hik-Connect."
+    },
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "الإضاءة البيضاء تصل إلى 30 متراً والصورة تبقى ملونة.",
+      "question_en": "What is the night range?",
+      "answer_en": "The white light reaches up to 30 m and the picture stays in colour."
+    },
+    {
+      "question_ar": "هل تعمل بكيبل شبكة فقط؟",
+      "answer_ar": "نعم مع سويتش أو NVR يدعم PoE (802.3af)، وتقبل أيضاً محول 12 فولت.",
+      "question_en": "Does it run on one network cable?",
+      "answer_en": "Yes, with an 802.3af PoE switch or NVR. It also accepts 12 VDC."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت ColorVu بإنذار 4 ميجا DS-2CD2347G2-LSU/SL",
+  "seo_title_en": "Hikvision DS-2CD2347G2-LSU/SL 4MP ColorVu Strobe Turret",
+  "seo_description_ar": "كاميرا Hikvision تريت 4 ميجا ColorVu ملونة ليلاً حتى 30 م، وميض ضوئي وإنذار صوتي، صوت باتجاهين، WDR 130 dB، IP67، تعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD2347G2-LSU/SL 4MP ColorVu turret: colour night video to 30 m, strobe and audible warning, two-way audio, 130 dB WDR, IP67, PoE.",
+  "mpn": "DS-2CD2347G2-LSU/SL",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/sm000058373/DS-2CD2347G2-LSU_SL-C_Datasheet_20260713.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000058373/DS-2CD2347G2-LSU_SL-C_Datasheet_20260713.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2347G2-LSU/SL (C) datasheet dated 2026-07-13 (assets.hikvision.com). FOV is the 2.8 mm figure. Store SKU suffix O-STD/BLACK is the black colour/packaging variant; the sheet does not list per-colour differences. No IK rating, so vandal_proof omitted."
+}

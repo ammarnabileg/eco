@@ -1,0 +1,89 @@
+{
+  "handle": "16mp-acusense-powered-by-darkfighter-fixed-turret-network-camera-ds-2cd23166g3-iy28mmef",
+  "title_ar": "كاميرا مراقبة تريت 16 ميجا AcuSense DarkFighter عدسة 2.8 مم Hikvision DS-2CD23166G3-IY",
+  "title_en": "Hikvision DS-2CD23166G3-IY 16 MP AcuSense DarkFighter Fixed Turret Camera (2.8 mm)",
+  "subtitle_ar": "أعلى دقة في الفئة: 16 ميجا مع DarkFighter للإضاءة الخافتة وWDR بقوة 130 dB",
+  "subtitle_en": "16 MP detail with DarkFighter low-light colour and 130 dB WDR",
+  "description_ar": "كاميرا Hikvision DS-2CD23166G3-IY كاميرا تريت شبكية بدقة 16 ميجابكسل (4608 × 3456) من سلسلة Pro، موجهة لمن يحتاج تفاصيل كثيرة في لقطة واحدة: ساحات الفلل الواسعة، صالات العرض، المستودعات والمواقف. نسبة الصورة 4:3 تغطي مساحة رأسية أكبر من الكاميرات العريضة المعتادة.\n\nالعدسة الثابتة 2.8 مم بفتحة F1.6 تعطي زاوية أفقية 94.5 درجة. مستشعر 1/1.8 بوصة مع تقنية DarkFighter يحافظ على الألوان حتى 0.0008 لوكس، وعند الظلام التام تعمل الأشعة تحت الحمراء الذكية بمدى يصل إلى 30 متراً. تقنية WDR بقوة 130 dB توازن الصورة أمام أشعة الشمس القوية عند الأبواب والنوافذ.\n\nتقنية AcuSense تميّز الإنسان والمركبة وتقلل الإنذارات الكاذبة، مع عبور الخط والتسلل ودخول المنطقة والخروج منها والتقاط الوجوه.\n\nتعمل عبر كيبل شبكة PoE (802.3af) أو محول 12 فولت، وتسجل على بطاقة microSD حتى 512 جيجابايت أو على جهاز NVR يدعم 16 ميجا، مع المشاهدة عبر Hik-Connect. الهيكل معدني IP67 ومقاوم للتآكل NEMA 4X. هذه النسخة IY بدون ميكروفون.",
+  "description_en": "The Hikvision DS-2CD23166G3-IY is a 16 MP (4608 × 3456) Pro Series turret for sites where one camera must capture a lot of detail: large villa yards, showrooms, warehouses and car parks. The 4:3 frame also covers more height than typical widescreen cameras.\n\nThe fixed 2.8 mm F1.6 lens gives a 94.5° horizontal view. A 1/1.8\" sensor with DarkFighter keeps colour down to 0.0008 lux, and smart IR reaches up to 30 m in darkness. 130 dB WDR balances harsh sunlight at doors and windows.\n\nAcuSense separates people and vehicles from other motion, with line crossing, intrusion, region entrance/exit and face capture.\n\nPower it by 802.3af PoE or 12 VDC, record to microSD up to 512 GB or a 16 MP-capable NVR, and view in Hik-Connect. Metal housing, IP67, NEMA 4X anti-corrosion. The -IY version has no microphone.",
+  "highlights_ar": [
+    "دقة 16 ميجابكسل (4608 × 3456) بنسبة 4:3",
+    "عدسة 2.8 مم F1.6 وزاوية أفقية 94.5°",
+    "DarkFighter ألوان حتى 0.0008 لوكس وأشعة IR حتى 30 متراً",
+    "WDR بقوة 130 dB",
+    "AcuSense لتمييز الإنسان والمركبة مع حماية المحيط والتقاط الوجوه",
+    "معدنية IP67 وNEMA 4X، تعمل بـ PoE أو 12 فولت"
+  ],
+  "highlights_en": [
+    "16 MP (4608 × 3456), 4:3 frame",
+    "2.8 mm F1.6 lens, 94.5° horizontal view",
+    "DarkFighter colour to 0.0008 lux, IR up to 30 m",
+    "130 dB true WDR",
+    "AcuSense human/vehicle, perimeter protection, face capture",
+    "Metal IP67, NEMA 4X; PoE or 12 VDC"
+  ],
+  "specs": {
+    "resolution_mp": 16,
+    "form_factor": "turret",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "94.5°",
+    "wdr_db": 130,
+    "night_technologies": [
+      "darkfighter",
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "none",
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, NEMA 4X",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل جهاز التسجيل عندي يدعم 16 ميجا؟",
+      "answer_ar": "تحتاج جهاز NVR يقبل دقة 16 ميجا (4608 × 3456) لتسجيل الدقة الكاملة. راجع مواصفات جهازك أو اسألنا قبل الشراء.",
+      "question_en": "Will my NVR handle 16 MP?",
+      "answer_en": "You need an NVR that accepts 16 MP (4608 × 3456) to record full resolution. Check your recorder's specs or ask us first."
+    },
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "ألوان في الإضاءة الخافتة حتى 0.0008 لوكس بفضل DarkFighter، وفي الظلام التام أبيض وأسود بالأشعة تحت الحمراء حتى 30 متراً.",
+      "question_en": "What is the night range?",
+      "answer_en": "Colour in low light down to 0.0008 lux with DarkFighter; in total darkness, black and white with IR up to 30 m."
+    },
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "لا، نسخة IY بدون ميكروفون. نسخ 2U من نفس الموديل فيها ميكروفون مزدوج.",
+      "question_en": "Does it record audio?",
+      "answer_en": "No, the -IY version has no microphone. The -2U versions add a dual mic."
+    },
+    {
+      "question_ar": "هل تعمل بكيبل واحد؟",
+      "answer_ar": "نعم، مع سويتش أو NVR يدعم PoE بمعيار 802.3af يكفي كيبل شبكة واحد للكهرباء والبيانات، والاستهلاك الأقصى 10.5 واط.",
+      "question_en": "Does it run on one cable?",
+      "answer_en": "Yes. With an 802.3af PoE switch or NVR, one network cable carries power and data; max draw is 10.5 W."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 16 ميجا هيكفيجن DS-2CD23166G3-IY",
+  "seo_title_en": "Hikvision DS-2CD23166G3-IY 16MP DarkFighter Turret",
+  "seo_description_ar": "كاميرا مراقبة تريت 16 ميجا من Hikvision بتقنية DarkFighter وأشعة IR حتى 30 م، WDR بقوة 130 dB، تمييز الإنسان والمركبة، IP67، تعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD23166G3-IY 16MP AcuSense turret: DarkFighter low light, IR up to 30 m, 130 dB WDR, human/vehicle detection, IP67, NEMA 4X, PoE.",
+  "mpn": "DS-2CD23166G3-IY",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/sm000106865/DS-2CD23166G3-IY_Datasheet_20260724.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000106865/DS-2CD23166G3-IY_Datasheet_20260724.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD23166G3-IY datasheet dated 2026-07-24 (assets.hikvision.com, WebFetch + pdftotext). FOV for the 2.8 mm lens. Audio 'none': microphone is only on -2U models. Full-resolution main stream is 12.5/15 fps at 4608 x 3456. No IK rating, so vandal_proof omitted; optical_zoom not applicable."
+}

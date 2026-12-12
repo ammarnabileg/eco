@@ -1,0 +1,89 @@
+{
+  "handle": "12mp-acusense-strobe-light-and-audible-warning-smart-hybrid-light-fixed-turret-network-camera-ds-2cd23123g2-lis2uysl28mm",
+  "title_ar": "كاميرا مراقبة تريت 12 ميجا بضوء تحذيري وإنذار صوتي عدسة 2.8 مم Hikvision DS-2CD23123G2-LIS2UY/SL",
+  "title_en": "Hikvision DS-2CD23123G2-LIS2UY/SL 12 MP AcuSense Strobe & Smart Hybrid Light Turret (2.8 mm)",
+  "subtitle_ar": "دقة 12 ميجا مع ضوء وامض وسماعة تحذير وإضاءة هجينة حتى 40 متراً وصوت باتجاهين",
+  "subtitle_en": "12 MP turret that flashes, warns out loud, lights up to 40 m and talks back",
+  "description_ar": "كاميرا Hikvision DS-2CD23123G2-LIS2UY/SL كاميرا تريت شبكية بدقة 12 ميجابكسل (4608 × 2592) من سلسلة Pro، لا تكتفي بالتسجيل بل تتدخل لإبعاد المتسلل. عند رصد شخص أو سيارة في منطقة محظورة تشغّل ضوءاً وامضاً أبيض وتطلق تحذيراً صوتياً من السماعة المدمجة، وهذا يناسب مداخل الفلل والحوش ومخازن المحلات ومواقف السيارات في الكويت.\n\nالعدسة الثابتة 2.8 مم تعطي زاوية أفقية 94.2 درجة. الإضاءة الهجينة الذكية تجمع الأشعة تحت الحمراء والضوء الأبيض بمدى يصل إلى 40 متراً، فتبقى الصورة بالأبيض والأسود ليلاً بشكل افتراضي وتتحول إلى الألوان مع الضوء الأبيض عند وقوع حدث. تقنية WDR بقوة 120 dB تساعد أمام الإضاءة الخلفية.\n\nتقنية AcuSense تميّز الإنسان والمركبة لتقليل الإنذارات الكاذبة، وتدعم عبور الخط والتسلل ودخول المنطقة والخروج منها والتقاط الوجوه. فيها ميكروفون مزدوج وسماعة للتحدث مع الزائر من التطبيق، ومدخل ومخرج إنذار.\n\nتحتاج إلى سويتش PoE+ بمعيار 802.3at أو محول 12 فولت، ويمكن التسجيل على بطاقة microSD حتى 512 جيجابايت أو على جهاز NVR يدعم 12 ميجا، والمشاهدة عبر Hik-Connect. الهيكل معدني IP67 ومقاوم للتآكل NEMA 4X.",
+  "description_en": "The Hikvision DS-2CD23123G2-LIS2UY/SL is a 12 MP (4608 × 2592) Pro Series turret that does more than record. When it classifies a person or vehicle in a protected zone it fires a white strobe and plays a warning through its built-in speaker, which suits villa gates, yards, shop stores and car parks.\n\nThe fixed 2.8 mm lens covers 94.2° horizontally. Smart Hybrid Light combines IR and white light up to 40 m, so nights stay in black and white until an event switches on white light for colour footage. 120 dB WDR handles backlight.\n\nAcuSense cuts false alarms with human/vehicle classification, plus line crossing, intrusion, region entrance/exit and face capture. A dual microphone and speaker give two-way talk from the app, and there is one alarm input and output.\n\nIt needs an 802.3at PoE+ port or 12 VDC. Record to microSD up to 512 GB or a 12 MP-capable NVR, and view in Hik-Connect. Metal, IP67, NEMA 4X anti-corrosion.",
+  "highlights_ar": [
+    "دقة 12 ميجابكسل (4608 × 2592) بعدسة 2.8 مم وزاوية 94.2°",
+    "ضوء وامض أبيض وتحذير صوتي لردع المتسللين",
+    "إضاءة هجينة ذكية IR وضوء أبيض حتى 40 متراً",
+    "صوت باتجاهين: ميكروفون مزدوج وسماعة مدمجة",
+    "تمييز الإنسان والمركبة AcuSense وحماية المحيط والتقاط الوجوه",
+    "هيكل معدني IP67 ومقاوم للتآكل NEMA 4X، يعمل بـ PoE+ أو 12 فولت"
+  ],
+  "highlights_en": [
+    "12 MP (4608 × 2592), 2.8 mm lens, 94.2° view",
+    "White strobe and audible warning to deter intruders",
+    "Smart Hybrid Light (IR + white) up to 40 m",
+    "Two-way audio: dual mic and built-in speaker",
+    "AcuSense human/vehicle, perimeter protection, face capture",
+    "Metal IP67, NEMA 4X; PoE+ (802.3at) or 12 VDC"
+  ],
+  "specs": {
+    "resolution_mp": 12,
+    "form_factor": "turret",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "94.2°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "smart_hybrid",
+      "ir"
+    ],
+    "night_range_m": 40,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "two_way",
+    "active_deterrence": true,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, NEMA 4X",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "ما الذي يحدث عندما يقترب شخص من البيت؟",
+      "answer_ar": "عند رصد شخص أو مركبة في المنطقة المحددة يمكن للكاميرا تشغيل الضوء الوامض الأبيض والتحذير الصوتي من السماعة، وإرسال تنبيه إلى الجوال.",
+      "question_en": "What happens when someone approaches?",
+      "answer_en": "When it detects a person or vehicle in a set zone it can fire the white strobe, play an audible warning and push an alert to your phone."
+    },
+    {
+      "question_ar": "هل الصورة ملونة في الليل؟",
+      "answer_ar": "بشكل افتراضي تعمل بالأشعة تحت الحمراء (أبيض وأسود)، وعند رصد حدث يعمل الضوء الأبيض فتصبح الصورة ملونة. مدى الإضاءة حتى 40 متراً.",
+      "question_en": "Is the night picture in colour?",
+      "answer_en": "By default it uses IR (black and white); on an event the white light turns on for colour. Light range is up to 40 m."
+    },
+    {
+      "question_ar": "هل أحتاج سويتش PoE خاص؟",
+      "answer_ar": "نعم، تحتاج منفذ PoE+ بمعيار IEEE 802.3at لأن استهلاكها يصل إلى 18 واط، أو محول 12 فولت DC.",
+      "question_en": "Do I need a special PoE switch?",
+      "answer_en": "Yes, an IEEE 802.3at (PoE+) port, as it draws up to 18 W. A 12 VDC adapter also works."
+    },
+    {
+      "question_ar": "هل أستطيع التحدث مع الشخص عند الباب؟",
+      "answer_ar": "نعم، فيها ميكروفون مزدوج وسماعة مدمجة للصوت باتجاهين عبر تطبيق Hik-Connect.",
+      "question_en": "Can I talk to the person at the door?",
+      "answer_en": "Yes. It has a dual microphone and a built-in speaker for two-way audio through Hik-Connect."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 12 ميجا بضوء تحذيري DS-2CD23123G2-LIS2UY/SL",
+  "seo_title_en": "Hikvision DS-2CD23123G2-LIS2UY/SL 12MP Strobe Turret",
+  "seo_description_ar": "كاميرا تريت 12 ميجا من Hikvision بضوء وامض وتحذير صوتي، إضاءة هجينة حتى 40 م، صوت باتجاهين، AcuSense، IP67 وNEMA 4X، تعمل بـ PoE+ أو 12 فولت.",
+  "seo_description_en": "Hikvision 12MP AcuSense turret with white strobe, audible warning, hybrid light to 40 m, two-way audio, IP67 and NEMA 4X. PoE+ or 12 VDC power.",
+  "mpn": "DS-2CD23123G2-LIS2UY/SL",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/m000170408/DS-2CD23123G2-LI2UY_SLRB_Datasheet_20251225.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/m000170408/DS-2CD23123G2-LI2UY_SLRB_Datasheet_20251225.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD23123G2-LI2UY/S(L)(RB) datasheet (assets.hikvision.com, read with pdftotext); its Available Model list includes DS-2CD23123G2-LIS2UY/SL(2.8mm). /SL = white strobe (the /SRB sibling is red and blue). The datasheet header reads 'LI2UY' while the model list reads 'LIS2UY'; same product family. FOV is for the 2.8 mm lens. PoE must be 802.3at (max 18 W). No IK rating in the sheet, so vandal_proof is omitted; optical_zoom not applicable."
+}

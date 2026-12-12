@@ -1,0 +1,74 @@
+{
+  "handle": "axe5400-tri-band-gigabit-wi-fi-6e-router-archer-axe75",
+  "title_ar": "راوتر واي فاي 6E ثلاثي التردد AXE5400 جيجابت من TP-Link موديل Archer AXE75",
+  "title_en": "TP-Link Archer AXE75 AXE5400 Tri-Band Gigabit Wi-Fi 6E Router",
+  "subtitle_ar": "تردد 6 جيجاهرتز الجديد لأجهزة واي فاي 6E بعيداً عن زحام الشبكات المجاورة",
+  "subtitle_en": "Opens the 6 GHz band for Wi-Fi 6E devices, away from crowded neighbouring networks",
+  "description_ar": "Archer AXE75 راوتر من TP-Link يضيف تردد 6 جيجاهرتز إلى ترددي 2.4 و5 جيجاهرتز، أي واي فاي 6E. فائدة هذا التردد الجديد أنه أقل ازدحاماً من الترددات التقليدية، وهذا مهم في العمارات والمجمعات السكنية في الكويت حيث تتداخل شبكات الجيران.\n\nالسرعات حسب TP-Link: 2402 ميجابت على 6 جيجاهرتز، و2402 ميجابت على 5 جيجاهرتز، و574 ميجابت على 2.4 جيجاهرتز. يستفيد من تردد 6 جيجاهرتز فقط الهواتف والأجهزة التي تدعم واي فاي 6E، أما بقية الأجهزة فتعمل على الترددين الآخرين بشكل طبيعي.\n\nفيه معالج رباعي النواة 1.7 جيجاهرتز وستة هوائيات ثابتة مع Beamforming، وتذكر الشركة أنه يناسب بيتاً من 2 إلى 3 غرف نوم. المنافذ: منفذ WAN جيجابت وأربعة منافذ LAN جيجابت ومنفذ USB 3.0 لمشاركة قرص أو طابعة ملفات.\n\nيدعم OneMesh وEasyMesh لبناء شبكة ميش مع أجهزة متوافقة، وخادم VPN بأنظمة OpenVPN وPPTP وL2TP. يتصل بالفايبر أو راوتر مزود الخدمة بكيبل شبكة، ويُضبط من تطبيق Tether.",
+  "description_en": "The Archer AXE75 adds a 6 GHz band to the usual 2.4 and 5 GHz bands, which is what Wi-Fi 6E means. That band is far less congested, useful in Kuwaiti apartment buildings where neighbours' networks overlap.\n\nTP-Link rates it at 2402 Mbps on 6 GHz, 2402 Mbps on 5 GHz and 574 Mbps on 2.4 GHz. Only Wi-Fi 6E clients use the 6 GHz band; older devices keep working on the other two.\n\nA 1.7 GHz quad-core CPU drives six fixed antennas with Beamforming, sized by TP-Link for 2-3 bedroom homes. It has one Gigabit WAN port, four Gigabit LAN ports and a USB 3.0 port for file sharing.\n\nOneMesh and EasyMesh support let you add compatible units for wider coverage, and the VPN server handles OpenVPN, PPTP and L2TP. Plug it into your fibre ONT or ISP modem and set it up with the Tether app.",
+  "highlights_ar": [
+    "واي فاي 6E بثلاثة ترددات تشمل 6 جيجاهرتز",
+    "سرعة إجمالية AXE5400",
+    "معالج رباعي النواة 1.7 جيجاهرتز و6 هوائيات",
+    "منفذ WAN جيجابت و4 منافذ LAN جيجابت",
+    "منفذ USB 3.0",
+    "دعم OneMesh وEasyMesh"
+  ],
+  "highlights_en": [
+    "Tri-band Wi-Fi 6E including 6 GHz",
+    "AXE5400 combined speed",
+    "1.7 GHz quad-core CPU, 6 antennas",
+    "Gigabit WAN and 4 Gigabit LAN ports",
+    "USB 3.0 port",
+    "OneMesh and EasyMesh support"
+  ],
+  "specs": {
+    "wifi_standard": "wifi6e",
+    "speed_class": "AXE5400",
+    "bands": "tri",
+    "max_speed_mbps": 5378,
+    "internet_connection": [
+      "fiber"
+    ],
+    "wan_speed": "1g",
+    "lan_ports": 4,
+    "mesh": [
+      "easymesh",
+      "onemesh"
+    ],
+    "gaming": false,
+    "poe_powered": false,
+    "vpn": true,
+    "usb_ports": "1× USB 3.0"
+  },
+  "faq": [
+    {
+      "question_ar": "هل يستفيد هاتفي من تردد 6 جيجاهرتز؟",
+      "answer_ar": "فقط إذا كان الهاتف يدعم واي فاي 6E، وإلا فسيتصل على 5 أو 2.4 جيجاهرتز.",
+      "question_en": "Will my phone use the 6 GHz band?",
+      "answer_en": "Only if it supports Wi-Fi 6E; otherwise it connects on 5 or 2.4 GHz."
+    },
+    {
+      "question_ar": "هل يناسب فيلا كبيرة؟",
+      "answer_ar": "تذكر TP-Link أنه لبيت من 2 إلى 3 غرف، وللفلل يمكن إضافة أجهزة EasyMesh أو OneMesh.",
+      "question_en": "Is it enough for a large villa?",
+      "answer_en": "TP-Link rates it for 2-3 bedroom homes; for a villa, add EasyMesh or OneMesh units."
+    },
+    {
+      "question_ar": "ما سرعة منفذ الإنترنت؟",
+      "answer_ar": "منفذ WAN جيجابت، لذلك لن يتجاوز الاتصال السلكي بالإنترنت 1 جيجابت.",
+      "question_en": "What speed is the internet port?",
+      "answer_en": "The WAN port is Gigabit, so the wired internet link tops out at 1 Gbps."
+    }
+  ],
+  "seo_title_ar": "راوتر TP-Link Archer AXE75 واي فاي 6E AXE5400",
+  "seo_title_en": "TP-Link Archer AXE75 AXE5400 Wi-Fi 6E Router",
+  "seo_description_ar": "راوتر TP-Link Archer AXE75 واي فاي 6E ثلاثي التردد AXE5400 بتردد 6 جيجاهرتز، 4 منافذ LAN جيجابت، USB 3.0 ودعم EasyMesh. متوفر في الكويت.",
+  "seo_description_en": "TP-Link Archer AXE75 AXE5400 tri-band Wi-Fi 6E router with 6 GHz band, 4 Gigabit LAN ports, USB 3.0 and EasyMesh support. Available in Kuwait.",
+  "mpn": "Archer AXE75",
+  "source_url": "https://www.tp-link.com/ae/home-networking/wifi-router/archer-axe75/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/wifi-router/archer-axe75/"
+  ],
+  "notes": "Specs from the TP-Link UAE product page. max_speed_mbps = 2402+2402+574. The page's EasyMesh blurb mistakenly names 'Archer C50' (TP-Link copy error) but the AXE75 page lists both OneMesh and EasyMesh. Coverage given only as '2-3 bedroom houses', capacity as 'Very High'; coverage_sqm and max_devices omitted."
+}

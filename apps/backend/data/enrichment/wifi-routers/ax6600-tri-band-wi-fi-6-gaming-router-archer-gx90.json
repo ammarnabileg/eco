@@ -1,0 +1,79 @@
+{
+  "handle": "ax6600-tri-band-wi-fi-6-gaming-router-archer-gx90",
+  "title_ar": "راوتر ألعاب واي فاي 6 ثلاثي التردد AX6600 من TP-Link موديل Archer GX90",
+  "title_en": "TP-Link Archer GX90 AX6600 Tri-Band Wi-Fi 6 Gaming Router",
+  "subtitle_ar": "تردد 5 جيجاهرتز مخصص للألعاب ومنفذ 2.5 جيجابت لاتصال أسرع وتأخير أقل",
+  "subtitle_en": "A dedicated 5 GHz gaming band and a 2.5 Gbps port for faster, lower-latency play",
+  "description_ar": "Archer GX90 راوتر ألعاب من TP-Link بتقنية واي فاي 6 وثلاثة ترددات، وسرعة لاسلكية إجمالية تصل إلى 6600 ميجابت (4804 + 1201 + 574 ميجابت). صُمم للاعبين في البيوت والشقق في الكويت ممن يريدون اتصالاً ثابتاً للبلايستيشن والكمبيوتر وأجهزة البث في الوقت نفسه.\n\nأحد ترددي 5 جيجاهرتز مخصص للألعاب حتى لا تزاحم أجهزة العائلة جهاز اللعب. ويوفر Game Center مسرّع ألعاب يكتشف حركة الألعاب ويعطيها الأولوية، مع أولوية خاصة لخدمة GeForce NOW للألعاب السحابية، ولوحة تعرض زمن الاستجابة واستهلاك النظام أثناء اللعب.\n\nالمعالج رباعي النواة بتردد 1.5 جيجاهرتز، ومعه ثمانية هوائيات قابلة للفصل وتقنية Beamforming لتغطية تناسب بيتاً من أربع غرف نوم حسب TP-Link. في الخلف منفذ 2.5 جيجابت WAN/LAN ومنفذ جيجابت WAN/LAN وثلاثة منافذ LAN جيجابت، إضافة إلى منفذ USB 3.0 ومنفذ USB 2.0 لمشاركة الملفات.\n\nيدعم HomeCare للحماية من المواقع الضارة والرقابة الأبوية، وخادم VPN بنظامي OpenVPN وPPTP، ويعمل مع أجهزة OneMesh من TP-Link لتوسيع التغطية. يتصل بالإنترنت عبر كيبل شبكة من راوتر مزود الخدمة أو جهاز الفايبر، ويُدار من تطبيق Tether.",
+  "description_en": "The Archer GX90 is TP-Link's AX6600 tri-band Wi-Fi 6 gaming router, rated at 4804 + 1201 + 574 Mbps across its three bands. It suits Kuwaiti homes where a console or gaming PC shares the network with phones and TVs.\n\nOne of the two 5 GHz bands is reserved for gaming, so family traffic does not crowd the game device. Game Center adds a Game Accelerator that detects and prioritises gaming streams, GeForce NOW QoS for cloud gaming, and live latency statistics.\n\nA 1.5 GHz quad-core CPU and eight detachable antennas with Beamforming target homes of about four bedrooms, according to TP-Link. Ports include one 2.5 Gbps WAN/LAN, one Gigabit WAN/LAN, three Gigabit LAN, plus USB 3.0 and USB 2.0.\n\nHomeCare antivirus and parental controls, an OpenVPN/PPTP VPN server and OneMesh support are built in. Connect it by Ethernet to your fibre ONT or ISP modem and manage it from the Tether app.",
+  "highlights_ar": [
+    "واي فاي 6 ثلاثي التردد بسرعة إجمالية AX6600",
+    "تردد 5 جيجاهرتز مخصص للألعاب مع Game Accelerator",
+    "منفذ 2.5 جيجابت WAN/LAN ومنفذ جيجابت WAN/LAN و3 منافذ LAN",
+    "معالج رباعي النواة 1.5 جيجاهرتز و8 هوائيات قابلة للفصل",
+    "منفذ USB 3.0 ومنفذ USB 2.0",
+    "حماية HomeCare ودعم OneMesh"
+  ],
+  "highlights_en": [
+    "AX6600 tri-band Wi-Fi 6",
+    "Dedicated 5 GHz gaming band with Game Accelerator",
+    "2.5 Gbps WAN/LAN, Gigabit WAN/LAN and 3 Gigabit LAN ports",
+    "1.5 GHz quad-core CPU and 8 detachable antennas",
+    "USB 3.0 and USB 2.0 ports",
+    "HomeCare security and OneMesh support"
+  ],
+  "specs": {
+    "wifi_standard": "wifi6",
+    "speed_class": "AX6600",
+    "bands": "tri",
+    "max_speed_mbps": 6579,
+    "internet_connection": [
+      "fiber"
+    ],
+    "wan_speed": "2_5g",
+    "lan_ports": 3,
+    "mesh": [
+      "onemesh"
+    ],
+    "gaming": true,
+    "poe_powered": false,
+    "vpn": true,
+    "usb_ports": "1× USB 3.0, 1× USB 2.0"
+  },
+  "faq": [
+    {
+      "question_ar": "هل يعمل مع خط الفايبر في الكويت؟",
+      "answer_ar": "نعم، يتصل بجهاز الفايبر أو راوتر مزود الخدمة عبر كيبل شبكة، ويدعم اتصال Dynamic IP وStatic IP وPPPoE.",
+      "question_en": "Does it work with my fibre line?",
+      "answer_en": "Yes. Connect it by Ethernet to your fibre ONT or ISP router; it supports Dynamic IP, Static IP and PPPoE."
+    },
+    {
+      "question_ar": "ما فائدة تردد الألعاب؟",
+      "answer_ar": "يخصص الراوتر أحد ترددي 5 جيجاهرتز لأجهزة اللعب فلا تتأثر بتحميلات وبث بقية أفراد البيت.",
+      "question_en": "What does the gaming band do?",
+      "answer_en": "One 5 GHz band is reserved for gaming devices, so downloads and streaming elsewhere in the home do not crowd them."
+    },
+    {
+      "question_ar": "كم يغطي من البيت؟",
+      "answer_ar": "تذكر TP-Link أنه مناسب لبيت من أربع غرف نوم، ويمكن توسيع التغطية بأجهزة OneMesh.",
+      "question_en": "How much of the home does it cover?",
+      "answer_en": "TP-Link rates it for homes of about four bedrooms, and coverage can be extended with OneMesh devices."
+    },
+    {
+      "question_ar": "هل فيه VPN؟",
+      "answer_ar": "نعم، يدعم خادم OpenVPN وPPTP، وعميل OpenVPN وPPTP وL2TP.",
+      "question_en": "Does it have a VPN?",
+      "answer_en": "Yes. It supports OpenVPN and PPTP server, plus OpenVPN, PPTP and L2TP client."
+    }
+  ],
+  "seo_title_ar": "راوتر ألعاب TP-Link Archer GX90 واي فاي 6 AX6600",
+  "seo_title_en": "TP-Link Archer GX90 AX6600 Wi-Fi 6 Gaming Router",
+  "seo_description_ar": "راوتر ألعاب TP-Link Archer GX90 واي فاي 6 ثلاثي التردد AX6600، تردد مخصص للألعاب، منفذ 2.5 جيجابت، 8 هوائيات ومنفذا USB. متوفر في الكويت.",
+  "seo_description_en": "TP-Link Archer GX90 AX6600 tri-band Wi-Fi 6 gaming router with a dedicated gaming band, 2.5 Gbps port, 8 antennas and USB 3.0. Available in Kuwait.",
+  "mpn": "Archer GX90",
+  "source_url": "https://www.tp-link.com/ae/home-networking/wifi-router/archer-gx90/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/wifi-router/archer-gx90/"
+  ],
+  "notes": "Specs from the TP-Link UAE product page. max_speed_mbps is the sum of the three band rates (4804+1201+574). lan_ports counts the 3 dedicated LAN ports; the 2.5G and Gigabit ports are WAN/LAN switchable. The official page lists OneMesh but not EasyMesh. Coverage is given only as '4 bedroom houses' and device capacity only as 'Very High', so coverage_sqm and max_devices are omitted. Mounting not stated; omitted."
+}

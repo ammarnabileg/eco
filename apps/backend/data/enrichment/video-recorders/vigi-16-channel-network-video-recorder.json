@@ -1,0 +1,75 @@
+{
+  "handle": "vigi-16-channel-network-video-recorder",
+  "title_ar": "جهاز تسجيل كاميرات NVR 16 قناة يدعم 8 ميجا VIGI NVR1016H",
+  "title_en": "VIGI NVR1016H 16-Channel Network Video Recorder",
+  "subtitle_ar": "سجل حتى 16 كاميرا شبكية بدقة حتى 8 ميجا مع خرج HDMI 4K وقرص صلب حتى 10 تيرابايت",
+  "subtitle_en": "Record up to 16 IP cameras at up to 8MP, with 4K HDMI out and one HDD up to 10 TB",
+  "description_ar": "جهاز VIGI NVR1016H مسجل فيديو شبكي (NVR) يستقبل حتى 16 كاميرا IP بعرض نطاق وارد 80 ميجابت/ث، ويسجل بدقة حتى 8 ميجابكسل. مناسب للفلل والمحلات والمكاتب الصغيرة في الكويت التي تريد نظاماً واحداً لعدد متوسط من الكاميرات.\n\nيحتوي على فتحة SATA واحدة لقرص صلب بسعة حتى 10 تيرابايت (القرص غير مرفق)، ويدعم ضغط H.265+ لتقليل حجم التسجيلات. للعرض المحلي يوجد منفذ HDMI بدقة حتى 4K ومنفذ VGA يعملان معاً، مع تقسيم الشاشة حتى 16 نافذة.\n\nيدعم أحداث كاميرات VIGI الذكية مثل كشف الإنسان والمركبة وعبور الخط والتسلل ودخول المنطقة والخروج منها. يعمل مع كاميرات VIGI وكاميرات ONVIF، والمشاهدة عن بُعد من تطبيق VIGI أو برنامج VIGI Security Manager.\n\nملاحظة مهمة: هذا الجهاز لا يحتوي على منافذ PoE، لذلك تحتاج إلى سويتش PoE لتشغيل الكاميرات، أو محولات كهرباء لكل كاميرا. منفذ الشبكة بسرعة 10/100، والتشغيل بمحول 12 فولت مرفق.",
+  "description_en": "The VIGI NVR1016H is a network video recorder for up to 16 IP cameras with 80 Mbps incoming bandwidth, recording at up to 8MP. It suits villas, shops and small offices that want one system for a mid-sized camera count.\n\nIt has one SATA bay for a hard drive up to 10 TB (not included) and supports H.265+ to shrink recordings. HDMI (up to 4K) and VGA outputs work simultaneously, with up to 16-way split view.\n\nIt handles VIGI smart events such as human and vehicle detection, line crossing, intrusion and region entering/exiting. It works with VIGI and ONVIF cameras, and you can watch remotely with the VIGI app or VIGI Security Manager.\n\nNote: this model has no PoE ports, so you need a PoE switch or a power adapter for each camera. The network port is 10/100 Mbps, and it runs from the included 12 V adapter.",
+  "highlights_ar": [
+    "16 قناة بعرض نطاق وارد 80 ميجابت/ث",
+    "تسجيل حتى 8 ميجابكسل وضغط H.265+",
+    "فتحة SATA واحدة حتى 10 تيرابايت",
+    "خرج HDMI 4K وVGA في نفس الوقت",
+    "يدعم أحداث كشف الإنسان والمركبة",
+    "بدون منافذ PoE (يحتاج سويتش PoE)"
+  ],
+  "highlights_en": [
+    "16 channels, 80 Mbps incoming",
+    "Up to 8MP recording, H.265+",
+    "1 SATA bay up to 10 TB",
+    "Simultaneous 4K HDMI and VGA",
+    "Human/vehicle smart event support",
+    "No PoE ports (use a PoE switch)"
+  ],
+  "specs": {
+    "recorder_type": "nvr",
+    "channels": 16,
+    "poe_ports": 0,
+    "max_resolution_mp": 8,
+    "incoming_bandwidth_mbps": 80,
+    "hdd_bays": 1,
+    "max_hdd_tb": 10,
+    "video_outputs": "1× HDMI (up to 4K), 1× VGA",
+    "ai_features": {
+      "ar": "كشف الإنسان والمركبة، عبور الخط، التسلل، دخول/خروج المنطقة، الأجسام المتروكة/المأخوذة",
+      "en": "Human & vehicle detection, line crossing, intrusion, region entering/exiting, object abandoned/removed"
+    }
+  },
+  "faq": [
+    {
+      "question_ar": "هل يشغّل الكاميرات بكيبل الشبكة؟",
+      "answer_ar": "لا، لا يحتوي على منافذ PoE. تحتاج إلى سويتش PoE أو محول كهرباء لكل كاميرا.",
+      "question_en": "Does it power cameras over the network cable?",
+      "answer_en": "No, it has no PoE ports. Use a PoE switch or a power adapter per camera."
+    },
+    {
+      "question_ar": "كم سعة القرص الصلب المدعومة؟",
+      "answer_ar": "فتحة واحدة لقرص SATA بسعة حتى 10 تيرابايت، والقرص يُشترى منفصلاً.",
+      "question_en": "What hard drive size does it take?",
+      "answer_en": "One SATA drive up to 10 TB, bought separately."
+    },
+    {
+      "question_ar": "هل يدعم كاميرات 8 ميجا؟",
+      "answer_ar": "نعم، يسجل حتى 8 ميجابكسل، ويعرض تشغيل قناة واحدة بدقة 8 ميجا في وقت واحد.",
+      "question_en": "Does it support 8MP cameras?",
+      "answer_en": "Yes, it records up to 8MP; decoding capacity is 1 channel at 8MP or 2 at 4MP at once."
+    },
+    {
+      "question_ar": "هل أستطيع المشاهدة من الجوال؟",
+      "answer_ar": "نعم، عبر تطبيق VIGI على أندرويد وiOS.",
+      "question_en": "Can I watch from my phone?",
+      "answer_en": "Yes, with the VIGI app on Android and iOS."
+    }
+  ],
+  "seo_title_ar": "جهاز تسجيل NVR 16 قناة VIGI NVR1016H",
+  "seo_title_en": "VIGI NVR1016H 16-Channel NVR",
+  "seo_description_ar": "جهاز تسجيل VIGI NVR1016H لـ16 كاميرا IP بدقة حتى 8 ميجا، فتحة قرص حتى 10 تيرابايت، خرج HDMI 4K وVGA، ومشاهدة عبر تطبيق VIGI.",
+  "seo_description_en": "VIGI NVR1016H 16-channel NVR: up to 8MP recording, one HDD bay up to 10 TB, 4K HDMI and VGA output, remote view on the VIGI app. No PoE.",
+  "mpn": "VIGI NVR1016H",
+  "source_url": "https://www.vigi.com/ae/business-networking/vigi-network-video-recorder/vigi-nvr1016h/",
+  "sources": [
+    "https://www.vigi.com/ae/business-networking/vigi-network-video-recorder/vigi-nvr1016h/"
+  ],
+  "notes": "poe_ports set to 0: official spec lists only one 10/100 network interface and a 12 V DC/1.5 A supply, no PoE section. Decoding capability 1-ch @ 8MP."
+}

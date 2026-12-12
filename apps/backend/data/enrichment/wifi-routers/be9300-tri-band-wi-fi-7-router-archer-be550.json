@@ -1,0 +1,73 @@
+{
+  "handle": "be9300-tri-band-wi-fi-7-router-archer-be550",
+  "title_ar": "راوتر واي فاي 7 ثلاثي التردد BE9300 من TP-Link موديل Archer BE550",
+  "title_en": "TP-Link Archer BE550 BE9300 Tri-Band Wi-Fi 7 Router",
+  "subtitle_ar": "خمسة منافذ 2.5 جيجابت وتردد 6 جيجاهرتز لبيت من أربع غرف",
+  "subtitle_en": "Five 2.5 Gbps ports and a 6 GHz band, sized for four-bedroom homes",
+  "description_ar": "Archer BE550 راوتر واي فاي 7 ثلاثي التردد من TP-Link بسرعات 5760 ميجابت على 6 جيجاهرتز و2880 ميجابت على 5 جيجاهرتز و574 ميجابت على 2.4 جيجاهرتز. يناسب العائلات في البيوت الكويتية التي تريد تغطية أوسع وتردد 6 جيجاهرتز الأقل ازدحاماً مع سعر أقل من الفئة الرائدة.\n\nكل منافذه السلكية بسرعة 2.5 جيجابت: منفذ WAN وأربعة منافذ LAN، وهذا نادر في فئته ومفيد لمن يوصل كمبيوتراً أو جهاز تخزين أو نقطة ميش بكيبل. ويوجد منفذ USB 3.0 لمشاركة الملفات.\n\nتذكر TP-Link أنه يغطي بيتاً من أربع غرف نوم بستة هوائيات موزعة وتقنية Beamforming وHigh-Power FEM. ويدعم Multi-Link Operation وقناة 320 ميجاهرتز و4K-QAM مع الأجهزة الداعمة.\n\nيتوافق مع EasyMesh، ويدعم VPN بأنظمة WireGuard وOpenVPN وPPTP وL2TP، وفيه شبكة لأجهزة البيت الذكي ويعمل مع Alexa وGoogle Assistant. يتصل بجهاز الفايبر بكيبل شبكة ويُدار من تطبيق Tether.",
+  "description_en": "The Archer BE550 is a tri-band Wi-Fi 7 router rated at 5760 Mbps on 6 GHz, 2880 Mbps on 5 GHz and 574 Mbps on 2.4 GHz. It suits Kuwaiti family homes that want wider coverage and the less crowded 6 GHz band below flagship pricing.\n\nEvery wired port runs at 2.5 Gbps: one WAN and four LAN, which is uncommon in this class and handy for a PC, NAS or wired mesh node. A USB 3.0 port handles file sharing.\n\nTP-Link rates its six optimally positioned antennas, Beamforming and High-Power FEM for four-bedroom homes. Multi-Link Operation, 320 MHz channels and 4K-QAM work with compatible clients.\n\nIt is EasyMesh-compatible, supports WireGuard, OpenVPN, PPTP and L2TP VPN, offers an IoT network and works with Alexa and Google Assistant. Connect it to your fibre ONT and manage it from the Tether app.",
+  "highlights_ar": [
+    "واي فاي 7 ثلاثي التردد BE9300",
+    "منفذ WAN و4 منافذ LAN كلها 2.5 جيجابت",
+    "6 هوائيات لبيت من أربع غرف",
+    "MLO وقناة 320 ميجاهرتز",
+    "منفذ USB 3.0",
+    "VPN WireGuard وتوافق EasyMesh"
+  ],
+  "highlights_en": [
+    "BE9300 tri-band Wi-Fi 7",
+    "2.5 Gbps WAN and four 2.5 Gbps LAN",
+    "Six antennas for four-bedroom homes",
+    "MLO and 320 MHz channels",
+    "USB 3.0 port",
+    "WireGuard VPN and EasyMesh"
+  ],
+  "specs": {
+    "wifi_standard": "wifi7",
+    "speed_class": "BE9300",
+    "bands": "tri",
+    "max_speed_mbps": 9214,
+    "internet_connection": [
+      "fiber"
+    ],
+    "wan_speed": "2_5g",
+    "lan_ports": 4,
+    "mesh": [
+      "easymesh"
+    ],
+    "gaming": false,
+    "poe_powered": false,
+    "vpn": true,
+    "usb_ports": "1× USB 3.0"
+  },
+  "faq": [
+    {
+      "question_ar": "هل كل المنافذ 2.5 جيجابت؟",
+      "answer_ar": "نعم، منفذ WAN والمنافذ الأربعة LAN كلها بسرعة 2.5 جيجابت.",
+      "question_en": "Are all ports 2.5 Gbps?",
+      "answer_en": "Yes. The WAN and all four LAN ports are 2.5 Gbps."
+    },
+    {
+      "question_ar": "كم يغطي؟",
+      "answer_ar": "تذكر TP-Link أنه مناسب لبيت من أربع غرف نوم، ويمكن توسيعه بأجهزة EasyMesh.",
+      "question_en": "How much does it cover?",
+      "answer_en": "TP-Link rates it for four-bedroom homes; add EasyMesh units for more."
+    },
+    {
+      "question_ar": "هل هو راوتر ألعاب؟",
+      "answer_ar": "ليس من فئة الألعاب، لكنه يدعم QoS حسب الجهاز وسرعات عالية تناسب اللعب.",
+      "question_en": "Is it a gaming router?",
+      "answer_en": "It is not in the gaming line, but its speed suits gaming and it supports QoS."
+    }
+  ],
+  "seo_title_ar": "راوتر TP-Link Archer BE550 واي فاي 7 BE9300",
+  "seo_title_en": "TP-Link Archer BE550 BE9300 Wi-Fi 7 Router",
+  "seo_description_ar": "راوتر TP-Link Archer BE550 واي فاي 7 ثلاثي التردد BE9300، خمسة منافذ 2.5 جيجابت، 6 هوائيات وUSB 3.0 وتوافق EasyMesh. متوفر في الكويت.",
+  "seo_description_en": "TP-Link Archer BE550 BE9300 tri-band Wi-Fi 7 router with five 2.5 Gbps ports, six antennas, USB 3.0 and EasyMesh compatibility. In Kuwait.",
+  "mpn": "Archer BE550",
+  "source_url": "https://www.tp-link.com/ae/home-networking/wifi-router/archer-be550/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/wifi-router/archer-be550/"
+  ],
+  "notes": "Specs from the TP-Link UAE product page. max_speed_mbps = 5760+2880+574 (marketed as BE9300). Coverage '4 bedroom houses', capacity 'High'; coverage_sqm and max_devices omitted. QoS by Device confirmed in spec table."
+}

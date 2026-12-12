@@ -1,0 +1,89 @@
+{
+  "handle": "4-mp-powered-by-darkfighter-fixed-turret-network-camera-ds-2cd2346g2h-iu28mmef",
+  "title_ar": "كاميرا تريت 4 ميجا DarkFighter بمايك مدمج عدسة 2.8 مم Hikvision DS-2CD2346G2H-IU",
+  "title_en": "Hikvision DS-2CD2346G2H-IU 4 MP Powered by DarkFighter Fixed Turret Camera (2.8 mm)",
+  "subtitle_ar": "أداء قوي في الإضاءة الضعيفة بفتحة F1.0 وأشعة IR حتى 30 متراً مع مايك مدمج",
+  "subtitle_en": "Strong low-light imaging with an F1.0 lens, IR up to 30 m and a built-in microphone",
+  "description_ar": "كاميرا Hikvision DS-2CD2346G2H-IU كاميرا تريت شبكية بدقة 4 ميجابكسل (2688 × 1520) بتقنية Powered by DarkFighter. عدستها ثابتة 2.8 مم بفتحة F1.0 وزاوية أفقية 100.2 درجة، مناسبة لمداخل البيوت والممرات والمكاتب الصغيرة.\n\nالفتحة الكبيرة F1.0 مع DarkFighter تعطي صورة ملونة حتى 0.001 لوكس، أي في إضاءة شارع خافتة. وعندما يحل الظلام التام تعمل الأشعة تحت الحمراء الذكية بمدى يصل إلى 30 متراً بصورة أبيض وأسود. وWDR بقوة 120 dB يحسن الصورة أمام الإضاءة الخلفية.\n\nتقنية AcuSense تميز الإنسان والمركبة فتقل التنبيهات المزعجة من الحيوانات والأشجار، مع عبور الخط والتسلل ودخول المنطقة والخروج منها والتقاط الوجوه. والحرف U يعني وجود ميكروفون مدمج لتسجيل الصوت مع الفيديو.\n\nتعمل بكيبل PoE أو محول 12 فولت، وتسجل على بطاقة microSD حتى 512 جيجابايت أو على NVR، وتُشاهد عبر Hik-Connect. مصنفة IP67 وتعمل من -30 إلى 60 درجة مئوية.",
+  "description_en": "The Hikvision DS-2CD2346G2H-IU is a 4 MP (2688 × 1520) turret network camera powered by DarkFighter. Its fixed 2.8 mm F1.0 lens gives a 100.2° horizontal view for home entrances, corridors and small offices.\n\nThe F1.0 aperture and DarkFighter keep colour down to 0.001 lux, and smart IR covers up to 30 m in total darkness. 120 dB WDR helps with backlight.\n\nAcuSense separates humans and vehicles from other motion, with line crossing, intrusion, region entrance/exit and face capture. The 'U' means a built-in microphone records audio with the video.\n\nPower it by PoE or 12 VDC, record to microSD up to 512 GB or an NVR, and view on Hik-Connect. IP67 rated, -30 °C to 60 °C.",
+  "highlights_ar": [
+    "4 ميجابكسل بعدسة 2.8 مم F1.0 وزاوية 100.2°",
+    "DarkFighter: ألوان حتى 0.001 لوكس",
+    "أشعة IR ذكية حتى 30 متراً",
+    "AcuSense لتمييز الإنسان والمركبة والتقاط الوجوه",
+    "ميكروفون مدمج لتسجيل الصوت",
+    "IP67، PoE أو 12 فولت، microSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "4 MP, 2.8 mm F1.0 lens, 100.2° view",
+    "DarkFighter colour down to 0.001 lux",
+    "Smart IR up to 30 m",
+    "AcuSense human/vehicle classification, face capture",
+    "Built-in microphone",
+    "IP67, PoE or 12 VDC, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "form_factor": "turret",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "100.2°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "darkfighter",
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "mic",
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل الصورة ملونة في الليل؟",
+      "answer_ar": "تبقى ملونة في الإضاءة الخافتة حتى 0.001 لوكس، وفي الظلام التام تتحول إلى أبيض وأسود بأشعة IR حتى 30 متراً.",
+      "question_en": "Is it colour at night?",
+      "answer_en": "It stays in colour down to 0.001 lux; in total darkness it switches to black and white with IR up to 30 m."
+    },
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "نعم، فيها ميكروفون مدمج، لكن بدون سماعة، فالصوت باتجاه واحد.",
+      "question_en": "Does it record sound?",
+      "answer_en": "Yes, it has a built-in microphone. There is no speaker, so audio is one-way."
+    },
+    {
+      "question_ar": "هل أحتاج محول كهرباء؟",
+      "answer_ar": "لا مع سويتش أو NVR يدعم PoE، وتقبل أيضاً 12 فولت DC.",
+      "question_en": "Do I need a power adapter?",
+      "answer_en": "Not with a PoE switch or NVR. It also accepts 12 VDC."
+    },
+    {
+      "question_ar": "هل تقلل الإنذارات الكاذبة؟",
+      "answer_ar": "نعم، AcuSense ترسل التنبيه عند الإنسان أو المركبة فقط إذا أردت.",
+      "question_en": "Does it reduce false alarms?",
+      "answer_en": "Yes. AcuSense can alert only on people or vehicles."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 4 ميجا DarkFighter هيكفيجن DS-2CD2346G2H-IU",
+  "seo_title_en": "Hikvision DS-2CD2346G2H-IU 4MP DarkFighter Turret Camera",
+  "seo_description_ar": "كاميرا مراقبة تريت 4 ميجا من Hikvision بعدسة F1.0 وDarkFighter، أشعة IR حتى 30 م، تمييز الإنسان والمركبة، مايك مدمج، IP67، تعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD2346G2H-IU 4MP turret: F1.0 DarkFighter lens, IR to 30 m, AcuSense human/vehicle detection, built-in mic, IP67, PoE powered.",
+  "mpn": "DS-2CD2346G2H-IU",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/sm000050843/DS-2CD2346G2H-IU_Datasheet_20260713.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000050843/DS-2CD2346G2H-IU_Datasheet_20260713.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2346G2H-IU datasheet dated 2026-07-13 (assets.hikvision.com). FOV is the 2.8 mm figure. Sheet anti-corrosion level: no specific protection. No IK rating, so vandal_proof omitted."
+}

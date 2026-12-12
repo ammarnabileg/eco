@@ -1,0 +1,92 @@
+{
+  "handle": "pantilt-ai-home-security-wi-fi-camera-tapo-c260",
+  "title_ar": "كاميرا مراقبة واي فاي متحركة 4K بدقة 8 ميجا مع التعرف على الوجه Tapo C260",
+  "title_en": "Tapo C260 4K 8MP Pan/Tilt AI Home Security Wi-Fi Camera",
+  "subtitle_ar": "دقة 4K وتعرف على الوجوه داخل الكاميرا مع واي فاي ثنائي النطاق ووضع خصوصية يخفي العدسة",
+  "subtitle_en": "4K detail, on-device face recognition, dual-band Wi-Fi and a lens-hiding privacy mode",
+  "description_ar": "Tapo C260 هي الكاميرا الأعلى دقة بين كاميرات Tapo الداخلية المتحركة في هذه الفئة: تسجل بدقة 4K (3840 × 2160 بكسل، 8 ميجا) مع تكبير رقمي حتى 18 مرة، فتقرأ التفاصيل البعيدة في صالة كبيرة أو مجلس أو مكتب.\n\nأبرز ما فيها التعرف على الوجوه: تحفظ وجوه أفراد العائلة وترسل التنبيه عند ظهور وجه غير معروف فقط، وتتم معالجة بيانات الوجه داخل الكاميرا دون رفعها للسحابة. إلى جانب ذلك تكشف الإنسان والمركبة والحيوان الأليف وعبور الخط والعبث، وتتعرف على بكاء الطفل ونباح الكلب ومواء القطة وكسر الزجاج.\n\nتدور 360 درجة أفقياً مع تتبع ذكي للحركة، ومستشعر Starlight مقاس 1/2.7 بوصة بفتحة F1.6 يساعد في الإضاءة الضعيفة، والرؤية الليلية بالأشعة تحت الحمراء حتى 12 متراً. وضع الخصوصية الفعلي يُدخل العدسة داخل الهيكل بلمسة من التطبيق.\n\nتدعم واي فاي 2.4 و5 جيجاهرتز، وهذا مفيد في الشقق المزدحمة بالشبكات. تعمل بمحول 5 فولت مع كيبل USB-C طوله 3 أمتار، وتسجل على microSD حتى 512 جيجابايت أو سحابة Tapo Care باشتراك، مع صوت باتجاهين وصفارة 90 ديسيبل ودعم RTSP وONVIF.",
+  "description_en": "The Tapo C260 records in 4K (3840 × 2160, 8MP) with up to 18x digital zoom, so distant details in a large living room, diwaniya or office stay readable.\n\nIts headline feature is face recognition: it learns family faces and alerts you only when an unfamiliar face appears, and face data is processed on the camera rather than uploaded to the cloud. It also detects people, vehicles, pets, line-crossing and tampering, and recognizes a baby crying, barks, meows and breaking glass.\n\nIt pans a full 360° with smart motion tracking. A 1/2.7\" Starlight sensor with an F1.6 lens helps in low light, and IR night vision reaches 12 m. Physical privacy mode tucks the lens into the housing with one tap in the app.\n\nDual-band 2.4 and 5 GHz Wi-Fi helps in apartments crowded with networks. It runs from a 5 V adapter with a 3 m USB-C cable, records to microSD up to 512 GB or Tapo Care cloud (subscription), and offers two-way audio, a 90 dB siren, RTSP and ONVIF.",
+  "highlights_ar": [
+    "دقة 4K بـ 8 ميجا (3840 × 2160) وتكبير رقمي 18x",
+    "تعرف على الوجوه مع معالجة البيانات داخل الكاميرا",
+    "واي فاي ثنائي النطاق 2.4 و5 جيجاهرتز",
+    "دوران 360° وتتبع الحركة ورؤية ليلية IR حتى 12 م",
+    "وضع خصوصية يُخفي العدسة داخل الهيكل",
+    "microSD حتى 512 جيجا وصوت باتجاهين وصفارة 90 ديسيبل"
+  ],
+  "highlights_en": [
+    "4K 8MP (3840 × 2160) with 18x digital zoom",
+    "Face recognition processed on the camera",
+    "Dual-band 2.4 GHz and 5 GHz Wi-Fi",
+    "360° pan, motion tracking and 12 m IR night vision",
+    "Physical privacy mode hides the lens in the housing",
+    "microSD up to 512 GB, two-way audio, 90 dB siren"
+  ],
+  "specs": {
+    "resolution_mp": 8,
+    "video_resolution": "3840×2160 (4K)",
+    "pan_tilt": true,
+    "dual_lens": false,
+    "placement": "indoor",
+    "power_source": [
+      "plug"
+    ],
+    "connectivity": [
+      "wifi_dual"
+    ],
+    "night_vision": [
+      "ir"
+    ],
+    "night_range_m": 12,
+    "smart_detection": [
+      "person",
+      "vehicle",
+      "pet",
+      "baby_cry"
+    ],
+    "two_way_audio": true,
+    "siren": true,
+    "storage_options": [
+      "microsd",
+      "cloud"
+    ],
+    "max_microsd_gb": 512
+  },
+  "faq": [
+    {
+      "question_ar": "كيف يعمل التعرف على الوجه؟",
+      "answer_ar": "تضيف وجوه أفراد العائلة في التطبيق، فترسل الكاميرا التنبيه عند رصد وجه غير معروف. المعالجة تتم داخل الكاميرا ولا تُرفع بيانات الوجه للسحابة.",
+      "question_en": "How does face recognition work?",
+      "answer_en": "You add family faces in the app and the camera alerts you when it sees an unfamiliar face. Processing happens on the camera; face data is not uploaded to the cloud."
+    },
+    {
+      "question_ar": "هل تعمل مع راوتر 5 جيجاهرتز؟",
+      "answer_ar": "نعم، تدعم واي فاي 2.4 و5 جيجاهرتز.",
+      "question_en": "Will it work with a 5 GHz router?",
+      "answer_en": "Yes, it supports both 2.4 GHz and 5 GHz Wi-Fi."
+    },
+    {
+      "question_ar": "كم مدى الرؤية الليلية؟",
+      "answer_ar": "حتى 12 متراً بالأشعة تحت الحمراء حسب المواصفات الرسمية.",
+      "question_en": "How far is night vision?",
+      "answer_en": "Up to 12 m with infrared, per the official specs."
+    },
+    {
+      "question_ar": "أين يمكن تركيبها؟",
+      "answer_ar": "داخل البيت أو المكتب على طاولة أو سقف أو جدار، مع حامل على شكل L مرفق. تعمل بين 0 و40 درجة مئوية.",
+      "question_en": "Where can I mount it?",
+      "answer_en": "Indoors on a table, ceiling or wall, using the included L-shaped bracket. It operates from 0 to 40 °C."
+    }
+  ],
+  "seo_title_ar": "كاميرا Tapo C260 متحركة 4K مع التعرف على الوجه",
+  "seo_title_en": "Tapo C260 4K Pan/Tilt Wi-Fi Camera, Face Recognition",
+  "seo_description_ar": "كاميرا Tapo C260 داخلية بدقة 4K 8 ميجا، تعرف على الوجوه، دوران 360°، واي فاي 2.4 و5 جيجاهرتز، رؤية ليلية 12 م، وتسجيل microSD حتى 512 جيجا.",
+  "seo_description_en": "Tapo C260 indoor camera: 4K 8MP, on-device face recognition, 360° pan, dual-band Wi-Fi, 12 m night vision and microSD recording up to 512 GB.",
+  "mpn": "Tapo C260",
+  "source_url": "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c260/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c260/",
+    "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c260/#specifications"
+  ],
+  "notes": "Specs from the TP-Link UAE spec table. Spec table has no pan/tilt range row; overview states 360° horizontal / 116° vertical view and motion tracking, so pan_tilt=true. Wi-Fi 802.11a/b/g/n 2.4 & 5 GHz. Night vision 850 nm IR 12 m; overview says 'enhanced night vision' but no colour night vision claim. Power 5 V 2 A via USB-C. Face recognition has no smart_detection option; listed in copy only. Hardware version not stated."
+}

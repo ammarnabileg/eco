@@ -1,0 +1,73 @@
+{
+  "handle": "be3600-dual-band-wi-fi-7-gaming-router-archer-ge230",
+  "title_ar": "راوتر ألعاب واي فاي 7 ثنائي التردد BE3600 من TP-Link موديل Archer GE230",
+  "title_en": "TP-Link Archer GE230 BE3600 Dual-Band Wi-Fi 7 Gaming Router",
+  "subtitle_ar": "مدخل إلى ألعاب واي فاي 7 بمنفذين 2.5 جيجابت ومنفذ ألعاب وإضاءة RGB",
+  "subtitle_en": "An entry into Wi-Fi 7 gaming with two 2.5 Gbps ports, a gaming port and RGB",
+  "description_ar": "Archer GE230 راوتر ألعاب بتقنية واي فاي 7 وترددين، بسرعة 2882 ميجابت على 5 جيجاهرتز و688 ميجابت على 2.4 جيجاهرتز، أي نحو 3.6 جيجابت إجمالاً. خيار مناسب للاعب في شقة أو بيت متوسط في الكويت يريد مزايا الألعاب دون الانتقال إلى الفئة الأغلى.\n\nيعتمد على Multi-Link Operation و4K-QAM لرفع السرعة وتقليل التأخير مع الأجهزة الداعمة. منفذ WAN بسرعة 2.5 جيجابت يتيح الاستفادة من اشتراكات الفايبر الأعلى من 1 جيجابت، ومنفذ LAN بسرعة 2.5 جيجابت يعمل كمنفذ ألعاب يعطي جهازك الأولوية، إضافة إلى ثلاثة منافذ LAN جيجابت.\n\nفي Game Center تسريع تطبيقات الألعاب عبر QoS، وشبكة GPN لتقصير المسار إلى خوادم الألعاب، ولوحة تعرض حالة الشبكة وأداء الراوتر، وتردد 5 جيجاهرتز مخصص للألعاب. التصميم مستوحى من سيارات السباق مع إضاءة RGB ومعالج رباعي النواة.\n\nتذكر TP-Link أنه يغطي بيتاً من ثلاث غرف بأربعة هوائيات خارجية. فيه منفذ USB 3.0، وحماية HomeShield، وVPN يدعم WireGuard، ويتوافق مع EasyMesh لتوسيع التغطية.",
+  "description_en": "The Archer GE230 is a dual-band Wi-Fi 7 gaming router rated at 2882 Mbps on 5 GHz and 688 Mbps on 2.4 GHz, about 3.6 Gbps combined. It suits gamers in Kuwaiti apartments and mid-size homes who want gaming features without flagship pricing.\n\nMulti-Link Operation and 4K-QAM raise speed and cut latency with compatible clients. A 2.5 Gbps WAN port handles fibre plans above 1 Gbps, a 2.5 Gbps LAN acts as the gaming port that prioritises your console or PC, and three Gigabit LAN ports cover the rest.\n\nGame Center provides QoS game acceleration, GPN game-server routing, a game dashboard and a dedicated 5 GHz gaming band. The race-car inspired body has RGB lighting and a quad-core CPU.\n\nTP-Link rates its four external antennas for three-bedroom homes. It adds USB 3.0, HomeShield security, WireGuard VPN and EasyMesh compatibility for later expansion.",
+  "highlights_ar": [
+    "واي فاي 7 ثنائي التردد BE3600",
+    "منفذ WAN ومنفذ LAN بسرعة 2.5 جيجابت",
+    "منفذ ألعاب وتردد 5 جيجاهرتز مخصص للألعاب",
+    "تسريع الألعاب عبر QoS وGPN",
+    "إضاءة RGB ومعالج رباعي النواة",
+    "USB 3.0 وVPN WireGuard وتوافق EasyMesh"
+  ],
+  "highlights_en": [
+    "BE3600 dual-band Wi-Fi 7",
+    "2.5 Gbps WAN and 2.5 Gbps LAN",
+    "Gaming port and dedicated 5 GHz gaming band",
+    "QoS and GPN game acceleration",
+    "RGB lighting and quad-core CPU",
+    "USB 3.0, WireGuard VPN, EasyMesh"
+  ],
+  "specs": {
+    "wifi_standard": "wifi7",
+    "speed_class": "BE3600",
+    "bands": "dual",
+    "max_speed_mbps": 3570,
+    "internet_connection": [
+      "fiber"
+    ],
+    "wan_speed": "2_5g",
+    "lan_ports": 4,
+    "mesh": [
+      "easymesh"
+    ],
+    "gaming": true,
+    "poe_powered": false,
+    "vpn": true,
+    "usb_ports": "1× USB 3.0"
+  },
+  "faq": [
+    {
+      "question_ar": "هل يدعم اشتراك فايبر 2 جيجابت؟",
+      "answer_ar": "نعم، منفذ الإنترنت بسرعة 2.5 جيجابت، لكن السرعة الفعلية تعتمد على الاشتراك والمعدات.",
+      "question_en": "Can it use a 2 Gbps fibre plan?",
+      "answer_en": "Yes. The WAN port is 2.5 Gbps, though actual speed depends on your plan and equipment."
+    },
+    {
+      "question_ar": "كم يغطي؟",
+      "answer_ar": "تذكر TP-Link أنه مناسب لبيت من ثلاث غرف، ويمكن توسيعه بأجهزة EasyMesh.",
+      "question_en": "How much does it cover?",
+      "answer_en": "TP-Link rates it for three-bedroom homes; extend with EasyMesh units if needed."
+    },
+    {
+      "question_ar": "هل يمكن إطفاء إضاءة RGB؟",
+      "answer_ar": "يتضمن زر LED وإعدادات RGB في لوحة الألعاب عبر التطبيق أو صفحة الإعدادات.",
+      "question_en": "Can I turn off the RGB?",
+      "answer_en": "It has an LED button, and RGB settings are in the game panel in the app or web interface."
+    }
+  ],
+  "seo_title_ar": "راوتر ألعاب TP-Link Archer GE230 واي فاي 7 BE3600",
+  "seo_title_en": "TP-Link Archer GE230 BE3600 Wi-Fi 7 Gaming Router",
+  "seo_description_ar": "راوتر ألعاب TP-Link Archer GE230 واي فاي 7 BE3600 بمنفذين 2.5 جيجابت ومنفذ ألعاب، تسريع GPN، إضاءة RGB وUSB 3.0. متوفر في الكويت.",
+  "seo_description_en": "TP-Link Archer GE230 BE3600 dual-band Wi-Fi 7 gaming router with two 2.5 Gbps ports, gaming port, GPN acceleration, RGB and USB 3.0. In Kuwait.",
+  "mpn": "Archer GE230",
+  "source_url": "https://www.tp-link.com/ae/home-networking/wifi-router/archer-ge230/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/wifi-router/archer-ge230/"
+  ],
+  "notes": "Specs from the TP-Link UAE product page. max_speed_mbps = 2882+688. lan_ports = 1×2.5G + 3×1G LAN. Coverage '3 bedroom houses', capacity 'High' only; coverage_sqm and max_devices omitted."
+}

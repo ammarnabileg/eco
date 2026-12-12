@@ -1,0 +1,74 @@
+{
+  "handle": "be19000-tri-band-wi-fi-7-router-archer-be800",
+  "title_ar": "راوتر واي فاي 7 ثلاثي التردد BE19000 من TP-Link موديل Archer BE800",
+  "title_en": "TP-Link Archer BE800 BE19000 Tri-Band Wi-Fi 7 Router",
+  "subtitle_ar": "واي فاي 7 بسرعة 19 جيجابت ومنفذان 10 جيجابت وشاشة LED للبيوت الكبيرة",
+  "subtitle_en": "19 Gbps Wi-Fi 7, dual 10 Gbps ports and an LED screen for large, busy homes",
+  "description_ar": "Archer BE800 راوتر منزلي رائد من TP-Link بتقنية واي فاي 7 وثلاثة ترددات: 11520 ميجابت على 6 جيجاهرتز و5760 ميجابت على 5 جيجاهرتز و1376 ميجابت على 2.4 جيجاهرتز. يناسب البيوت والفلل في الكويت التي فيها عشرات الأجهزة من هواتف وتلفزيونات وكاميرات وأجهزة ذكية.\n\nتذكر TP-Link أنه يغطي بيتاً من أربع غرف نوم ويتحمل حتى 100 جهاز، بثمانية هوائيات موزعة وتقنية Beamforming و4×4 MU-MIMO. ويدعم Multi-Link Operation الذي يسمح للجهاز باستخدام أكثر من تردد في الوقت نفسه، وقناة 320 ميجاهرتز و4K-QAM للأجهزة الداعمة.\n\nالمنافذ: منفذ 10 جيجابت WAN/LAN ومنفذ 10 جيجابت مزدوج SFP+/RJ45 وأربعة منافذ LAN بسرعة 2.5 جيجابت، ومنفذ USB 3.0. وفي الراوتر شاشة LED حسب المواصفات الرسمية.\n\nيدعم VPN بأنظمة WireGuard وOpenVPN وPPTP وL2TP، ويتوافق مع EasyMesh، ويحتوي شبكة خاصة لأجهزة إنترنت الأشياء. يتصل بجهاز الفايبر بكيبل شبكة ويُدار من تطبيق Tether.",
+  "description_en": "The Archer BE800 is TP-Link's flagship home Wi-Fi 7 router, rated at 11520 Mbps on 6 GHz, 5760 Mbps on 5 GHz and 1376 Mbps on 2.4 GHz. It fits Kuwaiti homes and villas running dozens of phones, TVs, cameras and smart devices.\n\nTP-Link rates it for four-bedroom homes and up to 100 devices, using eight optimally positioned antennas, Beamforming and 4×4 MU-MIMO. Multi-Link Operation lets a client use more than one band at once, and 320 MHz channels with 4K-QAM serve compatible devices.\n\nPorts include a 10 Gbps WAN/LAN, a 10 Gbps SFP+/RJ45 combo WAN/LAN, four 2.5 Gbps LAN and USB 3.0. The official specifications also list an LED screen.\n\nIt supports WireGuard, OpenVPN, PPTP and L2TP VPN, is EasyMesh-compatible and offers a separate IoT network. Connect it to your fibre ONT with an Ethernet cable and manage it with the Tether app.",
+  "highlights_ar": [
+    "واي فاي 7 ثلاثي التردد BE19000",
+    "يتحمل حتى 100 جهاز حسب TP-Link",
+    "منفذان 10 جيجابت أحدهما SFP+/RJ45",
+    "4 منافذ LAN بسرعة 2.5 جيجابت ومنفذ USB 3.0",
+    "Multi-Link Operation وقناة 320 ميجاهرتز",
+    "شاشة LED وتوافق EasyMesh"
+  ],
+  "highlights_en": [
+    "BE19000 tri-band Wi-Fi 7",
+    "Up to 100 devices per TP-Link",
+    "Two 10 Gbps ports, one SFP+/RJ45 combo",
+    "Four 2.5 Gbps LAN ports and USB 3.0",
+    "Multi-Link Operation and 320 MHz channels",
+    "LED screen and EasyMesh compatibility"
+  ],
+  "specs": {
+    "wifi_standard": "wifi7",
+    "speed_class": "BE19000",
+    "bands": "tri",
+    "max_speed_mbps": 18656,
+    "internet_connection": [
+      "fiber"
+    ],
+    "wan_speed": "10g",
+    "lan_ports": 4,
+    "mesh": [
+      "easymesh"
+    ],
+    "max_devices": 100,
+    "gaming": false,
+    "poe_powered": false,
+    "vpn": true,
+    "usb_ports": "1× USB 3.0"
+  },
+  "faq": [
+    {
+      "question_ar": "كم جهازاً يتحمل؟",
+      "answer_ar": "تذكر TP-Link أنه يتحمل حتى 100 جهاز، مع أن الأداء الفعلي يتأثر بظروف الشبكة.",
+      "question_en": "How many devices can it handle?",
+      "answer_en": "TP-Link states up to 100 devices, though real performance depends on network conditions."
+    },
+    {
+      "question_ar": "هل يكفي لفيلا؟",
+      "answer_ar": "مصنف لبيت من أربع غرف، وللفلل متعددة الطوابق يمكن إضافة أجهزة EasyMesh.",
+      "question_en": "Is it enough for a villa?",
+      "answer_en": "It is rated for four-bedroom homes; for multi-floor villas, add EasyMesh units."
+    },
+    {
+      "question_ar": "ما فائدة منفذ SFP+؟",
+      "answer_ar": "يسمح بتوصيل وحدة ألياف أو كيبل نحاسي بسرعة 10 جيجابت حسب ما يوفره مزود الخدمة.",
+      "question_en": "What is the SFP+ port for?",
+      "answer_en": "It accepts a fibre module or copper connection at 10 Gbps, depending on your provider's equipment."
+    }
+  ],
+  "seo_title_ar": "راوتر TP-Link Archer BE800 واي فاي 7 BE19000",
+  "seo_title_en": "TP-Link Archer BE800 BE19000 Wi-Fi 7 Router",
+  "seo_description_ar": "راوتر TP-Link Archer BE800 واي فاي 7 ثلاثي التردد BE19000، منفذان 10 جيجابت، 4 منافذ 2.5 جيجابت، حتى 100 جهاز وشاشة LED. متوفر في الكويت.",
+  "seo_description_en": "TP-Link Archer BE800 BE19000 tri-band Wi-Fi 7 router with dual 10 Gbps ports, four 2.5 Gbps LAN, up to 100 devices and an LED screen. In Kuwait.",
+  "mpn": "Archer BE800",
+  "source_url": "https://www.tp-link.com/ae/home-networking/wifi-router/archer-be800/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/wifi-router/archer-be800/"
+  ],
+  "notes": "Specs from the TP-Link UAE product page. max_speed_mbps = 11520+5760+1376. max_devices 100 from 'High, up to 100 Devices'. lan_ports counts the four dedicated 2.5G LAN ports; both 10G ports are WAN/LAN. Coverage given as '4 bedroom houses' only; coverage_sqm omitted. Spec table only says 'LED Screen: Yes'; copy does not describe what it shows."
+}

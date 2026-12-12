@@ -1,0 +1,69 @@
+{
+  "handle": "vigi-32-channel-network-video-recorder",
+  "title_ar": "جهاز تسجيل كاميرات NVR 32 قناة 4 أقراص VIGI NVR4032H",
+  "title_en": "VIGI NVR4032H 32-Channel Network Video Recorder, 4 HDD Bays",
+  "subtitle_ar": "32 كاميرا بعرض نطاق 320 ميجابت/ث وأربع فتحات أقراص ومنفذا شبكة جيجابت",
+  "subtitle_en": "32 cameras, 320 Mbps incoming, four drive bays and dual gigabit ports",
+  "description_ar": "جهاز VIGI NVR4032H مسجل فيديو شبكي بحجم رف 1U (440 مم) مخصص للمشاريع الأكبر: يستقبل حتى 32 كاميرا IP بعرض نطاق وارد 320 ميجابت/ث، ويسجل بدقة حتى 8 ميجابكسل. يناسب المستودعات والمجمعات التجارية والمدارس والمباني متعددة الأدوار في الكويت.\n\nيحتوي على 4 فتحات SATA، كل منها تقبل قرصاً بسعة حتى 10 تيرابايت حسب جدول المواصفات، ما يسمح بتخزين أسابيع من التسجيل. يدعم ضغط H.265+ وتشغيل 16 قناة متزامنة، ويفك ترميز 4 قنوات بدقة 8 ميجا معاً.\n\nمنفذا شبكة جيجابت يتيحان عنوانين مختلفين أو احتياطاً عند تعطل الشبكة أو تجميع السرعة. للعرض المحلي منفذ HDMI بدقة 4K ومنفذ VGA بخرج مستقل، مع تقسيم الشاشة حتى 36 نافذة. يحتوي على 16 مدخل إنذار و4 مخارج لربط حساسات الدخان أو الحركة والصفارات، ومنفذ RS232.\n\nلا يحتوي على منافذ PoE، فتحتاج إلى سويتش PoE للكاميرات. يعمل بكهرباء 100–240 فولت مباشرة، والإدارة عبر تطبيق VIGI أو VIGI Security Manager.",
+  "description_en": "The VIGI NVR4032H is a 1U rack-size (440 mm) recorder for larger sites: up to 32 IP cameras with 320 Mbps incoming bandwidth, recording at up to 8MP. It suits warehouses, commercial complexes, schools and multi-storey buildings.\n\nFour SATA bays each take a drive up to 10 TB per the spec table, for weeks of footage. It supports H.265+, 16-channel synchronous playback and decodes 4 channels at 8MP at once.\n\nDual gigabit ports allow two network addresses, fault tolerance or port aggregation. HDMI (4K) and VGA give independent outputs with up to 36-way split view. 16 alarm inputs and 4 outputs connect smoke or motion sensors and sirens, plus an RS232 port.\n\nThere are no PoE ports, so pair it with a PoE switch. It runs straight from 100–240 V mains and is managed with the VIGI app or VIGI Security Manager.",
+  "highlights_ar": [
+    "32 قناة بعرض نطاق وارد 320 ميجابت/ث",
+    "تسجيل حتى 8 ميجابكسل وضغط H.265+",
+    "4 فتحات SATA حتى 10 تيرابايت لكل قرص",
+    "منفذا شبكة جيجابت للاحتياط وتجميع السرعة",
+    "HDMI 4K وVGA بخرج مستقل",
+    "16 مدخل إنذار و4 مخارج"
+  ],
+  "highlights_en": [
+    "32 channels, 320 Mbps incoming",
+    "Up to 8MP recording, H.265+",
+    "4 SATA bays, up to 10 TB each",
+    "Dual gigabit ports for redundancy",
+    "Independent 4K HDMI and VGA",
+    "16 alarm inputs / 4 outputs"
+  ],
+  "specs": {
+    "recorder_type": "nvr",
+    "channels": 32,
+    "poe_ports": 0,
+    "max_resolution_mp": 8,
+    "incoming_bandwidth_mbps": 320,
+    "hdd_bays": 4,
+    "max_hdd_tb": 10,
+    "video_outputs": "1× HDMI (up to 4K), 1× VGA",
+    "ai_features": {
+      "ar": "كشف الحركة، التسلل، عبور الخط، العبث بالكاميرا",
+      "en": "Motion detection, intrusion, line crossing, video tampering"
+    }
+  },
+  "faq": [
+    {
+      "question_ar": "كم قرص صلب يركب فيه؟",
+      "answer_ar": "أربعة أقراص SATA، كل واحد حتى 10 تيرابايت حسب جدول المواصفات، والأقراص غير مرفقة.",
+      "question_en": "How many hard drives does it take?",
+      "answer_en": "Four SATA drives, up to 10 TB each per the spec table; drives are not included."
+    },
+    {
+      "question_ar": "هل يحتوي على منافذ PoE؟",
+      "answer_ar": "لا، تحتاج إلى سويتش PoE لتشغيل الكاميرات.",
+      "question_en": "Does it have PoE ports?",
+      "answer_en": "No, use a PoE switch to power the cameras."
+    },
+    {
+      "question_ar": "كم كاميرا 8 ميجا يعرض في نفس الوقت؟",
+      "answer_ar": "يفك ترميز 4 قنوات بدقة 8 ميجا أو 8 قنوات بدقة 4 ميجا أو 16 قناة 1080p في نفس الوقت.",
+      "question_en": "How many 8MP cameras can it display at once?",
+      "answer_en": "It decodes 4 channels at 8MP, 8 at 4MP or 16 at 1080p simultaneously."
+    }
+  ],
+  "seo_title_ar": "جهاز تسجيل NVR 32 قناة VIGI NVR4032H",
+  "seo_title_en": "VIGI NVR4032H 32-Channel NVR, 4 HDD Bays",
+  "seo_description_ar": "مسجل VIGI NVR4032H لـ32 كاميرا IP بدقة حتى 8 ميجا، 4 فتحات أقراص، منفذا جيجابت، HDMI 4K، ومداخل إنذار للمشاريع الكبيرة.",
+  "seo_description_en": "VIGI NVR4032H 32-channel NVR with 320 Mbps incoming, 4 SATA bays, dual gigabit ports, 4K HDMI and alarm I/O for larger sites.",
+  "mpn": "VIGI NVR4032H",
+  "source_url": "https://www.vigi.com/ae/business-networking/vigi-network-video-recorder/vigi-nvr4032h/",
+  "sources": [
+    "https://www.vigi.com/ae/business-networking/vigi-network-video-recorder/vigi-nvr4032h/"
+  ],
+  "notes": "Official page conflicts: overview banner says '4× SATA (1 up to 16 TB)', spec table says 'Up to 10 TB capacity for each HDD'. Used the spec table value (10 TB); verify. AI features listed are the NVR's own alarm list; no PoE ports."
+}
