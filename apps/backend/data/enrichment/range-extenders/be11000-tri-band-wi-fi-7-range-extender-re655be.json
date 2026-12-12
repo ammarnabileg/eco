@@ -1,0 +1,70 @@
+{
+  "handle": "be11000-tri-band-wi-fi-7-range-extender-re655be",
+  "title_ar": "مقوي واي فاي 7 ثلاثي النطاق BE11000 بمنفذ 2.5 جيجابت TP-Link RE655BE",
+  "title_en": "TP-Link RE655BE BE11000 Tri-Band Wi-Fi 7 Range Extender",
+  "subtitle_ar": "واي فاي 7 بثلاثة نطاقات وقنوات 320 ميجاهرتز وMLO ومنفذ 2.5 جيجابت",
+  "subtitle_en": "Tri-band Wi-Fi 7 with 320 MHz channels, MLO and a 2.5 Gbps port",
+  "description_ar": "TP-Link RE655BE هو مقوي واي فاي 7 الأعلى أداءً في هذه المجموعة، بثلاثة نطاقات: 5764 ميجابت على 6 جيجاهرتز، و4323 ميجابت على 5 جيجاهرتز، و688 ميجابت على 2.4 جيجاهرتز، أي حوالي 11 جيجابت إجمالاً.\n\nيدعم تقنيات واي فاي 7 الأساسية: قنوات 320 ميجاهرتز على نطاق 6 جيجاهرتز، وتعديل 4K-QAM، وMulti-Link Operation (MLO) التي تستخدم أكثر من نطاق في نفس الوقت لرفع السرعة وتقليل التأخير، وMulti-RUs.\n\nمنفذ 2.5 جيجابت يسمح بتوصيل كمبيوتر ألعاب أو جهاز تخزين بسرعة تتجاوز الجيجابت، أو استخدامه نقطة وصول من راوتر بمنفذ 2.5 جيجابت. فيه أربعة هوائيات خارجية.\n\nمتوافق مع EasyMesh لتكوين شبكة ميش مع الراوترات والمقويات المتوافقة، ويدعم WPA3 وجدول تشغيل والتحكم بالإضاءة. الإعداد بزر WPS أو من تطبيق Tether. يناسب البيوت ذات خطوط الفايبر السريعة جداً والأجهزة الحديثة التي تدعم واي فاي 7.",
+  "description_en": "The TP-Link RE655BE is the top Wi-Fi 7 extender in this range, with three bands: 5764 Mbps on 6 GHz, 4323 Mbps on 5 GHz and 688 Mbps on 2.4 GHz, roughly 11 Gbps in total.\n\nIt supports the core Wi-Fi 7 features: 320 MHz channels on 6 GHz, 4K-QAM, Multi-Link Operation (MLO), which uses more than one band at once for higher throughput and lower latency, and Multi-RUs.\n\nA 2.5 Gbps port connects a gaming PC or NAS faster than gigabit, or links to a 2.5G router port in AP mode. It has four external antennas.\n\nIt is EasyMesh compatible and supports WPA3, power schedule and LED control. Set up with WPS or the Tether app. Best for very fast fibre lines and Wi-Fi 7 devices.",
+  "highlights_ar": [
+    "BE11000: 5764 + 4323 + 688 ميجابت",
+    "قنوات 320 ميجاهرتز و4K-QAM وMLO",
+    "منفذ 2.5 جيجابت",
+    "متوافق مع EasyMesh",
+    "أربعة هوائيات خارجية وWPA3"
+  ],
+  "highlights_en": [
+    "BE11000: 5764 + 4323 + 688 Mbps",
+    "320 MHz, 4K-QAM, MLO",
+    "2.5 Gbps port",
+    "EasyMesh compatible",
+    "Four external antennas, WPA3"
+  ],
+  "specs": {
+    "wifi_standard": "wifi7",
+    "speed_class": "BE11000",
+    "bands": "tri",
+    "max_speed_mbps": 10775,
+    "lan_ports": 1,
+    "mesh": [
+      "easymesh"
+    ],
+    "mounting": "plug",
+    "gaming": false,
+    "poe_powered": false,
+    "usb_ports": {
+      "ar": "لا يوجد",
+      "en": "None"
+    }
+  },
+  "faq": [
+    {
+      "question_ar": "هل يعمل مع راوتر شركة الإنترنت عندي؟",
+      "answer_ar": "نعم، يعمل مع أي راوتر واي فاي أو نقطة وصول، وقد لا يتوافق مع راوترات بأنظمة معدلة أو قديمة جداً.",
+      "question_en": "Will it work with my ISP router?",
+      "answer_en": "Yes, it works with any Wi-Fi router or access point; routers on modified or very outdated firmware may not be compatible."
+    },
+    {
+      "question_ar": "هل أستفيد منه بدون أجهزة واي فاي 7؟",
+      "answer_ar": "نعم، يعمل مع أجهزة واي فاي الأقدم، لكن ميزات مثل 320 ميجاهرتز وMLO تحتاج أجهزة تدعم واي فاي 7.",
+      "question_en": "Is it useful without Wi-Fi 7 devices?",
+      "answer_en": "Yes, it works with older devices, but 320 MHz and MLO need Wi-Fi 7 clients."
+    },
+    {
+      "question_ar": "ما سرعة المنفذ السلكي؟",
+      "answer_ar": "منفذ واحد بسرعة 2.5 جيجابت.",
+      "question_en": "What is the wired port speed?",
+      "answer_en": "One 2.5 Gbps port."
+    }
+  ],
+  "seo_title_ar": "مقوي واي فاي 7 BE11000 من TP-Link RE655BE",
+  "seo_title_en": "TP-Link RE655BE BE11000 Tri-Band Wi-Fi 7 Extender",
+  "seo_description_ar": "مقوي واي فاي 7 ثلاثي النطاق TP-Link RE655BE بسرعة 11 جيجابت، قنوات 320 ميجاهرتز، MLO، منفذ 2.5 جيجابت وEasyMesh لخطوط الفايبر السريعة.",
+  "seo_description_en": "TP-Link RE655BE BE11000 tri-band Wi-Fi 7 extender: 320 MHz, MLO, 4K-QAM, 2.5 Gbps port, EasyMesh, four antennas. For fast fibre homes.",
+  "mpn": "RE655BE",
+  "source_url": "https://www.tp-link.com/ae/home-networking/range-extender/re655be/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/range-extender/re655be/"
+  ],
+  "notes": "Specs from TP-Link UAE RE655BE page. max_speed_mbps = 5764 + 4323 + 688. lan_ports 1 (2.5 Gbps LAN). wan_speed not applicable to an extender."
+}

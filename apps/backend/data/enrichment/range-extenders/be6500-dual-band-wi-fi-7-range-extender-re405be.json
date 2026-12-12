@@ -1,0 +1,70 @@
+{
+  "handle": "be6500-dual-band-wi-fi-7-range-extender-re405be",
+  "title_ar": "مقوي واي فاي 7 ثنائي النطاق BE6500 بأربعة هوائيات TP-Link RE405BE",
+  "title_en": "TP-Link RE405BE BE6500 Dual-Band Wi-Fi 7 Range Extender",
+  "subtitle_ar": "حتى 5764 ميجابت على 5 جيجاهرتز مع MLO ومنفذ 2.5 جيجابت وأربعة هوائيات",
+  "subtitle_en": "Up to 5764 Mbps on 5 GHz with MLO, a 2.5 Gbps port and four antennas",
+  "description_ar": "TP-Link RE405BE مقوي واي فاي 7 ثنائي النطاق بسرعة إجمالية 6.5 جيجابت: 5764 ميجابت على 5 جيجاهرتز و688 ميجابت على 2.4 جيجاهرتز. سرعة نطاق 5 جيجاهرتز هنا ضعف ما يقدمه RE235BE تقريباً، مع أربعة هوائيات خارجية بدل اثنين.\n\nيدعم Multi-Link Operation (MLO) لاستخدام النطاقين معاً، وتعديل 4K-QAM، وقنوات 160 ميجاهرتز، وMulti-RUs، مما يرفع عدد الأجهزة التي يخدمها بكفاءة ويقلل التأخير في الألعاب ومكالمات الفيديو ومشاهدة 8K.\n\nمنفذ 2.5 جيجابت يوصل جهازاً سلكياً بسرعة أعلى من الجيجابت أو يحوله إلى نقطة وصول. متوافق مع EasyMesh لتكوين شبكة ميش مع الأجهزة المتوافقة، مع تنقل ذكي بين النقاط.\n\nيدعم WPA3 وجدول تشغيل والتحكم بالإضاءة وضبط التغطية. الإعداد بزر WPS أو تطبيق Tether. مناسب للبيوت الكبيرة والفلل التي فيها خط فايبر سريع وتحتاج نقل السرعة إلى طابق آخر.",
+  "description_en": "The TP-Link RE405BE is a dual-band Wi-Fi 7 extender with 6.5 Gbps total: 5764 Mbps on 5 GHz and 688 Mbps on 2.4 GHz. Its 5 GHz speed is about double the RE235BE, with four external antennas instead of two.\n\nIt supports Multi-Link Operation (MLO) across both bands, 4K-QAM, 160 MHz channels and Multi-RUs, serving more devices efficiently and cutting latency for gaming, video calls and 8K streaming.\n\nThe 2.5 Gbps port gives a wired device faster-than-gigabit speed or runs AP mode. EasyMesh compatibility builds a mesh with compatible devices and smart roaming.\n\nWPA3, power schedule, LED control and coverage adjustment are included. Set up with WPS or Tether. Suits large homes and villas on fast fibre that need speed on another floor.",
+  "highlights_ar": [
+    "BE6500: 5764 + 688 ميجابت",
+    "MLO و4K-QAM وقنوات 160 ميجاهرتز",
+    "منفذ 2.5 جيجابت",
+    "أربعة هوائيات خارجية",
+    "متوافق مع EasyMesh ويدعم WPA3"
+  ],
+  "highlights_en": [
+    "BE6500: 5764 + 688 Mbps",
+    "MLO, 4K-QAM, 160 MHz",
+    "2.5 Gbps port",
+    "Four external antennas",
+    "EasyMesh compatible, WPA3"
+  ],
+  "specs": {
+    "wifi_standard": "wifi7",
+    "speed_class": "BE6500",
+    "bands": "dual",
+    "max_speed_mbps": 6452,
+    "lan_ports": 1,
+    "mesh": [
+      "easymesh"
+    ],
+    "mounting": "plug",
+    "gaming": false,
+    "poe_powered": false,
+    "usb_ports": {
+      "ar": "لا يوجد",
+      "en": "None"
+    }
+  },
+  "faq": [
+    {
+      "question_ar": "هل يعمل مع راوتر شركة الإنترنت عندي؟",
+      "answer_ar": "نعم، يعمل مع أي راوتر واي فاي أو نقطة وصول، وقد لا يتوافق مع راوترات بأنظمة معدلة أو قديمة جداً.",
+      "question_en": "Will it work with my ISP router?",
+      "answer_en": "Yes, it works with any Wi-Fi router or access point; routers on modified or very outdated firmware may not be compatible."
+    },
+    {
+      "question_ar": "هل يناسب الفيلا؟",
+      "answer_ar": "هو من أقوى المقويات ثنائية النطاق لدينا بأربعة هوائيات، ومع EasyMesh يمكن إضافة نقاط أخرى. التغطية الفعلية تعتمد على الجدران ومكان التركيب.",
+      "question_en": "Is it good for a villa?",
+      "answer_en": "It is one of our strongest dual-band extenders with four antennas, and EasyMesh lets you add more points. Real coverage depends on walls and placement."
+    },
+    {
+      "question_ar": "ما سرعة المنفذ السلكي؟",
+      "answer_ar": "منفذ واحد بسرعة 2.5 جيجابت.",
+      "question_en": "What is the wired port speed?",
+      "answer_en": "One 2.5 Gbps port."
+    }
+  ],
+  "seo_title_ar": "مقوي واي فاي 7 BE6500 من TP-Link RE405BE",
+  "seo_title_en": "TP-Link RE405BE BE6500 Dual-Band Wi-Fi 7 Extender",
+  "seo_description_ar": "مقوي واي فاي 7 من TP-Link RE405BE بسرعة 6.5 جيجابت، تقنية MLO، أربعة هوائيات، منفذ 2.5 جيجابت، EasyMesh وWPA3 للبيوت والفلل.",
+  "seo_description_en": "TP-Link RE405BE BE6500 dual-band Wi-Fi 7 extender: 5764+688 Mbps, MLO, four antennas, 2.5 Gbps port, EasyMesh, WPA3, Tether app.",
+  "mpn": "RE405BE",
+  "source_url": "https://www.tp-link.com/ae/home-networking/range-extender/re405be/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/range-extender/re405be/"
+  ],
+  "notes": "Specs from TP-Link UAE RE405BE page. max_speed_mbps = 5764 + 688. Dimensions not in the spec table."
+}

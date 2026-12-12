@@ -1,0 +1,70 @@
+{
+  "handle": "be3600-dual-band-wi-fi-7-range-extender-re235be",
+  "title_ar": "مقوي واي فاي 7 ثنائي النطاق BE3600 بمنفذ 2.5 جيجابت TP-Link RE235BE",
+  "title_en": "TP-Link RE235BE BE3600 Dual-Band Wi-Fi 7 Range Extender",
+  "subtitle_ar": "واي فاي 7 بسرعة 3.6 جيجابت مع MLO ومنفذ 2.5 جيجابت وEasyMesh",
+  "subtitle_en": "Wi-Fi 7 at 3.6 Gbps with MLO, a 2.5 Gbps port and EasyMesh",
+  "description_ar": "TP-Link RE235BE مدخل مناسب لعالم واي فاي 7: سرعة 2882 ميجابت على 5 جيجاهرتز و688 ميجابت على 2.4 جيجاهرتز، أي 3.6 جيجابت إجمالاً، بقنوات 160 ميجاهرتز وتعديل 4K-QAM.\n\nتقنية Multi-Link Operation (MLO) تجمع النطاقين لرفع السرعة وتحسين الثبات وتقليل التأخير، وهذا مفيد للألعاب ومكالمات الفيديو والبث المباشر. منفذ 2.5 جيجابت يتيح سرعة سلكية أعلى من الجيجابت لجهاز كمبيوتر أو تلفزيون، أو استخدامه كنقطة وصول.\n\nمتوافق مع EasyMesh، فيعمل مع راوترات ومقويات EasyMesh لتكوين شبكة ميش واحدة مع تنقل ذكي. فيه هوائيان خارجيان، ويدعم WPA3 وجدول تشغيل والتحكم بالإضاءة.\n\nالإعداد بزر WPS أو تطبيق Tether، ويعمل مع كل أجيال الواي فاي وكل مزودي الإنترنت. مناسب لشقة أو بيت متوسط فيه خط فايبر ويحتاج تقوية في غرفة بعيدة.",
+  "description_en": "The TP-Link RE235BE is an entry into Wi-Fi 7: 2882 Mbps on 5 GHz and 688 Mbps on 2.4 GHz, 3.6 Gbps in total, with 160 MHz channels and 4K-QAM.\n\nMulti-Link Operation (MLO) combines both bands for more throughput, better reliability and lower latency, useful for gaming, video calls and streaming. The 2.5 Gbps port gives a PC or TV faster-than-gigabit wired speed, or runs the unit as an access point.\n\nIt is EasyMesh compatible, joining EasyMesh routers and extenders in one mesh with smart roaming. Two external antennas, WPA3, power schedule and LED control are included.\n\nSet up with WPS or Tether; it works with all Wi-Fi generations and all internet providers. Fits a flat or mid-size home on fibre that needs a boost in a far room.",
+  "highlights_ar": [
+    "واي فاي 7 بسرعة 2882 + 688 ميجابت",
+    "Multi-Link Operation وقنوات 160 ميجاهرتز",
+    "منفذ 2.5 جيجابت",
+    "متوافق مع EasyMesh",
+    "هوائيان خارجيان وWPA3"
+  ],
+  "highlights_en": [
+    "Wi-Fi 7 at 2882 + 688 Mbps",
+    "MLO and 160 MHz channels",
+    "2.5 Gbps port",
+    "EasyMesh compatible",
+    "Two external antennas, WPA3"
+  ],
+  "specs": {
+    "wifi_standard": "wifi7",
+    "speed_class": "BE3600",
+    "bands": "dual",
+    "max_speed_mbps": 3570,
+    "lan_ports": 1,
+    "mesh": [
+      "easymesh"
+    ],
+    "mounting": "plug",
+    "gaming": false,
+    "poe_powered": false,
+    "usb_ports": {
+      "ar": "لا يوجد",
+      "en": "None"
+    }
+  },
+  "faq": [
+    {
+      "question_ar": "هل يعمل مع راوتر شركة الإنترنت عندي؟",
+      "answer_ar": "نعم، يعمل مع أي راوتر واي فاي أو نقطة وصول، وقد لا يتوافق مع راوترات بأنظمة معدلة أو قديمة جداً.",
+      "question_en": "Will it work with my ISP router?",
+      "answer_en": "Yes, it works with any Wi-Fi router or access point; routers on modified or very outdated firmware may not be compatible."
+    },
+    {
+      "question_ar": "ما الفرق بينه وبين RE405BE؟",
+      "answer_ar": "RE405BE يصل إلى 5764 ميجابت على 5 جيجاهرتز وفيه أربعة هوائيات، بينما RE235BE يصل إلى 2882 ميجابت بهوائيين.",
+      "question_en": "How does it differ from the RE405BE?",
+      "answer_en": "The RE405BE reaches 5764 Mbps on 5 GHz with four antennas; the RE235BE reaches 2882 Mbps with two."
+    },
+    {
+      "question_ar": "هل يدعم الميش؟",
+      "answer_ar": "نعم، متوافق مع EasyMesh.",
+      "question_en": "Does it support mesh?",
+      "answer_en": "Yes, EasyMesh compatible."
+    }
+  ],
+  "seo_title_ar": "مقوي واي فاي 7 BE3600 من TP-Link RE235BE",
+  "seo_title_en": "TP-Link RE235BE BE3600 Dual-Band Wi-Fi 7 Extender",
+  "seo_description_ar": "مقوي واي فاي 7 من TP-Link RE235BE بسرعة 3.6 جيجابت، تقنية MLO، منفذ 2.5 جيجابت، EasyMesh وWPA3، إعداد سهل بزر WPS أو تطبيق Tether.",
+  "seo_description_en": "TP-Link RE235BE BE3600 dual-band Wi-Fi 7 extender: 2882+688 Mbps, MLO, 2.5 Gbps port, EasyMesh, WPA3, easy WPS or Tether app setup.",
+  "mpn": "RE235BE",
+  "source_url": "https://www.tp-link.com/ae/home-networking/range-extender/re235be/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/range-extender/re235be/"
+  ],
+  "notes": "MODEL MISMATCH: store handle/title say RE235BE but the variant SKU is RE225BE (a different model). Content follows RE235BE (title). Confirm stocked unit and fix SKU. Specs from TP-Link UAE RE235BE page. max_speed_mbps = 2882 + 688."
+}

@@ -1,0 +1,70 @@
+{
+  "handle": "ax3000-mesh-wifi-6-extender-re715x",
+  "title_ar": "مقوي واي فاي 6 ميش AX3000 بقناة 160 ميجاهرتز TP-Link RE715X",
+  "title_en": "TP-Link RE715X AX3000 Mesh Wi-Fi 6 Extender",
+  "subtitle_ar": "2402 ميجابت على 5 جيجاهرتز بقناة 160 ميجاهرتز، EasyMesh ومنفذ جيجابت",
+  "subtitle_en": "2402 Mbps on 5 GHz with 160 MHz channels, EasyMesh and a gigabit port",
+  "description_ar": "TP-Link RE715X مقوي واي فاي 6 من فئة AX3000: حتى 2402 ميجابت على 5 جيجاهرتز و574 ميجابت على 2.4 جيجاهرتز. يدعم قنوات 160 ميجاهرتز بتقنية 2×2 على نطاق 5 جيجاهرتز، وتعديل 1024-QAM، وOFDMA، مما يرفع السرعة مع الأجهزة الحديثة ويقلل التأخير في الألعاب ومكالمات الفيديو.\n\nفيه أربعة مضخمات عالية الأداء وهوائيان خارجيان وتقنية Beamforming. ميزة Adaptive Path Selection تختار المسار الأسرع إلى الراوتر تلقائياً.\n\nمتوافق مع EasyMesh، فيكوّن شبكة ميش واحدة مع أي راوتر أو مقوي يدعم EasyMesh، مع تنقل ذكي بين النقاط. منفذ الجيجابت يتيح توصيل جهاز بالكيبل أو استخدامه نقطة وصول.\n\nيدعم WPA3 وجدول تشغيل والتحكم بالإضاءة وضبط مدى التغطية. الإعداد بزر WPS أو من تطبيق Tether. مناسب لبيوت الكويت التي فيها خط فايبر سريع وتحتاج سرعة جيدة في الطابق الثاني.",
+  "description_en": "The TP-Link RE715X is an AX3000 Wi-Fi 6 extender: up to 2402 Mbps on 5 GHz and 574 Mbps on 2.4 GHz. 2×2 160 MHz channels on 5 GHz, 1024-QAM and OFDMA raise speeds with modern devices and cut latency for gaming and video calls.\n\nFour high-performance amplifiers, two external antennas and beamforming push the signal further. Adaptive Path Selection automatically picks the fastest route to the router.\n\nIt is EasyMesh compatible, forming one mesh network with any EasyMesh router or extender, with smart roaming. The gigabit Ethernet port serves a wired device or AP mode.\n\nWPA3, power schedule, LED control and Wi-Fi coverage adjustment are included. Set up with WPS or the Tether app. A good fit for homes on fast fibre that need speed upstairs.",
+  "highlights_ar": [
+    "AX3000: حتى 2402 + 574 ميجابت",
+    "قنوات 160 ميجاهرتز و1024-QAM وOFDMA",
+    "متوافق مع EasyMesh مع تنقل ذكي",
+    "منفذ جيجابت ووضع نقطة وصول",
+    "Beamforming وWPA3"
+  ],
+  "highlights_en": [
+    "AX3000: up to 2402 + 574 Mbps",
+    "160 MHz, 1024-QAM, OFDMA",
+    "EasyMesh compatible, smart roaming",
+    "Gigabit port and AP mode",
+    "Beamforming and WPA3"
+  ],
+  "specs": {
+    "wifi_standard": "wifi6",
+    "speed_class": "AX3000",
+    "bands": "dual",
+    "max_speed_mbps": 2976,
+    "lan_ports": 1,
+    "mesh": [
+      "easymesh"
+    ],
+    "mounting": "plug",
+    "gaming": false,
+    "poe_powered": false,
+    "usb_ports": {
+      "ar": "لا يوجد",
+      "en": "None"
+    }
+  },
+  "faq": [
+    {
+      "question_ar": "هل يعمل مع راوتر شركة الإنترنت عندي؟",
+      "answer_ar": "نعم، يعمل مع أي راوتر واي فاي أو نقطة وصول، وقد لا يتوافق مع راوترات بأنظمة معدلة أو قديمة جداً.",
+      "question_en": "Will it work with my ISP router?",
+      "answer_en": "Yes, it works with any Wi-Fi router or access point; routers on modified or very outdated firmware may not be compatible."
+    },
+    {
+      "question_ar": "هل يكوّن ميش مع راوتر من شركة أخرى؟",
+      "answer_ar": "نعم إذا كان الراوتر يدعم EasyMesh.",
+      "question_en": "Will it mesh with another brand's router?",
+      "answer_en": "Yes, if the router supports EasyMesh."
+    },
+    {
+      "question_ar": "هل يدعم WPA3؟",
+      "answer_ar": "نعم.",
+      "question_en": "Does it support WPA3?",
+      "answer_en": "Yes."
+    }
+  ],
+  "seo_title_ar": "مقوي واي فاي 6 ميش AX3000 من TP-Link RE715X",
+  "seo_title_en": "TP-Link RE715X AX3000 Mesh Wi-Fi 6 Extender",
+  "seo_description_ar": "مقوي واي فاي 6 من TP-Link RE715X بسرعة 3000 ميجابت وقناة 160 ميجاهرتز، EasyMesh، منفذ جيجابت، WPA3 وBeamforming، إعداد عبر تطبيق Tether.",
+  "seo_description_en": "TP-Link RE715X AX3000 mesh Wi-Fi 6 extender: 2402+574 Mbps, 160 MHz, EasyMesh, gigabit port, WPA3, beamforming, Tether app setup.",
+  "mpn": "RE715X",
+  "source_url": "https://www.tp-link.com/ae/home-networking/range-extender/re715x/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/range-extender/re715x/"
+  ],
+  "notes": "MODEL MISMATCH: store handle/title say RE715X but the variant SKU is RE705X. Content follows RE715X (title). Confirm which unit is stocked and fix the SKU. Specs from TP-Link UAE RE715X page. max_speed_mbps = 2402 + 574."
+}

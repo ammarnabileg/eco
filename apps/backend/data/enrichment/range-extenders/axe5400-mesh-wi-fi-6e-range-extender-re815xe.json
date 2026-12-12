@@ -1,0 +1,77 @@
+{
+  "handle": "axe5400-mesh-wi-fi-6e-range-extender-re815xe",
+  "title_ar": "مقوي واي فاي 6E ثلاثي النطاق AXE5400 ميش TP-Link RE815XE",
+  "title_en": "TP-Link RE815XE AXE5400 Tri-Band Mesh Wi-Fi 6E Range Extender",
+  "subtitle_ar": "نطاق 6 جيجاهرتز الجديد كخط ربط، وحتى 96 جهازاً، مع OneMesh ومنفذ جيجابت",
+  "subtitle_en": "New 6 GHz band as backhaul, up to 96 devices, OneMesh and a gigabit port",
+  "description_ar": "TP-Link RE815XE مقوي واي فاي 6E ثلاثي النطاق بسرعة إجمالية تصل إلى 5400 ميجابت: 2402 ميجابت على 6 جيجاهرتز، و2402 ميجابت على 5 جيجاهرتز، و574 ميجابت على 2.4 جيجاهرتز. نطاق 6 جيجاهرتز أقل ازدحاماً، وتستخدمه TP-Link هنا كخط ربط (Backhaul) فتبقى النطاقات الأخرى للأجهزة.\n\nتذكر TP-Link أنه يخدم حتى 96 جهازاً بفضل النطاقات الثلاثة. فيه أربعة هوائيات خارجية وستة مضخمات عالية القدرة (FEM) وتقنية Beamforming، مع قنوات 160 ميجاهرتز.\n\nيدعم TP-Link OneMesh لتكوين شبكة ميش باسم واحد مع راوتر OneMesh، مع تنقل ذكي وإدارة موحدة من تطبيق Tether. منفذ الجيجابت يتيح توصيل جهاز بالكيبل أو تشغيله نقطة وصول ثلاثية النطاق.\n\nيدعم WPA3. انتبه لحجمه: طوله 348 مم تقريباً بسبب الهوائيات. يناسب الفلل والبيوت الكبيرة التي فيها أجهزة كثيرة تدعم واي فاي 6E.",
+  "description_en": "The TP-Link RE815XE is a tri-band Wi-Fi 6E extender with up to 5400 Mbps total: 2402 Mbps on 6 GHz, 2402 Mbps on 5 GHz and 574 Mbps on 2.4 GHz. The cleaner 6 GHz band serves as backhaul, leaving the other bands for your devices.\n\nTP-Link says it can serve up to 96 devices. Four external antennas, six high-power FEMs and beamforming extend reach, with 160 MHz channels.\n\nTP-Link OneMesh forms one mesh network with a OneMesh router, with smart roaming and unified management in Tether. The gigabit port connects a wired device or runs it as a tri-band access point.\n\nWPA3 is supported. Mind the size: about 348 mm tall including antennas. Suits villas and large homes with many Wi-Fi 6E devices.",
+  "highlights_ar": [
+    "ثلاثي النطاق AXE5400 مع نطاق 6 جيجاهرتز",
+    "حتى 96 جهازاً حسب TP-Link",
+    "يدعم TP-Link OneMesh",
+    "أربعة هوائيات وستة مضخمات وBeamforming",
+    "منفذ جيجابت ووضع نقطة وصول، وWPA3"
+  ],
+  "highlights_en": [
+    "AXE5400 tri-band with 6 GHz",
+    "Up to 96 devices per TP-Link",
+    "TP-Link OneMesh",
+    "Four antennas, six FEMs, beamforming",
+    "Gigabit port, AP mode, WPA3"
+  ],
+  "specs": {
+    "wifi_standard": "wifi6e",
+    "speed_class": "AXE5400",
+    "bands": "tri",
+    "max_speed_mbps": 5378,
+    "lan_ports": 1,
+    "mesh": [
+      "onemesh"
+    ],
+    "max_devices": 96,
+    "mounting": "plug",
+    "gaming": false,
+    "poe_powered": false,
+    "usb_ports": {
+      "ar": "لا يوجد",
+      "en": "None"
+    }
+  },
+  "faq": [
+    {
+      "question_ar": "هل يعمل مع راوتر شركة الإنترنت عندي؟",
+      "answer_ar": "نعم، يعمل مع أي راوتر واي فاي أو نقطة وصول، وقد لا يتوافق مع راوترات بأنظمة معدلة أو قديمة جداً.",
+      "question_en": "Will it work with my ISP router?",
+      "answer_en": "Yes, it works with any Wi-Fi router or access point; routers on modified or very outdated firmware may not be compatible."
+    },
+    {
+      "question_ar": "هل أحتاج أجهزة تدعم 6 جيجاهرتز؟",
+      "answer_ar": "لا، الأجهزة الأقدم تتصل بنطاق 5 أو 2.4 جيجاهرتز، ونطاق 6 جيجاهرتز يُستخدم أيضاً كخط ربط.",
+      "question_en": "Do I need 6 GHz devices?",
+      "answer_en": "No. Older devices use 5 or 2.4 GHz, and 6 GHz also serves as backhaul."
+    },
+    {
+      "question_ar": "كم جهازاً يتحمل؟",
+      "answer_ar": "تذكر TP-Link حتى 96 جهازاً.",
+      "question_en": "How many devices can it handle?",
+      "answer_en": "TP-Link states up to 96 devices."
+    },
+    {
+      "question_ar": "هل يدعم EasyMesh؟",
+      "answer_ar": "الصفحة الرسمية تذكر TP-Link OneMesh فقط.",
+      "question_en": "Does it support EasyMesh?",
+      "answer_en": "The official page lists TP-Link OneMesh only."
+    }
+  ],
+  "seo_title_ar": "مقوي واي فاي 6E AXE5400 من TP-Link RE815XE",
+  "seo_title_en": "TP-Link RE815XE AXE5400 Wi-Fi 6E Range Extender",
+  "seo_description_ar": "مقوي واي فاي 6E ثلاثي النطاق TP-Link RE815XE بسرعة 5400 ميجابت، نطاق 6 جيجاهرتز، حتى 96 جهازاً، OneMesh، منفذ جيجابت وWPA3.",
+  "seo_description_en": "TP-Link RE815XE AXE5400 tri-band Wi-Fi 6E extender: 6 GHz band, up to 96 devices, OneMesh, four antennas, gigabit port, WPA3.",
+  "mpn": "RE815XE",
+  "source_url": "https://www.tp-link.com/ae/home-networking/range-extender/re815xe/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/range-extender/re815xe/"
+  ],
+  "notes": "Specs from TP-Link UAE RE815XE page. max_speed_mbps = 2402 + 2402 + 574. max_devices 96 is TP-Link marketing figure. Mesh: OneMesh per spec table."
+}
