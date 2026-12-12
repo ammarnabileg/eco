@@ -1,0 +1,89 @@
+{
+  "handle": "4k-acusense-strobe-light-and-audible-warning-fixed-turret-network-camera-ds-2cd2386g2-isusl28mmco-stdblack",
+  "title_ar": "كاميرا تريت 4K بضوء تحذيري وإنذار صوتي AcuSense عدسة 2.8 مم Hikvision DS-2CD2386G2-ISU/SL",
+  "title_en": "Hikvision DS-2CD2386G2-ISU/SL 4K Strobe & Audible Warning Turret Camera (2.8 mm)",
+  "subtitle_ar": "دقة 4K مع ردع نشط بوميض ضوئي وصوت تحذير وتحدث باتجاهين",
+  "subtitle_en": "4K detail with active deterrence: strobe, warning sound and two-way talk",
+  "description_ar": "كاميرا Hikvision DS-2CD2386G2-ISU/SL كاميرا تريت شبكية بدقة 4K (8 ميجابكسل، 3840 × 2160) لا تكتفي بالتسجيل بل تحاول منع الحادث. عدستها ثابتة 2.8 مم بزاوية أفقية 111 درجة.\n\nعند اكتشاف إنسان أو مركبة في منطقة محمية، يمكنها تشغيل وميض ضوئي وإنذار صوتي من السماعة المدمجة، ويمكنك التحدث مع الشخص مباشرة عبر الميكروفون والسماعة. مفيدة لمداخل المحلات بعد الإغلاق، ومخازن الفلل، والمواقع الإنشائية.\n\nتقنية DarkFighter ومستشعر 1/1.8 بوصة يعطيان ألواناً حتى 0.003 لوكس، والأشعة تحت الحمراء تصل إلى 30 متراً. WDR بقوة 120 dB. وتدعم AcuSense لتمييز الإنسان والمركبة، وعبور الخط والتسلل والتقاط الوجوه، مع منافذ صوت وإنذار.\n\nتعمل بكيبل PoE أو 12 فولت، وتسجل على microSD حتى 512 جيجابايت أو NVR يدعم 4K. هيكل معدني IP67.",
+  "description_en": "The Hikvision DS-2CD2386G2-ISU/SL is a 4K (8 MP, 3840 × 2160) turret camera built to stop incidents, not just record them. Its fixed 2.8 mm lens gives a 111° horizontal view.\n\nWhen a person or vehicle enters a protected zone, it can flash a strobe and sound a warning from its speaker, and you can talk to them through the built-in mic and speaker. Useful for shop entrances after hours, villa stores and building sites.\n\nDarkFighter and a 1/1.8\" sensor hold colour down to 0.003 lux, with IR up to 30 m and 120 dB WDR. AcuSense human/vehicle classification, line crossing, intrusion and face capture are supported, with audio and alarm terminals.\n\nPower by PoE or 12 VDC, record to microSD up to 512 GB or a 4K NVR. Metal IP67 body.",
+  "highlights_ar": [
+    "4K (8 ميجا) بعدسة 2.8 مم وزاوية 111°",
+    "وميض ضوئي وإنذار صوتي",
+    "صوت باتجاهين",
+    "DarkFighter وأشعة IR حتى 30 م",
+    "AcuSense والتقاط الوجوه",
+    "IP67، PoE أو 12 فولت، microSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "4K (8 MP), 2.8 mm, 111° view",
+    "Strobe light and audible warning",
+    "Two-way audio",
+    "DarkFighter and IR up to 30 m",
+    "AcuSense and face capture",
+    "IP67, PoE or 12 VDC, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 8,
+    "form_factor": "turret",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "111°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "darkfighter",
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "two_way",
+    "active_deterrence": true,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل الإنذار يعمل تلقائياً؟",
+      "answer_ar": "نعم، يمكن ربط الوميض والصوت بقواعد عبور الخط أو التسلل عند اكتشاف إنسان أو مركبة.",
+      "question_en": "Does the warning trigger automatically?",
+      "answer_en": "Yes, strobe and sound can be linked to line-crossing or intrusion rules for people or vehicles."
+    },
+    {
+      "question_ar": "هل أتكلم مع الشخص عبر الكاميرا؟",
+      "answer_ar": "نعم، فيها ميكروفون وسماعة مدمجان.",
+      "question_en": "Can I talk through the camera?",
+      "answer_en": "Yes, it has a built-in mic and speaker."
+    },
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "الأشعة تحت الحمراء حتى 30 متراً.",
+      "question_en": "What is the night range?",
+      "answer_en": "IR up to 30 m."
+    },
+    {
+      "question_ar": "هل الموديل ما زال في الإنتاج؟",
+      "answer_ar": "صفحة Hikvision تشير إلى أن الموديل وصل نهاية الإنتاج (EOL)، لذا تأكد من التوفر.",
+      "question_en": "Is it still in production?",
+      "answer_en": "Hikvision's page marks it as end of life (EOL), so check availability."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 4K بإنذار هيكفيجن DS-2CD2386G2-ISU/SL",
+  "seo_title_en": "Hikvision DS-2CD2386G2-ISU/SL 4K Strobe Turret Camera",
+  "seo_description_ar": "كاميرا Hikvision تريت 4K بعدسة 2.8 مم، وميض ضوئي وإنذار صوتي، صوت باتجاهين، أشعة IR حتى 30 م، تمييز الإنسان والمركبة، IP67، PoE.",
+  "seo_description_en": "Hikvision DS-2CD2386G2-ISU/SL 4K turret, 2.8 mm: strobe and audible warning, two-way audio, IR to 30 m, AcuSense, face capture, IP67, PoE.",
+  "mpn": "DS-2CD2386G2-ISU/SL",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000059231/DS-2CD2386G2-ISU_SL-C_Datasheet_V5.5.112_20230217.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000059231/DS-2CD2386G2-ISU_SL-C_Datasheet_V5.5.112_20230217.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2386G2-ISU/SL (C) datasheet V5.5.112 dated 2023-02-17 (assets.hikvision.com). FOV is the 2.8 mm figure. DISCONTINUED: search snippets of Hikvision's global product page show it as EOL. No IK rating, so vandal_proof omitted."
+}

@@ -1,0 +1,90 @@
+{
+  "handle": "4mp-powered-by-darkfighter-motorized-varifocal-turret-network-camera-ds-2cd2h46g2h-izs2uysl28-12mmefo-std",
+  "title_ar": "كاميرا تريت 4 ميجا زووم بمحرك 2.8-12 مم بإنذار وصوت باتجاهين Hikvision DS-2CD2H46G2H-IZS2UY/SL",
+  "title_en": "Hikvision DS-2CD2H46G2H-IZS2UY/SL 4MP DarkFighter Varifocal Strobe Turret (2.8-12 mm)",
+  "subtitle_ar": "زووم بمحرك، وميض تحذيري وصوت، وهيكل IK10 مقاوم للتآكل NEMA 4X",
+  "subtitle_en": "Motorized zoom, strobe and audio warning, IK10 housing with NEMA 4X anti-corrosion",
+  "description_ar": "كاميرا Hikvision DS-2CD2H46G2H-IZS2UY/SL كاميرا تريت شبكية بدقة 4 ميجابكسل (2688 × 1520) بعدسة زووم بمحرك من 2.8 إلى 12 مم، تتغير زاويتها الأفقية من 105.4 إلى 34.3 درجة وتضبطها من البرنامج.\n\nعدسة بفتحة قصوى F1.0 مع Powered by DarkFighter تعطي ألواناً حتى 0.001 لوكس، والأشعة تحت الحمراء تصل إلى 40 متراً. WDR بقوة 120 dB.\n\nللردع فيها وميض ضوئي أبيض (النسخة SL) وإنذار صوتي من سماعة مدمجة، مع ميكروفونين مدمجين للصوت الواضح والتحدث باتجاهين. AcuSense يميز الإنسان والمركبة، مع عبور الخط والتسلل ودخول المنطقة والخروج منها والتقاط الوجوه.\n\nالهيكل معدني بتصنيف IP67 ومقاوم للتخريب IK10 ومقاوم للتآكل بمعيار NEMA 4X، مناسب للمناطق القريبة من البحر. تحتاج PoE من نوع 802.3at أو محول 12 فولت، وتدعم microSD حتى 512 جيجابايت.",
+  "description_en": "The Hikvision DS-2CD2H46G2H-IZS2UY/SL is a 4 MP (2688 × 1520) turret camera with a 2.8-12 mm motorized varifocal lens; the horizontal view runs from 105.4° to 34.3°, set from software.\n\nA max. F1.0 lens with Powered by DarkFighter keeps colour down to 0.001 lux, and IR reaches up to 40 m. 120 dB WDR.\n\nFor deterrence it has a white strobe (SL version) and audible warning from a built-in speaker, plus an arrayed dual microphone for clear two-way audio. AcuSense classifies humans and vehicles, with line crossing, intrusion, region entrance/exit and face capture.\n\nThe metal housing is IP67, IK10 vandal-resistant and NEMA 4X anti-corrosion, good near the coast. It needs 802.3at PoE or 12 VDC, and takes microSD up to 512 GB.",
+  "highlights_ar": [
+    "4 ميجا بعدسة زووم بمحرك 2.8-12 مم (105.4° إلى 34.3°)",
+    "DarkFighter بفتحة F1.0 وأشعة IR حتى 40 م",
+    "وميض ضوئي وإنذار صوتي",
+    "صوت باتجاهين بميكروفونين مدمجين",
+    "IP67 وIK10 وNEMA 4X",
+    "PoE 802.3at أو 12 فولت، microSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "4 MP, 2.8-12 mm motorized lens (105.4° to 34.3°)",
+    "F1.0 DarkFighter, IR up to 40 m",
+    "Strobe light and audible warning",
+    "Two-way audio with dual mic",
+    "IP67, IK10, NEMA 4X",
+    "802.3at PoE or 12 VDC, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "form_factor": "turret",
+    "lens_type": "varifocal_motorized",
+    "focal_length": "2.8-12 mm",
+    "field_of_view": "105.4° to 34.3°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "darkfighter",
+      "ir"
+    ],
+    "night_range_m": 40,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "two_way",
+    "active_deterrence": true,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, IK10, NEMA 4X",
+    "vandal_proof": true,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل يكفيها أي سويتش PoE؟",
+      "answer_ar": "تحتاج منفذ PoE من نوع 802.3at (Class 4)، فالسويتش العادي 802.3af قد لا يكفي. أو استخدم محول 12 فولت.",
+      "question_en": "Will any PoE switch do?",
+      "answer_en": "It needs an 802.3at (Class 4) PoE port; a plain 802.3af port may not be enough. Or use 12 VDC."
+    },
+    {
+      "question_ar": "هل تصلح قرب البحر؟",
+      "answer_ar": "نعم، مقاومة للتآكل بمعيار NEMA 4X ومصنفة IP67.",
+      "question_en": "Is it suitable near the sea?",
+      "answer_en": "Yes, NEMA 4X anti-corrosion and IP67."
+    },
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "الأشعة تحت الحمراء حتى 40 متراً.",
+      "question_en": "What is the night range?",
+      "answer_en": "IR up to 40 m."
+    },
+    {
+      "question_ar": "هل أتحدث عبرها؟",
+      "answer_ar": "نعم، فيها ميكروفونان وسماعة للصوت باتجاهين.",
+      "question_en": "Can I talk through it?",
+      "answer_en": "Yes, it has a dual mic and a speaker for two-way audio."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت زووم 4 ميجا بإنذار DS-2CD2H46G2H-IZS2UY/SL",
+  "seo_title_en": "Hikvision DS-2CD2H46G2H-IZS2UY/SL 4MP Varifocal Turret",
+  "seo_description_ar": "كاميرا Hikvision تريت 4 ميجا زووم بمحرك 2.8-12 مم، DarkFighter وIR حتى 40 م، وميض وإنذار صوتي، صوت باتجاهين، IP67 وIK10 وNEMA 4X.",
+  "seo_description_en": "Hikvision DS-2CD2H46G2H-IZS2UY/SL 4MP turret, 2.8-12 mm motorized lens, IR to 40 m, strobe and siren, two-way audio, IP67, IK10, NEMA 4X.",
+  "mpn": "DS-2CD2H46G2H-IZS2UY/SL",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/m000163208/DS-2CD2H46G2H-IZS2UY_SLRB_Datasheet_20250514.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/m000163208/DS-2CD2H46G2H-IZS2UY_SLRB_Datasheet_20250514.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2H46G2H-IZS2UY/S(L)(RB) datasheet dated 2025-05-14 (assets.hikvision.com), which covers SL (white light) and SRB (red/blue) variants; this is the SL. Night range is the IR range. PoE is 802.3at Class 4 (max 20 W). optical_zoom not stated, so omitted. Store handle suffix eF O-STD is packaging/firmware code."
+}

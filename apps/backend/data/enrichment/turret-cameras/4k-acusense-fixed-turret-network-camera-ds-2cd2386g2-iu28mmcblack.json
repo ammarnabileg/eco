@@ -1,0 +1,89 @@
+{
+  "handle": "4k-acusense-fixed-turret-network-camera-ds-2cd2386g2-iu28mmcblack",
+  "title_ar": "كاميرا تريت 4K بدقة 8 ميجا AcuSense بمايك عدسة 2.8 مم أسود Hikvision DS-2CD2386G2-IU",
+  "title_en": "Hikvision DS-2CD2386G2-IU 4K AcuSense Fixed Turret Network Camera (2.8 mm, Black)",
+  "subtitle_ar": "تفاصيل 4K لقراءة الوجوه واللوحات عن قرب، مع تمييز الإنسان والمركبة",
+  "subtitle_en": "4K detail for faces and plates up close, with human and vehicle detection",
+  "description_ar": "كاميرا Hikvision DS-2CD2386G2-IU كاميرا تريت شبكية بدقة 4K (8 ميجابكسل، 3840 × 2160) باللون الأسود، من سلسلة AcuSense مع Powered-by-DarkFighter. عدستها ثابتة 2.8 مم بزاوية أفقية 111 درجة، فتغطي مساحة واسعة وتسمح بتكبير التسجيل لرؤية التفاصيل.\n\nمناسبة لمن يريد صورة أوضح من 4 ميجا: صالات العرض، المكاتب، المستودعات، وأحواش الفلل الواسعة. مستشعر 1/1.8 بوصة يعطي صورة ملونة حتى 0.003 لوكس، وفي الظلام تعمل الأشعة تحت الحمراء حتى 30 متراً. WDR بقوة 120 dB.\n\nAcuSense يميز الإنسان والمركبة لتقليل الإنذارات الكاذبة، مع عبور الخط والتسلل ودخول المنطقة والخروج منها والتقاط الوجوه. والميكروفون المدمج (الحرف U) يسجل الصوت.\n\nتعمل بكيبل PoE أو 12 فولت، وتسجل على microSD حتى 512 جيجابايت أو على NVR يدعم 4K مع قرص صلب، وتُشاهد عبر Hik-Connect. هيكل معدني بتصنيف IP67.",
+  "description_en": "The Hikvision DS-2CD2386G2-IU is a black 4K (8 MP, 3840 × 2160) AcuSense turret camera powered by DarkFighter. Its fixed 2.8 mm lens gives a 111° horizontal view, and the extra pixels let you zoom into recordings.\n\nIt suits anyone wanting more detail than 4 MP: showrooms, offices, warehouses and large villa yards. The 1/1.8\" sensor holds colour down to 0.003 lux, and IR covers up to 30 m in darkness. 120 dB WDR.\n\nAcuSense separates humans and vehicles to cut false alarms, with line crossing, intrusion, region entrance/exit and face capture. The built-in microphone ('U') records audio.\n\nPower by PoE or 12 VDC, record to microSD up to 512 GB or a 4K-capable NVR, and view on Hik-Connect. Metal body, IP67.",
+  "highlights_ar": [
+    "دقة 4K (8 ميجا) بعدسة 2.8 مم وزاوية 111°",
+    "DarkFighter وأشعة IR حتى 30 م",
+    "AcuSense لتمييز الإنسان والمركبة",
+    "التقاط الوجوه وحماية المحيط",
+    "ميكروفون مدمج",
+    "هيكل معدني IP67، PoE، microSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "4K (8 MP), 2.8 mm lens, 111° view",
+    "DarkFighter and IR up to 30 m",
+    "AcuSense human/vehicle classification",
+    "Face capture and perimeter protection",
+    "Built-in microphone",
+    "Metal IP67 body, PoE, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 8,
+    "form_factor": "turret",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "111°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "darkfighter",
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "mic",
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل أحتاج NVR خاص لدقة 4K؟",
+      "answer_ar": "نعم، للتسجيل بكامل الدقة اختر NVR يدعم 8 ميجا/4K. ويمكن التسجيل أيضاً على microSD حتى 512 جيجابايت.",
+      "question_en": "Do I need a special NVR for 4K?",
+      "answer_en": "Yes, choose an NVR that supports 8 MP/4K for full resolution. It can also record to microSD up to 512 GB."
+    },
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "الأشعة تحت الحمراء تصل إلى 30 متراً، والصورة تبقى ملونة حتى 0.003 لوكس.",
+      "question_en": "What is the night range?",
+      "answer_en": "IR reaches up to 30 m; colour holds down to 0.003 lux."
+    },
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "نعم، فيها ميكروفون مدمج، بدون سماعة.",
+      "question_en": "Does it record audio?",
+      "answer_en": "Yes, it has a built-in microphone, but no speaker."
+    },
+    {
+      "question_ar": "هل تعمل بكيبل شبكة واحد؟",
+      "answer_ar": "نعم مع PoE (802.3af)، أو بمحول 12 فولت.",
+      "question_en": "Does it work on one cable?",
+      "answer_en": "Yes, with 802.3af PoE, or use 12 VDC."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 4K AcuSense هيكفيجن DS-2CD2386G2-IU",
+  "seo_title_en": "Hikvision DS-2CD2386G2-IU 4K AcuSense Turret Camera",
+  "seo_description_ar": "كاميرا مراقبة تريت 4K (8 ميجا) من Hikvision بعدسة 2.8 مم، DarkFighter وأشعة IR حتى 30 م، تمييز الإنسان والمركبة، مايك مدمج، IP67، PoE.",
+  "seo_description_en": "Hikvision DS-2CD2386G2-IU 4K turret, 2.8 mm: DarkFighter, IR to 30 m, AcuSense human/vehicle detection, face capture, built-in mic, IP67, PoE.",
+  "mpn": "DS-2CD2386G2-IU",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000059270/DS-2CD2386G2-IU-C_Datasheet_V5.5.112_20230217.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000059270/DS-2CD2386G2-IU-C_Datasheet_V5.5.112_20230217.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2386G2-I(U) (C) datasheet V5.5.112 dated 2023-02-17 (assets.hikvision.com). FOV is the 2.8 mm figure. Some Hikvision regional pages list 256 GB storage; the datasheet says 512 GB. The sheet does not list per-colour (Black) differences. No IK rating, so vandal_proof omitted."
+}

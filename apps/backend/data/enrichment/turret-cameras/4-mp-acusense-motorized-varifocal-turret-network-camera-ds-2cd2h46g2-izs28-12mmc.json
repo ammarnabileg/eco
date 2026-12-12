@@ -1,0 +1,89 @@
+{
+  "handle": "4-mp-acusense-motorized-varifocal-turret-network-camera-ds-2cd2h46g2-izs28-12mmc",
+  "title_ar": "كاميرا تريت 4 ميجا زووم بمحرك 2.8-12 مم AcuSense Hikvision DS-2CD2H46G2-IZS",
+  "title_en": "Hikvision DS-2CD2H46G2-IZS 4 MP AcuSense Motorized Varifocal Turret (2.8-12 mm)",
+  "subtitle_ar": "اضبط الزووم من الجوال بين 108° و30°، أشعة IR حتى 40 متراً وهيكل IK10 ضد التخريب",
+  "subtitle_en": "Zoom remotely from 108° to 30°, 40 m IR and an IK10 vandal-proof body",
+  "description_ar": "كاميرا Hikvision DS-2CD2H46G2-IZS كاميرا تريت شبكية بدقة 4 ميجابكسل (2688 × 1520) بعدسة متغيرة بمحرك 2.8 إلى 12 مم. ميزتها أنك تضبط الزووم والتركيز عن بُعد من البرنامج أو الجهاز دون صعود السلم، فتبدأ بزاوية واسعة 108 درجات لتغطية ساحة كاملة، أو تقرّب حتى 30 درجة لمراقبة بوابة أو مدخل مواقف بعيد. هذا مفيد لأسوار الفلل الطويلة والمستودعات ومداخل المجمعات.\n\nتقنية DarkFighter تعطي ألواناً في الإضاءة الضعيفة حتى 0.003 لوكس، والأشعة تحت الحمراء تصل إلى 40 متراً. WDR بقوة 120 dB.\n\nتقنية AcuSense تميّز الإنسان والمركبة، مع عبور الخط والتسلل ودخول المنطقة والخروج منها والتقاط الوجوه. فيها مدخل ومخرج صوت ومدخل ومخرج إنذار لربط ميكروفون أو سماعة أو حساس خارجي، لكن بدون ميكروفون مدمج.\n\nتعمل بـ PoE (802.3af) أو 12 فولت، مع microSD حتى 512 جيجابايت. مصنفة IP66 ضد الماء والغبار وIK10 ضد الضرب. ملاحظة: Hikvision أوقفت هذا الموديل، والبديل الأحدث DS-2CD2H46G2H-IZSY.",
+  "description_en": "The Hikvision DS-2CD2H46G2-IZS is a 4 MP (2688 × 1520) turret with a 2.8–12 mm motorized varifocal lens. You set zoom and focus remotely from the software or recorder, no ladder needed: go wide at 108° to cover a whole yard, or zoom to 30° to watch a distant gate or car park entrance. It suits long villa walls, warehouses and compound entrances.\n\nDarkFighter keeps colour down to 0.003 lux and IR reaches 40 m. 120 dB WDR.\n\nAcuSense classifies people and vehicles, with line crossing, intrusion, region entrance/exit and face capture. It has audio in/out and alarm in/out terminals for an external mic, speaker or sensor, but no built-in microphone.\n\nPower by 802.3af PoE or 12 VDC, with microSD up to 512 GB. IP66 weather rating and IK10 vandal resistance. Note: Hikvision has discontinued this model; the newer equivalent is the DS-2CD2H46G2H-IZSY.",
+  "highlights_ar": [
+    "دقة 4 ميجابكسل بعدسة زووم بمحرك 2.8–12 مم",
+    "زاوية أفقية من 108° إلى 30°",
+    "DarkFighter وأشعة IR حتى 40 متراً",
+    "AcuSense مع حماية المحيط والتقاط الوجوه",
+    "مدخل/مخرج صوت وإنذار لأجهزة خارجية",
+    "IP66 وIK10 ضد التخريب، PoE أو 12 فولت"
+  ],
+  "highlights_en": [
+    "4 MP with 2.8–12 mm motorized zoom lens",
+    "Horizontal view 108° to 30°",
+    "DarkFighter low light, IR up to 40 m",
+    "AcuSense perimeter protection, face capture",
+    "Audio and alarm I/O for external devices",
+    "IP66, IK10 vandal-proof; PoE or 12 VDC"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "form_factor": "turret",
+    "lens_type": "varifocal_motorized",
+    "focal_length": "2.8-12 mm",
+    "field_of_view": "108° to 30°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "darkfighter",
+      "ir"
+    ],
+    "night_range_m": 40,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP66, IK10",
+    "vandal_proof": true,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "كيف أضبط الزووم؟",
+      "answer_ar": "العدسة بمحرك، فتضبط الزووم والتركيز عن بُعد من المتصفح أو برنامج iVMS-4200 أو جهاز NVR، بين 2.8 و12 مم.",
+      "question_en": "How do I adjust the zoom?",
+      "answer_en": "The lens is motorized, so zoom and focus are set remotely from the web page, iVMS-4200 or the NVR, between 2.8 and 12 mm."
+    },
+    {
+      "question_ar": "هل فيها مايك؟",
+      "answer_ar": "لا يوجد ميكروفون مدمج، لكن فيها مدخل ومخرج صوت لتوصيل ميكروفون وسماعة خارجية.",
+      "question_en": "Does it have a mic?",
+      "answer_en": "There is no built-in microphone, but it has audio in and out for an external mic and speaker."
+    },
+    {
+      "question_ar": "هل تتحمل التخريب؟",
+      "answer_ar": "نعم، مصنفة IK10 ضد الصدمات وIP66 ضد الماء والغبار.",
+      "question_en": "Is it vandal resistant?",
+      "answer_en": "Yes, IK10 impact rated and IP66 weather rated."
+    },
+    {
+      "question_ar": "هل الموديل متوفر من الشركة؟",
+      "answer_ar": "Hikvision أوقفت إنتاجه، والبديل الأحدث هو DS-2CD2H46G2H-IZSY.",
+      "question_en": "Is the model still made?",
+      "answer_en": "Hikvision has discontinued it; the newer equivalent is the DS-2CD2H46G2H-IZSY."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 4 ميجا زووم DS-2CD2H46G2-IZS",
+  "seo_title_en": "Hikvision DS-2CD2H46G2-IZS 4MP Motorized Turret",
+  "seo_description_ar": "كاميرا تريت 4 ميجا من Hikvision بعدسة زووم بمحرك 2.8-12 مم، DarkFighter وأشعة IR حتى 40 م، AcuSense، مقاومة IK10 وIP66، تعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD2H46G2-IZS 4MP turret with 2.8-12 mm motorized zoom, DarkFighter, IR up to 40 m, AcuSense detection, IK10 and IP66, PoE power.",
+  "mpn": "DS-2CD2H46G2-IZS",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000059028/DS-2CD2H46G2-IZS-C_Datasheet_V5.5.112_20230217.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000059028/DS-2CD2H46G2-IZS-C_Datasheet_V5.5.112_20230217.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2H46G2-IZS (C) datasheet V5.5.112, 2023-02-17 (assets.hikvision.com). DISCONTINUED per Hikvision product pages; successor DS-2CD2H46G2H-IZSY. Audio spec omitted on purpose: no built-in mic, only line in/out terminals, so neither 'none' nor 'mic' is exact. optical_zoom omitted (datasheet gives no zoom factor)."
+}

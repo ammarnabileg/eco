@@ -1,0 +1,89 @@
+{
+  "handle": "6-mp-acusense-fixed-turret-network-camera-ds-2cd2366g2-iu28mmcblack",
+  "title_ar": "كاميرا تريت 6 ميجا AcuSense DarkFighter بمايك عدسة 2.8 مم أسود Hikvision DS-2CD2366G2-IU",
+  "title_en": "Hikvision DS-2CD2366G2-IU 6 MP AcuSense Fixed Turret Camera (2.8 mm, Black)",
+  "subtitle_ar": "6 ميجا مع DarkFighter للإضاءة المنخفضة وميكروفون مدمج",
+  "subtitle_en": "6 MP with DarkFighter low-light imaging and a built-in microphone",
+  "description_ar": "كاميرا Hikvision DS-2CD2366G2-IU كاميرا تريت شبكية سوداء بدقة 6 ميجابكسل (3200 × 1800) من سلسلة AcuSense. عدستها ثابتة 2.8 مم بفتحة F1.6 وزاوية أفقية 105.1 درجة. اللون الأسود يناسب الواجهات والأسقف الداكنة.\n\nمستشعر 1/2.4 بوصة مع Powered-by-DarkFighter يعطي ألواناً حتى 0.003 لوكس، أي أفضل في الليل من الجيل السابق 2363. وفي الظلام التام تعمل الأشعة تحت الحمراء حتى 30 متراً. WDR بقوة 120 dB.\n\nتميز الإنسان والمركبة، وتدعم عبور الخط والتسلل ودخول المنطقة والخروج منها والتقاط الوجوه، والميكروفون المدمج يسجل الصوت مع الصورة.\n\nتعمل بكيبل PoE أو 12 فولت، وتسجل على microSD حتى 512 جيجابايت أو NVR يدعم 6 ميجا. هيكل معدني IP67، من -30 إلى 60 درجة مئوية. مناسبة للفلل والمحلات والعيادات والمكاتب.",
+  "description_en": "The Hikvision DS-2CD2366G2-IU is a black 6 MP (3200 × 1800) AcuSense turret camera. Its fixed 2.8 mm F1.6 lens gives a 105.1° horizontal view; the black finish suits dark facades and ceilings.\n\nA 1/2.4\" sensor with Powered-by-DarkFighter holds colour down to 0.003 lux, and IR covers up to 30 m in total darkness. 120 dB WDR.\n\nIt classifies humans and vehicles, supports line crossing, intrusion, region entrance/exit and face capture, and the built-in microphone records sound.\n\nPower by PoE or 12 VDC, record to microSD up to 512 GB or a 6 MP NVR. Metal IP67 body, -30 °C to 60 °C. Good for villas, shops, clinics and offices.",
+  "highlights_ar": [
+    "6 ميجابكسل بعدسة 2.8 مم وزاوية 105.1°",
+    "DarkFighter: ألوان حتى 0.003 لوكس",
+    "أشعة IR حتى 30 م",
+    "AcuSense والتقاط الوجوه",
+    "ميكروفون مدمج",
+    "IP67، PoE، microSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "6 MP, 2.8 mm lens, 105.1° view",
+    "DarkFighter colour down to 0.003 lux",
+    "IR up to 30 m",
+    "AcuSense and face capture",
+    "Built-in microphone",
+    "IP67, PoE, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 6,
+    "form_factor": "turret",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "105.1°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "darkfighter",
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "mic",
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل الصورة ملونة ليلاً؟",
+      "answer_ar": "ملونة حتى 0.003 لوكس، وفي الظلام التام أبيض وأسود بأشعة IR حتى 30 متراً.",
+      "question_en": "Is it colour at night?",
+      "answer_en": "Colour down to 0.003 lux; in total darkness, black and white with IR up to 30 m."
+    },
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "نعم، فيها ميكروفون مدمج.",
+      "question_en": "Does it record audio?",
+      "answer_en": "Yes, it has a built-in microphone."
+    },
+    {
+      "question_ar": "هل تعمل بدون NVR؟",
+      "answer_ar": "نعم، على بطاقة microSD حتى 512 جيجابايت مع تطبيق Hik-Connect.",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Yes, on microSD up to 512 GB with Hik-Connect."
+    },
+    {
+      "question_ar": "كم كيبل تحتاج؟",
+      "answer_ar": "كيبل شبكة واحد مع سويتش أو NVR يدعم PoE.",
+      "question_en": "How many cables does it need?",
+      "answer_en": "One network cable with a PoE switch or NVR."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 6 ميجا AcuSense هيكفيجن DS-2CD2366G2-IU",
+  "seo_title_en": "Hikvision DS-2CD2366G2-IU 6MP AcuSense Turret Camera",
+  "seo_description_ar": "كاميرا مراقبة تريت 6 ميجا سوداء من Hikvision بعدسة 2.8 مم، DarkFighter وأشعة IR حتى 30 م، تمييز الإنسان والمركبة، مايك مدمج، IP67، PoE.",
+  "seo_description_en": "Hikvision DS-2CD2366G2-IU 6MP black turret, 2.8 mm lens, DarkFighter, IR to 30 m, AcuSense, face capture, built-in mic, IP67, PoE powered.",
+  "mpn": "DS-2CD2366G2-IU",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/sm000059051/DS-2CD2366G2-IU-C_Datasheet_20260703.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000059051/DS-2CD2366G2-IU-C_Datasheet_20260703.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2366G2-IU (C) datasheet dated 2026-07-03 (assets.hikvision.com). FOV is the 2.8 mm figure. An older 2023 sheet gives slightly different FOVs for other lenses. No IK rating, so vandal_proof omitted."
+}

@@ -1,0 +1,90 @@
+{
+  "handle": "dual-lens-pantilt-security-camera-tapo-c245d",
+  "title_ar": "كاميرا مراقبة واي فاي بعدستين تدور 360° دقة 2K Tapo C245D",
+  "title_en": "Tapo C245D 2K Dual-Lens Pan/Tilt Wi-Fi Security Camera",
+  "subtitle_ar": "عدسة واسعة تراقب الغرفة كاملة وعدسة مقربة تتبع الحركة تلقائياً",
+  "subtitle_en": "A wide lens watches the whole room while a telephoto lens follows motion",
+  "description_ar": "كاميرا Tapo C245D كاميرا داخلية بعدستين، كل منهما بدقة 2K 3 ميجابكسل (2304 × 1296): عدسة واسعة ثابتة 3.1 مم بزاوية أفقية 104.3 درجة تبقى ترى المكان كاملاً، وعدسة مقربة 6 مم تدور أفقياً 360 درجة وعمودياً 100 درجة. عندما تكتشف العدسة الواسعة حركة، تتوجه العدسة المقربة تلقائياً لتتبع الشخص أو الجسم، فلا تفقد الصورة العامة ولا التفاصيل.\n\nيمكنك أيضاً الضغط على أي نقطة في الصورة الواسعة لتتوجه إليها العدسة المقربة فوراً، أو ضبط دورية بين 8 نقاط. تناسب الصالات الكبيرة والمجالس والمحلات والمكاتب في الكويت.\n\nتكشف الشخص والحيوان والمركبة وبكاء الطفل ونباح الكلب وكسر الزجاج، والرؤية الليلية بالأشعة تحت الحمراء حتى 12 متراً بـ6 مصابيح 850 نانومتر. مستشعر Starlight وفتحة F1.6 لصورة أوضح في الإضاءة الضعيفة.\n\nصوت ثنائي مع إلغاء الضوضاء، وصفارة إنذار. التخزين على microSD حتى 512 جيجابايت أو Tapo Care. تتصل بالواي فاي 2.4 جيجاهرتز، وتدعم RTSP وONVIF، وتعمل بمحول 9 فولت.",
+  "description_en": "The Tapo C245D is an indoor camera with two 2K 3MP (2304 × 1296) lenses: a fixed 3.1 mm wide lens (104.3° horizontal) that always sees the whole space, and a 6 mm telephoto lens that pans 360° and tilts 100°. When the wide lens spots motion, the telephoto lens turns to follow it automatically, so you keep both the overview and the detail.\n\nTap any point in the wide view to send the telephoto lens there, or set an 8-point patrol. It suits large living rooms, majlis, shops and offices.\n\nIt detects people, pets, vehicles, baby crying, barking and glass breaking, and six 850 nm IR LEDs give night vision up to 12 m. A starlight sensor and F1.6 aperture help in low light.\n\nTwo-way audio with noise cancellation and a siren are built in. Store to microSD up to 512 GB or Tapo Care. It uses 2.4 GHz Wi-Fi, supports RTSP and ONVIF, and runs from a 9 V adapter.",
+  "highlights_ar": [
+    "عدستان 2K 3 ميجا: واسعة 104° ومقربة متحركة",
+    "دوران 360° أفقياً و100° عمودياً",
+    "تتبع تلقائي متزامن بين العدستين",
+    "كشف الشخص والحيوان والمركبة وبكاء الطفل",
+    "رؤية ليلية IR حتى 12 متراً",
+    "microSD حتى 512 جيجابايت وONVIF"
+  ],
+  "highlights_en": [
+    "Two 2K 3MP lenses: 104° wide + moving telephoto",
+    "360° pan, 100° tilt coverage",
+    "Synchronized smart tracking",
+    "Person, pet, vehicle and baby cry detection",
+    "IR night vision up to 12 m",
+    "microSD up to 512 GB, ONVIF"
+  ],
+  "specs": {
+    "resolution_mp": 3,
+    "video_resolution": "2 × 2304 × 1296",
+    "pan_tilt": true,
+    "dual_lens": true,
+    "power_source": [
+      "plug"
+    ],
+    "connectivity": [
+      "wifi_2_4"
+    ],
+    "night_vision": [
+      "ir"
+    ],
+    "night_range_m": 12,
+    "smart_detection": [
+      "person",
+      "vehicle",
+      "pet",
+      "baby_cry"
+    ],
+    "two_way_audio": true,
+    "siren": true,
+    "storage_options": [
+      "microsd",
+      "cloud"
+    ],
+    "max_microsd_gb": 512
+  },
+  "faq": [
+    {
+      "question_ar": "ما فائدة العدستين؟",
+      "answer_ar": "الواسعة ترى المكان كاملاً دائماً، والمقربة تتبع الحركة وتعطي تفاصيل أقرب في نفس الوقت.",
+      "question_en": "Why two lenses?",
+      "answer_en": "The wide lens always shows the full scene while the telephoto lens tracks motion for closer detail."
+    },
+    {
+      "question_ar": "هل تصلح للخارج؟",
+      "answer_ar": "لا يوجد لها تصنيف مقاومة للماء وتعمل من 0 إلى 40 درجة، فهي للأماكن الداخلية.",
+      "question_en": "Can it go outdoors?",
+      "answer_en": "It has no weatherproof rating and runs from 0 °C to 40 °C, so use it indoors."
+    },
+    {
+      "question_ar": "كم مدى الرؤية الليلية؟",
+      "answer_ar": "حتى 12 متراً بالأشعة تحت الحمراء بالأبيض والأسود.",
+      "question_en": "What is the night range?",
+      "answer_en": "Up to 12 m in black-and-white infrared."
+    },
+    {
+      "question_ar": "هل تعمل على واي فاي 5 جيجاهرتز؟",
+      "answer_ar": "لا، تدعم 2.4 جيجاهرتز فقط.",
+      "question_en": "Does it use 5 GHz Wi-Fi?",
+      "answer_en": "No, 2.4 GHz only."
+    }
+  ],
+  "seo_title_ar": "كاميرا واي فاي بعدستين تدور Tapo C245D",
+  "seo_title_en": "Tapo C245D 2K Dual-Lens Pan/Tilt Camera",
+  "seo_description_ar": "كاميرا Tapo C245D داخلية بعدستين 2K، واسعة ومقربة تدور 360° وتتبع الحركة تلقائياً، رؤية ليلية 12 متراً وكشف بكاء الطفل وmicroSD.",
+  "seo_description_en": "Tapo C245D indoor 2K dual-lens camera: fixed wide lens plus 360° pan/tilt telephoto with auto tracking, 12 m night vision and microSD.",
+  "mpn": "Tapo C245D",
+  "source_url": "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c245d/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c245d/"
+  ],
+  "notes": "placement omitted: official spec gives weather resistance '/' and 0-40 °C, overview says indoor setting, but one overview line mentions 'indoor/outdoor'; treated as indoor in copy. resolution_mp=3 per lens."
+}

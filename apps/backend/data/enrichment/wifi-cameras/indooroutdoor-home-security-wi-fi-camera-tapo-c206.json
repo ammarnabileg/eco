@@ -1,0 +1,84 @@
+{
+  "handle": "indooroutdoor-home-security-wi-fi-camera-tapo-c206",
+  "title_ar": "كاميرا مراقبة واي فاي تدور 1080p داخلية/خارجية Tapo C206",
+  "title_en": "Tapo C206 1080p Indoor/Outdoor Pan/Tilt Wi-Fi Camera",
+  "subtitle_ar": "كاميرا اقتصادية تدور وتتحمل الخارج بتصنيف IP65 مع رؤية ليلية ملونة",
+  "subtitle_en": "An affordable pan/tilt camera rated IP65 for outdoors, with colour night vision",
+  "description_ar": "كاميرا Tapo C206 خيار اقتصادي لمن يريد كاميرا تدور وتعمل في الداخل أو الخارج. دقتها Full HD 1080p (1920 × 1080) بـ30 إطاراً في الثانية، وعدسة 4 مم بزاوية أفقية 73.5 درجة، وتدور أفقياً 326 درجة وعمودياً 53 درجة لتغطية المكان من زاوية واحدة.\n\nبتصنيف IP65 ونطاق تشغيل من -20 إلى 50 درجة مئوية، تصلح لمدخل البيت أو الحوش أو السطح أو داخل المحل. في الليل تعمل الأشعة تحت الحمراء حتى 12 متراً، مع خيار الرؤية الليلية الملونة.\n\nتكشف الحركة والأشخاص وبكاء الطفل والعبث بالكاميرا، مع مناطق نشاط مخصصة وتتبع الحركة. فيها مايكروفون وسماعة للتحدث في الاتجاهين.\n\nتحفظ التسجيلات على بطاقة microSD حتى 512 جيجابايت أو Tapo Care السحابي. تتصل بالواي فاي 2.4 جيجاهرتز وتدعم RTSP وONVIF، وتعمل بمحول 5 فولت مع كيبل USB-C طوله 2 متر. تُثبت على الطاولة أو الجدار أو السقف، والتحكم عبر تطبيق Tapo.",
+  "description_en": "The Tapo C206 is a budget pick for anyone who wants a pan/tilt camera that works indoors or out. It records Full HD 1080p (1920 × 1080) at 30 fps through a 4 mm lens (73.5° horizontal) and pans 326° and tilts 53° to cover a space from one spot.\n\nWith an IP65 rating and a -20 °C to 50 °C range, it suits a front door, yard, roof or shop interior. IR night vision reaches 12 m, with a colour night vision option.\n\nIt detects motion, people, baby crying and tampering, with custom activity zones and motion tracking. A built-in mic and speaker give two-way audio.\n\nClips go to a microSD card up to 512 GB or Tapo Care cloud. It uses 2.4 GHz Wi-Fi, supports RTSP and ONVIF, and runs from a 5 V adapter with a 2 m USB-C cable. Mount on a table, wall or ceiling and control it in the Tapo app.",
+  "highlights_ar": [
+    "Full HD 1080p بـ30 إطاراً",
+    "دوران 326° أفقياً و53° عمودياً",
+    "داخلية وخارجية بتصنيف IP65",
+    "رؤية ليلية IR حتى 12 متراً وخيار ملون",
+    "كشف الأشخاص وبكاء الطفل",
+    "microSD حتى 512 جيجابايت وONVIF"
+  ],
+  "highlights_en": [
+    "Full HD 1080p at 30 fps",
+    "326° pan, 53° tilt",
+    "Indoor/outdoor, IP65",
+    "IR up to 12 m plus colour night vision",
+    "Person and baby cry detection",
+    "microSD up to 512 GB, ONVIF"
+  ],
+  "specs": {
+    "resolution_mp": 2,
+    "video_resolution": "1920 × 1080",
+    "pan_tilt": true,
+    "dual_lens": false,
+    "placement": "both",
+    "power_source": [
+      "plug"
+    ],
+    "connectivity": [
+      "wifi_2_4"
+    ],
+    "night_vision": [
+      "ir",
+      "color"
+    ],
+    "night_range_m": 12,
+    "smart_detection": [
+      "person",
+      "baby_cry"
+    ],
+    "two_way_audio": true,
+    "storage_options": [
+      "microsd",
+      "cloud"
+    ],
+    "max_microsd_gb": 512,
+    "protection": "IP65"
+  },
+  "faq": [
+    {
+      "question_ar": "هل تتحمل الخارج؟",
+      "answer_ar": "نعم، مصنفة IP65 وتعمل من -20 إلى 50 درجة مئوية.",
+      "question_en": "Can it be used outdoors?",
+      "answer_en": "Yes, IP65 rated and -20 °C to 50 °C."
+    },
+    {
+      "question_ar": "هل تدور 360 درجة؟",
+      "answer_ar": "تدور أفقياً 326 درجة وعمودياً 53 درجة.",
+      "question_en": "Does it rotate 360°?",
+      "answer_en": "It pans 326° and tilts 53°."
+    },
+    {
+      "question_ar": "هل فيها صفارة إنذار؟",
+      "answer_ar": "لم تُذكر صفارة في المواصفات الرسمية؛ فيها صوت ثنائي الاتجاه.",
+      "question_en": "Does it have a siren?",
+      "answer_en": "No siren is listed in the official specs; it has two-way audio."
+    }
+  ],
+  "seo_title_ar": "كاميرا واي فاي تدور داخلية/خارجية Tapo C206",
+  "seo_title_en": "Tapo C206 1080p Indoor/Outdoor Pan/Tilt Camera",
+  "seo_description_ar": "كاميرا Tapo C206 بدقة 1080p تدور 326°، مقاومة IP65 للداخل والخارج، رؤية ليلية 12 متراً وملونة، كشف الأشخاص وصوت ثنائي وmicroSD.",
+  "seo_description_en": "Tapo C206 1080p pan/tilt Wi-Fi camera, IP65 for indoor or outdoor use, 12 m and colour night vision, person detection and two-way audio.",
+  "mpn": "Tapo C206",
+  "source_url": "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c206/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c206/"
+  ],
+  "notes": "resolution_mp=2 from 1920×1080 (1080p = 2MP class); siren not listed officially so omitted."
+}

@@ -1,0 +1,88 @@
+{
+  "handle": "4-mp-acusense-strobe-light-and-audible-warning-smart-hybrid-light-fixed-turret-network-camera-ds-2cd2343g2-li2usl28mm",
+  "title_ar": "كاميرا تريت 4 ميجا بضوء تحذيري وإنذار صوتي 2.8 مم Hikvision DS-2CD2343G2-LI2U/SL",
+  "title_en": "Hikvision DS-2CD2343G2-LI2U/SL 4 MP Strobe & Smart Hybrid Light Turret (2.8 mm)",
+  "subtitle_ar": "تنبه المتسلل بضوء وامض أبيض وصوت، وتتيح لك التحدث معه، بدقة 4 ميجا",
+  "subtitle_en": "Warns intruders with white strobe and sound, and lets you talk back, in 4 MP",
+  "description_ar": "كاميرا Hikvision DS-2CD2343G2-LI2U/SL كاميرا تريت بدقة 4 ميجابكسل (2688 × 1520) تجمع بين المراقبة والردع النشط. عند رصد شخص أو سيارة في منطقة تحددها، تومض بضوء أبيض وتطلق تحذيراً صوتياً من السماعة المدمجة، ويمكنك أيضاً التحدث مباشرة مع من أمام الكاميرا عبر التطبيق بفضل الميكروفون المزدوج والسماعة.\n\nعدسة ثابتة 2.8 مم بفتحة F1.6 وزاوية أفقية 101 درجة تناسب مداخل البيوت والحوش والمحلات. الإضاءة الهجينة الذكية (IR وضوء أبيض) بمدى يصل إلى 30 متراً، فتسجل لقطة ملونة عند وقوع حدث. WDR بقوة 120 dB.\n\nتقنية AcuSense تميّز الإنسان والمركبة، مع عبور الخط والتسلل، لتقليل الإنذارات الكاذبة.\n\nتحتاج منفذ PoE+ بمعيار 802.3at (حتى 16 واط) أو محول 12 فولت، وتسجل على microSD حتى 512 جيجابايت أو NVR، مع تطبيق Hik-Connect. معدنية ومصنفة IP67.",
+  "description_en": "The Hikvision DS-2CD2343G2-LI2U/SL is a 4 MP (2688 × 1520) turret that combines recording with active deterrence. When a person or vehicle enters a zone you define, it flashes white strobe light and plays a warning through its speaker, and its dual mic and speaker let you talk to whoever is in front of it from the app.\n\nThe fixed 2.8 mm F1.6 lens covers 101° horizontally, suiting house entrances, yards and shops. Smart Hybrid Light (IR + white) reaches 30 m and records colour on events. 120 dB WDR.\n\nAcuSense separates people and vehicles, with line crossing and intrusion, to cut false alarms.\n\nIt needs an 802.3at PoE+ port (up to 16 W) or 12 VDC, records to microSD up to 512 GB or an NVR, and works with Hik-Connect. Metal, IP67.",
+  "highlights_ar": [
+    "ضوء وامض أبيض وتحذير صوتي",
+    "صوت باتجاهين: ميكروفون مزدوج وسماعة",
+    "دقة 4 ميجابكسل وزاوية 101°",
+    "إضاءة هجينة ذكية حتى 30 متراً",
+    "AcuSense مع عبور الخط والتسلل",
+    "معدنية IP67، PoE+ أو 12 فولت"
+  ],
+  "highlights_en": [
+    "White strobe and audible warning",
+    "Two-way audio: dual mic and speaker",
+    "4 MP, 101° view",
+    "Smart Hybrid Light up to 30 m",
+    "AcuSense line crossing and intrusion",
+    "Metal IP67; PoE+ (802.3at) or 12 VDC"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "form_factor": "turret",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "101°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "smart_hybrid",
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter"
+    ],
+    "audio": "two_way",
+    "active_deterrence": true,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "كيف تردع الكاميرا المتسلل؟",
+      "answer_ar": "عند رصد إنسان أو مركبة في المنطقة المحددة تومض بضوء أبيض وتشغّل تحذيراً صوتياً، ويمكنك أيضاً التحدث معه من التطبيق.",
+      "question_en": "How does it deter intruders?",
+      "answer_en": "On detecting a person or vehicle in the set zone it flashes white light and plays a warning, and you can also speak to them from the app."
+    },
+    {
+      "question_ar": "هل يعمل معها أي سويتش PoE؟",
+      "answer_ar": "تحتاج منفذ PoE+ بمعيار 802.3at لأن الاستهلاك يصل إلى 16 واط، أو محول 12 فولت.",
+      "question_en": "Will any PoE switch work?",
+      "answer_en": "It needs an 802.3at (PoE+) port, as it draws up to 16 W; or a 12 VDC adapter."
+    },
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "حتى 30 متراً بالإضاءة الهجينة، وتصبح الصورة ملونة عند تشغيل الضوء الأبيض.",
+      "question_en": "What is the night range?",
+      "answer_en": "Up to 30 m with hybrid light; video turns to colour when the white light is on."
+    },
+    {
+      "question_ar": "هل تعمل بدون NVR؟",
+      "answer_ar": "نعم، تسجل على microSD حتى 512 جيجابايت وتعمل مع Hik-Connect.",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Yes, it records to microSD up to 512 GB and works with Hik-Connect."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 4 ميجا بضوء تحذيري DS-2CD2343G2-LI2U/SL",
+  "seo_title_en": "Hikvision DS-2CD2343G2-LI2U/SL 4MP Strobe Turret",
+  "seo_description_ar": "كاميرا تريت 4 ميجا من Hikvision بضوء وامض أبيض وتحذير صوتي، صوت باتجاهين، إضاءة هجينة حتى 30 م، تمييز الإنسان والمركبة، IP67، تعمل بـ PoE+.",
+  "seo_description_en": "Hikvision DS-2CD2343G2-LI2U/SL 4MP turret: white strobe, audible warning, two-way audio, hybrid light to 30 m, AcuSense, IP67, PoE+ or 12 VDC.",
+  "mpn": "DS-2CD2343G2-LI2U/SL",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/sm000074688/DS-2CD2343G2-LI2U_SLRB_Datasheet_20251110.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000074688/DS-2CD2343G2-LI2U_SLRB_Datasheet_20251110.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2343G2-LI2U/S(L)(RB) datasheet dated 2025-11-10 (assets.hikvision.com); Available Model lists DS-2CD2343G2-LI2U/SL(2.8mm). FOV for 2.8 mm. Sheet lists face detection (not face capture), so 'face' not set. PoE must be 802.3at (max 16 W). No IK rating."
+}

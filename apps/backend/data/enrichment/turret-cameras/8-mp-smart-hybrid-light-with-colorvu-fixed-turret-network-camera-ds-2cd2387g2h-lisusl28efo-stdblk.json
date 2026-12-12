@@ -1,0 +1,90 @@
+{
+  "handle": "8-mp-smart-hybrid-light-with-colorvu-fixed-turret-network-camera-ds-2cd2387g2h-lisusl28efo-stdblk",
+  "title_ar": "كاميرا تريت 8 ميجا ColorVu هجينة بضوء تحذيري وإنذار Hikvision DS-2CD2387G2H-LISU/SL",
+  "title_en": "Hikvision DS-2CD2387G2H-LISU/SL 8 MP Hybrid Light ColorVu Strobe Turret (2.8 mm)",
+  "subtitle_ar": "إضاءة هجينة IR وأبيض مع ColorVu، ضوء وامض وإنذار صوتي وصوت باتجاهين",
+  "subtitle_en": "Hybrid IR/white light with ColorVu, plus strobe, audible warning and two-way audio",
+  "description_ar": "كاميرا Hikvision DS-2CD2387G2H-LISU/SL هي الخيار الكامل في فئة التريت 8 ميجا: دقة 4K (3840 × 2160)، تقنية ColorVu مع إضاءة هجينة ذكية، وردع بالضوء والصوت. العدسة 2.8 مم بفتحة F1.0 وزاوية أفقية 108.8 درجة، والهيكل أسود.\n\nفي الليل تختار بين الأشعة تحت الحمراء الهادئة والضوء الأبيض، بمدى يصل إلى 30 متراً. في الوضع الذكي تبقى على الأشعة تحت الحمراء، وعند اكتشاف حدث يشتغل الضوء الأبيض لتصوير الحدث بالألوان. الصورة ملونة حتى 0.0008 لوكس، وWDR بقوة 130 dB.\n\nعند عبور الخط أو التسلل تستطيع تشغيل ضوء وامض أبيض وإنذار صوتي، والتحدث مع الشخص عبر الميكروفون والسماعة المدمجة من تطبيق Hik-Connect. وتدعم التقاط الوجوه وحماية المحيط، مع مدخل ومخرج إنذار. مناسبة لبوابات الفلل والمحلات والمستودعات في الكويت.\n\nتعمل بـ PoE (802.3af) أو 12 فولت، ومنفذ microSD حتى 512 جيجابايت، ومصنفة IP67 وتعمل من -30 إلى 60 درجة مئوية.",
+  "description_en": "The Hikvision DS-2CD2387G2H-LISU/SL is the fully loaded 8 MP turret: 4K (3840 × 2160), ColorVu with Smart Hybrid Light, and light-and-sound deterrence. The 2.8 mm F1.0 lens gives a 108.8° horizontal view, in a black housing.\n\nAt night it uses discreet IR or white light, up to 30 m. In smart mode it stays on IR and switches to white light when an event is detected, so the event is in colour. Colour holds down to 0.0008 lux, and WDR is 130 dB.\n\nOn line crossing or intrusion it can fire a white strobe and an audible warning, and you can speak to the person through the built-in mic and speaker from Hik-Connect. Face capture, perimeter protection and one alarm in/out are included. It suits villa gates, shops and warehouses.\n\nPower by 802.3af PoE or 12 VDC; microSD up to 512 GB. IP67, -30 °C to 60 °C.",
+  "highlights_ar": [
+    "8 ميجابكسل 4K بعدسة 2.8 مم وزاوية 108.8°",
+    "ColorVu مع إضاءة هجينة IR وأبيض حتى 30 متراً",
+    "ضوء وامض أبيض وإنذار صوتي",
+    "صوت باتجاهين بميكروفون وسماعة مدمجة",
+    "WDR بقوة 130 dB والتقاط الوجوه",
+    "PoE أو 12 فولت، microSD حتى 512 جيجابايت، IP67"
+  ],
+  "highlights_en": [
+    "8 MP 4K, 2.8 mm, 108.8° view",
+    "ColorVu with hybrid IR/white light up to 30 m",
+    "White strobe and audible warning",
+    "Two-way audio with built-in mic and speaker",
+    "130 dB WDR, face capture",
+    "PoE or 12 VDC, microSD up to 512 GB, IP67"
+  ],
+  "specs": {
+    "resolution_mp": 8,
+    "form_factor": "turret",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "108.8°",
+    "wdr_db": 130,
+    "night_technologies": [
+      "colorvu",
+      "smart_hybrid",
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "two_way",
+    "active_deterrence": true,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل تضيء ضوءاً أبيض طوال الليل؟",
+      "answer_ar": "لا يلزم ذلك؛ في الوضع الذكي تعمل بالأشعة تحت الحمراء ويشتغل الضوء الأبيض فقط عند اكتشاف حدث.",
+      "question_en": "Does it keep white light on all night?",
+      "answer_en": "Not necessarily. In smart mode it runs on IR and turns on white light only when an event is detected."
+    },
+    {
+      "question_ar": "ما الذي يحدث عند دخول متسلل؟",
+      "answer_ar": "يمكن ربط الحدث بضوء وامض أبيض وإنذار صوتي وتسجيل وتنبيه على الجوال.",
+      "question_en": "What happens when someone intrudes?",
+      "answer_en": "The event can trigger a white strobe, an audible warning, recording and a phone alert."
+    },
+    {
+      "question_ar": "كم مدى الإضاءة الليلية؟",
+      "answer_ar": "حتى 30 متراً.",
+      "question_en": "What is the night range?",
+      "answer_en": "Up to 30 m."
+    },
+    {
+      "question_ar": "هل فيها صوت باتجاهين؟",
+      "answer_ar": "نعم، ميكروفون وسماعة مدمجة.",
+      "question_en": "Does it have two-way audio?",
+      "answer_en": "Yes, with a built-in mic and speaker."
+    }
+  ],
+  "seo_title_ar": "كاميرا 8 ميجا هجينة بإنذار DS-2CD2387G2H-LISU/SL",
+  "seo_title_en": "Hikvision DS-2CD2387G2H-LISU/SL 8MP Hybrid Strobe Turret",
+  "seo_description_ar": "كاميرا تريت 8 ميجا 4K من Hikvision بتقنية ColorVu وإضاءة هجينة حتى 30 م، ضوء وامض وإنذار صوتي وصوت باتجاهين، IP67 وتعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD2387G2H-LISU/SL 8MP 4K turret: ColorVu with hybrid light up to 30 m, strobe, audible warning, two-way audio, 130 dB WDR, IP67, PoE.",
+  "mpn": "DS-2CD2387G2H-LISU/SL",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000058452/DS-2CD2387G2H-LISU_SL_Datasheet_20230907.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000058452/DS-2CD2387G2H-LISU_SL_Datasheet_20230907.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2387G2H-LISU/SL datasheet dated 2023-09-07 (lists 2.8 mm, 4 mm and 2.8 mm/Black). Store variant 2.8 mm eF O-STD black. Speaker 1.2 W, 95 dB at 10 cm. No IK rating; vandal_proof omitted."
+}

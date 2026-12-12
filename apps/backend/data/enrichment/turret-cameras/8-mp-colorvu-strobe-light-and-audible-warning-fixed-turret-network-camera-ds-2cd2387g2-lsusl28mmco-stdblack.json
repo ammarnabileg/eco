@@ -1,0 +1,88 @@
+{
+  "handle": "8-mp-colorvu-strobe-light-and-audible-warning-fixed-turret-network-camera-ds-2cd2387g2-lsusl28mmco-stdblack",
+  "title_ar": "كاميرا تريت 8 ميجا ColorVu بضوء تحذيري وإنذار صوتي Hikvision DS-2CD2387G2-LSU/SL",
+  "title_en": "Hikvision DS-2CD2387G2-LSU/SL 8 MP ColorVu Strobe & Audio Warning Turret (2.8 mm)",
+  "subtitle_ar": "صورة 4K ملونة ليلاً مع ضوء وامض وإنذار صوتي وصوت باتجاهين لردع المتسللين",
+  "subtitle_en": "4K colour at night with a strobe light, audible warning and two-way audio to deter intruders",
+  "description_ar": "كاميرا Hikvision DS-2CD2387G2-LSU/SL تجمع بين ميزتين: صورة ملونة طوال الليل بتقنية ColorVu، وردع فعّال بضوء وامض وإنذار صوتي. دقتها 8 ميجابكسل (4K) بعدسة 2.8 مم وزاوية أفقية 102 درجة، باللون الأسود.\n\nالمستشعر الكبير 1/1.2 بوصة مع عدسة F1.0 يبقي الصورة ملونة حتى 0.0005 لوكس، والإضاءة البيضاء تصل إلى 30 متراً عند الظلام. وWDR بقوة 130 dB.\n\nعند عبور شخص أو مركبة لخط أو دخوله منطقة محددة، تشغّل الكاميرا الضوء الوامض والإنذار الصوتي، ويصلك تنبيه على تطبيق Hik-Connect. فيها ميكروفون وسماعة مدمجة للتحدث مع الشخص أمام الكاميرا، ومدخل ومخرج إنذار. مناسبة لبوابات الفلل، والمخازن، والمحلات المغلقة ليلاً في الكويت.\n\nتعمل بـ PoE (802.3af) أو 12 فولت، وفيها منفذ microSD حتى 512 جيجابايت، وتسجل أيضاً على NVR يدعم 4K. مصنفة IP67 وتعمل من -30 إلى 60 درجة مئوية.",
+  "description_en": "The Hikvision DS-2CD2387G2-LSU/SL combines ColorVu colour at night with active deterrence. It records 8 MP (4K) through a 2.8 mm lens with a 102° horizontal view, in a black housing.\n\nA large 1/1.2\" sensor and an F1.0 lens keep colour down to 0.0005 lux, and white light reaches up to 30 m in darkness. WDR is 130 dB.\n\nWhen a person or vehicle crosses a line or enters a zone, the camera fires its strobe light and audible warning and sends an alert to Hik-Connect. A built-in microphone and speaker let you talk to whoever is in front of it, and there is one alarm input and output. It suits villa gates, stores and shops that close at night.\n\nPower by 802.3af PoE or 12 VDC; record to microSD up to 512 GB or a 4K-capable NVR. IP67, -30 °C to 60 °C.",
+  "highlights_ar": [
+    "8 ميجابكسل 4K بعدسة 2.8 مم وزاوية 102°",
+    "ColorVu بمستشعر 1/1.2 بوصة وإضاءة بيضاء حتى 30 متراً",
+    "ضوء وامض وإنذار صوتي عند الأحداث",
+    "صوت باتجاهين بميكروفون وسماعة مدمجة",
+    "تصنيف الإنسان والمركبة والتقاط الوجوه",
+    "PoE أو 12 فولت، microSD حتى 512 جيجابايت، IP67"
+  ],
+  "highlights_en": [
+    "8 MP 4K, 2.8 mm, 102° view",
+    "ColorVu 1/1.2\" sensor, white light up to 30 m",
+    "Strobe light and audible warning on events",
+    "Two-way audio with built-in mic and speaker",
+    "Human/vehicle classification, face capture",
+    "PoE or 12 VDC, microSD up to 512 GB, IP67"
+  ],
+  "specs": {
+    "resolution_mp": 8,
+    "form_factor": "turret",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "102°",
+    "wdr_db": 130,
+    "night_technologies": [
+      "colorvu"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "two_way",
+    "active_deterrence": true,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "ما لون الضوء الوامض؟",
+      "answer_ar": "نسخة /SL ضوؤها الوامض أبيض.",
+      "question_en": "What colour is the strobe?",
+      "answer_en": "The /SL version flashes white."
+    },
+    {
+      "question_ar": "هل الصورة ملونة في الظلام التام؟",
+      "answer_ar": "نعم، تشغّل الإضاءة البيضاء بمدى حتى 30 متراً لتبقى الصورة ملونة.",
+      "question_en": "Is it in colour in total darkness?",
+      "answer_en": "Yes, its white light (up to 30 m) keeps the image in colour."
+    },
+    {
+      "question_ar": "هل أقدر أكلم الزائر من الجوال؟",
+      "answer_ar": "نعم، فيها ميكروفون وسماعة مدمجة للصوت باتجاهين عبر Hik-Connect.",
+      "question_en": "Can I talk to a visitor from my phone?",
+      "answer_en": "Yes, the built-in mic and speaker give two-way audio via Hik-Connect."
+    },
+    {
+      "question_ar": "هل تعمل على PoE عادي؟",
+      "answer_ar": "نعم، تدعم PoE بمعيار 802.3af (Class 3)، أو محول 12 فولت.",
+      "question_en": "Does standard PoE work?",
+      "answer_en": "Yes, 802.3af (Class 3) PoE, or 12 VDC."
+    }
+  ],
+  "seo_title_ar": "كاميرا 8 ميجا ColorVu بإنذار DS-2CD2387G2-LSU/SL",
+  "seo_title_en": "Hikvision DS-2CD2387G2-LSU/SL 8MP ColorVu Strobe Turret",
+  "seo_description_ar": "كاميرا تريت 8 ميجا 4K من Hikvision بتقنية ColorVu، ضوء وامض وإنذار صوتي وصوت باتجاهين، إضاءة بيضاء حتى 30 م، IP67 وتعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD2387G2-LSU/SL 8MP 4K ColorVu turret with strobe light, audible warning, two-way audio, 30 m white light, 130 dB WDR, IP67, PoE.",
+  "mpn": "DS-2CD2387G2-LSU/SL",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/sm000058390/DS-2CD2387G2-LSU_SL-C_Datasheet_V5.5.115_20230418.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000058390/DS-2CD2387G2-LSU_SL-C_Datasheet_V5.5.115_20230418.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2387G2-LSU/SL (C) datasheet V5.5.115 dated 2023-04-18 (newest found). Store variant 2.8 mm, O-STD, black. Speaker 1.5 W, 95 dB at 10 cm. No IK rating; vandal_proof omitted."
+}

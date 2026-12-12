@@ -1,0 +1,88 @@
+{
+  "handle": "4-mp-acusense-smart-hybrid-light-fixed-turret-network-camera-ds-2cd2343g2-li2u28mmblack",
+  "title_ar": "كاميرا تريت 4 ميجا إضاءة هجينة ذكية مع مايك 2.8 مم Hikvision DS-2CD2343G2-LI2U أسود",
+  "title_en": "Hikvision DS-2CD2343G2-LI2U 4 MP Smart Hybrid Light Turret with Mic (2.8 mm, Black)",
+  "subtitle_ar": "4 ميجا بلون أسود مع إضاءة هجينة حتى 30 متراً تعطي لقطات ملونة عند الحركة",
+  "subtitle_en": "4 MP in black with 30 m hybrid light that turns colour on when motion matters",
+  "description_ar": "كاميرا Hikvision DS-2CD2343G2-LI2U كاميرا تريت بدقة 4 ميجابكسل (2688 × 1520) بلون أسود، تجمع وضوح 4 ميجا مع تقنية الإضاءة الهجينة الذكية. في الليل تعمل بالأشعة تحت الحمراء بهدوء، وعندما ترصد شخصاً أو سيارة يعمل الضوء الأبيض لتسجيل صورة ملونة تساعد في التعرف على الملابس والسيارات. المدى يصل إلى 30 متراً.\n\nعدسة 2.8 مم بفتحة F1.6 تعطي زاوية أفقية 104 درجات، مناسبة لمداخل البيوت والممرات ومحلات التجزئة. الهيكل الأسود يندمج مع الواجهات الداكنة. WDR بقوة 120 dB.\n\nفيها ميكروفون مزدوج مدمج لتسجيل الصوت، وتقنية AcuSense للتمييز بين الإنسان والمركبة مع عبور الخط والتسلل، فتصلك تنبيهات حقيقية بدل إنذارات القطط والأشجار.\n\nتعمل بكيبل PoE (802.3af) أو محول 12 فولت، وتسجل على microSD حتى 512 جيجابايت أو على NVR، والمشاهدة عبر Hik-Connect. معدنية ومصنفة IP67.",
+  "description_en": "The Hikvision DS-2CD2343G2-LI2U is a 4 MP (2688 × 1520) turret in black that adds Smart Hybrid Light. It watches quietly in IR at night, and when it spots a person or vehicle it switches on white light to capture colour, helping identify clothing and cars. Range is up to 30 m.\n\nThe 2.8 mm F1.6 lens covers 104° horizontally, good for house entrances, passages and retail. The black housing blends into dark façades. 120 dB WDR.\n\nA built-in dual microphone records sound, and AcuSense separates people and vehicles with line crossing and intrusion, so alerts are real events rather than cats and trees.\n\nPower by 802.3af PoE or 12 VDC, record to microSD up to 512 GB or an NVR, and view in Hik-Connect. Metal body, IP67.",
+  "highlights_ar": [
+    "دقة 4 ميجابكسل بلون أسود",
+    "عدسة 2.8 مم بزاوية أفقية 104°",
+    "إضاءة هجينة ذكية IR وضوء أبيض حتى 30 متراً",
+    "ميكروفون مزدوج مدمج",
+    "AcuSense مع عبور الخط والتسلل",
+    "معدنية IP67، PoE أو 12 فولت"
+  ],
+  "highlights_en": [
+    "4 MP, black finish",
+    "2.8 mm lens, 104° view",
+    "Smart Hybrid Light (IR + white) up to 30 m",
+    "Built-in dual microphone",
+    "AcuSense line crossing and intrusion",
+    "Metal IP67; PoE or 12 VDC"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "form_factor": "turret",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "104°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "smart_hybrid",
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter"
+    ],
+    "audio": "mic",
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "متى تصبح الصورة ملونة في الليل؟",
+      "answer_ar": "عند رصد إنسان أو مركبة يعمل الضوء الأبيض فتصبح الصورة ملونة، وفي باقي الوقت تعمل بالأشعة تحت الحمراء. المدى حتى 30 متراً.",
+      "question_en": "When is night video in colour?",
+      "answer_en": "When a person or vehicle is detected the white light turns on for colour; otherwise it runs on IR. Range up to 30 m."
+    },
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "نعم، فيها ميكروفون مزدوج مدمج، بدون سماعة.",
+      "question_en": "Does it record audio?",
+      "answer_en": "Yes, a built-in dual microphone; there is no speaker."
+    },
+    {
+      "question_ar": "هل تحتاج NVR؟",
+      "answer_ar": "لا يلزم، تسجل على microSD حتى 512 جيجابايت. للتسجيل الطويل أو عدة كاميرات استخدم NVR مع قرص صلب.",
+      "question_en": "Do I need an NVR?",
+      "answer_en": "Not required; it records to microSD up to 512 GB. For longer retention or several cameras, use an NVR with a hard drive."
+    },
+    {
+      "question_ar": "ما الاستهلاك الكهربائي؟",
+      "answer_ar": "حتى 9 واط عبر PoE بمعيار 802.3af، أو 7 واط مع محول 12 فولت.",
+      "question_en": "What is the power draw?",
+      "answer_en": "Up to 9 W on 802.3af PoE, or 7 W on 12 VDC."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 4 ميجا هجينة سوداء DS-2CD2343G2-LI2U",
+  "seo_title_en": "Hikvision DS-2CD2343G2-LI2U 4MP Hybrid Light Turret",
+  "seo_description_ar": "كاميرا مراقبة تريت 4 ميجا سوداء من Hikvision بإضاءة هجينة ذكية حتى 30 م، ميكروفون مزدوج، زاوية 104°، تمييز الإنسان والمركبة، IP67، تعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD2343G2-LI2U 4MP turret in black: Smart Hybrid Light up to 30 m, dual mic, 104° view, AcuSense detection, IP67, PoE or 12 VDC.",
+  "mpn": "DS-2CD2343G2-LI2U",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000064818/DS-2CD2343G2-LI2U_Datasheet_20250715.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000064818/DS-2CD2343G2-LI2U_Datasheet_20250715.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2343G2-LI(2U) datasheet dated 2025-07-15 (assets.hikvision.com, English). Black 2.8 mm variant. The sheet lists face detection as a smart event, not face capture, so 'face' not set. No IK rating or anti-corrosion level stated."
+}

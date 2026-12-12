@@ -1,0 +1,92 @@
+{
+  "handle": "tapo-video-doorbell-camera-kit-tapo-d230s1",
+  "title_ar": "جرس باب بكاميرا 2K 5 ميجا ببطارية مع هب Tapo D230S1",
+  "title_en": "Tapo D230S1 2K 5MP Battery Video Doorbell Kit with H200 Hub",
+  "subtitle_ar": "شاهد من عند الباب بصورة 5 ميجا ملونة ليلاً، مع هب يحفظ التسجيلات ويرن داخل البيت",
+  "subtitle_en": "See who is at the door in 5MP with colour night vision, plus a hub that stores clips and chimes indoors",
+  "description_ar": "طقم Tapo D230S1 يتكون من جرس باب بكاميرا Tapo D230 يعمل ببطارية قابلة للإزالة سعة 6700 مللي أمبير، وهب Tapo H200 يوضع داخل البيت. الكاميرا بدقة 2K 5 ميجابكسل (2560 × 1920) بزاوية قطرية 160 درجة، فترى الزائر من رأسه إلى قدميه والطرود الموضوعة عند الباب.\n\nفي الليل تعمل الأشعة تحت الحمراء حتى 25 قدماً، ومع الكشافات المدمجة ومستشعر Starlight تعطي صورة ملونة. الذكاء الاصطناعي يكشف الشخص والحيوان الأليف والمركبة والطرد، مع حساس حركة PIR لتوفير البطارية.\n\nالهب H200 يتصل بالجرس عبر تردد Sub-1G، ويرن بصوت حتى 100 ديسيبل داخل البيت، ويحفظ التسجيلات على بطاقة microSD حتى 512 جيجابايت مركبة في الهب، ويتصل بالراوتر بالواي فاي 2.4 جيجاهرتز أو بكيبل شبكة. ويمكن أن يربط حتى 4 كاميرات أو أجراس و64 حساساً من Tapo.\n\nصوت ثنائي الاتجاه مع إلغاء الضوضاء للرد على الزائر أو المندوب من الجوال، وصفارة إنذار 96 ديسيبل عند محاولة سرقة الجرس. مقاوم IP64 ويُثبت باللاصق أو البراغي، بدون الحاجة لأسلاك جرس. التحكم عبر تطبيق Tapo.",
+  "description_en": "The Tapo D230S1 kit pairs the Tapo D230 battery video doorbell (6700 mAh removable battery) with a Tapo H200 hub that sits indoors. The camera records 2K 5MP (2560 × 1920) with a 160° diagonal view, so you see visitors head to toe and parcels on the doorstep.\n\nAt night, IR reaches 25 ft, and the built-in spotlights and starlight sensor give colour night vision. AI detects people, pets, vehicles and packages, with a PIR sensor to save battery.\n\nThe H200 hub links to the doorbell over Sub-1G, chimes indoors at up to 100 dB, stores clips on a microSD card up to 512 GB, and connects to your router by 2.4 GHz Wi-Fi or Ethernet. It can host up to 4 cameras/doorbells and 64 Tapo sensors.\n\nTwo-way audio lets you answer from your phone, and a 96 dB anti-theft siren sounds if someone removes the doorbell. IP64 rated, it mounts with adhesive or screws, no doorbell wiring needed. Managed in the Tapo app.",
+  "highlights_ar": [
+    "دقة 2K 5 ميجابكسل وزاوية 160° قطرية",
+    "رؤية ليلية ملونة بالكشافات وأشعة IR",
+    "كشف الشخص والحيوان والمركبة والطرد",
+    "بطارية 6700 مللي أمبير قابلة للإزالة",
+    "هب H200 يرن داخل البيت ويحفظ على microSD حتى 512 جيجابايت",
+    "صوت ثنائي وإنذار ضد السرقة 96 ديسيبل، IP64"
+  ],
+  "highlights_en": [
+    "2K 5MP, 160° diagonal view",
+    "Colour night vision with spotlights plus IR",
+    "Person, pet, vehicle and package detection",
+    "6700 mAh removable battery",
+    "H200 hub chimes indoors, microSD up to 512 GB",
+    "Two-way audio, 96 dB anti-theft siren, IP64"
+  ],
+  "specs": {
+    "resolution_mp": 5,
+    "video_resolution": "2560 × 1920",
+    "placement": "outdoor",
+    "power_source": [
+      "battery"
+    ],
+    "connectivity": [
+      "wifi_2_4"
+    ],
+    "night_vision": [
+      "ir",
+      "color"
+    ],
+    "smart_detection": [
+      "person",
+      "pet",
+      "vehicle",
+      "package"
+    ],
+    "two_way_audio": true,
+    "siren": true,
+    "storage_options": [
+      "microsd",
+      "cloud",
+      "hub"
+    ],
+    "max_microsd_gb": 512,
+    "protection": "IP64",
+    "battery": "6700 mAh removable Li-ion"
+  },
+  "faq": [
+    {
+      "question_ar": "هل يحتاج تمديد أسلاك؟",
+      "answer_ar": "لا، الجرس يعمل ببطارية قابلة للإزالة ويُثبت باللاصق أو البراغي، والهب يوصل بالكهرباء داخل البيت.",
+      "question_en": "Does it need wiring?",
+      "answer_en": "No. The doorbell runs on a removable battery and mounts with adhesive or screws; the hub plugs in indoors."
+    },
+    {
+      "question_ar": "أين تُحفظ التسجيلات؟",
+      "answer_ar": "على بطاقة microSD حتى 512 جيجابايت داخل الهب H200، أو على Tapo Care السحابي باشتراك.",
+      "question_en": "Where are recordings stored?",
+      "answer_en": "On a microSD card up to 512 GB in the H200 hub, or in Tapo Care cloud with a subscription."
+    },
+    {
+      "question_ar": "هل يعمل مع الواي فاي 5 جيجاهرتز؟",
+      "answer_ar": "الهب يتصل بشبكة 2.4 جيجاهرتز أو بكيبل شبكة، والجرس يتصل بالهب.",
+      "question_en": "Does it work on 5 GHz Wi-Fi?",
+      "answer_en": "The hub uses 2.4 GHz Wi-Fi or Ethernet; the doorbell talks to the hub."
+    },
+    {
+      "question_ar": "هل الصورة ملونة في الليل؟",
+      "answer_ar": "نعم، بالكشافات المدمجة ومستشعر Starlight، مع أشعة IR حتى 25 قدماً.",
+      "question_en": "Is night video in colour?",
+      "answer_en": "Yes, using the built-in spotlights and starlight sensor, with IR up to 25 ft."
+    }
+  ],
+  "seo_title_ar": "جرس باب بكاميرا 5 ميجا مع هب Tapo D230S1",
+  "seo_title_en": "Tapo D230S1 2K 5MP Battery Video Doorbell Kit",
+  "seo_description_ar": "طقم Tapo D230S1: جرس باب بكاميرا 2K 5 ميجا ببطارية ورؤية ليلية ملونة وكشف الطرود، مع هب H200 للتخزين على microSD والرنين داخل البيت.",
+  "seo_description_en": "Tapo D230S1 kit: 2K 5MP battery video doorbell with colour night vision and package detection, plus an H200 hub for microSD storage and chime.",
+  "mpn": "Tapo D230S1",
+  "source_url": "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-d230s1/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-d230s1/"
+  ],
+  "notes": "Night vision range published only in feet (25 ft); night_range_m omitted rather than converted. microSD slot is on the hub, not the doorbell."
+}

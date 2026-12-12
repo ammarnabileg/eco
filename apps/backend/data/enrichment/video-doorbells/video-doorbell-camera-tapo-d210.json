@@ -1,0 +1,88 @@
+{
+  "handle": "video-doorbell-camera-tapo-d210",
+  "title_ar": "جرس باب بكاميرا 2K ببطارية ورؤية ليلية ملونة Tapo D210",
+  "title_en": "Tapo D210 2K Battery Video Doorbell with Chime",
+  "subtitle_ar": "جرس باب لاسلكي بدقة 2K مع جرس داخلي وكشف الأشخاص وتسجيل على microSD",
+  "subtitle_en": "Wire-free 2K doorbell with an indoor chime, person detection and microSD recording",
+  "description_ar": "جرس الباب Tapo D210 بكاميرا 2K بدقة 3 ميجابكسل (2304 × 1296) وعدسة واسعة بزاوية أفقية 135 درجة وقطرية 160 درجة، يعمل ببطارية مدمجة قابلة للشحن سعة 6400 مللي أمبير، فلا يحتاج إلى أسلاك جرس. يأتي معه جرس داخلي Tapo Chime يُركّب في مقبس الكهرباء ليرن داخل البيت.\n\nمناسب لأبواب الشقق والبيوت والفلل في الكويت: حساس حركة PIR مزدوج بزاوية 150 درجة يقلل التنبيهات الخاطئة، والذكاء الاصطناعي يكشف الأشخاص ويرسل إشعاراً بصورة. في الليل تعمل الأشعة تحت الحمراء حتى 7.6 متر، مع رؤية ليلية ملونة بالكشافات المدمجة.\n\nيحفظ التسجيلات على بطاقة microSD حتى 512 جيجابايت داخل الجرس نفسه، أو سحابياً عبر Tapo Care باشتراك. صوت ثنائي الاتجاه مع إلغاء الضوضاء للتحدث مع الزائر من الجوال، وزر مضاد للسرقة.\n\nمقاوم IP65 للغبار والماء، ويتصل بالواي فاي 2.4 جيجاهرتز. يمكن إضافة لوح شمسي Tapo A201 (يُباع منفصلاً) لإطالة الشحن. الإعداد والتحكم عبر تطبيق Tapo، ويعمل مع Alexa وGoogle Assistant.",
+  "description_en": "The Tapo D210 is a 2K 3MP (2304 × 1296) video doorbell with a 135° horizontal / 160° diagonal lens and a built-in 6400 mAh rechargeable battery, so no doorbell wiring is needed. A plug-in Tapo Chime is included to ring indoors.\n\nIt suits flat, house and villa doors: a dual PIR sensor (150°) cuts false alerts, and on-device AI detects people and sends snapshot notifications. At night IR reaches 7.6 m, and built-in spotlights give full-colour night vision.\n\nClips save to a microSD card up to 512 GB inside the doorbell, or to Tapo Care cloud with a subscription. Two-way audio with noise cancellation lets you talk to visitors from your phone, and there is an anti-theft button.\n\nIt is IP65 rated and connects over 2.4 GHz Wi-Fi. An optional Tapo A201 solar panel (sold separately) extends charging. Set up in the Tapo app; works with Alexa and Google Assistant.",
+  "highlights_ar": [
+    "دقة 2K 3 ميجابكسل وزاوية أفقية 135°",
+    "بطارية مدمجة 6400 مللي أمبير بدون أسلاك",
+    "جرس داخلي Tapo Chime مرفق",
+    "كشف الأشخاص وحساس PIR مزدوج",
+    "رؤية ليلية ملونة وأشعة IR حتى 7.6 متر",
+    "microSD حتى 512 جيجابايت وIP65"
+  ],
+  "highlights_en": [
+    "2K 3MP, 135° horizontal view",
+    "Built-in 6400 mAh battery, wire-free",
+    "Tapo Chime included",
+    "Person detection, dual PIR sensor",
+    "Colour night vision, IR up to 7.6 m",
+    "microSD up to 512 GB, IP65"
+  ],
+  "specs": {
+    "resolution_mp": 3,
+    "video_resolution": "2304 × 1296",
+    "placement": "outdoor",
+    "power_source": [
+      "battery"
+    ],
+    "connectivity": [
+      "wifi_2_4"
+    ],
+    "night_vision": [
+      "ir",
+      "color"
+    ],
+    "night_range_m": 7.6,
+    "smart_detection": [
+      "person"
+    ],
+    "two_way_audio": true,
+    "storage_options": [
+      "microsd",
+      "cloud"
+    ],
+    "max_microsd_gb": 512,
+    "protection": "IP65",
+    "battery": "6400 mAh built-in rechargeable Li-ion"
+  },
+  "faq": [
+    {
+      "question_ar": "هل يأتي معه جرس داخلي؟",
+      "answer_ar": "نعم، Tapo Chime مرفق في العلبة ويُركّب في مقبس الكهرباء.",
+      "question_en": "Is an indoor chime included?",
+      "answer_en": "Yes, a plug-in Tapo Chime is in the box."
+    },
+    {
+      "question_ar": "هل يحتاج إلى هب؟",
+      "answer_ar": "لا، يتصل مباشرة بالواي فاي 2.4 جيجاهرتز ويسجل على بطاقة microSD داخله.",
+      "question_en": "Does it need a hub?",
+      "answer_en": "No, it connects directly to 2.4 GHz Wi-Fi and records to its own microSD card."
+    },
+    {
+      "question_ar": "كيف أشحنه؟",
+      "answer_ar": "البطارية مدمجة وتُشحن بكيبل USB المرفق، ويمكن إضافة لوح شمسي Tapo A201 منفصل.",
+      "question_en": "How do I charge it?",
+      "answer_en": "The built-in battery charges with the included USB cable, or add an optional Tapo A201 solar panel."
+    },
+    {
+      "question_ar": "هل يتحمل الشمس والمطر؟",
+      "answer_ar": "مصنف IP65، ويعمل من -20 إلى 45 درجة مئوية.",
+      "question_en": "Can it handle weather?",
+      "answer_en": "It is IP65 rated and operates from -20 °C to 45 °C."
+    }
+  ],
+  "seo_title_ar": "جرس باب بكاميرا 2K ببطارية Tapo D210",
+  "seo_title_en": "Tapo D210 2K Battery Video Doorbell + Chime",
+  "seo_description_ar": "جرس باب Tapo D210 بكاميرا 2K، بطارية 6400 مللي أمبير بدون أسلاك، جرس داخلي مرفق، رؤية ليلية ملونة وكشف الأشخاص وmicroSD حتى 512 جيجا.",
+  "seo_description_en": "Tapo D210 2K video doorbell: 6400 mAh battery, chime included, colour night vision, person detection, microSD up to 512 GB and IP65.",
+  "mpn": "Tapo D210",
+  "source_url": "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-d210/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-d210/"
+  ],
+  "notes": "Siren not listed in official spec table (only anti-theft button), so siren omitted. Solar panel is optional, so power_source is battery only."
+}

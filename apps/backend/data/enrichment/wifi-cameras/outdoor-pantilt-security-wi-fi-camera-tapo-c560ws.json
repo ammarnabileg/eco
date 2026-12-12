@@ -1,0 +1,86 @@
+{
+  "handle": "outdoor-pantilt-security-wi-fi-camera-tapo-c560ws",
+  "title_ar": "كاميرا خارجية تدور 4K 8 ميجا واي فاي ثنائي النطاق Tapo C560WS",
+  "title_en": "Tapo C560WS 4K 8MP Outdoor Pan/Tilt Dual-Band Wi-Fi Camera",
+  "subtitle_ar": "صورة 4K بتفاصيل أوضح وزووم رقمي 18x ورؤية ليلية ملونة وواي فاي 5 جيجاهرتز",
+  "subtitle_en": "4K detail, 18x digital zoom, colour night vision and 5 GHz Wi-Fi support",
+  "description_ar": "كاميرا Tapo C560WS أعلى دقة بين كاميرات Tapo الخارجية الدوّارة في هذه الفئة: 4K 8 ميجابكسل (3840 × 2160) بـ25 إطاراً، بعدسة 4 مم وفتحة F1.6 ومستشعر Starlight، مع زووم رقمي 18x لقراءة التفاصيل البعيدة مثل الوجوه وألوان السيارات. تدور أفقياً 360 درجة وعمودياً حتى 98 درجة.\n\nتناسب الفلل الكبيرة والمواقف والمستودعات في الكويت. في الليل تعطي صورة ملونة بالكشافين المدمجين، أو بالأبيض والأسود بالأشعة تحت الحمراء، أو وضعاً ذكياً يتحول إلى الألوان عند كشف شخص. تكشف الشخص والحيوان والمركبة مجاناً، مع صفارة 99 ديسيبل وصوت ثنائي.\n\nميزة مهمة: تدعم الواي فاي على 2.4 و5 جيجاهرتز (Wi-Fi 6)، إضافة إلى منفذ شبكة، فتختار الاتصال الأنسب لموقع التركيب. تصنيف IP66 ونطاق تشغيل من -30 إلى 60 درجة مئوية.\n\nتعمل بمحول 12 فولت. التخزين على microSD حتى 512 جيجابايت (حوالي 388 ساعة 4K حسب TP-Link) أو Tapo Care، وتدعم RTSP وONVIF.",
+  "description_en": "The Tapo C560WS brings 4K 8MP (3840 × 2160) at 25 fps to an outdoor pan/tilt camera, with a 4 mm F1.6 lens, starlight sensor and 18x digital zoom for distant faces and car details. It pans 360° and tilts up to 98°.\n\nIt suits large villas, car parks and warehouses. At night choose colour video with the two spotlights, black-and-white IR, or a smart mode that switches to colour when a person is detected. Person, pet and vehicle detection are free, with a 99 dB siren and two-way audio.\n\nA key difference: it supports both 2.4 GHz and 5 GHz Wi-Fi (Wi-Fi 6) plus an Ethernet port, so you can pick the best link for the mounting spot. It is IP66 rated for -30 °C to 60 °C.\n\nPower is a 12 V adapter. Record to microSD up to 512 GB (about 388 hours of 4K per TP-Link) or Tapo Care, with RTSP and ONVIF.",
+  "highlights_ar": [
+    "4K 8 ميجابكسل وزووم رقمي 18x",
+    "دوران 360° أفقياً وحتى 98° عمودياً",
+    "رؤية ليلية ملونة Starlight مع كشافين",
+    "واي فاي 2.4 و5 جيجاهرتز ومنفذ شبكة",
+    "كشف الشخص والحيوان والمركبة وصفارة 99 ديسيبل",
+    "IP66 وmicroSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "4K 8MP, 18x digital zoom",
+    "360° pan, up to 98° tilt",
+    "Starlight colour night vision with spotlights",
+    "2.4/5 GHz Wi-Fi plus Ethernet",
+    "Person/pet/vehicle detection, 99 dB siren",
+    "IP66, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 8,
+    "video_resolution": "3840 × 2160",
+    "pan_tilt": true,
+    "dual_lens": false,
+    "placement": "outdoor",
+    "power_source": [
+      "plug"
+    ],
+    "connectivity": [
+      "wifi_dual",
+      "ethernet"
+    ],
+    "night_vision": [
+      "ir",
+      "color"
+    ],
+    "smart_detection": [
+      "person",
+      "vehicle",
+      "pet"
+    ],
+    "two_way_audio": true,
+    "siren": true,
+    "storage_options": [
+      "microsd",
+      "cloud"
+    ],
+    "max_microsd_gb": 512,
+    "protection": "IP66"
+  },
+  "faq": [
+    {
+      "question_ar": "هل تعمل على واي فاي 5 جيجاهرتز؟",
+      "answer_ar": "نعم، تدعم 2.4 و5 جيجاهرتز، ومدى 5 جيجاهرتز أقصر فتأكد من قرب الراوتر.",
+      "question_en": "Does it work on 5 GHz Wi-Fi?",
+      "answer_en": "Yes, both 2.4 and 5 GHz; 5 GHz has shorter range, so keep the router close."
+    },
+    {
+      "question_ar": "كم ساعة تسجيل على بطاقة 512 جيجا؟",
+      "answer_ar": "حسب TP-Link حوالي 388 ساعة بدقة 4K.",
+      "question_en": "How much recording fits on 512 GB?",
+      "answer_en": "About 388 hours of 4K, per TP-Link."
+    },
+    {
+      "question_ar": "هل الكشف الذكي مجاني؟",
+      "answer_ar": "نعم، كشف الشخص والحيوان والمركبة بدون اشتراك.",
+      "question_en": "Is AI detection free?",
+      "answer_en": "Yes, person, pet and vehicle detection need no subscription."
+    }
+  ],
+  "seo_title_ar": "كاميرا خارجية تدور 4K Tapo C560WS",
+  "seo_title_en": "Tapo C560WS 4K 8MP Outdoor Pan/Tilt Camera",
+  "seo_description_ar": "كاميرا Tapo C560WS خارجية 4K 8 ميجا تدور 360°، زووم 18x، رؤية ليلية ملونة، واي فاي 2.4/5 جيجاهرتز ومنفذ شبكة، IP66 وصفارة 99 ديسيبل.",
+  "seo_description_en": "Tapo C560WS 4K 8MP outdoor pan/tilt camera: 18x zoom, colour night vision, dual-band Wi-Fi and Ethernet, IP66 and a 99 dB siren.",
+  "mpn": "Tapo C560WS",
+  "source_url": "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c560ws/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c560ws/"
+  ],
+  "notes": "Official IR night range not stated for this model, so night_range_m omitted. Spec table sensor size reads '1/27\"' (likely typo for 1/2.7\"); not used."
+}

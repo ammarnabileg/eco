@@ -1,0 +1,81 @@
+{
+  "handle": "ax1800-dual-band-wi-fi-6-router-archer-ax23",
+  "title_ar": "راوتر واي فاي 6 ثنائي النطاق AX1800 من TP-Link Archer AX23",
+  "title_en": "TP-Link Archer AX23 AX1800 Dual-Band Wi-Fi 6 Router",
+  "subtitle_ar": "واي فاي 6 بسرعة حتى 1.8 جيجابت/ث مع OneMesh وEasyMesh وخادم VPN",
+  "subtitle_en": "Wi-Fi 6 up to 1.8 Gbps with OneMesh, EasyMesh and a built-in VPN server",
+  "description_ar": "Archer AX23 راوتر واي فاي 6 من TP-Link بفئة AX1800: حتى 1201 ميجابت/ث على تردد 5 جيجاهرتز و574 ميجابت/ث على 2.4 جيجاهرتز. هو ترقية مباشرة من راوترات واي فاي 5، ويناسب الشقق والبيوت المتوسطة (تصنفه TP-Link لبيوت من 3 غرف نوم) التي فيها جوالات وتلفزيونات ذكية وكاميرات كثيرة.\n\nتقنية OFDMA في واي فاي 6 تخدم أجهزة متعددة في نفس اللحظة بدل أن تنتظر دورها، ومعالج ثنائي النواة وأربعة هوائيات خارجية مع Beamforming تحافظ على ثبات الاتصال. منفذ WAN جيجابت و4 منافذ LAN جيجابت للأجهزة السلكية.\n\nما يميزه دعم نوعين من الميش: OneMesh مع مقويات TP-Link، وEasyMesh مع أجهزة متوافقة من شركات أخرى، فتغطي الفيلا بشبكة واحدة بالإضافة إلى قطع لاحقاً. ويدعم VPN كخادم (OpenVPN وPPTP) وكعميل بما فيه WireGuard، ورقابة أبوية وشبكة ضيوف وQoS حسب الجهاز وIPTV وتشفير WPA3.\n\nالإعداد عبر تطبيق Tether أو صفحة الويب، ويعمل كراوتر أو كنقطة وصول. يعمل بمحول 12 فولت.",
+  "description_en": "The Archer AX23 is a TP-Link Wi-Fi 6 router in the AX1800 class: up to 1201 Mbps on 5 GHz and 574 Mbps on 2.4 GHz. It is a direct upgrade from Wi-Fi 5 and suits apartments and mid-size homes (TP-Link rates it for 3-bedroom houses) full of phones, smart TVs and cameras.\n\nWi-Fi 6 OFDMA serves several devices at the same moment instead of making them wait, while a dual-core CPU and four external antennas with beamforming keep links stable. There is a Gigabit WAN port and four Gigabit LAN ports.\n\nIt supports two kinds of mesh: OneMesh with TP-Link extenders and EasyMesh with compatible devices from other brands, so you can grow coverage across a villa later. VPN works as a server (OpenVPN, PPTP) and client, including WireGuard, alongside parental controls, guest networks, per-device QoS, IPTV and WPA3.\n\nSet it up in the Tether app or web interface, in Router or Access Point mode. Powered by a 12 V adapter.",
+  "highlights_ar": [
+    "واي فاي 6 AX1800: حتى 1201 ميجابت/ث على 5 GHz و574 ميجابت/ث على 2.4 GHz",
+    "معالج ثنائي النواة و4 هوائيات مع Beamforming وOFDMA",
+    "منفذ WAN جيجابت و4 منافذ LAN جيجابت",
+    "يدعم OneMesh وEasyMesh لتوسيع التغطية",
+    "خادم VPN وعميل VPN بما فيه WireGuard",
+    "تشفير WPA3 ورقابة أبوية وإعداد من تطبيق Tether"
+  ],
+  "highlights_en": [
+    "AX1800 Wi-Fi 6: up to 1201 Mbps on 5 GHz and 574 Mbps on 2.4 GHz",
+    "Dual-core CPU, 4 antennas with beamforming and OFDMA",
+    "Gigabit WAN plus 4 Gigabit LAN ports",
+    "OneMesh and EasyMesh for whole-home expansion",
+    "VPN server and client, including WireGuard client",
+    "WPA3, parental controls and Tether app setup"
+  ],
+  "specs": {
+    "wifi_standard": "wifi6",
+    "speed_class": "AX1800",
+    "bands": "dual",
+    "max_speed_mbps": 1775,
+    "internet_connection": [
+      "fiber"
+    ],
+    "wan_speed": "1g",
+    "lan_ports": 4,
+    "mesh": [
+      "easymesh",
+      "onemesh"
+    ],
+    "mounting": "desktop",
+    "gaming": false,
+    "poe_powered": false,
+    "vpn": true
+  },
+  "faq": [
+    {
+      "question_ar": "هل يعمل مع خط الفايبر؟",
+      "answer_ar": "نعم، يوصل منفذ WAN الجيجابت بجهاز الفايبر ويدعم Dynamic IP وStatic IP وPPPoE وPPTP وL2TP.",
+      "question_en": "Does it work with fiber?",
+      "answer_en": "Yes. Connect the Gigabit WAN port to the ONT; it supports Dynamic IP, Static IP, PPPoE, PPTP and L2TP."
+    },
+    {
+      "question_ar": "كيف أغطي فيلا كاملة؟",
+      "answer_ar": "أضف مقوي أو راوتر يدعم OneMesh من TP-Link أو أي جهاز متوافق مع EasyMesh لتكوين شبكة ميش واحدة.",
+      "question_en": "How do I cover a whole villa?",
+      "answer_en": "Add a OneMesh TP-Link extender or router, or any EasyMesh-compatible device, to form one mesh network."
+    },
+    {
+      "question_ar": "هل فيه منفذ USB؟",
+      "answer_ar": "لا، المواصفات الرسمية لا تذكر منفذ USB.",
+      "question_en": "Does it have USB?",
+      "answer_en": "No, the official specs list no USB port."
+    },
+    {
+      "question_ar": "هل أحتاج أجهزة واي فاي 6؟",
+      "answer_ar": "يعمل مع جميع الأجهزة، لكن سرعة وكفاءة واي فاي 6 تظهر مع الأجهزة الداعمة لها.",
+      "question_en": "Do I need Wi-Fi 6 devices?",
+      "answer_en": "It works with all devices, but Wi-Fi 6 speed and efficiency need Wi-Fi 6 clients."
+    }
+  ],
+  "seo_title_ar": "راوتر TP-Link Archer AX23 واي فاي 6 AX1800",
+  "seo_title_en": "TP-Link Archer AX23 AX1800 Wi-Fi 6 Router",
+  "seo_description_ar": "راوتر TP-Link Archer AX23 واي فاي 6 بسرعة حتى 1.8 جيجابت/ث، 4 هوائيات، منافذ جيجابت، دعم OneMesh وEasyMesh وVPN وWPA3. مناسب للشقق والبيوت.",
+  "seo_description_en": "TP-Link Archer AX23 Wi-Fi 6 router: up to 1.8 Gbps, 4 antennas, Gigabit ports, OneMesh and EasyMesh, VPN and WPA3. Great for apartments and homes.",
+  "mpn": "Archer AX23",
+  "source_url": "https://www.tp-link.com/ae/home-networking/wifi-router/archer-ax23/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/wifi-router/archer-ax23/",
+    "https://www.tp-link.com/ae/home-networking/wifi-router/archer-ax23/#specifications"
+  ],
+  "notes": "Specs from the TP-Link UAE page. max_speed_mbps = 1201 + 574 = 1775 (marketed AX1800). Coverage only '3 Bedroom Houses', capacity 'High', so coverage_sqm and max_devices omitted. VPN server OpenVPN/PPTP; clients OpenVPN, PPTP, WireGuard. No USB. Hardware version not stated."
+}

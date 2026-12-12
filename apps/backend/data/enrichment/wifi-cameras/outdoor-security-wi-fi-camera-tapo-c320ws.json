@@ -1,0 +1,80 @@
+{
+  "handle": "outdoor-security-wi-fi-camera-tapo-c320ws",
+  "title_ar": "كاميرا خارجية واي فاي 2K QHD 4 ميجا ملونة ليلاً Tapo C320WS",
+  "title_en": "Tapo C320WS 2K QHD 4MP Outdoor Full-Colour Wi-Fi Camera",
+  "subtitle_ar": "صورة 4 ميجا ملونة حتى في الليل مع صفارة ومقاومة IP66",
+  "subtitle_en": "4MP with full-colour night vision, a siren and IP66 protection",
+  "description_ar": "كاميرا Tapo C320WS كاميرا خارجية ثابتة بدقة 2K QHD 4 ميجابكسل (2560 × 1440)، بعدسة 3.18 مم وفتحة F1.61 ومستشعر Starlight عالي الحساسية. ميزتها الرئيسية الرؤية الليلية الملونة: مع مصباحين أبيضين مدمجين تعطي صورة ملونة في الظلام بدل الأبيض والأسود، مع إمكانية الأشعة تحت الحمراء بمدى 30 متراً.\n\nتناسب مداخل البيوت والفلل والكراجات وأسوار المحلات في الكويت حيث يفيد معرفة لون السيارة أو الملابس. تكشف الحركة وعبور الخط ودخول المنطقة، وتشغّل صفارة إنذار للردع، مع صوت ثنائي عبر المايكروفون والسماعة المدمجين.\n\nتصنيف IP66 للماء والغبار، ونطاق التشغيل من -20 إلى 45 درجة مئوية. تتصل بالواي فاي 2.4 جيجاهرتز، وتعمل بمحول 9 فولت مع كيبل 3 أمتار.\n\nتحفظ التسجيلات على بطاقة microSD حتى 256 جيجابايت (غير مرفقة)، والمشاهدة والإعداد عبر تطبيق Tapo.",
+  "description_en": "The Tapo C320WS is a fixed outdoor camera with 2K QHD 4MP (2560 × 1440) resolution, a 3.18 mm F1.61 lens and a high-sensitivity starlight sensor. Its main draw is full-colour night vision: two built-in white lights keep video in colour after dark instead of black and white, with IR up to 30 m also available.\n\nIt suits house and villa entrances, garages and shop perimeters where knowing a car or clothing colour helps. It detects motion, line crossing and area intrusion, can sound a siren to deter intruders, and has two-way audio through its built-in mic and speaker.\n\nIt is IP66 rated and runs from -20 °C to 45 °C. It connects over 2.4 GHz Wi-Fi and runs from a 9 V adapter with a 3 m cable.\n\nRecord to a microSD card up to 256 GB (not included) and manage everything in the Tapo app.",
+  "highlights_ar": [
+    "2K QHD 4 ميجابكسل وفتحة F1.61",
+    "رؤية ليلية ملونة بمصباحين أبيضين",
+    "أشعة IR حتى 30 متراً",
+    "كشف الحركة وعبور الخط ودخول المنطقة",
+    "صفارة إنذار وصوت ثنائي",
+    "IP66 وmicroSD حتى 256 جيجابايت"
+  ],
+  "highlights_en": [
+    "2K QHD 4MP, F1.61",
+    "Full-colour night vision with two white lights",
+    "IR up to 30 m",
+    "Motion, line-crossing and intrusion detection",
+    "Siren and two-way audio",
+    "IP66, microSD up to 256 GB"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "video_resolution": "2560 × 1440",
+    "pan_tilt": false,
+    "dual_lens": false,
+    "placement": "outdoor",
+    "power_source": [
+      "plug"
+    ],
+    "connectivity": [
+      "wifi_2_4"
+    ],
+    "night_vision": [
+      "ir",
+      "color"
+    ],
+    "night_range_m": 30,
+    "two_way_audio": true,
+    "siren": true,
+    "storage_options": [
+      "microsd"
+    ],
+    "max_microsd_gb": 256,
+    "protection": "IP66"
+  },
+  "faq": [
+    {
+      "question_ar": "هل الصورة ملونة في الليل؟",
+      "answer_ar": "نعم، بمصباحين أبيضين مدمجين ومستشعر Starlight.",
+      "question_en": "Is night video in colour?",
+      "answer_en": "Yes, using two built-in white lights and a starlight sensor."
+    },
+    {
+      "question_ar": "ما أكبر بطاقة ذاكرة تدعمها؟",
+      "answer_ar": "حتى 256 جيجابايت microSD حسب صفحة TP-Link.",
+      "question_en": "What is the largest memory card?",
+      "answer_en": "microSD up to 256 GB, per TP-Link."
+    },
+    {
+      "question_ar": "هل تعمل بكيبل شبكة؟",
+      "answer_ar": "المواصفات الرسمية تذكر الاتصال بالواي فاي 2.4 جيجاهرتز فقط.",
+      "question_en": "Does it support Ethernet?",
+      "answer_en": "The official specs list 2.4 GHz Wi-Fi only."
+    }
+  ],
+  "seo_title_ar": "كاميرا خارجية ملونة ليلاً 4 ميجا Tapo C320WS",
+  "seo_title_en": "Tapo C320WS 2K 4MP Outdoor Colour Night Camera",
+  "seo_description_ar": "كاميرا Tapo C320WS خارجية 2K QHD 4 ميجا برؤية ليلية ملونة وأشعة IR حتى 30 متراً، صفارة وصوت ثنائي، IP66 وmicroSD حتى 256 جيجا.",
+  "seo_description_en": "Tapo C320WS 2K QHD 4MP outdoor Wi-Fi camera with full-colour night vision, 30 m IR, siren, two-way audio, IP66 and microSD up to 256 GB.",
+  "mpn": "Tapo C320WS",
+  "source_url": "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c320ws/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c320ws/"
+  ],
+  "notes": "Official spec table is sparse (older page): IP66, 256 GB microSD, siren and detection types taken from the official overview text. Person detection not stated, so smart_detection omitted. Cloud storage not mentioned on page, so only microsd listed."
+}

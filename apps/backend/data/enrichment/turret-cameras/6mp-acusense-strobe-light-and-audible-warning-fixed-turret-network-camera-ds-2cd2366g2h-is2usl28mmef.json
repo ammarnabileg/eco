@@ -1,0 +1,88 @@
+{
+  "handle": "6mp-acusense-strobe-light-and-audible-warning-fixed-turret-network-camera-ds-2cd2366g2h-is2usl28mmef",
+  "title_ar": "كاميرا مراقبة تريت 6 ميجا AcuSense بضوء تحذيري وإنذار صوتي Hikvision DS-2CD2366G2H-IS2U/SL",
+  "title_en": "Hikvision DS-2CD2366G2H-IS2U/SL 6 MP AcuSense Strobe & Audio Warning Turret (2.8 mm)",
+  "subtitle_ar": "تردع المتسللين بضوء وامض وإنذار صوتي، مع صوت باتجاهين وأشعة IR حتى 30 متراً",
+  "subtitle_en": "Warns intruders off with a flashing light and siren, plus two-way audio and IR up to 30 m",
+  "description_ar": "كاميرا Hikvision DS-2CD2366G2H-IS2U/SL ليست كاميرا تسجيل فقط، بل كاميرا ردع: عندما تكتشف شخصاً أو سيارة يعبر خطاً أو يدخل منطقة محددة، تشغّل ضوءاً أبيض وامضاً وإنذاراً صوتياً لتنبيه المتسلل قبل أن يقترب. هذا مفيد لمحيط الفلل، والمخازن، ومواقف المحلات في الكويت بعد ساعات العمل.\n\nالدقة 6 ميجابكسل (3200 × 1800) بعدسة ثابتة 2.8 مم وزاوية أفقية 115 درجة، وعدسة بفتحة F1.0 تبقي الصورة ملونة حتى 0.001 لوكس، ثم أشعة تحت حمراء بمدى 30 متراً في الظلام. تقنية WDR بقوة 120 dB تتعامل مع الضوء الخلفي.\n\nتقنية AcuSense تميّز الإنسان والمركبة لتقليل التنبيهات الكاذبة، مع التقاط الوجوه. فيها ميكروفونان وسماعة مدمجة، فيمكنك التحدث مع الزائر أو تحذير شخص من تطبيق Hik-Connect. وتتوفر مداخل ومخارج للصوت والإنذار لربط أجهزة إضافية.\n\nتحتاج PoE بمعيار 802.3at (Class 4) أو محول 12 فولت، لأن الضوء والسماعة يستهلكان طاقة أعلى (حتى 18 واط). التسجيل على NVR أو microSD حتى 512 جيجابايت. الهيكل IP67 ويعمل من -30 إلى 60 درجة مئوية.",
+  "description_en": "The Hikvision DS-2CD2366G2H-IS2U/SL is a deterrence camera as much as a recorder. When it detects a person or vehicle crossing a line or entering a zone, it fires a white strobe light and an audible warning to send the intruder away. It suits villa perimeters, warehouses and shop car parks after hours.\n\nIt records 6 MP (3200 × 1800) through a fixed 2.8 mm F1.0 lens with a 115° horizontal view, keeps colour down to 0.001 lux and uses IR up to 30 m in darkness. 120 dB WDR handles backlight.\n\nAcuSense separates humans and vehicles to cut false alerts, and face capture is supported. Two built-in microphones and a speaker allow two-way talk from Hik-Connect. Audio and alarm I/O are available for extra devices.\n\nIt needs 802.3at (Class 4) PoE or 12 VDC, as the light and speaker draw up to 18 W. Record to an NVR or a microSD card up to 512 GB. IP67, -30 °C to 60 °C.",
+  "highlights_ar": [
+    "ضوء أبيض وامض وإنذار صوتي لردع المتسللين",
+    "صوت باتجاهين: ميكروفونان وسماعة مدمجة",
+    "6 ميجابكسل بعدسة 2.8 مم وزاوية 115°، أشعة IR حتى 30 متراً",
+    "AcuSense لتمييز الإنسان والمركبة مع التقاط الوجوه",
+    "مدخل ومخرج إنذار (1/1) ومداخل صوت",
+    "PoE 802.3at أو 12 فولت، microSD حتى 512 جيجابايت، IP67"
+  ],
+  "highlights_en": [
+    "White strobe light and audible warning",
+    "Two-way audio: two mics and a built-in speaker",
+    "6 MP, 2.8 mm, 115° view, IR up to 30 m",
+    "AcuSense human/vehicle classification, face capture",
+    "1 alarm in / 1 out, audio I/O",
+    "802.3at PoE or 12 VDC, microSD up to 512 GB, IP67"
+  ],
+  "specs": {
+    "resolution_mp": 6,
+    "form_factor": "turret",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "115°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "two_way",
+    "active_deterrence": true,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "متى يشتغل الضوء الوامض والإنذار؟",
+      "answer_ar": "عند حدث ذكي تضبطه أنت، مثل عبور خط أو دخول منطقة من إنسان أو مركبة، ويمكن جدولته لساعات الليل فقط.",
+      "question_en": "When do the strobe and siren trigger?",
+      "answer_en": "On smart events you set, such as a person or vehicle crossing a line or entering a zone, and you can schedule them for night hours only."
+    },
+    {
+      "question_ar": "هل أقدر أتكلم من الجوال عبر الكاميرا؟",
+      "answer_ar": "نعم، فيها ميكروفونان وسماعة مدمجة للصوت باتجاهين عبر تطبيق Hik-Connect.",
+      "question_en": "Can I talk through the camera from my phone?",
+      "answer_en": "Yes. Two built-in mics and a speaker give two-way audio through Hik-Connect."
+    },
+    {
+      "question_ar": "هل يكفي أي سويتش PoE؟",
+      "answer_ar": "تحتاج منفذ PoE بمعيار 802.3at (PoE+) لأن استهلاكها يصل إلى 18 واط، أو محول 12 فولت.",
+      "question_en": "Will any PoE switch do?",
+      "answer_en": "It needs an 802.3at (PoE+) port since it draws up to 18 W, or a 12 VDC adapter."
+    },
+    {
+      "question_ar": "كم مدى الرؤية الليلية؟",
+      "answer_ar": "حتى 30 متراً بالأشعة تحت الحمراء، والصورة عندها بالأبيض والأسود.",
+      "question_en": "What is the night range?",
+      "answer_en": "Up to 30 m with IR, in black and white."
+    }
+  ],
+  "seo_title_ar": "كاميرا 6 ميجا بإنذار وضوء تحذيري DS-2CD2366G2H-IS2U/SL",
+  "seo_title_en": "Hikvision DS-2CD2366G2H-IS2U/SL 6MP Strobe Turret Camera",
+  "seo_description_ar": "كاميرا تريت 6 ميجا من Hikvision بضوء وامض وإنذار صوتي وصوت باتجاهين، تمييز الإنسان والمركبة، أشعة IR حتى 30 م، IP67 وتعمل بكيبل PoE+.",
+  "seo_description_en": "Hikvision DS-2CD2366G2H-IS2U/SL 6MP AcuSense turret with strobe light, audible warning, two-way audio, human/vehicle detection, IR 30 m, IP67, PoE+.",
+  "mpn": "DS-2CD2366G2H-IS2U/SL",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/sm000070207/DS-2CD2366G2H-IS2U_SL_Datasheet_20260713.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000070207/DS-2CD2366G2H-IS2U_SL_Datasheet_20260713.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2366G2H-IS2U/SL datasheet dated 2026-07-13. Store variant 2.8 mm (eF). The sheet does not brand this model DarkFighter, so night_technologies is IR only. No IK rating; vandal_proof omitted. Speaker 105 dB at 10 cm."
+}

@@ -1,0 +1,78 @@
+{
+  "handle": "ac2100-wireless-mu-mimo-vdsladsl-modem-router-archer-vr2100-1",
+  "title_ar": "مودم راوتر VDSL/ADSL واي فاي AC2100 مع MU-MIMO من TP-Link Archer VR2100",
+  "title_en": "TP-Link Archer VR2100 AC2100 Wireless MU-MIMO VDSL/ADSL Modem Router",
+  "subtitle_ar": "مودم وراوتر لخطوط VDSL حتى بروفايل 35b مع واي فاي حتى 1733 ميجابت/ث على 5 GHz",
+  "subtitle_en": "Modem-router for VDSL up to profile 35b with up to 1733 Mbps Wi-Fi on 5 GHz",
+  "description_ar": "Archer VR2100 مودم راوتر من TP-Link لمن يصله الإنترنت عبر خط الهاتف، وهو أعلى من VR400 في الواي فاي ودعم الخطوط. المودم المدمج يدعم VDSL2 حتى بروفايل 35b (Super Vectoring) إضافة إلى ADSL وADSL2+، مع منفذ RJ11 وفاصل Splitter مرفق.\n\nالواي فاي ثنائي النطاق بفئة AC2100: حتى 1733 ميجابت/ث على 5 جيجاهرتز و300 ميجابت/ث على 2.4 جيجاهرتز، عبر 3 هوائيات خارجية ثنائية النطاق وهوائي داخلي إضافي لتردد 5 جيجاهرتز. هذا يناسب البيوت التي فيها أجهزة كثيرة تبث فيديو أو تلعب أونلاين.\n\nفيه 3 منافذ LAN جيجابت ومنفذ جيجابت يعمل LAN أو WAN، فإذا انتقلت إلى الفايبر يعمل كراوتر لاسلكي خلف جهاز الألياف. ومنفذ USB، ووضع راوتر 3G/4G، ودعم VPN بأنواع OpenVPN وPPTP وIPSec حتى 10 أنفاق IPSec، مع رقابة أبوية وشبكة ضيوف وجدار حماية SPI وحماية DoS وIPv6.\n\nفيه أزرار لتشغيل الواي فاي وإطفاء الأضواء، ويعمل بمحول 12 فولت. التشفير المذكور رسمياً حتى WPA2.",
+  "description_en": "The Archer VR2100 is a TP-Link modem router for internet over a phone line, stepping up from the VR400 in both Wi-Fi and line support. Its built-in modem handles VDSL2 up to profile 35b plus ADSL and ADSL2+, with an RJ11 port and included splitter.\n\nDual-band AC2100 Wi-Fi reaches up to 1733 Mbps on 5 GHz and 300 Mbps on 2.4 GHz through three external dual-band antennas and an extra internal 5 GHz antenna, which suits homes with many devices streaming or gaming.\n\nIt has 3 Gigabit LAN ports and one Gigabit LAN/WAN port, so after a move to fiber it can serve as a wireless router behind the ONT. There is also a USB port, a 3G/4G router mode, OpenVPN, PPTP and IPSec VPN (up to 10 IPSec tunnels), parental controls, guest networks, SPI firewall, DoS protection and IPv6.\n\nButtons switch Wi-Fi and LEDs on or off, and it runs from a 12 V adapter. Official security support is listed up to WPA2.",
+  "highlights_ar": [
+    "مودم VDSL2 حتى بروفايل 35b وADSL2+ مع Splitter مرفق",
+    "واي فاي AC2100: حتى 1733 ميجابت/ث على 5 GHz و300 ميجابت/ث على 2.4 GHz",
+    "3 هوائيات خارجية وهوائي داخلي إضافي لتردد 5 GHz",
+    "3 منافذ LAN جيجابت ومنفذ جيجابت LAN/WAN",
+    "منفذ USB ووضع راوتر 3G/4G",
+    "VPN بأنواع OpenVPN وPPTP وIPSec حتى 10 أنفاق"
+  ],
+  "highlights_en": [
+    "VDSL2 up to profile 35b and ADSL2+ modem, splitter included",
+    "AC2100 Wi-Fi: up to 1733 Mbps on 5 GHz and 300 Mbps on 2.4 GHz",
+    "3 external antennas plus an internal 5 GHz antenna",
+    "3 Gigabit LAN plus 1 Gigabit LAN/WAN port",
+    "USB port and 3G/4G router mode",
+    "OpenVPN, PPTP and IPSec VPN (up to 10 tunnels)"
+  ],
+  "specs": {
+    "wifi_standard": "wifi5",
+    "speed_class": "AC2100",
+    "bands": "dual",
+    "max_speed_mbps": 2033,
+    "internet_connection": [
+      "dsl",
+      "fiber"
+    ],
+    "wan_speed": "1g",
+    "mounting": "desktop",
+    "gaming": false,
+    "poe_powered": false,
+    "vpn": true,
+    "usb_ports": "1× USB"
+  },
+  "faq": [
+    {
+      "question_ar": "ما الفرق بينه وبين Archer VR400؟",
+      "answer_ar": "VR2100 يعطي حتى 1733 ميجابت/ث على 5 GHz مقابل 867 في VR400، ويدعم VDSL حتى بروفايل 35b بدلاً من 17a.",
+      "question_en": "How is it different from the Archer VR400?",
+      "answer_en": "The VR2100 reaches up to 1733 Mbps on 5 GHz versus 867 on the VR400, and supports VDSL up to profile 35b instead of 17a."
+    },
+    {
+      "question_ar": "هل يعمل مع الفايبر؟",
+      "answer_ar": "نعم، عبر منفذ LAN/WAN الجيجابت يعمل كراوتر لاسلكي موصول بجهاز الفايبر.",
+      "question_en": "Does it work with fiber?",
+      "answer_en": "Yes. Through its Gigabit LAN/WAN port it works as a wireless router connected to the fiber ONT."
+    },
+    {
+      "question_ar": "هل يدعم شريحة 4G؟",
+      "answer_ar": "لا يوجد مكان لشريحة SIM. المواصفات تذكر وضع راوتر 3G/4G، ويُنصح بمراجعة قائمة التوافق لدى TP-Link قبل شراء دونجل USB.",
+      "question_en": "Does it take a 4G SIM?",
+      "answer_en": "There is no SIM slot. The specs list a 3G/4G router mode; check TP-Link's compatibility list before buying a USB dongle."
+    },
+    {
+      "question_ar": "هل يدعم WPA3؟",
+      "answer_ar": "المواصفات الرسمية تذكر التشفير حتى WPA2، ولا تذكر WPA3.",
+      "question_en": "Does it support WPA3?",
+      "answer_en": "The official specs list encryption up to WPA2; WPA3 is not mentioned."
+    }
+  ],
+  "seo_title_ar": "مودم راوتر TP-Link Archer VR2100 VDSL AC2100",
+  "seo_title_en": "TP-Link Archer VR2100 AC2100 VDSL/ADSL Modem Router",
+  "seo_description_ar": "مودم راوتر TP-Link Archer VR2100 لخطوط VDSL حتى 35b وADSL، واي فاي AC2100 حتى 1733 ميجابت/ث، منافذ جيجابت مع LAN/WAN، USB، ودعم VPN.",
+  "seo_description_en": "TP-Link Archer VR2100 modem router: VDSL up to 35b and ADSL, AC2100 Wi-Fi up to 1733 Mbps on 5 GHz, Gigabit LAN/WAN, USB and VPN support.",
+  "mpn": "Archer VR2100",
+  "source_url": "https://www.tp-link.com/ae/home-networking/dsl-modem-router/archer-vr2100/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/dsl-modem-router/archer-vr2100/",
+    "https://www.tp-link.com/ae/home-networking/dsl-modem-router/archer-vr2100/#specifications"
+  ],
+  "notes": "Specs from the TP-Link UAE page. max_speed_mbps = 1733 + 300 = 2033 (marketed AC2100). Ports: 3× Gigabit LAN + 1× Gigabit LAN/WAN + RJ11; lan_ports omitted because the 4th port is shared. USB version not stated on the page, so usb_ports='1× USB'. 3G/4G mode listed under operating modes; '4g' not set in internet_connection because there is no built-in modem/SIM. Security listed up to WPA2. Store handle ends in '-1' (duplicate listing). Hardware version not stated."
+}

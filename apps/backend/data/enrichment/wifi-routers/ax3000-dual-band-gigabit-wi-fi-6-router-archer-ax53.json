@@ -1,0 +1,80 @@
+{
+  "handle": "ax3000-dual-band-gigabit-wi-fi-6-router-archer-ax53",
+  "title_ar": "راوتر واي فاي 6 ثنائي النطاق AX3000 بمنافذ جيجابت من TP-Link Archer AX53",
+  "title_en": "TP-Link Archer AX53 AX3000 Dual-Band Gigabit Wi-Fi 6 Router",
+  "subtitle_ar": "واي فاي 6 حتى 3 جيجابت/ث بقنوات 160 MHz مع حماية HomeShield ودعم EasyMesh",
+  "subtitle_en": "Wi-Fi 6 up to 3 Gbps with 160 MHz channels, HomeShield security and EasyMesh",
+  "description_ar": "Archer AX53 راوتر واي فاي 6 من TP-Link بفئة AX3000: حتى 2402 ميجابت/ث على 5 جيجاهرتز بفضل قنوات 160 ميجاهرتز، و574 ميجابت/ث على 2.4 جيجاهرتز. القناة العريضة تعني سرعة أعلى بكثير للجوالات واللابتوبات الحديثة الداعمة لـ 160 MHz مقارنة براوترات AX1800.\n\nيناسب الشقق والبيوت المتوسطة (تصنفه TP-Link لبيوت من 2 إلى 3 غرف نوم). أربعة هوائيات خارجية مع Beamforming ومضخمات High-Power FEM تقوي الإشارة، وOFDMA تخدم أجهزة كثيرة معاً، ودعم DFS يتيح قنوات إضافية أقل ازدحاماً في العمارات. منفذ WAN جيجابت و4 منافذ LAN جيجابت.\n\nيأتي بحزمة HomeShield من TP-Link: حماية أجهزة المنزل الذكي، وحجب المواقع الضارة، ومنع الاختراق، ورقابة أبوية مفصلة بملفات لكل فرد وأوقات للنوم وتقارير. ويدعم VPN كخادم وعميل (OpenVPN وPPTP وWireGuard)، ويتوسع بشبكة ميش عبر EasyMesh.\n\nالإعداد من تطبيق Tether أو صفحة الويب، ويعمل كراوتر أو نقطة وصول، مع IPTV وIPv6 وتشفير WPA3. يعمل بمحول 12 فولت.",
+  "description_en": "The Archer AX53 is a TP-Link Wi-Fi 6 router in the AX3000 class: up to 2402 Mbps on 5 GHz using 160 MHz channels, plus 574 Mbps on 2.4 GHz. The wide channel gives modern 160 MHz phones and laptops much more speed than an AX1800 router can.\n\nIt suits apartments and mid-size homes (TP-Link rates it for 2-3 bedroom houses). Four external antennas with beamforming and high-power FEMs strengthen the signal, OFDMA serves many devices at once, and DFS opens extra, less crowded channels in busy buildings. There is a Gigabit WAN port and four Gigabit LAN ports.\n\nTP-Link HomeShield adds IoT protection, a malicious-site blocker, intrusion prevention and detailed parental controls with per-person profiles, bedtime and reports. VPN works as server and client (OpenVPN, PPTP, WireGuard), and EasyMesh lets you extend coverage with a mesh.\n\nSet it up in the Tether app or web interface, as a router or access point, with IPTV, IPv6 and WPA3. Powered by a 12 V adapter.",
+  "highlights_ar": [
+    "واي فاي 6 AX3000: حتى 2402 ميجابت/ث على 5 GHz بقنوات 160 MHz",
+    "4 هوائيات مع Beamforming ومضخمات High-Power FEM",
+    "منفذ WAN جيجابت و4 منافذ LAN جيجابت",
+    "حماية HomeShield ورقابة أبوية مفصلة",
+    "خادم وعميل VPN بما فيه WireGuard",
+    "متوافق مع EasyMesh لتوسيع الشبكة"
+  ],
+  "highlights_en": [
+    "AX3000 Wi-Fi 6: up to 2402 Mbps on 5 GHz with 160 MHz channels",
+    "4 antennas with beamforming and high-power FEMs",
+    "Gigabit WAN plus 4 Gigabit LAN ports",
+    "HomeShield security and detailed parental controls",
+    "VPN server and client, including WireGuard",
+    "EasyMesh-compatible for mesh expansion"
+  ],
+  "specs": {
+    "wifi_standard": "wifi6",
+    "speed_class": "AX3000",
+    "bands": "dual",
+    "max_speed_mbps": 2976,
+    "internet_connection": [
+      "fiber"
+    ],
+    "wan_speed": "1g",
+    "lan_ports": 4,
+    "mesh": [
+      "easymesh"
+    ],
+    "mounting": "desktop",
+    "gaming": false,
+    "poe_powered": false,
+    "vpn": true
+  },
+  "faq": [
+    {
+      "question_ar": "ما الفرق بينه وبين Archer AX55؟",
+      "answer_ar": "لهما نفس سرعة AX3000، لكن AX55 يضيف منفذ USB 3.0 ودعم OneMesh وتجميع منفذين LAN، وتصنفه TP-Link لبيوت من 3 غرف نوم.",
+      "question_en": "How does it differ from the Archer AX55?",
+      "answer_en": "Both are AX3000, but the AX55 adds a USB 3.0 port, OneMesh and LAN link aggregation, and TP-Link rates it for 3-bedroom homes."
+    },
+    {
+      "question_ar": "هل يعمل مع الفايبر؟",
+      "answer_ar": "نعم، يوصل منفذ WAN الجيجابت بجهاز الفايبر ويدعم PPPoE وDynamic IP وStatic IP وPPTP وL2TP.",
+      "question_en": "Does it work with fiber?",
+      "answer_en": "Yes. The Gigabit WAN port connects to your ONT and supports PPPoE, Dynamic IP, Static IP, PPTP and L2TP."
+    },
+    {
+      "question_ar": "هل يدعم OneMesh؟",
+      "answer_ar": "المواصفات الرسمية تذكر EasyMesh فقط لهذا الموديل.",
+      "question_en": "Does it support OneMesh?",
+      "answer_en": "The official specs list EasyMesh only for this model."
+    },
+    {
+      "question_ar": "هل فيه منفذ USB؟",
+      "answer_ar": "لا، المواصفات الرسمية لا تذكر منفذ USB في Archer AX53. إذا كنت تحتاجه فـ Archer AX55 فيه منفذ USB 3.0.",
+      "question_en": "Does it have a USB port?",
+      "answer_en": "No, the official specs list no USB port on the Archer AX53. If you need one, the Archer AX55 has USB 3.0."
+    }
+  ],
+  "seo_title_ar": "راوتر TP-Link Archer AX53 واي فاي 6 AX3000",
+  "seo_title_en": "TP-Link Archer AX53 AX3000 Wi-Fi 6 Router",
+  "seo_description_ar": "راوتر TP-Link Archer AX53 واي فاي 6 AX3000 بقنوات 160 MHz، 4 هوائيات، منافذ جيجابت، حماية HomeShield، دعم VPN وWireGuard وEasyMesh وWPA3.",
+  "seo_description_en": "TP-Link Archer AX53 AX3000 Wi-Fi 6 router: 160 MHz channels, 4 antennas, Gigabit ports, HomeShield, VPN with WireGuard, EasyMesh and WPA3.",
+  "mpn": "Archer AX53",
+  "source_url": "https://www.tp-link.com/ae/home-networking/wifi-router/archer-ax53/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/wifi-router/archer-ax53/",
+    "https://www.tp-link.com/ae/home-networking/wifi-router/archer-ax53/#specifications"
+  ],
+  "notes": "Specs from the TP-Link UAE page. max_speed_mbps = 2402 + 574 = 2976 (marketed AX3000). Coverage only '2-3 Bedroom Houses', capacity 'High', so coverage_sqm and max_devices omitted. Spec notes WireGuard VPN client is 'Only V2 Support'; hardware version of store stock unknown. No OneMesh or USB listed."
+}

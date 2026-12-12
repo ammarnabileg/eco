@@ -1,0 +1,94 @@
+{
+  "handle": "tapo-indooroutdoor-wi-fi-home-security-camera-tapo-c120",
+  "title_ar": "كاميرا مراقبة واي فاي داخلية وخارجية 2K برؤية ليلية ملونة IP66 من Tapo C120",
+  "title_en": "Tapo C120 2K QHD Indoor/Outdoor Wi-Fi Security Camera, IP66",
+  "subtitle_ar": "كاميرا صغيرة مقاومة للماء والغبار IP66 برؤية ليلية ملونة وكشافين مدمجين",
+  "subtitle_en": "A compact IP66 camera with colour night vision and built-in spotlights, inside or out",
+  "description_ar": "Tapo C120 كاميرا ثابتة صغيرة من TP-Link تعمل داخل البيت وخارجه، بهيكل مقاوم للماء والغبار بتصنيف IP66. تناسب مدخل البيت أو الحوش أو الباب الخلفي أو الممر، كما تصلح لغرفة الجلوس أو غرفة الطفل.\n\nتسجل بدقة 2K QHD (2560 × 1440 بكسل، 4 ميجا) بعدسة واسعة زاويتها الأفقية 103 درجات وتكبير رقمي حتى 12 مرة. مستشعر Starlight مع كشافين مدمجين يتيحان رؤية ليلية ملونة، وعند الحاجة تعمل الأشعة تحت الحمراء حتى 9 أمتار، مع وضع IR غير مرئي مناسب للغرف الداخلية.\n\nالذكاء الاصطناعي يميز الإنسان والمركبة والحيوان الأليف وعبور الخط، ويتعرف على بكاء الطفل ونباح الكلب ومواء القطة وكسر الزجاج. فيها صوت باتجاهين وصفارة 96 ديسيبل لتنبيه المتطفل.\n\nتحتاج مقبس كهرباء: تأتي مع محول USB وكيبل Type-C طوله 3 أمتار وقطعة معدنية ولاصق 3M وبراغي للتركيب. حرارة التشغيل من -20 إلى 45 درجة مئوية، فيُفضل تركيبها في مكان مظلل في صيف الكويت. تتصل بواي فاي 2.4 جيجاهرتز وتسجل على microSD حتى 512 جيجابايت أو سحابة Tapo Care باشتراك.",
+  "description_en": "The Tapo C120 is a small fixed camera from TP-Link that works indoors and outdoors, with an IP66 water and dust rating. Use it at the front door, yard, back entrance or corridor, or inside a living room or nursery.\n\nIt records 2K QHD (2560 × 1440, 4MP) through a wide lens with a 103° horizontal view and up to 12x digital zoom. A Starlight sensor and two built-in spotlights give colour night vision, and IR reaches 9 m when needed, with an invisible-IR mode for indoor rooms.\n\nAI detection recognizes people, vehicles, pets and line-crossing, plus a baby crying, barks, meows and breaking glass. Two-way audio and a 96 dB siren let you speak to or scare off visitors.\n\nIt needs mains power: a USB adapter, 3 m Type-C cable, metal plate, 3M adhesive and screws are included. Operating temperature is -20 to 45 °C, so a shaded spot is best in a Kuwaiti summer. It uses 2.4 GHz Wi-Fi and records to microSD up to 512 GB or Tapo Care cloud (subscription).",
+  "highlights_ar": [
+    "مقاومة للماء والغبار IP66 للاستخدام الداخلي والخارجي",
+    "دقة 2K QHD بـ 4 ميجا وزاوية أفقية 103°",
+    "رؤية ليلية ملونة بمستشعر Starlight وكشافين مدمجين",
+    "كشف الإنسان والمركبة والحيوان وعبور الخط وبكاء الطفل",
+    "صوت باتجاهين وصفارة 96 ديسيبل",
+    "microSD حتى 512 جيجا وكيبل Type-C بطول 3 أمتار"
+  ],
+  "highlights_en": [
+    "IP66 water and dust resistance for indoor or outdoor use",
+    "2K QHD 4MP with a 103° horizontal view",
+    "Colour night vision with Starlight sensor and dual spotlights",
+    "Detects people, vehicles, pets, line-crossing and baby crying",
+    "Two-way audio and 96 dB siren",
+    "microSD up to 512 GB; 3 m Type-C power cable included"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "video_resolution": "2560×1440 (2K QHD)",
+    "pan_tilt": false,
+    "dual_lens": false,
+    "placement": "both",
+    "power_source": [
+      "plug"
+    ],
+    "connectivity": [
+      "wifi_2_4"
+    ],
+    "night_vision": [
+      "ir",
+      "color"
+    ],
+    "night_range_m": 9,
+    "smart_detection": [
+      "person",
+      "vehicle",
+      "pet",
+      "baby_cry"
+    ],
+    "two_way_audio": true,
+    "siren": true,
+    "storage_options": [
+      "microsd",
+      "cloud"
+    ],
+    "max_microsd_gb": 512,
+    "protection": "IP66"
+  },
+  "faq": [
+    {
+      "question_ar": "هل تتحمل حر الكويت؟",
+      "answer_ar": "حرارة التشغيل الرسمية من -20 إلى 45 درجة مئوية، لذلك يُنصح بتركيبها في مكان مظلل بعيداً عن الشمس المباشرة في الصيف.",
+      "question_en": "Can it handle Kuwait's heat?",
+      "answer_en": "Its official operating range is -20 to 45 °C, so mount it in shade, away from direct summer sun."
+    },
+    {
+      "question_ar": "هل تعمل بالبطارية؟",
+      "answer_ar": "لا، تحتاج كهرباء عبر محول USB وكيبل Type-C بطول 3 أمتار مرفقين.",
+      "question_en": "Is it battery powered?",
+      "answer_en": "No. It runs from the included USB adapter and 3 m Type-C cable."
+    },
+    {
+      "question_ar": "هل الرؤية الليلية ملونة؟",
+      "answer_ar": "نعم، بفضل مستشعر Starlight والكشافين المدمجين، ويمكن التحويل إلى الأشعة تحت الحمراء بمدى 9 أمتار.",
+      "question_en": "Is night vision in colour?",
+      "answer_en": "Yes, using the Starlight sensor and built-in spotlights. You can switch to infrared, which reaches 9 m."
+    },
+    {
+      "question_ar": "هل تتحرك يميناً ويساراً؟",
+      "answer_ar": "لا، هي كاميرا ثابتة بزاوية أفقية 103 درجات. للدوران 360° اختر موديلاً متحركاً مثل Tapo C225 للداخل.",
+      "question_en": "Does it pan and tilt?",
+      "answer_en": "No, it is a fixed camera with a 103° horizontal view. For 360° pan indoors, consider a pan/tilt model such as the Tapo C225."
+    }
+  ],
+  "seo_title_ar": "كاميرا Tapo C120 داخلية وخارجية 2K برؤية ملونة IP66",
+  "seo_title_en": "Tapo C120 2K Indoor/Outdoor Wi-Fi Camera IP66",
+  "seo_description_ar": "كاميرا Tapo C120 بدقة 2K 4 ميجا للداخل والخارج، مقاومة IP66، رؤية ليلية ملونة بكشافين، كشف ذكي للإنسان والمركبة، صوت باتجاهين، وmicroSD حتى 512 جيجا.",
+  "seo_description_en": "Tapo C120 2K 4MP indoor/outdoor Wi-Fi camera: IP66, colour night vision with spotlights, AI person and vehicle alerts, two-way audio, microSD up to 512 GB.",
+  "mpn": "Tapo C120",
+  "source_url": "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c120/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c120/",
+    "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c120/#specifications"
+  ],
+  "notes": "Specs from the TP-Link UAE spec table. night_range_m=9 is the IR range (850/940 nm, 30 ft each); the overview claims colour night vision 'up to 98 ft', which is not in the spec table and was not used as a number. IP66 from overview. Operating temp -20 to 45 °C. Spec has no mounting-options row; mounting accessories taken from package contents. Hardware version not stated."
+}

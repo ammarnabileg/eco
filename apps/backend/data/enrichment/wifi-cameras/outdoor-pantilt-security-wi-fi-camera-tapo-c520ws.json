@@ -1,0 +1,87 @@
+{
+  "handle": "outdoor-pantilt-security-wi-fi-camera-tapo-c520ws",
+  "title_ar": "كاميرا خارجية تدور 2K QHD 4 ميجا ملونة ليلاً Tapo C520WS",
+  "title_en": "Tapo C520WS 2K QHD 4MP Outdoor Pan/Tilt Wi-Fi Camera",
+  "subtitle_ar": "دقة 4 ميجا تدور 360° برؤية ليلية ملونة وصفارة ومنفذ شبكة",
+  "subtitle_en": "4MP, 360° pan, full-colour night vision, siren and an Ethernet port",
+  "description_ar": "كاميرا Tapo C520WS كاميرا خارجية تدور بدقة 2K QHD 4 ميجابكسل (2560 × 1440)، بعدسة 3.2 مم وفتحة F1.6 ومستشعر Starlight. تدور أفقياً 360 درجة وعمودياً حتى 140.7 درجة، فتغطي حوش الفيلا أو الكراج أو واجهة المحل بكاميرا واحدة، مع تتبع الحركة ودورية تلقائية وزووم رقمي 12x.\n\nفي الليل تعمل الأشعة تحت الحمراء حتى 29.9 متر، أو تعطي صورة ملونة بالكشافين المدمجين. الكشف الذكي يشمل الشخص والحيوان والمركبة وعبور الخط والعبث بالكاميرا، وعند الحركة تطلق صفارة 93 ديسيبل وضوءاً، مع صوت ثنائي للتحدث مع الزائر.\n\nتصنيف IP66 ونطاق تشغيل من -30 إلى 60 درجة مئوية يناسب حر الكويت وغبارها. تتصل بالواي فاي 6 على 2.4 جيجاهرتز أو بكيبل شبكة 10/100، وتعمل بمحول 9 فولت.\n\nالتخزين على بطاقة microSD حتى 512 جيجابايت أو Tapo Care، وتدعم RTSP وONVIF لربطها بجهاز تسجيل. تُثبت على الجدار أو السقف أو العمود (حلقات العمود تباع منفصلة).",
+  "description_en": "The Tapo C520WS is a 2K QHD 4MP (2560 × 1440) outdoor pan/tilt camera with a 3.2 mm F1.6 lens and starlight sensor. It pans 360° and tilts up to 140.7°, so one camera covers a villa yard, garage or shopfront, with motion tracking, auto patrol and 12x digital zoom.\n\nAt night IR reaches 29.9 m, or the two spotlights give full-colour video. AI detects people, pets, vehicles, line crossing and tampering, and can trigger a 93 dB siren and light, with two-way audio to talk to visitors.\n\nIP66 and -30 °C to 60 °C suit Kuwait's heat and dust. It connects by Wi-Fi 6 on 2.4 GHz or a 10/100 Ethernet port and runs from a 9 V adapter.\n\nRecord to microSD up to 512 GB or Tapo Care; RTSP and ONVIF allow use with an NVR. Mount on a wall, ceiling or pole (pole loops sold separately).",
+  "highlights_ar": [
+    "2K QHD 4 ميجابكسل وفتحة F1.6",
+    "دوران 360° أفقياً وحتى 140.7° عمودياً",
+    "رؤية ليلية ملونة وIR حتى 29.9 متر",
+    "كشف الشخص والحيوان والمركبة مع صفارة 93 ديسيبل",
+    "IP66 وواي فاي 6 أو كيبل شبكة",
+    "microSD حتى 512 جيجابايت وONVIF"
+  ],
+  "highlights_en": [
+    "2K QHD 4MP, F1.6",
+    "360° pan, up to 140.7° tilt",
+    "Full-colour night vision, IR to 29.9 m",
+    "Person/pet/vehicle detection, 93 dB siren",
+    "IP66, Wi-Fi 6 or Ethernet",
+    "microSD up to 512 GB, ONVIF"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "video_resolution": "2560 × 1440",
+    "pan_tilt": true,
+    "dual_lens": false,
+    "placement": "outdoor",
+    "power_source": [
+      "plug"
+    ],
+    "connectivity": [
+      "wifi_2_4",
+      "ethernet"
+    ],
+    "night_vision": [
+      "ir",
+      "color"
+    ],
+    "night_range_m": 29.9,
+    "smart_detection": [
+      "person",
+      "vehicle",
+      "pet"
+    ],
+    "two_way_audio": true,
+    "siren": true,
+    "storage_options": [
+      "microsd",
+      "cloud"
+    ],
+    "max_microsd_gb": 512,
+    "protection": "IP66"
+  },
+  "faq": [
+    {
+      "question_ar": "هل تعمل بكيبل شبكة؟",
+      "answer_ar": "نعم، فيها منفذ شبكة 10/100 إضافة إلى الواي فاي. الكهرباء من محول 9 فولت.",
+      "question_en": "Can I use a network cable?",
+      "answer_en": "Yes, it has a 10/100 Ethernet port besides Wi-Fi; power is a 9 V adapter."
+    },
+    {
+      "question_ar": "هل تتحمل حر الصيف؟",
+      "answer_ar": "تعمل حتى 60 درجة مئوية ومصنفة IP66.",
+      "question_en": "Can it handle summer heat?",
+      "answer_en": "It operates up to 60 °C and is IP66 rated."
+    },
+    {
+      "question_ar": "هل الرؤية الليلية ملونة؟",
+      "answer_ar": "نعم بالكشافين المدمجين، أو بالأبيض والأسود بالأشعة تحت الحمراء حتى 29.9 متر.",
+      "question_en": "Is night vision in colour?",
+      "answer_en": "Yes with the two spotlights, or black-and-white IR up to 29.9 m."
+    }
+  ],
+  "seo_title_ar": "كاميرا خارجية تدور 4 ميجا Tapo C520WS",
+  "seo_title_en": "Tapo C520WS 2K 4MP Outdoor Pan/Tilt Camera",
+  "seo_description_ar": "كاميرا Tapo C520WS خارجية تدور 360° بدقة 2K 4 ميجا، رؤية ليلية ملونة و30 متراً، صفارة وكشف الأشخاص والسيارات، IP66 وكيبل شبكة.",
+  "seo_description_en": "Tapo C520WS outdoor 2K 4MP pan/tilt camera: 360° pan, colour night vision, 30 m IR, person and vehicle detection, siren, IP66 and Ethernet.",
+  "mpn": "Tapo C520WS",
+  "source_url": "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c520ws/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c520ws/"
+  ],
+  "notes": ""
+}

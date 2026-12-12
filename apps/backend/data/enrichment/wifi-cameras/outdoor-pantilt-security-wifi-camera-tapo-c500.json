@@ -1,0 +1,84 @@
+{
+  "handle": "outdoor-pantilt-security-wifi-camera-tapo-c500",
+  "title_ar": "كاميرا خارجية تدور 1080p واي فاي Tapo C500",
+  "title_en": "Tapo C500 1080p Outdoor Pan/Tilt Wi-Fi Camera",
+  "subtitle_ar": "كاميرا خارجية اقتصادية تدور 360° مع رؤية ليلية حتى 30 متراً وصفارة",
+  "subtitle_en": "Budget outdoor 360° pan/tilt camera with 30 m night vision and a siren",
+  "description_ar": "كاميرا Tapo C500 كاميرا خارجية تدور بدقة Full HD 1080p بـ30 إطاراً، بعدسة 3.89 مم بزاوية أفقية 73.5 درجة. تدور أفقياً 360 درجة وعمودياً حتى 132 درجة، فتغطي الساحة الأمامية أو الحوش أو مدخل المحل، مع تتبع الحركة والدورية ووضع الخصوصية.\n\nخيار مناسب لمن يريد كاميرا خارجية متحركة بسعر معقول. تصنيف IP65 ونطاق تشغيل من -30 إلى 60 درجة مئوية يتحمل صيف الكويت. في الليل تعمل الأشعة تحت الحمراء حتى 29.9 متر، مع خيار الرؤية الليلية الملونة.\n\nتكشف الحركة والأشخاص والعبث بالكاميرا، مع مناطق نشاط مخصصة وصفارة 90 ديسيبل وصوت ثنائي مع إلغاء الضوضاء.\n\nتتصل بالواي فاي 2.4 جيجاهرتز فقط (بدون منفذ شبكة)، وتعمل بمحول 9 فولت. التخزين على microSD حتى 512 جيجابايت أو Tapo Care، وتدعم RTSP وONVIF. تُثبت على الجدار أو السقف أو العمود.",
+  "description_en": "The Tapo C500 is a Full HD 1080p outdoor pan/tilt camera at 30 fps with a 3.89 mm lens (73.5° horizontal). It pans 360° and tilts up to 132° to cover a front yard, courtyard or shop entrance, with motion tracking, patrol and privacy mode.\n\nIt is a sensible pick for anyone who wants a moving outdoor camera at a modest price. IP65 and -30 °C to 60 °C handle Kuwait's summer. IR night vision reaches 29.9 m, with a colour night vision option.\n\nIt detects motion, people and tampering, with custom activity zones, a 90 dB siren and two-way audio with noise cancellation.\n\nIt connects over 2.4 GHz Wi-Fi only (no Ethernet port) and runs from a 9 V adapter. Record to microSD up to 512 GB or Tapo Care, with RTSP and ONVIF support. Mount on a wall, ceiling or pole.",
+  "highlights_ar": [
+    "Full HD 1080p بـ30 إطاراً",
+    "دوران 360° أفقياً وحتى 132° عمودياً",
+    "رؤية ليلية IR حتى 29.9 متر وخيار ملون",
+    "كشف الأشخاص وصفارة 90 ديسيبل",
+    "IP65 من -30 إلى 60 درجة",
+    "microSD حتى 512 جيجابايت وONVIF"
+  ],
+  "highlights_en": [
+    "Full HD 1080p at 30 fps",
+    "360° pan, up to 132° tilt",
+    "IR up to 29.9 m plus colour mode",
+    "Person detection, 90 dB siren",
+    "IP65, -30 °C to 60 °C",
+    "microSD up to 512 GB, ONVIF"
+  ],
+  "specs": {
+    "resolution_mp": 2,
+    "video_resolution": "1920 × 1080",
+    "pan_tilt": true,
+    "dual_lens": false,
+    "placement": "outdoor",
+    "power_source": [
+      "plug"
+    ],
+    "connectivity": [
+      "wifi_2_4"
+    ],
+    "night_vision": [
+      "ir",
+      "color"
+    ],
+    "night_range_m": 29.9,
+    "smart_detection": [
+      "person"
+    ],
+    "two_way_audio": true,
+    "siren": true,
+    "storage_options": [
+      "microsd",
+      "cloud"
+    ],
+    "max_microsd_gb": 512,
+    "protection": "IP65"
+  },
+  "faq": [
+    {
+      "question_ar": "هل فيها منفذ شبكة؟",
+      "answer_ar": "لا، تتصل بالواي فاي 2.4 جيجاهرتز فقط.",
+      "question_en": "Does it have an Ethernet port?",
+      "answer_en": "No, it connects over 2.4 GHz Wi-Fi only."
+    },
+    {
+      "question_ar": "ما الفرق بينها وبين C520WS؟",
+      "answer_ar": "C500 بدقة 1080p وواي فاي فقط، بينما C520WS بدقة 4 ميجا ومنفذ شبكة.",
+      "question_en": "How is it different from the C520WS?",
+      "answer_en": "The C500 is 1080p and Wi-Fi only; the C520WS is 4MP and adds an Ethernet port."
+    },
+    {
+      "question_ar": "كم مدى الرؤية الليلية؟",
+      "answer_ar": "حتى 29.9 متر بالأشعة تحت الحمراء.",
+      "question_en": "How far can it see at night?",
+      "answer_en": "Up to 29.9 m with infrared."
+    }
+  ],
+  "seo_title_ar": "كاميرا خارجية تدور 1080p Tapo C500",
+  "seo_title_en": "Tapo C500 1080p Outdoor Pan/Tilt Wi-Fi Camera",
+  "seo_description_ar": "كاميرا Tapo C500 خارجية تدور 360° بدقة 1080p، رؤية ليلية 30 متراً وملونة، كشف الأشخاص وصفارة 90 ديسيبل، IP65 وmicroSD حتى 512 جيجا.",
+  "seo_description_en": "Tapo C500 1080p outdoor pan/tilt Wi-Fi camera: 360° pan, 30 m night vision, person detection, 90 dB siren, IP65 and microSD up to 512 GB.",
+  "mpn": "Tapo C500",
+  "source_url": "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c500/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c500/"
+  ],
+  "notes": ""
+}

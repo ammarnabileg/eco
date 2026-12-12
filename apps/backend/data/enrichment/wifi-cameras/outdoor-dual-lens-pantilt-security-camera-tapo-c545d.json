@@ -1,0 +1,93 @@
+{
+  "handle": "outdoor-dual-lens-pantilt-security-camera-tapo-c545d",
+  "title_ar": "كاميرا خارجية بعدستين تدور 2K مع منفذ شبكة Tapo C545D",
+  "title_en": "Tapo C545D 2K Outdoor Dual-Lens Pan/Tilt Security Camera",
+  "subtitle_ar": "عدسة واسعة 137° وعدسة متحركة تتبع الحركة، IP66 ورؤية ليلية حتى 30 متراً",
+  "subtitle_en": "137° wide lens plus a tracking pan/tilt lens, IP66 and night vision up to 30 m",
+  "description_ar": "كاميرا Tapo C545D كاميرا خارجية بعدستين، كل منهما بدقة 2K 3 ميجابكسل (2304 × 1296). العدسة الواسعة 2.53 مم تغطي زاوية أفقية 137.6 درجة لرؤية الحوش أو الساحة بالكامل، والعدسة 6 مم على رأس متحرك تتجه تلقائياً نحو الحركة وتتبعها. ويمكنك الضغط على أي نقطة في الصورة الواسعة لتتوجه إليها العدسة المتحركة.\n\nمصممة لخارج الفلل والبيوت والمستودعات في الكويت: تصنيف IP66 ونطاق تشغيل من -30 إلى 60 درجة مئوية. في الليل تعمل الأشعة تحت الحمراء حتى 29.9 متر، أو صورة ملونة بالكشافات، أو وضع ذكي يبدّل تلقائياً عند اكتشاف حركة.\n\nتكشف الشخص والحيوان والمركبة وعبور الخط والعبث بالكاميرا مجاناً بدون اشتراك. صفارة 99 ديسيبل وصوت ثنائي.\n\nتتصل بالواي فاي 6 على 2.4 جيجاهرتز أو بكيبل شبكة، وتعمل بمحول 12 فولت مع كيبل 3 أمتار. التخزين على microSD حتى 512 جيجابايت أو Tapo Care، وتدعم RTSP وONVIF. تُثبت على الجدار أو تحت الشرفة أو على عمود.",
+  "description_en": "The Tapo C545D is an outdoor camera with two 2K 3MP (2304 × 1296) lenses. The 2.53 mm wide lens covers 137.6° horizontally to show an entire yard, while a 6 mm lens on a moving head turns automatically toward motion and follows it. You can also tap any point in the wide view to aim the moving lens there.\n\nIt is built for villa, house and warehouse exteriors: IP66 rated and -30 °C to 60 °C. At night, IR reaches 29.9 m, spotlights give colour video, or a smart mode switches automatically when motion appears.\n\nPerson, pet, vehicle, line-crossing and tamper detection are free with no subscription. A 99 dB siren and two-way audio are built in.\n\nConnect by Wi-Fi 6 on 2.4 GHz or Ethernet; power is a 12 V adapter with a 3 m cord. Record to microSD up to 512 GB or Tapo Care, with RTSP and ONVIF support. Mount on a wall, eave or pole.",
+  "highlights_ar": [
+    "عدستان 2K: واسعة 137.6° ومتحركة 6 مم",
+    "تتبع ذكي متزامن للحركة",
+    "خارجية IP66 من -30 إلى 60 درجة",
+    "رؤية ليلية IR حتى 29.9 متر أو ملونة",
+    "واي فاي 6 أو كيبل شبكة",
+    "صفارة 99 ديسيبل وmicroSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "Two 2K lenses: 137.6° wide + 6 mm moving",
+    "Synchronized smart tracking",
+    "Outdoor IP66, -30 °C to 60 °C",
+    "IR up to 29.9 m or colour night vision",
+    "Wi-Fi 6 or Ethernet",
+    "99 dB siren, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 3,
+    "video_resolution": "2 × 2304 × 1296",
+    "pan_tilt": true,
+    "dual_lens": true,
+    "placement": "outdoor",
+    "power_source": [
+      "plug"
+    ],
+    "connectivity": [
+      "wifi_2_4",
+      "ethernet"
+    ],
+    "night_vision": [
+      "ir",
+      "color"
+    ],
+    "night_range_m": 29.9,
+    "smart_detection": [
+      "person",
+      "vehicle",
+      "pet"
+    ],
+    "two_way_audio": true,
+    "siren": true,
+    "storage_options": [
+      "microsd",
+      "cloud"
+    ],
+    "max_microsd_gb": 512,
+    "protection": "IP66"
+  },
+  "faq": [
+    {
+      "question_ar": "هل يمكن توصيلها بكيبل شبكة؟",
+      "answer_ar": "نعم، فيها منفذ RJ45 إضافة إلى الواي فاي 6 على 2.4 جيجاهرتز. الكهرباء من محول 12 فولت.",
+      "question_en": "Can I use a network cable?",
+      "answer_en": "Yes, it has an RJ45 port as well as 2.4 GHz Wi-Fi 6. Power comes from a 12 V adapter."
+    },
+    {
+      "question_ar": "هل تعمل بـPoE؟",
+      "answer_ar": "لم تذكر المواصفات الرسمية دعم PoE؛ تعمل بمحول 12 فولت.",
+      "question_en": "Does it support PoE?",
+      "answer_en": "PoE is not listed in the official specs; it uses a 12 V adapter."
+    },
+    {
+      "question_ar": "كم مدى الرؤية الليلية؟",
+      "answer_ar": "حتى 29.9 متر بالأشعة تحت الحمراء، مع خيار صورة ملونة بالكشافات.",
+      "question_en": "How far is night vision?",
+      "answer_en": "Up to 29.9 m with IR, plus a colour mode using the spotlights."
+    },
+    {
+      "question_ar": "هل الكشف الذكي باشتراك؟",
+      "answer_ar": "لا، كشف الشخص والحيوان والمركبة مجاني.",
+      "question_en": "Is AI detection a subscription?",
+      "answer_en": "No, person, pet and vehicle detection are free."
+    }
+  ],
+  "seo_title_ar": "كاميرا خارجية بعدستين تدور Tapo C545D",
+  "seo_title_en": "Tapo C545D 2K Outdoor Dual-Lens Pan/Tilt Camera",
+  "seo_description_ar": "كاميرا Tapo C545D خارجية بعدستين 2K، زاوية 137° وعدسة متحركة تتبع الحركة، IP66، رؤية ليلية 30 متراً وملونة، واي فاي 6 أو كيبل شبكة.",
+  "seo_description_en": "Tapo C545D outdoor 2K dual-lens camera: 137° wide view plus a tracking pan/tilt lens, IP66, 30 m night vision, Wi-Fi 6 or Ethernet.",
+  "mpn": "Tapo C545D",
+  "source_url": "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c545d/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c545d/"
+  ],
+  "notes": "Pan/tilt mechanical range not given in official spec table."
+}

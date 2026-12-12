@@ -1,0 +1,79 @@
+{
+  "handle": "ac1200-wireless-mu-mimo-gigabit-router-archer-c6",
+  "title_ar": "راوتر واي فاي ثنائي النطاق AC1200 بمنافذ جيجابت وMU-MIMO من TP-Link Archer C6",
+  "title_en": "TP-Link Archer C6 AC1200 Wireless MU-MIMO Gigabit Router",
+  "subtitle_ar": "واي فاي 5 ثنائي النطاق مع 5 منافذ جيجابت و4 هوائيات ودعم OneMesh",
+  "subtitle_en": "Dual-band Wi-Fi 5 with five Gigabit ports, four antennas and OneMesh support",
+  "description_ar": "Archer C6 راوتر واي فاي 5 من TP-Link بفئة AC1200، يعطي حتى 867 ميجابت/ث على تردد 5 جيجاهرتز و400 ميجابت/ث على 2.4 جيجاهرتز. خيار عملي للشقق والبيوت الصغيرة والمتوسطة (تصنفه TP-Link لبيوت من 3 غرف نوم) ولمن يريد استبدال راوتر مزود الخدمة القديم.\n\nكل منافذه جيجابت: منفذ WAN لجهاز الفايبر أو المودم، و4 منافذ LAN للكمبيوتر والتلفزيون وجهاز الألعاب، فلا يحد من سرعة اشتراك الإنترنت. أربعة هوائيات خارجية مع Beamforming توجه الإشارة نحو الأجهزة، وتقنية MU-MIMO تخدم أكثر من جهاز في نفس الوقت، وAirtime Fairness تمنع الجهاز البطيء من إبطاء الشبكة.\n\nيدعم OneMesh، فإذا أضفت مقوي TP-Link متوافقاً تحصل على شبكة واحدة تتنقل فيها بين الغرف دون انقطاع. فيه شبكة ضيوف على الترددين، ورقابة أبوية بتصفية المواقع وتحديد الأوقات، وجودة خدمة QoS حسب الجهاز، ودعم IPTV وIPv6 وتشفير WPA3.\n\nيمكن تشغيله كراوتر أو كنقطة وصول Access Point، والإعداد سهل عبر تطبيق Tether أو صفحة الويب. يعمل بمحول 12 فولت.",
+  "description_en": "The Archer C6 is a TP-Link Wi-Fi 5 router in the AC1200 class, delivering up to 867 Mbps on 5 GHz and 400 Mbps on 2.4 GHz. It is a practical choice for apartments and small to mid-size homes (TP-Link rates it for 3-bedroom houses) and for replacing an old ISP router.\n\nEvery port is Gigabit: one WAN for your fiber ONT or modem and four LAN for a PC, TV or console, so wired links never cap your plan. Four external antennas with beamforming aim signal at your devices, MU-MIMO serves several at once, and Airtime Fairness stops slow devices dragging the network down.\n\nOneMesh support means adding a compatible TP-Link extender gives you one network you can roam without drops. You also get guest networks on both bands, parental controls with URL filtering and time limits, per-device QoS, IPTV, IPv6 and WPA3.\n\nIt runs in Router or Access Point mode and sets up through the Tether app or web interface, powered by a 12 V adapter.",
+  "highlights_ar": [
+    "واي فاي 5 AC1200: حتى 867 ميجابت/ث على 5 GHz و400 ميجابت/ث على 2.4 GHz",
+    "منفذ WAN جيجابت و4 منافذ LAN جيجابت",
+    "4 هوائيات خارجية مع Beamforming وMU-MIMO",
+    "يدعم OneMesh لتوسيع الشبكة مع مقويات TP-Link",
+    "شبكة ضيوف ورقابة أبوية وQoS وتشفير WPA3",
+    "وضع راوتر أو Access Point وإعداد من تطبيق Tether"
+  ],
+  "highlights_en": [
+    "AC1200 Wi-Fi 5: up to 867 Mbps on 5 GHz and 400 Mbps on 2.4 GHz",
+    "Gigabit WAN plus 4 Gigabit LAN ports",
+    "4 external antennas with beamforming and MU-MIMO",
+    "OneMesh support with TP-Link extenders",
+    "Guest network, parental controls, QoS and WPA3",
+    "Router or Access Point mode; Tether app setup"
+  ],
+  "specs": {
+    "wifi_standard": "wifi5",
+    "speed_class": "AC1200",
+    "bands": "dual",
+    "max_speed_mbps": 1267,
+    "internet_connection": [
+      "fiber"
+    ],
+    "wan_speed": "1g",
+    "lan_ports": 4,
+    "mesh": [
+      "onemesh"
+    ],
+    "mounting": "desktop",
+    "gaming": false,
+    "poe_powered": false
+  },
+  "faq": [
+    {
+      "question_ar": "هل يعمل مع خط الفايبر؟",
+      "answer_ar": "نعم، يوصل منفذ WAN بجهاز الفايبر أو المودم ويدعم Dynamic IP وStatic IP وPPPoE وPPTP وL2TP.",
+      "question_en": "Does it work with fiber internet?",
+      "answer_en": "Yes. Connect the WAN port to your fiber ONT or modem; it supports Dynamic IP, Static IP, PPPoE, PPTP and L2TP."
+    },
+    {
+      "question_ar": "هل يكفي لفيلا من دورين؟",
+      "answer_ar": "تصنفه TP-Link لبيوت من 3 غرف نوم. للفلل الأكبر أضف مقوي TP-Link يدعم OneMesh لتكوين شبكة واحدة.",
+      "question_en": "Is it enough for a two-floor villa?",
+      "answer_en": "TP-Link rates it for 3-bedroom homes. For a larger villa, add a OneMesh-compatible TP-Link extender to build one network."
+    },
+    {
+      "question_ar": "هل فيه منفذ USB؟",
+      "answer_ar": "لا، المواصفات الرسمية لا تذكر منفذ USB في هذا الموديل.",
+      "question_en": "Does it have a USB port?",
+      "answer_en": "No, the official specs list no USB port on this model."
+    },
+    {
+      "question_ar": "هل يدعم EasyMesh؟",
+      "answer_ar": "المواصفات الرسمية تذكر OneMesh فقط، لذلك يتوسع مع أجهزة TP-Link الداعمة لـ OneMesh.",
+      "question_en": "Does it support EasyMesh?",
+      "answer_en": "The official specs list OneMesh only, so expansion is with OneMesh-compatible TP-Link devices."
+    }
+  ],
+  "seo_title_ar": "راوتر TP-Link Archer C6 واي فاي AC1200 جيجابت",
+  "seo_title_en": "TP-Link Archer C6 AC1200 MU-MIMO Gigabit Router",
+  "seo_description_ar": "راوتر TP-Link Archer C6 ثنائي النطاق AC1200 بخمسة منافذ جيجابت و4 هوائيات وMU-MIMO ودعم OneMesh وWPA3. مناسب للشقق والبيوت مع خطوط الفايبر.",
+  "seo_description_en": "TP-Link Archer C6 AC1200 dual-band router with 5 Gigabit ports, 4 antennas, MU-MIMO, OneMesh and WPA3. A solid fit for apartments on fiber plans.",
+  "mpn": "Archer C6",
+  "source_url": "https://www.tp-link.com/ae/home-networking/wifi-router/archer-c6/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/wifi-router/archer-c6/",
+    "https://www.tp-link.com/ae/home-networking/wifi-router/archer-c6/#specifications"
+  ],
+  "notes": "Specs from the TP-Link UAE page. max_speed_mbps = 867 + 400 = 1267 (marketed AC1200). Coverage given only as '3 Bedroom Houses' and capacity as 'Medium', so coverage_sqm and max_devices omitted. No VPN server/client listed in the spec, so vpn omitted. No USB. Hardware version not stated on page."
+}

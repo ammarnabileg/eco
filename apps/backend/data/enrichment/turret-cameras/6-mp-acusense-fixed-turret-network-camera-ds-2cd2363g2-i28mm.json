@@ -1,0 +1,87 @@
+{
+  "handle": "6-mp-acusense-fixed-turret-network-camera-ds-2cd2363g2-i28mm",
+  "title_ar": "كاميرا تريت 6 ميجا AcuSense عدسة 2.8 مم Hikvision DS-2CD2363G2-I",
+  "title_en": "Hikvision DS-2CD2363G2-I 6 MP AcuSense Fixed Turret Network Camera (2.8 mm)",
+  "subtitle_ar": "دقة 6 ميجا بزاوية واسعة 107° وتمييز الإنسان والمركبة",
+  "subtitle_en": "6 MP resolution, a wide 107° view and human/vehicle detection",
+  "description_ar": "كاميرا Hikvision DS-2CD2363G2-I كاميرا تريت شبكية بدقة 6 ميجابكسل (3200 × 1800)، أي تفاصيل أكثر من كاميرات 4 ميجا دون الوصول إلى تكلفة 4K. عدستها ثابتة 2.8 مم بفتحة F1.6 وزاوية أفقية 107 درجات، مناسبة لصالة البيت أو المحل أو حوش صغير.\n\nالمستشعر 1/2.8 بوصة يعطي ألواناً حتى 0.005 لوكس، وفي الظلام تعمل الأشعة تحت الحمراء حتى 30 متراً بصورة أبيض وأسود. WDR بقوة 120 dB يساعد عند النوافذ والأبواب المضيئة.\n\nتقنية AcuSense تميز الإنسان والمركبة، فتصلك التنبيهات المهمة فقط، مع عبور الخط والتسلل. هذه النسخة -I بدون ميكروفون.\n\nتعمل بكيبل PoE أو محول 12 فولت، وتسجل على microSD حتى 512 جيجابايت أو على NVR، وتُشاهد عبر Hik-Connect. هيكل من الألمنيوم بتصنيف IP67، وتعمل من -30 إلى 60 درجة مئوية.",
+  "description_en": "The Hikvision DS-2CD2363G2-I is a 6 MP (3200 × 1800) turret network camera: more detail than 4 MP without 4K cost. Its fixed 2.8 mm F1.6 lens gives a 107° horizontal view for a living room, shop or small yard.\n\nThe 1/2.8\" sensor holds colour down to 0.005 lux, and IR covers up to 30 m in darkness. 120 dB WDR helps at bright windows and doors.\n\nAcuSense classifies humans and vehicles so you get the alerts that matter, with line crossing and intrusion detection. This -I version has no microphone.\n\nPower by PoE or 12 VDC, record to microSD up to 512 GB or an NVR, and view on Hik-Connect. Aluminium alloy body, IP67, -30 °C to 60 °C.",
+  "highlights_ar": [
+    "6 ميجابكسل (3200 × 1800)",
+    "عدسة 2.8 مم F1.6 وزاوية 107°",
+    "أشعة IR حتى 30 م",
+    "AcuSense مع عبور الخط والتسلل",
+    "WDR بقوة 120 dB",
+    "IP67، PoE أو 12 فولت، microSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "6 MP (3200 × 1800)",
+    "2.8 mm F1.6 lens, 107° view",
+    "IR up to 30 m",
+    "AcuSense with line crossing and intrusion",
+    "120 dB WDR",
+    "IP67, PoE or 12 VDC, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 6,
+    "form_factor": "turret",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "107°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter"
+    ],
+    "audio": "none",
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "لا، النسخة -I بدون ميكروفون. الميكروفون في نسخة -IU فقط.",
+      "question_en": "Does it record audio?",
+      "answer_en": "No. The -I version has no mic; only the -IU has one."
+    },
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "الأشعة تحت الحمراء حتى 30 متراً بصورة أبيض وأسود.",
+      "question_en": "What is the night range?",
+      "answer_en": "IR up to 30 m in black and white."
+    },
+    {
+      "question_ar": "هل يدعم NVR القديم دقة 6 ميجا؟",
+      "answer_ar": "تحتاج NVR يدعم 6 ميجا أو أعلى للتسجيل بكامل الدقة.",
+      "question_en": "Will an older NVR handle 6 MP?",
+      "answer_en": "Use an NVR rated for 6 MP or higher to record at full resolution."
+    },
+    {
+      "question_ar": "هل الموديل متوفر؟",
+      "answer_ar": "صفحة Hikvision العالمية تشير إلى أن DS-2CD2363G2-I متوقف، فتأكد من التوفر أو البديل.",
+      "question_en": "Is the model still available?",
+      "answer_en": "Hikvision's global page marks DS-2CD2363G2-I as discontinued, so check stock or an alternative."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 6 ميجا AcuSense هيكفيجن DS-2CD2363G2-I",
+  "seo_title_en": "Hikvision DS-2CD2363G2-I 6MP AcuSense Turret Camera",
+  "seo_description_ar": "كاميرا مراقبة تريت 6 ميجا من Hikvision بعدسة 2.8 مم وزاوية 107°، أشعة IR حتى 30 م، تمييز الإنسان والمركبة، WDR 120 dB، IP67، PoE.",
+  "seo_description_en": "Hikvision DS-2CD2363G2-I 6MP AcuSense turret, 2.8 mm lens, 107° view, IR up to 30 m, human/vehicle detection, 120 dB WDR, IP67, PoE.",
+  "mpn": "DS-2CD2363G2-I",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000058927/DS-2CD2363G2-IU_Datasheet_20230815.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000058927/DS-2CD2363G2-IU_Datasheet_20230815.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2363G2-I(U) datasheet dated 2023-08-15 (assets.hikvision.com). FOV is the 2.8 mm figure. Face capture not listed, so not in ai_features. Audio 'none': mic is -U only. DISCONTINUED: search snippets show Hikvision's global page listing 'DS-2CD2363G2-I^Discontinued'."
+}

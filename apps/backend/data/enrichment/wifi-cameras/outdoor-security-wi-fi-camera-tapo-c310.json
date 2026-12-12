@@ -1,0 +1,84 @@
+{
+  "handle": "outdoor-security-wi-fi-camera-tapo-c310",
+  "title_ar": "كاميرا مراقبة خارجية واي فاي 3 ميجا 2K Tapo C310",
+  "title_en": "Tapo C310 3MP 2K Outdoor Security Wi-Fi Camera",
+  "subtitle_ar": "كاميرا خارجية ثابتة بدقة 2304 × 1296 مع منفذ شبكة ورؤية ليلية حتى 30 متراً",
+  "subtitle_en": "Fixed outdoor camera at 2304 × 1296 with Ethernet and night vision to 30 m",
+  "description_ar": "كاميرا Tapo C310 كاميرا خارجية ثابتة بدقة 2K 3 ميجابكسل (2304 × 1296)، بمستشعر 1/2.8 بوصة وعدسة 3.9 مم بزاوية أفقية 84 درجة. تُثبت على الجدار لمراقبة الباب أو الكراج أو الممر الجانبي في البيت أو الفيلا.\n\nفي الليل تعمل الأشعة تحت الحمراء بطول موجة 850 نانومتر بمدى 29.9 متر تقريباً (98 قدماً). تكشف الحركة والأشخاص وعبور الخط والتسلل والعبث بالكاميرا، مع مناطق نشاط مخصصة، وصفارة 91 ديسيبل وضوء لإبعاد المتطفلين، وصوت ثنائي مع إلغاء الضوضاء.\n\nتصنيف IP66 للماء والغبار، ونطاق التشغيل من -20 إلى 45 درجة مئوية. تتصل بالواي فاي 2.4 جيجاهرتز أو بكيبل شبكة 10/100، وهو مفيد إذا كانت إشارة الواي فاي ضعيفة في الخارج. تعمل بمحول 9 فولت.\n\nالتخزين على microSD حتى 512 جيجابايت أو Tapo Care، وتدعم RTSP وONVIF، وتعمل مع Alexa وGoogle Assistant.",
+  "description_en": "The Tapo C310 is a fixed outdoor camera with 2K 3MP (2304 × 1296) resolution, a 1/2.8\" sensor and a 3.9 mm lens (84° horizontal). Wall-mount it to watch a door, garage or side passage at a house or villa.\n\nAt night its 850 nm IR reaches about 29.9 m (98 ft). It detects motion, people, line crossing, intrusion and tampering, with custom activity zones, a 91 dB siren and light to deter intruders, and two-way audio with noise cancellation.\n\nIt is IP66 rated and runs from -20 °C to 45 °C. Connect over 2.4 GHz Wi-Fi or a 10/100 Ethernet cable, handy where outdoor Wi-Fi is weak. Power is a 9 V adapter.\n\nRecord to microSD up to 512 GB or Tapo Care, with RTSP and ONVIF, and voice control via Alexa and Google Assistant.",
+  "highlights_ar": [
+    "2K 3 ميجابكسل وزاوية أفقية 84°",
+    "رؤية ليلية IR حتى 29.9 متر",
+    "كشف الأشخاص وعبور الخط والتسلل",
+    "صفارة 91 ديسيبل وصوت ثنائي",
+    "IP66 وواي فاي أو كيبل شبكة",
+    "microSD حتى 512 جيجابايت وONVIF"
+  ],
+  "highlights_en": [
+    "2K 3MP, 84° horizontal",
+    "IR night vision to 29.9 m",
+    "Person, line-crossing and intrusion detection",
+    "91 dB siren, two-way audio",
+    "IP66, Wi-Fi or Ethernet",
+    "microSD up to 512 GB, ONVIF"
+  ],
+  "specs": {
+    "resolution_mp": 3,
+    "video_resolution": "2304 × 1296",
+    "pan_tilt": false,
+    "dual_lens": false,
+    "placement": "outdoor",
+    "power_source": [
+      "plug"
+    ],
+    "connectivity": [
+      "wifi_2_4",
+      "ethernet"
+    ],
+    "night_vision": [
+      "ir"
+    ],
+    "night_range_m": 29.9,
+    "smart_detection": [
+      "person"
+    ],
+    "two_way_audio": true,
+    "siren": true,
+    "storage_options": [
+      "microsd",
+      "cloud"
+    ],
+    "max_microsd_gb": 512,
+    "protection": "IP66"
+  },
+  "faq": [
+    {
+      "question_ar": "هل الرؤية الليلية ملونة؟",
+      "answer_ar": "لا، الرؤية الليلية بالأشعة تحت الحمراء بالأبيض والأسود حتى 29.9 متر.",
+      "question_en": "Is night vision in colour?",
+      "answer_en": "No, it is black-and-white infrared up to 29.9 m."
+    },
+    {
+      "question_ar": "هل تدور؟",
+      "answer_ar": "لا، هي ثابتة بزاوية أفقية 84 درجة.",
+      "question_en": "Does it rotate?",
+      "answer_en": "No, it is fixed with an 84° horizontal view."
+    },
+    {
+      "question_ar": "هل تتحمل حرارة الصيف؟",
+      "answer_ar": "المواصفات الرسمية تذكر تشغيلاً حتى 45 درجة مئوية، فيُفضّل تركيبها في مكان مظلل.",
+      "question_en": "Can it handle summer heat?",
+      "answer_en": "The official operating range tops out at 45 °C, so a shaded spot is best."
+    }
+  ],
+  "seo_title_ar": "كاميرا خارجية واي فاي 3 ميجا Tapo C310",
+  "seo_title_en": "Tapo C310 3MP Outdoor Security Wi-Fi Camera",
+  "seo_description_ar": "كاميرا Tapo C310 خارجية ثابتة 2K 3 ميجا، رؤية ليلية 30 متراً، كشف الأشخاص وصفارة 91 ديسيبل، IP66، واي فاي أو كيبل شبكة وmicroSD.",
+  "seo_description_en": "Tapo C310 3MP 2K outdoor Wi-Fi camera with 30 m IR night vision, person detection, 91 dB siren, IP66, Ethernet port and microSD up to 512 GB.",
+  "mpn": "Tapo C310",
+  "source_url": "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c310/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c310/"
+  ],
+  "notes": "Official page lists hardware versions V1, V2, V2.20; specs are from the current page (V2.20). Operating max 45 °C: note for Kuwait summer."
+}

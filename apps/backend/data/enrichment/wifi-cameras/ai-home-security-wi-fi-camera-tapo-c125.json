@@ -1,0 +1,91 @@
+{
+  "handle": "ai-home-security-wi-fi-camera-tapo-c125",
+  "title_ar": "كاميرا مراقبة منزلية واي فاي 2K 4 ميجا بالذكاء الاصطناعي Tapo C125",
+  "title_en": "Tapo C125 2K QHD 4MP AI Home Security Wi-Fi Camera",
+  "subtitle_ar": "كاميرا داخلية بزاوية 120° تكشف بكاء الطفل ونباح الكلب وكسر الزجاج",
+  "subtitle_en": "Indoor 120° camera that detects baby crying, barking and glass breaking",
+  "description_ar": "كاميرا Tapo C125 كاميرا مراقبة داخلية ثابتة بدقة 2K QHD 4 ميجابكسل (2560 × 1440) ومستشعر Starlight، بعدسة واسعة زاويتها الأفقية 120 درجة، تغطي الصالة أو غرفة الأطفال أو المحل الصغير من زاوية واحدة.\n\nتميزها كثرة أنواع الكشف الذكي: الشخص والمركبة والحيوان الأليف وبكاء الطفل ونباح الكلب ومواء القط وكسر الزجاج، إضافة إلى عبور الخط والعبث بالكاميرا. لذلك تناسب العائلات التي لديها أطفال صغار أو حيوانات أليفة. في الليل تعمل الأشعة تحت الحمراء بمدى 9 أمتار، وتجمع بين LED بطول 850 و940 نانومتر.\n\nتتصل بالواي فاي 6 (802.11ax) على 2.4 جيجاهرتز، وتحفظ التسجيلات على بطاقة microSD حتى 512 جيجابايت أو سحابياً عبر Tapo Care. صوت ثنائي مع إلغاء الضوضاء وصفارة 94 ديسيبل. تدعم Apple HomeKit وAlexa وGoogle Assistant وRTSP.\n\nتعمل بمحول كهرباء 9 فولت، وتوضع على الطاولة أو تُثبت على السقف. للاستخدام الداخلي فقط.",
+  "description_en": "The Tapo C125 is a fixed indoor camera with 2K QHD 4MP (2560 × 1440) resolution, a starlight sensor and a 120° horizontal lens that covers a living room, nursery or small shop from one spot.\n\nIts strength is the range of AI detection: person, vehicle, pet, baby crying, dog barking, cat meowing and glass breaking, plus line crossing and tamper alerts, which suits families with small children or pets. At night, IR (850 nm and 940 nm LEDs) reaches 9 m.\n\nIt connects over Wi-Fi 6 (802.11ax) on 2.4 GHz and records to a microSD card up to 512 GB or Tapo Care cloud. Two-way audio with noise cancellation and a 94 dB siren are built in. It works with Apple HomeKit, Alexa, Google Assistant and RTSP.\n\nPowered by a 9 V adapter, it sits on a table or mounts to the ceiling. Indoor use only.",
+  "highlights_ar": [
+    "دقة 2K QHD 4 ميجابكسل ومستشعر Starlight",
+    "زاوية أفقية 120°",
+    "كشف بكاء الطفل والحيوانات وكسر الزجاج والأشخاص",
+    "واي فاي 6 على 2.4 جيجاهرتز",
+    "رؤية ليلية IR حتى 9 أمتار",
+    "يدعم Apple HomeKit وmicroSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "2K QHD 4MP, starlight sensor",
+    "120° horizontal view",
+    "Baby cry, pet sounds, glass break and person detection",
+    "Wi-Fi 6 on 2.4 GHz",
+    "IR night vision up to 9 m",
+    "Apple HomeKit, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "video_resolution": "2560 × 1440",
+    "pan_tilt": false,
+    "dual_lens": false,
+    "placement": "indoor",
+    "power_source": [
+      "plug"
+    ],
+    "connectivity": [
+      "wifi_2_4"
+    ],
+    "night_vision": [
+      "ir"
+    ],
+    "night_range_m": 9,
+    "smart_detection": [
+      "person",
+      "vehicle",
+      "pet",
+      "baby_cry"
+    ],
+    "two_way_audio": true,
+    "siren": true,
+    "storage_options": [
+      "microsd",
+      "cloud"
+    ],
+    "max_microsd_gb": 512
+  },
+  "faq": [
+    {
+      "question_ar": "هل تصلح لمراقبة الطفل؟",
+      "answer_ar": "نعم، تكشف بكاء الطفل وترسل إشعاراً، مع صوت ثنائي للتحدث.",
+      "question_en": "Is it good as a baby monitor?",
+      "answer_en": "Yes, it detects baby crying and sends alerts, with two-way audio."
+    },
+    {
+      "question_ar": "هل تدور الكاميرا؟",
+      "answer_ar": "لا، هي ثابتة بزاوية أفقية 120 درجة.",
+      "question_en": "Does it pan and tilt?",
+      "answer_en": "No, it is fixed with a 120° horizontal view."
+    },
+    {
+      "question_ar": "هل تعمل مع آيفون وHomeKit؟",
+      "answer_ar": "نعم، تدعم Apple HomeKit إضافة إلى تطبيق Tapo.",
+      "question_en": "Does it work with HomeKit?",
+      "answer_en": "Yes, it supports Apple HomeKit as well as the Tapo app."
+    },
+    {
+      "question_ar": "هل تصلح للخارج؟",
+      "answer_ar": "لا، ليس لها تصنيف مقاومة للماء وتعمل من 0 إلى 40 درجة مئوية، فهي للاستخدام الداخلي.",
+      "question_en": "Can I use it outdoors?",
+      "answer_en": "No, it has no weatherproof rating and operates from 0 °C to 40 °C, so it is for indoors."
+    }
+  ],
+  "seo_title_ar": "كاميرا واي فاي منزلية 2K Tapo C125",
+  "seo_title_en": "Tapo C125 2K 4MP AI Indoor Wi-Fi Camera",
+  "seo_description_ar": "كاميرا Tapo C125 داخلية 2K 4 ميجا بزاوية 120°، تكشف بكاء الطفل والحيوانات وكسر الزجاج، واي فاي 6، ورؤية ليلية 9 أمتار وmicroSD 512 جيجا.",
+  "seo_description_en": "Tapo C125 indoor 2K 4MP camera, 120° view, baby cry, pet and glass break detection, Wi-Fi 6, 9 m night vision and Apple HomeKit support.",
+  "mpn": "Tapo C125",
+  "source_url": "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c125/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c125/"
+  ],
+  "notes": "Placement 'indoor' from official overview (indoor scenarios), weather resistance '/'."
+}

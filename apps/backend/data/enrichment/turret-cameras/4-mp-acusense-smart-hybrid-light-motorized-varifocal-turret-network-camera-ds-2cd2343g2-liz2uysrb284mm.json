@@ -1,0 +1,88 @@
+{
+  "handle": "4-mp-acusense-smart-hybrid-light-motorized-varifocal-turret-network-camera-ds-2cd2343g2-liz2uysrb284mm",
+  "title_ar": "كاميرا تريت 4 ميجا بضوء أحمر وأزرق وتحذير صوتي 2.8/4 مم Hikvision DS-2CD2343G2-LIZ2UY/SRB",
+  "title_en": "Hikvision DS-2CD2343G2-LIZ2UY/SRB 4 MP Red/Blue Strobe Turret, 2.8/4 mm",
+  "subtitle_ar": "ضوء وامض أحمر وأزرق وتحذير صوتي، صوت باتجاهين وعدسة 2.8/4 مم بمحرك",
+  "subtitle_en": "Red-and-blue strobe, spoken warnings, two-way talk and a 2.8/4 mm motorized lens",
+  "description_ar": "كاميرا Hikvision DS-2CD2343G2-LIZ2UY/SRB كاميرا تريت بدقة 4 ميجابكسل (2688 × 1520) مصممة للردع قبل وقوع المشكلة. عند دخول شخص أو سيارة منطقة محددة تومض بضوء أحمر وأزرق يشبه أضواء الدوريات وتطلق تحذيراً صوتياً من سماعتها، وهو أسلوب فعّال لمواقف المحلات والمستودعات ومداخل الفلل.\n\nالعدسة بمحرك تتنقل بين 2.8 مم (زاوية 99.3 درجة) و4 مم (80 درجة). الإضاءة الهجينة الذكية تجمع الأشعة تحت الحمراء والضوء الأبيض بمدى حتى 30 متراً، وWDR بقوة 120 dB.\n\nتقنية AcuSense تميّز الإنسان والمركبة، مع عبور الخط والتسلل ودخول المنطقة والخروج منها والتقاط الوجوه. الصوت باتجاهين عبر ميكروفون مزدوج وسماعة مدمجة، مع مدخل ومخرج صوت خارجي.\n\nاستهلاكها يصل إلى 18 واط، لذا تحتاج سويتش PoE+ بمعيار 802.3at أو محول 12 فولت. تدعم microSD حتى 512 جيجابايت وHik-Connect، والهيكل معدني IP67 ومقاوم للتآكل NEMA 4X.",
+  "description_en": "The Hikvision DS-2CD2343G2-LIZ2UY/SRB is a 4 MP (2688 × 1520) turret built to deter before trouble starts. When a person or vehicle enters a set zone it flashes red and blue light, much like patrol lights, and plays a warning through its speaker, which works well for shop car parks, warehouses and villa entrances.\n\nThe motorized lens switches between 2.8 mm (99.3°) and 4 mm (80°). Smart Hybrid Light combines IR and white light up to 30 m; 120 dB WDR.\n\nAcuSense separates people and vehicles, with line crossing, intrusion, region entrance/exit and face capture. Two-way audio uses a dual mic and built-in speaker, plus external audio in/out.\n\nIt draws up to 18 W, so use an 802.3at PoE+ port or 12 VDC. microSD up to 512 GB, Hik-Connect, metal IP67 housing with NEMA 4X anti-corrosion.",
+  "highlights_ar": [
+    "ضوء وامض أحمر وأزرق وتحذير صوتي",
+    "عدسة بمحرك تتنقل بين 2.8 و4 مم",
+    "إضاءة هجينة ذكية حتى 30 متراً",
+    "صوت باتجاهين: مايك مزدوج وسماعة",
+    "AcuSense مع حماية المحيط والتقاط الوجوه",
+    "IP67 وNEMA 4X، PoE+ أو 12 فولت"
+  ],
+  "highlights_en": [
+    "Red/blue strobe and audible warning",
+    "Motorized lens switches 2.8/4 mm",
+    "Smart Hybrid Light up to 30 m",
+    "Two-way audio: dual mic and speaker",
+    "AcuSense perimeter protection, face capture",
+    "IP67, NEMA 4X; PoE+ (802.3at) or 12 VDC"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "form_factor": "turret",
+    "focal_length": "2.8/4 mm",
+    "field_of_view": "99.3° (2.8 mm) / 80° (4 mm)",
+    "wdr_db": 120,
+    "night_technologies": [
+      "smart_hybrid",
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "two_way",
+    "active_deterrence": true,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, NEMA 4X",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "ما الفرق بين SRB وSL؟",
+      "answer_ar": "نسخة SRB تومض بضوء أحمر وأزرق، بينما نسخة SL تومض بضوء أبيض. بقية المواصفات واحدة.",
+      "question_en": "SRB or SL?",
+      "answer_en": "SRB flashes red and blue light; SL flashes white. Other specs are the same."
+    },
+    {
+      "question_ar": "هل أحتاج سويتش PoE+؟",
+      "answer_ar": "نعم، تحتاج منفذ بمعيار 802.3at لأن الاستهلاك يصل إلى 18 واط، أو محول 12 فولت.",
+      "question_en": "Do I need PoE+?",
+      "answer_en": "Yes, an 802.3at port, since it draws up to 18 W; or use 12 VDC."
+    },
+    {
+      "question_ar": "هل أستطيع التحدث عبر الكاميرا؟",
+      "answer_ar": "نعم، فيها ميكروفون مزدوج وسماعة للصوت باتجاهين من التطبيق.",
+      "question_en": "Can I talk through it?",
+      "answer_en": "Yes, it has a dual mic and speaker for two-way audio from the app."
+    },
+    {
+      "question_ar": "هل العدسة زووم؟",
+      "answer_ar": "العدسة بمحرك وتنتقل بين وضعين: 2.8 مم و4 مم.",
+      "question_en": "Is the lens a zoom?",
+      "answer_en": "It is motorized and switches between two positions, 2.8 mm and 4 mm."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت بضوء أحمر وأزرق DS-2CD2343G2-LIZ2UY/SRB",
+  "seo_title_en": "Hikvision DS-2CD2343G2-LIZ2UY/SRB 4MP Strobe Turret",
+  "seo_description_ar": "كاميرا تريت 4 ميجا من Hikvision بضوء وامض أحمر وأزرق وتحذير صوتي، عدسة 2.8/4 مم بمحرك، صوت باتجاهين، إضاءة هجينة 30 م، IP67، تعمل بـ PoE+.",
+  "seo_description_en": "Hikvision 4MP turret with red/blue strobe and audible warning, 2.8/4 mm motorized lens, two-way audio, hybrid light to 30 m, IP67, NEMA 4X, PoE+.",
+  "mpn": "DS-2CD2343G2-LIZ2UY/SRB",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/m000165125/DS-2CD2343G2-LIZ2UY_SLRB_Datasheet_20250610.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/m000165125/DS-2CD2343G2-LIZ2UY_SLRB_Datasheet_20250610.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2343G2-LIZ2UY/S(L)(RB) datasheet dated 2025-06-10 (assets.hikvision.com); Available Model lists DS-2CD2343G2-LIZ2UY/SRB(2.8/4mm). lens_type omitted: this sheet's Lens Type row says 'Fixed focal lens, 2.8 and 4 mm optional' while its feature list says '2.8/4 mm in one lens, point vari-focal' (and the sibling LIZ2UY sheet says motorized varifocal); conflicting, so not set. Requires 802.3at PoE (max 18 W)."
+}

@@ -1,0 +1,78 @@
+{
+  "handle": "ac1200-wireless-mu-mimo-vdsladsl-modem-router-archer-vr400",
+  "title_ar": "مودم راوتر VDSL/ADSL واي فاي AC1200 مع MU-MIMO من TP-Link Archer VR400",
+  "title_en": "TP-Link Archer VR400 AC1200 Wireless MU-MIMO VDSL/ADSL Modem Router",
+  "subtitle_ar": "مودم وراوتر في جهاز واحد لخطوط الهاتف VDSL وADSL مع منافذ جيجابت وUSB",
+  "subtitle_en": "Modem and router in one for VDSL/ADSL lines, with Gigabit ports and USB",
+  "description_ar": "Archer VR400 جهاز يجمع المودم والراوتر معاً من TP-Link، مخصص لمن يصله الإنترنت عبر خط الهاتف (VDSL2 حتى بروفايل 17a أو ADSL/ADSL2+). يتصل بالخط مباشرة عبر منفذ RJ11 مع الفاصل Splitter المرفق، فلا تحتاج مودماً منفصلاً.\n\nالواي فاي ثنائي النطاق بفئة AC1200: حتى 867 ميجابت/ث على 5 جيجاهرتز و300 ميجابت/ث على 2.4 جيجاهرتز، مع هوائيين خارجيين. وإذا انتقلت لاحقاً إلى الفايبر، يتحول أحد منافذه إلى WAN جيجابت ليعمل كراوتر لاسلكي عادي خلف جهاز الألياف، وهذه ميزة مهمة عند تغيير نوع الاشتراك.\n\nفيه 3 منافذ LAN جيجابت ومنفذ رابع جيجابت يعمل LAN أو WAN، ومنفذ USB 2.0. يدعم وضع راوتر 3G/4G، ويدعم VPN بأنواع OpenVPN وPPTP وIPSec، إضافة إلى رقابة أبوية وشبكة ضيوف على الترددين وجدار حماية SPI وحماية من هجمات DoS وIPv6.\n\nالإدارة عبر صفحة الويب أو التطبيق، ويأتي مع كيبل DSL وكيبل شبكة ومحول 12 فولت. ملاحظة: التشفير المذكور رسمياً حتى WPA2، ولا يذكر WPA3.",
+  "description_en": "The Archer VR400 combines a modem and router in one TP-Link box for internet delivered over a phone line (VDSL2 up to profile 17a, or ADSL/ADSL2+). It plugs straight into the line through its RJ11 port and the included splitter, so no separate modem is needed.\n\nDual-band AC1200 Wi-Fi delivers up to 867 Mbps on 5 GHz and 300 Mbps on 2.4 GHz through two external antennas. If you later move to fiber, one Gigabit port switches to WAN so it works as a regular wireless router behind the ONT.\n\nYou get 3 Gigabit LAN ports plus one Gigabit LAN/WAN port and a USB 2.0 port. It also offers a 3G/4G router mode, OpenVPN, PPTP and IPSec VPN, parental controls, guest networks on both bands, SPI firewall, DoS protection and IPv6.\n\nManage it through the web interface or app. The box includes a DSL cable, Ethernet cable and 12 V adapter. Note that official security support is listed up to WPA2; WPA3 is not mentioned.",
+  "highlights_ar": [
+    "مودم VDSL2/ADSL2+ وراوتر في جهاز واحد مع Splitter مرفق",
+    "واي فاي AC1200: حتى 867 ميجابت/ث على 5 GHz و300 ميجابت/ث على 2.4 GHz",
+    "3 منافذ LAN جيجابت ومنفذ جيجابت LAN/WAN للفايبر",
+    "منفذ USB 2.0 ووضع راوتر 3G/4G",
+    "VPN بأنواع OpenVPN وPPTP وIPSec",
+    "شبكة ضيوف ورقابة أبوية وجدار حماية SPI"
+  ],
+  "highlights_en": [
+    "VDSL2/ADSL2+ modem and router in one, splitter included",
+    "AC1200 Wi-Fi: up to 867 Mbps on 5 GHz and 300 Mbps on 2.4 GHz",
+    "3 Gigabit LAN plus 1 Gigabit LAN/WAN port for fiber",
+    "USB 2.0 port and 3G/4G router mode",
+    "OpenVPN, PPTP and IPSec VPN",
+    "Guest network, parental controls and SPI firewall"
+  ],
+  "specs": {
+    "wifi_standard": "wifi5",
+    "speed_class": "AC1200",
+    "bands": "dual",
+    "max_speed_mbps": 1167,
+    "internet_connection": [
+      "dsl",
+      "fiber"
+    ],
+    "wan_speed": "1g",
+    "mounting": "desktop",
+    "gaming": false,
+    "poe_powered": false,
+    "vpn": true,
+    "usb_ports": "1× USB 2.0"
+  },
+  "faq": [
+    {
+      "question_ar": "هل يعمل مع خط الهاتف (DSL)؟",
+      "answer_ar": "نعم، فيه مودم مدمج يدعم VDSL2 حتى بروفايل 17a وADSL وADSL2+، ويتصل بالخط عبر منفذ RJ11.",
+      "question_en": "Does it work on a phone (DSL) line?",
+      "answer_en": "Yes. Its built-in modem supports VDSL2 up to profile 17a, ADSL and ADSL2+, connecting via the RJ11 port."
+    },
+    {
+      "question_ar": "إذا حولت للفايبر هل أستطيع استخدامه؟",
+      "answer_ar": "نعم، يعمل كراوتر لاسلكي عبر منفذ LAN/WAN الجيجابت الموصول بجهاز الفايبر.",
+      "question_en": "Can I keep using it if I switch to fiber?",
+      "answer_en": "Yes. It works as a wireless router through its Gigabit LAN/WAN port connected to the fiber ONT."
+    },
+    {
+      "question_ar": "هل يدعم VPN؟",
+      "answer_ar": "نعم، يدعم OpenVPN وPPTP VPN وIPSec VPN حسب المواصفات الرسمية.",
+      "question_en": "Does it support VPN?",
+      "answer_en": "Yes. The official specs list OpenVPN, PPTP VPN and IPSec VPN."
+    },
+    {
+      "question_ar": "كم منفذ شبكة فيه؟",
+      "answer_ar": "3 منافذ LAN جيجابت ومنفذ جيجابت رابع يعمل LAN أو WAN، إضافة إلى منفذ RJ11 ومنفذ USB 2.0.",
+      "question_en": "How many network ports does it have?",
+      "answer_en": "Three Gigabit LAN ports and a fourth Gigabit port that works as LAN or WAN, plus an RJ11 port and a USB 2.0 port."
+    }
+  ],
+  "seo_title_ar": "مودم راوتر TP-Link Archer VR400 VDSL/ADSL AC1200",
+  "seo_title_en": "TP-Link Archer VR400 AC1200 VDSL/ADSL Modem Router",
+  "seo_description_ar": "مودم راوتر TP-Link Archer VR400 لخطوط VDSL وADSL، واي فاي AC1200 ثنائي النطاق، منافذ جيجابت مع LAN/WAN للفايبر، USB 2.0، ودعم VPN وشبكة ضيوف.",
+  "seo_description_en": "TP-Link Archer VR400 VDSL/ADSL modem router: AC1200 dual-band Wi-Fi, Gigabit ports with LAN/WAN for fiber, USB 2.0, VPN support and guest networks.",
+  "mpn": "Archer VR400",
+  "source_url": "https://www.tp-link.com/ae/home-networking/dsl-modem-router/archer-vr400/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/dsl-modem-router/archer-vr400/",
+    "https://www.tp-link.com/ae/home-networking/dsl-modem-router/archer-vr400/#specifications"
+  ],
+  "notes": "Specs from the TP-Link UAE page. max_speed_mbps = 867 + 300 = 1167 (marketed AC1200). Ports: 3× Gigabit LAN + 1× Gigabit WAN/LAN + RJ11; lan_ports omitted because the 4th port is shared LAN/WAN. internet_connection includes fiber because the WAN/LAN port allows wireless-router mode behind an ONT. Wireless security listed only up to WPA2-PSK. Older model line; hardware version not stated."
+}

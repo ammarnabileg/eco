@@ -1,0 +1,89 @@
+{
+  "handle": "6-mp-powered-by-darkfighter-fixed-turret-network-camera-ds-2cd2366g2h-iu28mmef",
+  "title_ar": "كاميرا مراقبة تريت 6 ميجا DarkFighter مع مايك عدسة 2.8 مم Hikvision DS-2CD2366G2H-IU",
+  "title_en": "Hikvision DS-2CD2366G2H-IU 6 MP DarkFighter Fixed Turret Camera (2.8 mm)",
+  "subtitle_ar": "صورة واضحة في الإضاءة الخافتة وأشعة IR حتى 30 متراً، مع زاوية واسعة 114.8° وميكروفون مدمج",
+  "subtitle_en": "Clear low-light images, IR up to 30 m, a wide 114.8° view and a built-in microphone",
+  "description_ar": "كاميرا Hikvision DS-2CD2366G2H-IU هي كاميرا تريت شبكية بدقة 6 ميجابكسل (3200 × 1800) من سلسلة Pro، تعمل بتقنية Powered by DarkFighter. عدستها الثابتة 2.8 مم بفتحة F1.0 تعطي زاوية أفقية واسعة 114.8 درجة، فتغطي حوشاً أو صالة محل أو مدخل عمارة بكاميرا واحدة.\n\nDarkFighter تعني أداء أفضل في الإضاءة المنخفضة: تبقى الصورة ملونة حتى 0.001 لوكس، وعندما يحل الظلام التام تنتقل إلى الأبيض والأسود مع أشعة تحت حمراء بمدى يصل إلى 30 متراً. وتقنية WDR الحقيقية بقوة 120 dB توازن الصورة أمام الضوء الخلفي.\n\nتصنّف الأهداف إلى إنسان ومركبة بالتعلم العميق، فتصلك تنبيهات حماية المحيط (عبور الخط والتسلل) عن أشخاص وسيارات فقط بدلاً من القطط وظلال الأشجار، وتدعم التقاط الوجوه. الميكروفون المدمج يسجل الصوت مع الفيديو.\n\nللتشغيل تحتاج سويتش أو NVR يدعم PoE أو محول 12 فولت. التسجيل على NVR من Hikvision أو بطاقة microSD حتى 512 جيجابايت، والمشاهدة من تطبيق Hik-Connect. مقاومة للماء والغبار IP67 وتعمل بين -30 و60 درجة مئوية، وهو مدى يناسب صيف الكويت.",
+  "description_en": "The Hikvision DS-2CD2366G2H-IU is a 6 MP (3200 × 1800) Pro Series turret network camera powered by DarkFighter. Its fixed 2.8 mm F1.0 lens gives a wide 114.8° horizontal view, so one camera can cover a yard, a shop floor or a building entrance.\n\nDarkFighter keeps colour down to 0.001 lux; in total darkness the camera switches to black and white with IR up to 30 m. True 120 dB WDR balances strong backlight.\n\nDeep-learning classification sorts targets into humans and vehicles, so perimeter alerts (line crossing, intrusion) come from people and cars, not cats or moving shadows. Face capture is supported, and the built-in microphone records audio with the video.\n\nPower comes from a PoE switch or NVR, or a 12 VDC adapter. Record to a Hikvision NVR or a microSD card up to 512 GB and view on Hik-Connect. IP67 rated, -30 °C to 60 °C.",
+  "highlights_ar": [
+    "دقة 6 ميجابكسل بعدسة 2.8 مم وزاوية أفقية 114.8°",
+    "DarkFighter: ألوان حتى 0.001 لوكس وأشعة IR حتى 30 متراً",
+    "تصنيف الإنسان والمركبة مع حماية المحيط والتقاط الوجوه",
+    "ميكروفون مدمج",
+    "WDR حقيقي 120 dB وضغط H.265+",
+    "PoE أو 12 فولت، microSD حتى 512 جيجابايت، IP67"
+  ],
+  "highlights_en": [
+    "6 MP, 2.8 mm lens, 114.8° horizontal view",
+    "DarkFighter colour to 0.001 lux, IR up to 30 m",
+    "Human/vehicle classification, perimeter protection, face capture",
+    "Built-in microphone",
+    "True 120 dB WDR, H.265+",
+    "PoE or 12 VDC, microSD up to 512 GB, IP67"
+  ],
+  "specs": {
+    "resolution_mp": 6,
+    "form_factor": "turret",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "114.8°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "darkfighter",
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "mic",
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "كم مدى الرؤية الليلية؟",
+      "answer_ar": "الأشعة تحت الحمراء تصل إلى 30 متراً في الظلام التام والصورة عندها بالأبيض والأسود. في الإضاءة الخافتة تبقى ملونة حتى 0.001 لوكس.",
+      "question_en": "What is the night range?",
+      "answer_en": "IR reaches up to 30 m in total darkness, in black and white. In dim light it stays in colour down to 0.001 lux."
+    },
+    {
+      "question_ar": "ما الفرق بين هذه الكاميرا ونسخة ColorVu؟",
+      "answer_ar": "هذه تعتمد على الأشعة تحت الحمراء ليلاً فلا تضيء ضوءاً أبيض مرئياً، بينما كاميرات ColorVu تستخدم ضوءاً أبيض لتبقى الصورة ملونة في الظلام.",
+      "question_en": "How does it differ from a ColorVu model?",
+      "answer_en": "This one uses invisible IR at night, so no visible white light. ColorVu models use white light to keep colour in the dark."
+    },
+    {
+      "question_ar": "هل تقلل الإنذارات الكاذبة؟",
+      "answer_ar": "نعم، تميّز الإنسان والمركبة بالتعلم العميق ويمكن ضبط التنبيهات لتصدر عنهما فقط.",
+      "question_en": "Does it reduce false alarms?",
+      "answer_en": "Yes. It classifies humans and vehicles with deep learning and can alert on those targets only."
+    },
+    {
+      "question_ar": "هل تعمل بكيبل واحد؟",
+      "answer_ar": "نعم مع PoE بمعيار IEEE 802.3af، فكيبل الشبكة يحمل الكهرباء والبيانات.",
+      "question_en": "Does it run on one cable?",
+      "answer_en": "Yes, with IEEE 802.3af PoE the network cable carries both power and data."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 6 ميجا DarkFighter هيكفيجن DS-2CD2366G2H-IU",
+  "seo_title_en": "Hikvision DS-2CD2366G2H-IU 6MP DarkFighter Turret Camera",
+  "seo_description_ar": "كاميرا تريت 6 ميجا من Hikvision بتقنية DarkFighter وأشعة IR حتى 30 م، زاوية 114.8°، مايك مدمج، تمييز الإنسان والمركبة، IP67 وتعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD2366G2H-IU 6MP turret: DarkFighter low light, IR up to 30 m, 114.8° view, built-in mic, human/vehicle detection, IP67, PoE power.",
+  "mpn": "DS-2CD2366G2H-IU",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/sm000050842/DS-2CD2366G2H-IU_Datasheet_20260713.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000050842/DS-2CD2366G2H-IU_Datasheet_20260713.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2366G2H-IU datasheet dated 2026-07-13. Store variant is 2.8 mm (eF); FOV is for 2.8 mm. Sensor 1/2.4\". Sheet lists no specific anti-corrosion protection and no IK rating, so vandal_proof omitted."
+}

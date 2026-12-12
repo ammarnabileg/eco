@@ -1,0 +1,90 @@
+{
+  "handle": "6mp-powered-by-darkfighter-motorized-varifocal-turret-network-camera-ds-2cd2h66g2h-izs2uysrb28-12efo-std",
+  "title_ar": "كاميرا تريت 6 ميجا زووم 2.8-12 مم بضوء أحمر وأزرق Hikvision DS-2CD2H66G2H-IZS2UY/SRB",
+  "title_en": "Hikvision DS-2CD2H66G2H-IZS2UY/SRB 6 MP Motorized Varifocal Turret, Red/Blue Strobe",
+  "subtitle_ar": "عدسة زووم بمحرك 2.8–12 مم، أشعة IR حتى 40 متراً، ضوء أحمر وأزرق وإنذار وصوت باتجاهين",
+  "subtitle_en": "Motorized 2.8–12 mm zoom, IR up to 40 m, red/blue strobe, siren and two-way audio",
+  "description_ar": "كاميرا Hikvision DS-2CD2H66G2H-IZS2UY/SRB تريت بدقة 6 ميجابكسل (3200 × 1800) بعدسة متغيرة بمحرك من 2.8 إلى 12 مم، أي أنك تضبط الزووم والتركيز من البرنامج أو الجوال بدون صعود السلم. على 2.8 مم تغطي 112.3 درجة، وعلى 12 مم تقرّب إلى 41.2 درجة لمراقبة بوابة أو ممر بعيد. تناسب الفلل الكبيرة، والمستودعات، ومواقف المجمعات في الكويت.\n\nتعمل بتقنية Powered by DarkFighter بمستشعر 1/1.8 بوصة، فتبقى الصورة ملونة حتى 0.0008 لوكس، ثم أشعة تحت حمراء بمدى يصل إلى 40 متراً. WDR بقوة 120 dB.\n\nنسخة /SRB فيها ضوء وامض أحمر وأزرق يشبه أضواء الدوريات، مع إنذار صوتي وسماعة وميكروفون مزدوج للصوت باتجاهين. تميّز الشخص والمركبة بالتعلم العميق، وتدعم حماية المحيط والتقاط الوجوه.\n\nهيكلها معدني مصنف IP67 ضد الماء والغبار وIK10 ضد التخريب، ومقاوم للتآكل بمعيار NEMA 4X، وهذا مفيد قرب البحر. تحتاج PoE بمعيار 802.3at أو 12 فولت، وفيها منفذ microSD حتى 512 جيجابايت ومدخل ومخرج إنذار.",
+  "description_en": "The Hikvision DS-2CD2H66G2H-IZS2UY/SRB is a 6 MP (3200 × 1800) turret with a motorized 2.8–12 mm varifocal lens, so you set zoom and focus from software or the app without a ladder. At 2.8 mm it covers 112.3°; at 12 mm it narrows to 41.2° for a distant gate or driveway. It suits large villas, warehouses and compound car parks.\n\nPowered by DarkFighter with a 1/1.8\" sensor, it keeps colour down to 0.0008 lux and uses IR up to 40 m in darkness. WDR is 120 dB.\n\nThe /SRB version has a red and blue flashing light, an audible warning, a speaker and a dual microphone for two-way audio. Deep learning classifies people and vehicles for perimeter protection, and face capture is supported.\n\nThe metal housing is IP67, IK10 vandal resistant and NEMA 4X anti-corrosion, useful near the sea. It needs 802.3at PoE or 12 VDC and has a microSD slot up to 512 GB plus alarm I/O.",
+  "highlights_ar": [
+    "عدسة زووم بمحرك 2.8–12 مم (112.3° إلى 41.2°)",
+    "DarkFighter وأشعة IR حتى 40 متراً",
+    "ضوء وامض أحمر وأزرق وإنذار صوتي",
+    "صوت باتجاهين بميكروفون مزدوج وسماعة",
+    "IP67 وIK10 ومقاومة تآكل NEMA 4X",
+    "PoE 802.3at أو 12 فولت، microSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "Motorized 2.8–12 mm lens (112.3° to 41.2°)",
+    "DarkFighter, IR up to 40 m",
+    "Red and blue strobe with audible warning",
+    "Two-way audio with dual mic and speaker",
+    "IP67, IK10, NEMA 4X",
+    "802.3at PoE or 12 VDC, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 6,
+    "form_factor": "turret",
+    "lens_type": "varifocal_motorized",
+    "focal_length": "2.8–12 mm",
+    "field_of_view": "112.3° to 41.2°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "darkfighter",
+      "ir"
+    ],
+    "night_range_m": 40,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "two_way",
+    "active_deterrence": true,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, NEMA 4X",
+    "vandal_proof": true,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل أقدر أغيّر الزووم بعد التركيب؟",
+      "answer_ar": "نعم، العدسة بمحرك من 2.8 إلى 12 مم، فتضبط الزووم والتركيز عن بعد من البرنامج أو التطبيق.",
+      "question_en": "Can I change the zoom after installation?",
+      "answer_en": "Yes. The 2.8–12 mm lens is motorized, so zoom and focus are set remotely."
+    },
+    {
+      "question_ar": "ما الفرق بين /SRB و/SL؟",
+      "answer_ar": "نسخة /SRB ضوؤها الوامض أحمر وأزرق، ونسخة /SL ضوؤها أبيض. باقي المواصفات في نفس النشرة.",
+      "question_en": "What is the difference between /SRB and /SL?",
+      "answer_en": "/SRB flashes red and blue; /SL flashes white. Both are covered by the same datasheet."
+    },
+    {
+      "question_ar": "كم مدى الرؤية الليلية؟",
+      "answer_ar": "حتى 40 متراً بالأشعة تحت الحمراء، وتبقى ملونة في الإضاءة الخافتة حتى 0.0008 لوكس.",
+      "question_en": "What is the night range?",
+      "answer_en": "Up to 40 m with IR; colour holds down to 0.0008 lux in dim light."
+    },
+    {
+      "question_ar": "هل تتحمل التركيب قرب البحر؟",
+      "answer_ar": "نعم، لها تصميم مقاوم للتآكل بمعيار NEMA 4X مع حماية IP67 وIK10.",
+      "question_en": "Is it fine near the sea?",
+      "answer_en": "Yes, it has NEMA 4X anti-corrosion design plus IP67 and IK10."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 6 ميجا زووم 2.8-12 DS-2CD2H66G2H-IZS2UY/SRB",
+  "seo_title_en": "Hikvision DS-2CD2H66G2H-IZS2UY/SRB 6MP Varifocal Turret",
+  "seo_description_ar": "كاميرا تريت 6 ميجا من Hikvision بعدسة زووم بمحرك 2.8–12 مم، أشعة IR حتى 40 م، ضوء أحمر وأزرق وإنذار وصوت باتجاهين، IP67 وIK10 وNEMA 4X.",
+  "seo_description_en": "Hikvision DS-2CD2H66G2H-IZS2UY/SRB 6MP turret: motorized 2.8–12 mm zoom, IR 40 m, red/blue strobe, siren, two-way audio, IP67, IK10, NEMA 4X.",
+  "mpn": "DS-2CD2H66G2H-IZS2UY/SRB",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/m000163209/DS-2CD2H66G2H-IZS2UY_SLRB_Datasheet_20250925.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/m000163209/DS-2CD2H66G2H-IZS2UY_SLRB_Datasheet_20250925.pdf"
+  ],
+  "notes": "Specs from the official combined DS-2CD2H66G2H-IZS2UY/S(L)(RB) datasheet dated 2025-09-25; it lists DS-2CD2H66G2H-IZS2UY/SRB(2.8-12)eFO-STD among ordering models. FOV is the wide-to-tele range. optical_zoom omitted because the sheet gives no zoom factor. PoE 802.3at Class 4, max 20 W."
+}

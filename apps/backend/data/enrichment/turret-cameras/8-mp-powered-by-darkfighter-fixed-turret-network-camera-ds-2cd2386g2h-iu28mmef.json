@@ -1,0 +1,89 @@
+{
+  "handle": "8-mp-powered-by-darkfighter-fixed-turret-network-camera-ds-2cd2386g2h-iu28mmef",
+  "title_ar": "كاميرا مراقبة تريت 8 ميجا 4K DarkFighter مع مايك Hikvision DS-2CD2386G2H-IU",
+  "title_en": "Hikvision DS-2CD2386G2H-IU 8 MP DarkFighter Fixed Turret Camera (2.8 mm)",
+  "subtitle_ar": "دقة 4K وأداء قوي في الإضاءة المنخفضة حتى 0.0008 لوكس، مع أشعة IR حتى 30 متراً",
+  "subtitle_en": "4K resolution with strong low-light performance to 0.0008 lux and IR up to 30 m",
+  "description_ar": "كاميرا Hikvision DS-2CD2386G2H-IU تريت شبكية بدقة 8 ميجابكسل (4K، 3840 × 2160) بتقنية Powered by DarkFighter. عدستها 2.8 مم بفتحة F1.0 وزاوية أفقية 108.8 درجة، تغطي مساحة واسعة مثل مواقف بناية أو حوش فيلا أو صالة عرض.\n\nمستشعر 1/1.8 بوصة مع DarkFighter يبقي الصورة ملونة حتى 0.0008 لوكس في الشوارع والمناطق ضعيفة الإنارة، وفي الظلام التام تعمل الأشعة تحت الحمراء حتى 30 متراً دون ضوء مزعج للجيران. وتقنية WDR بقوة 120 dB.\n\nتصنّف الإنسان والمركبة بالتعلم العميق لحماية المحيط، وتلتقط الوجوه، وفيها ميكروفون مدمج. تستفيد أكثر عند ربطها بجهاز NVR من Hikvision يدعم 4K مع قرص صلب، أو استخدم بطاقة microSD حتى 512 جيجابايت.\n\nتعمل بكيبل شبكة PoE (802.3af) أو محول 12 فولت، ومصنفة IP67 للتركيب الخارجي، وتعمل من -30 إلى 60 درجة مئوية.",
+  "description_en": "The Hikvision DS-2CD2386G2H-IU is an 8 MP (4K, 3840 × 2160) turret network camera powered by DarkFighter. Its 2.8 mm F1.0 lens gives a 108.8° horizontal view, covering wide areas such as a building car park, a villa yard or a showroom.\n\nA 1/1.8\" sensor with DarkFighter keeps colour down to 0.0008 lux on poorly lit streets, and in total darkness IR reaches up to 30 m without visible light bothering neighbours. WDR is 120 dB.\n\nDeep learning classifies humans and vehicles for perimeter protection, face capture is supported, and there is a built-in microphone. Pair it with a 4K-capable Hikvision NVR and hard drive, or use a microSD card up to 512 GB.\n\nIt runs on 802.3af PoE or 12 VDC, is IP67 rated for outdoor use, and operates from -30 °C to 60 °C.",
+  "highlights_ar": [
+    "دقة 8 ميجابكسل 4K بعدسة 2.8 مم وزاوية 108.8°",
+    "DarkFighter: ألوان حتى 0.0008 لوكس",
+    "أشعة IR حتى 30 متراً",
+    "تصنيف الإنسان والمركبة والتقاط الوجوه",
+    "ميكروفون مدمج وWDR بقوة 120 dB",
+    "PoE أو 12 فولت، microSD حتى 512 جيجابايت، IP67"
+  ],
+  "highlights_en": [
+    "8 MP 4K, 2.8 mm lens, 108.8° view",
+    "DarkFighter colour to 0.0008 lux",
+    "IR up to 30 m",
+    "Human/vehicle classification, face capture",
+    "Built-in mic, 120 dB WDR",
+    "PoE or 12 VDC, microSD up to 512 GB, IP67"
+  ],
+  "specs": {
+    "resolution_mp": 8,
+    "form_factor": "turret",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "108.8°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "darkfighter",
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "mic",
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل الصورة ملونة في الليل؟",
+      "answer_ar": "في الإضاءة الخافتة نعم حتى 0.0008 لوكس، وفي الظلام التام تتحول للأبيض والأسود بالأشعة تحت الحمراء حتى 30 متراً.",
+      "question_en": "Is the picture in colour at night?",
+      "answer_en": "In dim light yes, down to 0.0008 lux; in total darkness it goes black and white with IR up to 30 m."
+    },
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "نعم، فيها ميكروفون مدمج (نسخة -U).",
+      "question_en": "Does it record audio?",
+      "answer_en": "Yes, the -U version has a built-in microphone."
+    },
+    {
+      "question_ar": "ما الـ NVR المناسب لها؟",
+      "answer_ar": "أي NVR من Hikvision يدعم 8 ميجا (4K) وH.265 مع منافذ PoE أو سويتش PoE منفصل.",
+      "question_en": "Which NVR suits it?",
+      "answer_en": "Any Hikvision NVR that supports 8 MP (4K) and H.265, with PoE ports or a separate PoE switch."
+    },
+    {
+      "question_ar": "هل تقلل التنبيهات الكاذبة؟",
+      "answer_ar": "نعم، تصنّف الإنسان والمركبة فتتجاهل الحركة من الحيوانات والأشجار عند ضبطها لذلك.",
+      "question_en": "Does it cut false alerts?",
+      "answer_en": "Yes. Human/vehicle classification lets it ignore animals and trees when set to."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 8 ميجا DarkFighter هيكفيجن DS-2CD2386G2H-IU",
+  "seo_title_en": "Hikvision DS-2CD2386G2H-IU 8MP DarkFighter Turret Camera",
+  "seo_description_ar": "كاميرا تريت 8 ميجا 4K من Hikvision بتقنية DarkFighter، أشعة IR حتى 30 م، زاوية 108.8°، مايك مدمج، تمييز الإنسان والمركبة، IP67 وتعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD2386G2H-IU 8MP 4K turret: DarkFighter low light, IR up to 30 m, 108.8° view, built-in mic, human/vehicle detection, IP67, PoE.",
+  "mpn": "DS-2CD2386G2H-IU",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/sm000050840/DS-2CD2386G2H-IU_Datasheet_20260713.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000050840/DS-2CD2386G2H-IU_Datasheet_20260713.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2386G2H-IU datasheet dated 2026-07-13. Store variant 2.8 mm (eF). No IK rating; vandal_proof omitted."
+}

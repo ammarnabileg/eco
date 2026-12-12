@@ -1,0 +1,94 @@
+{
+  "handle": "outdoor-pantilt-4g-lte-camera-tapo-c501gw",
+  "title_ar": "كاميرا خارجية تدور بشريحة 4G LTE دقة 1080p Tapo C501GW",
+  "title_en": "Tapo C501GW Outdoor Pan/Tilt 4G LTE Camera, 1080p",
+  "subtitle_ar": "كاميرا تعمل بشريحة بيانات في المزارع والجواخير والمواقع بدون إنترنت أرضي",
+  "subtitle_en": "Runs on a SIM card for farms, chalets and sites without fixed internet",
+  "description_ar": "كاميرا Tapo C501GW مصممة للأماكن التي لا يوجد فيها واي فاي أو إنترنت أرضي، مثل المزارع والجواخير والشاليهات ومواقع البناء في الكويت: تضع فيها شريحة نانو بيانات 4G LTE فتتصل مباشرة بالإنترنت. ويمكن أيضاً توصيلها بكيبل شبكة عند توفره.\n\nدقتها Full HD 1080p بعدسة 3.17 مم بزاوية أفقية 105 درجة، وتدور أفقياً 360 درجة وعمودياً حتى 149 درجة، مع تتبع الحركة ودورية. في الليل تعمل الأشعة تحت الحمراء حتى 29.9 متر، مع رؤية ليلية ملونة Starlight.\n\nتكشف الشخص والحيوان والمركبة وعبور الخط وكسر الزجاج والعبث بالكاميرا، مع صفارة 99 ديسيبل وصوت ثنائي. تصنيف IP66 وتعمل من -30 إلى 60 درجة مئوية، فتتحمل صيف الكويت.\n\nالكهرباء من محول 12 فولت أو PoE بمعيار 802.3af/at. التخزين على microSD حتى 512 جيجابايت أو Tapo Care. تحقق من توافق نطاقات LTE مع شركة الاتصالات قبل الشراء.",
+  "description_en": "The Tapo C501GW is built for places with no Wi-Fi or fixed internet, such as farms, chalets, desert camps and construction sites: insert a 4G LTE nano-SIM and it connects directly. Ethernet is also available when a cable is on hand.\n\nIt records Full HD 1080p through a 3.17 mm lens (105° horizontal) and pans 360° and tilts up to 149°, with motion tracking and patrol. IR night vision reaches 29.9 m, with starlight colour night vision too.\n\nIt detects people, pets, vehicles, line crossing, glass breaking and tampering, with a 99 dB siren and two-way audio. IP66 rated and -30 °C to 60 °C, it handles Kuwait's summer.\n\nPower is a 12 V adapter or 802.3af/at PoE. Store to microSD up to 512 GB or Tapo Care. Check that your operator's LTE bands match before buying.",
+  "highlights_ar": [
+    "اتصال بشريحة 4G LTE أو كيبل شبكة",
+    "Full HD 1080p وزاوية أفقية 105°",
+    "دوران 360° أفقياً وحتى 149° عمودياً",
+    "رؤية ليلية IR حتى 29.9 متر وملونة",
+    "IP66 من -30 إلى 60 درجة",
+    "محول 12 فولت أو PoE"
+  ],
+  "highlights_en": [
+    "4G LTE SIM or Ethernet connection",
+    "Full HD 1080p, 105° horizontal",
+    "360° pan, up to 149° tilt",
+    "IR up to 29.9 m plus colour night vision",
+    "IP66, -30 °C to 60 °C",
+    "12 V DC or PoE power"
+  ],
+  "specs": {
+    "resolution_mp": 2,
+    "video_resolution": "1920 × 1080",
+    "pan_tilt": true,
+    "dual_lens": false,
+    "placement": "outdoor",
+    "power_source": [
+      "plug",
+      "poe"
+    ],
+    "connectivity": [
+      "4g",
+      "ethernet"
+    ],
+    "night_vision": [
+      "ir",
+      "color"
+    ],
+    "night_range_m": 29.9,
+    "smart_detection": [
+      "person",
+      "vehicle",
+      "pet"
+    ],
+    "two_way_audio": true,
+    "siren": true,
+    "storage_options": [
+      "microsd",
+      "cloud"
+    ],
+    "max_microsd_gb": 512,
+    "protection": "IP66"
+  },
+  "faq": [
+    {
+      "question_ar": "هل تحتاج إلى واي فاي؟",
+      "answer_ar": "لا، تعمل بشريحة نانو 4G LTE أو بكيبل شبكة. المواصفات الرسمية لا تذكر واي فاي.",
+      "question_en": "Does it need Wi-Fi?",
+      "answer_en": "No, it uses a 4G LTE nano-SIM or Ethernet; the official specs list no Wi-Fi."
+    },
+    {
+      "question_ar": "ما نطاقات 4G المدعومة؟",
+      "answer_ar": "LTE-FDD B1/3/5/7/8/20/28 وLTE-TDD B38/40/41.",
+      "question_en": "Which 4G bands are supported?",
+      "answer_en": "LTE-FDD B1/3/5/7/8/20/28 and LTE-TDD B38/40/41."
+    },
+    {
+      "question_ar": "هل الشريحة مرفقة؟",
+      "answer_ar": "لا، تحتاج شريحة بيانات من شركة الاتصالات.",
+      "question_en": "Is a SIM included?",
+      "answer_en": "No, you need a data SIM from your operator."
+    },
+    {
+      "question_ar": "هل تعمل بـPoE؟",
+      "answer_ar": "نعم، تدعم PoE بمعيار 802.3af/at إضافة إلى محول 12 فولت.",
+      "question_en": "Does it support PoE?",
+      "answer_en": "Yes, 802.3af/at PoE as well as a 12 V adapter."
+    }
+  ],
+  "seo_title_ar": "كاميرا 4G بشريحة تدور Tapo C501GW",
+  "seo_title_en": "Tapo C501GW Outdoor Pan/Tilt 4G LTE Camera",
+  "seo_description_ar": "كاميرا Tapo C501GW خارجية تعمل بشريحة 4G LTE بدون واي فاي، تدور 360°، دقة 1080p، رؤية ليلية 30 متراً، IP66 وصفارة 99 ديسيبل.",
+  "seo_description_en": "Tapo C501GW outdoor 4G LTE camera for sites without Wi-Fi: 360° pan, 1080p, 30 m night vision, IP66, siren, PoE or 12 V power.",
+  "mpn": "Tapo C501GW",
+  "source_url": "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c501gw/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c501gw/"
+  ],
+  "notes": "Official network connectivity lists 3G/4G LTE/LAN only; no Wi-Fi listed despite 'W' in model name, so wifi omitted. 'plug' = 12 V DC adapter."
+}

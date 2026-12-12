@@ -1,0 +1,88 @@
+{
+  "handle": "6-mp-colorvu-fixed-turret-network-camera-ds-2cd2367g2-lu28mmcblack",
+  "title_ar": "كاميرا مراقبة تريت 6 ميجا ملونة ليلاً ColorVu مع مايك Hikvision DS-2CD2367G2-LU",
+  "title_en": "Hikvision DS-2CD2367G2-LU 6 MP ColorVu Fixed Turret Camera, 2.8 mm, Black",
+  "subtitle_ar": "صورة ملونة طوال الليل بإضاءة بيضاء حتى 30 متراً، مع ميكروفون مدمج وتمييز الإنسان والمركبة",
+  "subtitle_en": "Colour video around the clock with white light up to 30 m, a built-in mic and human/vehicle detection",
+  "description_ar": "كاميرا Hikvision DS-2CD2367G2-LU من فئة ColorVu هي كاميرا تريت شبكية (IP) بدقة 6 ميجابكسل (3200 × 1800) وبلون أسود، بعدسة ثابتة 2.8 مم تعطي زاوية رؤية أفقية 109 درجات. مناسبة لمداخل البيوت والفلل، وحوش المنزل، وواجهات المحلات والمكاتب في الكويت حيث يهمك أن ترى لون السيارة أو ملابس الشخص في الليل.\n\nفكرة ColorVu بسيطة: مستشعر كبير 1/1.8 بوصة وعدسة بفتحة F1.0 تجمع ضوءاً أكثر، فتبقى الصورة ملونة حتى 0.0008 لوكس، وعند الظلام التام تشتغل إضاءة بيضاء دافئة بمدى يصل إلى 30 متراً بدل الأشعة تحت الحمراء. وتقنية WDR بقوة 130 dB تعالج الإضاءة الخلفية القوية عند الأبواب الزجاجية أو مواجهة الشمس.\n\nفيها تمييز الإنسان والمركبة بالتعلم العميق لتقليل الإنذارات الكاذبة، مع عبور الخط والتسلل ودخول المنطقة والخروج منها والتقاط الوجوه. وفيها ميكروفون مدمج لتسجيل الصوت مع الفيديو.\n\nتعمل عبر كيبل شبكة PoE أو محول 12 فولت، وتسجل على جهاز NVR من Hikvision مع قرص صلب أو على بطاقة microSD حتى 512 جيجابايت، والمتابعة من الجوال عبر تطبيق Hik-Connect. الهيكل مصنف IP67 ضد الماء والغبار ويعمل من -30 إلى 60 درجة مئوية.",
+  "description_en": "The Hikvision DS-2CD2367G2-LU is a 6 MP (3200 × 1800) ColorVu fixed turret network camera in black, with a 2.8 mm lens and a 109° horizontal view. It fits house and villa entrances, yards, shopfronts and offices where you want to see colours, such as a car or clothing, at night.\n\nA 1/1.8\" sensor and an F1.0 lens gather enough light to keep colour down to 0.0008 lux. When it gets fully dark, a white supplement light reaches up to 30 m instead of IR. 130 dB WDR handles strong backlight from glass doors or the sun.\n\nDeep-learning human and vehicle classification cuts false alarms, with line crossing, intrusion, region entrance/exit and face capture. The -U version has a built-in microphone.\n\nPower it by PoE or 12 VDC, record to a Hikvision NVR with a hard drive or to a microSD card up to 512 GB, and watch on the Hik-Connect app. IP67 rated, -30 °C to 60 °C.",
+  "highlights_ar": [
+    "دقة 6 ميجابكسل (3200 × 1800) بعدسة 2.8 مم وزاوية أفقية 109°",
+    "ColorVu: صورة ملونة ليلاً بإضاءة بيضاء حتى 30 متراً",
+    "تمييز الإنسان والمركبة مع عبور الخط والتسلل والتقاط الوجوه",
+    "ميكروفون مدمج لتسجيل الصوت",
+    "WDR بقوة 130 dB وضغط H.265+",
+    "PoE أو 12 فولت، microSD حتى 512 جيجابايت، IP67"
+  ],
+  "highlights_en": [
+    "6 MP (3200 × 1800), 2.8 mm lens, 109° horizontal view",
+    "ColorVu colour at night with white light up to 30 m",
+    "Human/vehicle classification, line crossing, intrusion, face capture",
+    "Built-in microphone",
+    "130 dB WDR and H.265+",
+    "PoE or 12 VDC, microSD up to 512 GB, IP67"
+  ],
+  "specs": {
+    "resolution_mp": 6,
+    "form_factor": "turret",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "109°",
+    "wdr_db": 130,
+    "night_technologies": [
+      "colorvu"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "mic",
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل الصورة ملونة في الليل؟",
+      "answer_ar": "نعم، تبقى ملونة في الإضاءة الضعيفة حتى 0.0008 لوكس، وفي الظلام التام تشغّل إضاءة بيضاء بمدى يصل إلى 30 متراً فتستمر الصورة ملونة.",
+      "question_en": "Is the picture in colour at night?",
+      "answer_en": "Yes. It stays in colour down to 0.0008 lux, and in total darkness its white light (up to 30 m) keeps the image in colour."
+    },
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "نعم، فيها ميكروفون مدمج (نسخة -U). لا يوجد فيها سماعة للتحدث.",
+      "question_en": "Does it record sound?",
+      "answer_en": "Yes, the -U version has a built-in microphone. It has no speaker for talk-back."
+    },
+    {
+      "question_ar": "هل تعمل بدون NVR؟",
+      "answer_ar": "نعم، يمكن التسجيل على بطاقة microSD حتى 512 جيجابايت والمشاهدة عبر Hik-Connect. للتسجيل الطويل ولعدة كاميرات يُفضّل NVR مع قرص صلب.",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Yes, it records to a microSD card up to 512 GB and works with Hik-Connect. For several cameras or longer retention, use an NVR with a hard drive."
+    },
+    {
+      "question_ar": "هل تحتاج محول كهرباء؟",
+      "answer_ar": "لا إذا وصلتها بسويتش أو NVR يدعم PoE (802.3af)، فكيبل الشبكة يكفي للكهرباء والبيانات. وتقبل أيضاً 12 فولت DC.",
+      "question_en": "Do I need a power adapter?",
+      "answer_en": "Not with an 802.3af PoE switch or NVR; one network cable carries power and data. It also accepts 12 VDC."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 6 ميجا ColorVu هيكفيجن DS-2CD2367G2-LU",
+  "seo_title_en": "Hikvision DS-2CD2367G2-LU 6MP ColorVu Turret Camera",
+  "seo_description_ar": "كاميرا مراقبة تريت 6 ميجا من Hikvision بصورة ملونة ليلاً وإضاءة بيضاء حتى 30 م، ميكروفون مدمج، تمييز الإنسان والمركبة، IP67 وتعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD2367G2-LU 6MP ColorVu turret: colour at night with 30 m white light, built-in mic, human/vehicle detection, 130 dB WDR, IP67, PoE.",
+  "mpn": "DS-2CD2367G2-LU",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/sm000058418/DS-2CD2367G2-LU-C_Datasheet_20260713.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000058418/DS-2CD2367G2-LU-C_Datasheet_20260713.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2367G2-LU (C) datasheet dated 2026-07-13 (assets.hikvision.com). Store variant is 2.8 mm, (C), black; the sheet covers 2.8 and 4 mm and FOV given is for 2.8 mm. Sheet lists 'no specific' anti-corrosion protection. No IK rating, so vandal_proof omitted. Main stream max 24 fps at 3200 x 1800 (60 Hz)."
+}

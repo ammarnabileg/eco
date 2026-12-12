@@ -1,0 +1,89 @@
+{
+  "handle": "4-mp-acusense-smart-hybrid-light-motorized-varifocal-turret-network-camera-ds-2cd2343g2-liz2uy284mmo-stdblack",
+  "title_ar": "كاميرا تريت 4 ميجا عدسة 2.8/4 مم بمحرك وإضاءة هجينة Hikvision DS-2CD2343G2-LIZ2UY أسود",
+  "title_en": "Hikvision DS-2CD2343G2-LIZ2UY 4 MP Smart Hybrid Light Turret, 2.8/4 mm Motorized (Black)",
+  "subtitle_ar": "عدستان في عدسة واحدة: بدّل بين 2.8 و4 مم عن بُعد، مع إضاءة هجينة ومايك مزدوج",
+  "subtitle_en": "Two lenses in one: switch 2.8/4 mm remotely, with hybrid light and dual mic",
+  "description_ar": "كاميرا Hikvision DS-2CD2343G2-LIZ2UY كاميرا تريت بدقة 4 ميجابكسل (2688 × 1520) بلون أسود، تحل مشكلة شائعة عند التركيب: هل أختار عدسة 2.8 أم 4 مم؟ هنا العدسة بمحرك وتنتقل بين الوضعين عن بُعد، فتختار 2.8 مم بزاوية 99.3 درجة لتغطية واسعة، أو 4 مم بزاوية 80 درجة لتفاصيل أقرب، دون فك الكاميرا.\n\nالإضاءة الهجينة الذكية تجمع الأشعة تحت الحمراء والضوء الأبيض بمدى يصل إلى 30 متراً، فتسجل لقطات ملونة عند رصد إنسان أو سيارة. WDR بقوة 120 dB.\n\nتقنية AcuSense تميّز الإنسان والمركبة، مع عبور الخط والتسلل ودخول المنطقة والخروج منها والتقاط الوجوه، وفيها ميكروفونان مدمجان مع تقنية تقليل الضوضاء.\n\nتعمل بـ PoE (802.3af) أو 12 فولت، وتدعم microSD حتى 512 جيجابايت والتسجيل على NVR، مع تطبيق Hik-Connect. هيكل معدني IP67 ومقاوم للتآكل NEMA 4X، مناسب لمداخل الفلل والمحلات والمكاتب في الكويت.",
+  "description_en": "The Hikvision DS-2CD2343G2-LIZ2UY is a 4 MP (2688 × 1520) turret in black that settles a common install question: 2.8 mm or 4 mm? Its motorized lens switches between the two remotely, giving 99.3° for wide coverage or 80° for closer detail, without taking the camera down.\n\nSmart Hybrid Light combines IR and white light up to 30 m and records colour when a person or vehicle is detected. 120 dB WDR.\n\nAcuSense separates people and vehicles, with line crossing, intrusion, region entrance/exit and face capture, and two built-in microphones with noise filtering record sound.\n\nPower by 802.3af PoE or 12 VDC, record to microSD up to 512 GB or an NVR, and use Hik-Connect. Metal IP67 housing with NEMA 4X anti-corrosion, suited to villa entrances, shops and offices.",
+  "highlights_ar": [
+    "عدسة بمحرك تتنقل بين 2.8 و4 مم عن بُعد",
+    "دقة 4 ميجابكسل بلون أسود",
+    "إضاءة هجينة ذكية حتى 30 متراً",
+    "ميكروفونان مدمجان مع تقليل الضوضاء",
+    "AcuSense مع حماية المحيط والتقاط الوجوه",
+    "IP67 وNEMA 4X، PoE أو 12 فولت"
+  ],
+  "highlights_en": [
+    "Motorized lens switches 2.8/4 mm remotely",
+    "4 MP, black finish",
+    "Smart Hybrid Light up to 30 m",
+    "Two built-in mics with noise filtering",
+    "AcuSense perimeter protection, face capture",
+    "IP67, NEMA 4X; PoE or 12 VDC"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "form_factor": "turret",
+    "lens_type": "varifocal_motorized",
+    "focal_length": "2.8/4 mm",
+    "field_of_view": "99.3° (2.8 mm) / 80° (4 mm)",
+    "wdr_db": 120,
+    "night_technologies": [
+      "smart_hybrid",
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "mic",
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, NEMA 4X",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل هي كاميرا زووم كاملة؟",
+      "answer_ar": "لا، العدسة بمحرك لكنها تنتقل بين وضعين فقط: 2.8 مم و4 مم، ويتم الاختيار عن بُعد.",
+      "question_en": "Is it a full zoom camera?",
+      "answer_en": "No. The lens is motorized but switches between two positions, 2.8 mm and 4 mm, chosen remotely."
+    },
+    {
+      "question_ar": "هل الصورة ملونة في الليل؟",
+      "answer_ar": "عند رصد حدث يعمل الضوء الأبيض فتصبح ملونة، وإلا تعمل بالأشعة تحت الحمراء حتى 30 متراً.",
+      "question_en": "Is night video in colour?",
+      "answer_en": "On an event the white light turns on for colour; otherwise it uses IR up to 30 m."
+    },
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "نعم، فيها ميكروفونان مدمجان مع تقليل ضوضاء البيئة.",
+      "question_en": "Does it record audio?",
+      "answer_en": "Yes, with two built-in microphones and noise filtering."
+    },
+    {
+      "question_ar": "هل تصلح قرب البحر؟",
+      "answer_ar": "لها تصميم مقاوم للتآكل بمعيار NEMA 4X وتصنيف IP67.",
+      "question_en": "Is it OK near the sea?",
+      "answer_en": "It has an NEMA 4X anti-corrosion design and IP67 rating."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 4 ميجا 2.8/4 مم DS-2CD2343G2-LIZ2UY",
+  "seo_title_en": "Hikvision DS-2CD2343G2-LIZ2UY 4MP 2.8/4mm Turret",
+  "seo_description_ar": "كاميرا تريت 4 ميجا من Hikvision بعدسة بمحرك تتنقل بين 2.8 و4 مم، إضاءة هجينة حتى 30 م، مايك مزدوج، AcuSense، IP67 وNEMA 4X، تعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD2343G2-LIZ2UY 4MP turret: motorized 2.8/4 mm lens, hybrid light to 30 m, dual mic, AcuSense, IP67, NEMA 4X, PoE or 12 VDC power.",
+  "mpn": "DS-2CD2343G2-LIZ2UY",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/m000165122/DS-2CD2343G2-LIZ2UY_Datasheet_20250815.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/m000165122/DS-2CD2343G2-LIZ2UY_Datasheet_20250815.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2343G2-LIZ(2U)Y datasheet dated 2025-08-15 (assets.hikvision.com). Datasheet: 'Varifocal lens, motorized lens, 2.8 to 4 mm' and '2.8/4 mm in one lens, point vari-focal', so lens_type = varifocal_motorized; it is a two-position lens, not continuous zoom. Store variant O-STD/BLACK. optical_zoom not given in the sheet."
+}

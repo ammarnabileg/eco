@@ -1,0 +1,89 @@
+{
+  "handle": "6mp-powered-by-darkfighter-motorized-varifocal-turret-network-camera-ds-2cd2h66g2h-izsy28-12mmef",
+  "title_ar": "كاميرا تريت 6 ميجا DarkFighter زووم بمحرك 2.8-12 مم Hikvision DS-2CD2H66G2H-IZSY",
+  "title_en": "Hikvision DS-2CD2H66G2H-IZSY 6 MP DarkFighter Motorized Varifocal Turret, 2.8–12 mm",
+  "subtitle_ar": "زووم وتركيز عن بعد، أشعة IR حتى 40 متراً، وهيكل معدني IP67 وIK10 مقاوم للتآكل",
+  "subtitle_en": "Remote zoom and focus, IR up to 40 m and a metal IP67/IK10 anti-corrosion housing",
+  "description_ar": "كاميرا Hikvision DS-2CD2H66G2H-IZSY كاميرا تريت شبكية بدقة 6 ميجابكسل (3200 × 1800) بعدسة متغيرة بمحرك من 2.8 إلى 12 مم. تختار زاوية الرؤية المناسبة بعد التركيب: واسعة 112.3 درجة لساحة كاملة، أو 41.2 درجة لتقريب مدخل أو بوابة بعيدة. مناسبة لمحيط الفلل الكبيرة، والمصانع، ومواقف السيارات في الكويت.\n\nبتقنية Powered by DarkFighter ومستشعر 1/1.8 بوصة، تبقى الصورة ملونة في الإضاءة الضعيفة حتى 0.0008 لوكس، وفي الظلام التام تعمل الأشعة تحت الحمراء بمدى يصل إلى 40 متراً. وWDR بقوة 120 dB للمشاهد ذات الضوء الخلفي.\n\nتميّز الشخص والمركبة بالتعلم العميق لحماية المحيط وتقليل الإنذارات الكاذبة، وتلتقط الوجوه. هذه النسخة بدون ميكروفون مدمج أو ضوء تحذيري، لكن فيها مدخل ومخرج صوت خارجي ومدخل ومخرج إنذار.\n\nالهيكل معدني IP67 وIK10 ومقاوم للتآكل بمعيار NEMA 4X. تعمل بـ PoE (802.3af) أو 12 فولت، وتسجل على NVR أو microSD حتى 512 جيجابايت، وتُشاهد عبر Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2H66G2H-IZSY is a 6 MP (3200 × 1800) turret network camera with a motorized 2.8–12 mm lens. You choose the view after installation: a wide 112.3° for a whole yard, or 41.2° to zoom in on a distant gate. It fits large villa perimeters, factories and car parks.\n\nPowered by DarkFighter with a 1/1.8\" sensor, it keeps colour down to 0.0008 lux and switches to IR up to 40 m in total darkness. 120 dB WDR handles backlit scenes.\n\nDeep learning classifies people and vehicles for perimeter protection with fewer false alarms, and face capture is supported. This version has no built-in microphone or strobe, but offers line-in/line-out audio and alarm I/O.\n\nThe metal housing is IP67, IK10 and NEMA 4X anti-corrosion. Power it by 802.3af PoE or 12 VDC, record to an NVR or microSD up to 512 GB, and view on Hik-Connect.",
+  "highlights_ar": [
+    "عدسة زووم بمحرك 2.8–12 مم (112.3° إلى 41.2°)",
+    "DarkFighter: ألوان حتى 0.0008 لوكس وأشعة IR حتى 40 متراً",
+    "تمييز الشخص والمركبة وحماية المحيط والتقاط الوجوه",
+    "هيكل معدني IP67 وIK10 وNEMA 4X",
+    "مدخل/مخرج صوت خارجي وإنذار",
+    "PoE 802.3af أو 12 فولت، microSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "Motorized 2.8–12 mm lens (112.3° to 41.2°)",
+    "DarkFighter colour to 0.0008 lux, IR up to 40 m",
+    "People/vehicle classification, perimeter protection, face capture",
+    "Metal IP67, IK10, NEMA 4X housing",
+    "Audio line in/out and alarm I/O",
+    "802.3af PoE or 12 VDC, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 6,
+    "form_factor": "turret",
+    "lens_type": "varifocal_motorized",
+    "focal_length": "2.8–12 mm",
+    "field_of_view": "112.3° to 41.2°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "darkfighter",
+      "ir"
+    ],
+    "night_range_m": 40,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, NEMA 4X",
+    "vandal_proof": true,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل فيها ميكروفون؟",
+      "answer_ar": "لا يوجد ميكروفون مدمج، لكن فيها مدخل صوت (line in) لتوصيل ميكروفون خارجي ومخرج صوت لسماعة.",
+      "question_en": "Does it have a microphone?",
+      "answer_en": "No built-in mic, but it has a line-in for an external microphone and a line-out for a speaker."
+    },
+    {
+      "question_ar": "كم مدى الرؤية الليلية؟",
+      "answer_ar": "حتى 40 متراً بالأشعة تحت الحمراء بالأبيض والأسود.",
+      "question_en": "What is the night range?",
+      "answer_en": "Up to 40 m with IR, in black and white."
+    },
+    {
+      "question_ar": "هل أحتاج سويتش PoE+؟",
+      "answer_ar": "لا، يكفي PoE بمعيار 802.3af (Class 3) لأن أقصى استهلاك 12.95 واط، أو محول 12 فولت.",
+      "question_en": "Do I need a PoE+ switch?",
+      "answer_en": "No. Standard 802.3af (Class 3) PoE is enough at 12.95 W max, or use 12 VDC."
+    },
+    {
+      "question_ar": "هل تتحمل التخريب؟",
+      "answer_ar": "نعم، مصنفة IK10 ضد الصدمات مع IP67 ضد الماء والغبار.",
+      "question_en": "Is it vandal resistant?",
+      "answer_en": "Yes, it is IK10 rated, plus IP67."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 6 ميجا زووم بمحرك DS-2CD2H66G2H-IZSY",
+  "seo_title_en": "Hikvision DS-2CD2H66G2H-IZSY 6MP Varifocal Turret Camera",
+  "seo_description_ar": "كاميرا تريت 6 ميجا من Hikvision بعدسة زووم بمحرك 2.8–12 مم، DarkFighter وأشعة IR حتى 40 م، تمييز الشخص والمركبة، IP67 وIK10، تعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD2H66G2H-IZSY 6MP turret: motorized 2.8–12 mm lens, DarkFighter, IR up to 40 m, people/vehicle detection, IP67, IK10, NEMA 4X, PoE.",
+  "mpn": "DS-2CD2H66G2H-IZSY",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/sm000104423/DS-2CD2H66G2H-IZSY_Datasheet_20250514.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000104423/DS-2CD2H66G2H-IZSY_Datasheet_20250514.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2H66G2H-IZSY datasheet dated 2025-05-14. Audio spec omitted: no built-in mic, but the camera has audio line in/out, so 'none' would be misleading. optical_zoom omitted (no zoom factor in sheet)."
+}

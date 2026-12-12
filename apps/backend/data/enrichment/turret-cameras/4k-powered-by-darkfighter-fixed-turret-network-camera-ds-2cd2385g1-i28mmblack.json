@@ -1,0 +1,86 @@
+{
+  "handle": "4k-powered-by-darkfighter-fixed-turret-network-camera-ds-2cd2385g1-i28mmblack",
+  "title_ar": "كاميرا تريت 4K بدقة 8 ميجا DarkFighter عدسة 2.8 مم أسود Hikvision DS-2CD2385G1-I",
+  "title_en": "Hikvision DS-2CD2385G1-I 4K Powered-by-DarkFighter Fixed Turret Camera (2.8 mm, Black)",
+  "subtitle_ar": "كاميرا 4K بسيطة ومتينة بهيكل معدني وأشعة IR حتى 30 متراً",
+  "subtitle_en": "A straightforward, all-metal 4K turret with IR up to 30 m",
+  "description_ar": "كاميرا Hikvision DS-2CD2385G1-I كاميرا تريت شبكية بدقة 4K (8 ميجابكسل، 3840 × 2160) باللون الأسود، من الجيل الأقدم G1. عدستها ثابتة 2.8 مم بزاوية أفقية 110.7 درجة، ومستشعرها 1/2 بوصة.\n\nهي خيار لمن يريد دقة 4K دون مزايا الصوت أو الإنذار: صالات، مكاتب، مداخل عمارات. تقنية DarkFighter تعطي صورة ملونة حتى 0.014 لوكس عند F1.6، والأشعة تحت الحمراء تصل إلى 30 متراً. WDR بقوة 120 dB.\n\nتدعم أحداث ذكية مثل عبور الخط والتسلل واكتشاف الأمتعة المتروكة وإزالة الأشياء واكتشاف الوجوه، لكنها لا تحتوي على تمييز الإنسان والمركبة AcuSense الموجود في الموديلات الأحدث.\n\nتعمل بكيبل PoE أو 12 فولت، وتسجل على بطاقة microSD حتى 128 جيجابايت أو على NVR يدعم 4K. هيكل معدني بتصنيف IP67، وتعمل من -30 إلى 60 درجة مئوية.",
+  "description_en": "The Hikvision DS-2CD2385G1-I is a black 4K (8 MP, 3840 × 2160) turret camera from the older G1 generation. It has a fixed 2.8 mm lens with a 110.7° horizontal view and a 1/2\" sensor.\n\nIt suits buyers who want 4K without audio or deterrence: halls, offices, building entrances. DarkFighter holds colour down to 0.014 lux at F1.6, and IR reaches up to 30 m. 120 dB WDR.\n\nSmart events include line crossing, intrusion, unattended baggage, object removal and face detection. It does not have the AcuSense human/vehicle classification of newer models.\n\nPower by PoE or 12 VDC; record to microSD up to 128 GB or a 4K NVR. All-metal IP67 body, -30 °C to 60 °C.",
+  "highlights_ar": [
+    "4K (8 ميجا) بعدسة 2.8 مم وزاوية 110.7°",
+    "DarkFighter وأشعة IR حتى 30 م",
+    "WDR بقوة 120 dB",
+    "عبور الخط والتسلل واكتشاف الأمتعة المتروكة",
+    "هيكل معدني IP67",
+    "PoE أو 12 فولت، microSD حتى 128 جيجابايت"
+  ],
+  "highlights_en": [
+    "4K (8 MP), 2.8 mm lens, 110.7° view",
+    "DarkFighter and IR up to 30 m",
+    "120 dB WDR",
+    "Line crossing, intrusion, unattended baggage",
+    "All-metal IP67 body",
+    "PoE or 12 VDC, microSD up to 128 GB"
+  ],
+  "specs": {
+    "resolution_mp": 8,
+    "form_factor": "turret",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "110.7°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "darkfighter",
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "perimeter"
+    ],
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 128 GB",
+    "protection": "IP67",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل تميز الإنسان من السيارة؟",
+      "answer_ar": "لا، هذا الموديل يدعم عبور الخط والتسلل لكن بدون تمييز AcuSense للإنسان والمركبة.",
+      "question_en": "Does it tell people from vehicles?",
+      "answer_en": "No. It supports line crossing and intrusion, but not AcuSense human/vehicle classification."
+    },
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "لا تذكر نشرة المواصفات أي ميكروفون أو منفذ صوت لهذا الموديل.",
+      "question_en": "Does it record audio?",
+      "answer_en": "The datasheet lists no microphone or audio port for this model."
+    },
+    {
+      "question_ar": "ما أكبر بطاقة ذاكرة تدعمها؟",
+      "answer_ar": "microSD حتى 128 جيجابايت.",
+      "question_en": "What is the largest memory card?",
+      "answer_en": "microSD up to 128 GB."
+    },
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "الأشعة تحت الحمراء حتى 30 متراً.",
+      "question_en": "What is the night range?",
+      "answer_en": "IR up to 30 m."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 4K DarkFighter هيكفيجن DS-2CD2385G1-I",
+  "seo_title_en": "Hikvision DS-2CD2385G1-I 4K DarkFighter Turret Camera",
+  "seo_description_ar": "كاميرا مراقبة تريت 4K (8 ميجا) من Hikvision بعدسة 2.8 مم، DarkFighter وأشعة IR حتى 30 م، WDR 120 dB، هيكل معدني IP67، تعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD2385G1-I 4K (8MP) turret with 2.8 mm lens, DarkFighter low light, IR up to 30 m, 120 dB WDR, all-metal IP67 body, PoE powered.",
+  "mpn": "DS-2CD2385G1-I",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000058834/DS-2CD2385G1-I_Datasheet_20250219.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000058834/DS-2CD2385G1-I_Datasheet_20250219.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2385G1-I datasheet dated 2025-02-19 (assets.hikvision.com). FOV is the 2.8 mm figure. Sheet lists 'Face Detection', not face capture, so 'face' left out of ai_features. No audio in the sheet, so audio omitted. Main stream codec line in the sheet is garbled ('H.265/H.266'); H.265+ support is stated. DISCONTINUED (Black variant): search snippets show Hikvision Singapore marking it discontinued."
+}

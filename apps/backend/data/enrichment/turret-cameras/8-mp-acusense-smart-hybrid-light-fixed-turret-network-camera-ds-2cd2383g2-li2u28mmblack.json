@@ -1,0 +1,89 @@
+{
+  "handle": "8-mp-acusense-smart-hybrid-light-fixed-turret-network-camera-ds-2cd2383g2-li2u28mmblack",
+  "title_ar": "كاميرا مراقبة تريت 8 ميجا 4K بإضاءة هجينة ذكية AcuSense Hikvision DS-2CD2383G2-LI2U",
+  "title_en": "Hikvision DS-2CD2383G2-LI2U 8 MP AcuSense Smart Hybrid Light Turret (2.8 mm, Black)",
+  "subtitle_ar": "دقة 4K مع إضاءة هجينة تختار بين الأشعة تحت الحمراء والضوء الأبيض، وميكروفون مزدوج",
+  "subtitle_en": "4K detail with hybrid IR/white light that switches to colour on events, and a dual microphone",
+  "description_ar": "كاميرا Hikvision DS-2CD2383G2-LI2U تريت شبكية بدقة 8 ميجابكسل (4K، 3840 × 2160) بلون أسود، من سلسلة AcuSense. عدستها 2.8 مم بزاوية أفقية 108 درجات، مناسبة لمراقبة حوش البيت أو صالة محل أو مدخل مكتب في الكويت بتفاصيل أوضح من كاميرات 4 ميجا.\n\nميزتها الأساسية الإضاءة الهجينة الذكية: تجمع بين أشعة تحت حمراء غير مرئية وضوء أبيض، بمدى يصل إلى 30 متراً، مع أربعة أوضاع إضاءة. في الوضع الذكي تبقى الكاميرا على الأشعة تحت الحمراء بهدوء، وعندما تكتشف إنساناً أو مركبة يشتغل الضوء الأبيض لتسجل اللقطة بالألوان. وتقنية WDR بقوة 120 dB تعالج الضوء الخلفي.\n\nتقنية AcuSense تصنف الإنسان والمركبة بالتعلم العميق، فتأتي تنبيهات عبور الخط والتسلل من أهداف حقيقية، مع كشف الوجوه. ونسخة -2U فيها ميكروفون مزدوج لصوت أنقى.\n\nتعمل بـ PoE (802.3af) أو 12 فولت، وفيها منفذ microSD حتى 512 جيجابايت إلى جانب التسجيل على NVR. مقاومة للماء والغبار IP67 وتعمل من -30 إلى 60 درجة مئوية.",
+  "description_en": "The Hikvision DS-2CD2383G2-LI2U is an 8 MP (4K, 3840 × 2160) AcuSense turret network camera in black. Its 2.8 mm lens gives a 108° horizontal view, suited to a home yard, shop floor or office entrance where you want more detail than a 4 MP camera gives.\n\nIts key feature is Smart Hybrid Light: IR and white light with a range up to 30 m and four lighting modes. In smart mode it stays on discreet IR, then turns on white light when a person or vehicle appears, so the event is recorded in colour. 120 dB WDR handles backlight.\n\nAcuSense classifies humans and vehicles with deep learning, so line crossing and intrusion alerts come from real targets; face detection is also listed. The -2U version has an arrayed dual microphone.\n\nPower it by 802.3af PoE or 12 VDC. It records to an NVR or to microSD up to 512 GB. IP67, -30 °C to 60 °C.",
+  "highlights_ar": [
+    "دقة 8 ميجابكسل 4K بعدسة 2.8 مم وزاوية 108°",
+    "إضاءة هجينة ذكية IR وأبيض حتى 30 متراً بأربعة أوضاع",
+    "AcuSense لتصنيف الإنسان والمركبة مع عبور الخط والتسلل",
+    "ميكروفون مزدوج مدمج",
+    "WDR بقوة 120 dB وضغط H.265+",
+    "PoE أو 12 فولت، microSD حتى 512 جيجابايت، IP67"
+  ],
+  "highlights_en": [
+    "8 MP 4K, 2.8 mm lens, 108° view",
+    "Smart Hybrid Light: IR + white up to 30 m, 4 modes",
+    "AcuSense human/vehicle classification, line crossing, intrusion",
+    "Built-in dual microphone",
+    "120 dB WDR, H.265+",
+    "PoE or 12 VDC, microSD up to 512 GB, IP67"
+  ],
+  "specs": {
+    "resolution_mp": 8,
+    "form_factor": "turret",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "108°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "smart_hybrid",
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "mic",
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "ما معنى الإضاءة الهجينة الذكية؟",
+      "answer_ar": "الكاميرا فيها أشعة تحت حمراء وضوء أبيض. في الوضع الذكي تعمل بالأشعة تحت الحمراء، وعند اكتشاف إنسان أو مركبة يشتغل الضوء الأبيض لتصوير الحدث بالألوان.",
+      "question_en": "What does Smart Hybrid Light mean?",
+      "answer_en": "It has IR and white LEDs. In smart mode it runs on IR and switches on white light when a person or vehicle is detected, so the event is in colour."
+    },
+    {
+      "question_ar": "كم مدى الإضاءة ليلاً؟",
+      "answer_ar": "حتى 30 متراً.",
+      "question_en": "What is the night range?",
+      "answer_en": "Up to 30 m."
+    },
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "نعم، فيها ميكروفون مزدوج مدمج، ولا يوجد فيها سماعة.",
+      "question_en": "Does it record audio?",
+      "answer_en": "Yes, with a built-in dual microphone. There is no speaker."
+    },
+    {
+      "question_ar": "هل يناسبها NVR قديم؟",
+      "answer_ar": "تحتاج NVR يدعم دقة 8 ميجا (4K) وترميز H.265 لتستفيد من دقتها كاملة.",
+      "question_en": "Will an older NVR work?",
+      "answer_en": "Use an NVR that supports 8 MP (4K) and H.265 to get the full resolution."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 8 ميجا هجينة هيكفيجن DS-2CD2383G2-LI2U",
+  "seo_title_en": "Hikvision DS-2CD2383G2-LI2U 8MP Hybrid Light Turret",
+  "seo_description_ar": "كاميرا تريت 8 ميجا 4K من Hikvision بإضاءة هجينة ذكية حتى 30 م، تمييز الإنسان والمركبة AcuSense، ميكروفون مزدوج، IP67 وتعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD2383G2-LI2U 8MP 4K turret: Smart Hybrid Light up to 30 m, AcuSense human/vehicle detection, dual mic, 120 dB WDR, IP67, PoE power.",
+  "mpn": "DS-2CD2383G2-LI2U",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/sm000064822/DS-2CD2383G2-LI2U_Datasheet_20260703.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000064822/DS-2CD2383G2-LI2U_Datasheet_20260703.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2383G2-LI2U datasheet dated 2026-07-03 (not a Black-specific sheet; store variant is 2.8 mm Black). Sensor 1/2.8\", F1.6, colour 0.005 lux. Main stream 20 fps at 4K. No IK rating; vandal_proof omitted."
+}

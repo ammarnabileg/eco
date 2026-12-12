@@ -1,0 +1,87 @@
+{
+  "handle": "indooroutdoor-dual-lens-pantilt-security-camera-tapo-c246d",
+  "title_ar": "كاميرا مراقبة داخلية/خارجية بعدستين تدور 2K ملونة ليلاً Tapo C246D",
+  "title_en": "Tapo C246D 2K Indoor/Outdoor Dual-Lens Pan/Tilt Wi-Fi Camera",
+  "subtitle_ar": "عدسة ثابتة 107° وعدسة متحركة تتبع الحركة، مقاومة IP65 ورؤية ليلية ملونة",
+  "subtitle_en": "A 107° fixed lens plus a moving lens that tracks motion, IP65 and colour night vision",
+  "description_ar": "كاميرا Tapo C246D تجمع عدستين بدقة 2K (2304 × 1296) في جسم واحد يصلح للداخل والخارج بتصنيف IP65: عدسة ثابتة 2.8 مم بزاوية أفقية 107.8 درجة، وعدسة 6 مم على قاعدة متحركة تقرب المشهد. عند اكتشاف حركة في العدسة الثابتة، تتجه العدسة المتحركة لمتابعتها.\n\nتناسب الحوش ومدخل البيت والكراج والمحلات في الكويت، وتتحمل من -20 إلى 50 درجة مئوية. في الليل تعمل الأشعة تحت الحمراء حتى 12 متراً، أو تعطي صورة ملونة بثلاثة كشافات مدمجة.\n\nالكشف الذكي يشمل الشخص والحيوان والمركبة وعبور الخط وبكاء الطفل وكسر الزجاج ونباح الكلب ومواء القط والعبث بالكاميرا. صفارة إنذار 99 ديسيبل وصوت ثنائي مع إلغاء الضوضاء.\n\nالتخزين على بطاقة microSD حتى 512 جيجابايت أو Tapo Care السحابي. تتصل بالواي فاي 2.4 جيجاهرتز وتدعم RTSP وONVIF، وتعمل بمحول 5 فولت USB-C مع كيبل 3 أمتار. تُثبت على الطاولة أو الجدار أو السقف أو العمود.",
+  "description_en": "The Tapo C246D puts two 2K (2304 × 1296) lenses in one IP65 body for indoor or outdoor use: a 2.8 mm fixed lens with a 107.8° horizontal view, and a 6 mm lens on a moving head for a closer look. When the fixed lens detects motion, the moving lens turns to follow it.\n\nIt suits yards, entrances, garages and shops, and runs from -20 °C to 50 °C. At night IR reaches 12 m, or three built-in spotlights give colour video.\n\nAI detection covers people, pets, vehicles, line crossing, baby crying, glass breaking, barking, meowing and tampering. A 99 dB siren and two-way audio with noise cancellation are built in.\n\nRecord to microSD up to 512 GB or Tapo Care cloud. It uses 2.4 GHz Wi-Fi, supports RTSP and ONVIF, and runs from a 5 V USB-C adapter with a 3 m cable. Mount it on a table, wall, ceiling or pole.",
+  "highlights_ar": [
+    "عدستان 2K: ثابتة 107.8° ومتحركة 6 مم",
+    "داخلية وخارجية بتصنيف IP65",
+    "رؤية ليلية ملونة بالكشافات وIR حتى 12 متراً",
+    "كشف الشخص والمركبة والحيوان وبكاء الطفل",
+    "صفارة 99 ديسيبل وصوت ثنائي",
+    "microSD حتى 512 جيجابايت وONVIF"
+  ],
+  "highlights_en": [
+    "Two 2K lenses: 107.8° fixed + 6 mm moving",
+    "Indoor/outdoor, IP65",
+    "Colour night vision, IR up to 12 m",
+    "Person, vehicle, pet and baby cry detection",
+    "99 dB siren, two-way audio",
+    "microSD up to 512 GB, ONVIF"
+  ],
+  "specs": {
+    "resolution_mp": 3,
+    "video_resolution": "2 × 2304 × 1296",
+    "pan_tilt": true,
+    "dual_lens": true,
+    "placement": "both",
+    "power_source": [
+      "plug"
+    ],
+    "connectivity": [
+      "wifi_2_4"
+    ],
+    "night_vision": [
+      "ir",
+      "color"
+    ],
+    "night_range_m": 12,
+    "smart_detection": [
+      "person",
+      "vehicle",
+      "pet",
+      "baby_cry"
+    ],
+    "two_way_audio": true,
+    "siren": true,
+    "storage_options": [
+      "microsd",
+      "cloud"
+    ],
+    "max_microsd_gb": 512,
+    "protection": "IP65"
+  },
+  "faq": [
+    {
+      "question_ar": "هل تصلح للحوش والخارج؟",
+      "answer_ar": "نعم، مصنفة IP65 وتعمل من -20 إلى 50 درجة مئوية.",
+      "question_en": "Can it go outside?",
+      "answer_en": "Yes, it is IP65 rated and runs from -20 °C to 50 °C."
+    },
+    {
+      "question_ar": "هل الصورة ملونة ليلاً؟",
+      "answer_ar": "نعم بالكشافات الثلاثة المدمجة، أو بالأبيض والأسود بالأشعة تحت الحمراء حتى 12 متراً.",
+      "question_en": "Is night video in colour?",
+      "answer_en": "Yes with the three spotlights, or black-and-white IR up to 12 m."
+    },
+    {
+      "question_ar": "هل تحتاج كيبل شبكة؟",
+      "answer_ar": "لا، تتصل بالواي فاي 2.4 جيجاهرتز وتحتاج فقط إلى كهرباء.",
+      "question_en": "Does it need a network cable?",
+      "answer_en": "No, it uses 2.4 GHz Wi-Fi and only needs power."
+    }
+  ],
+  "seo_title_ar": "كاميرا بعدستين داخلية/خارجية Tapo C246D",
+  "seo_title_en": "Tapo C246D 2K Dual-Lens Indoor/Outdoor Camera",
+  "seo_description_ar": "كاميرا Tapo C246D بعدستين 2K، ثابتة ومتحركة تتبع الحركة، IP65 للداخل والخارج، رؤية ليلية ملونة وصفارة 99 ديسيبل وmicroSD.",
+  "seo_description_en": "Tapo C246D 2K dual-lens pan/tilt camera for indoor or outdoor use: IP65, motion tracking, colour night vision, 99 dB siren and microSD.",
+  "mpn": "Tapo C246D",
+  "source_url": "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c246d/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c246d/"
+  ],
+  "notes": "resolution_mp=3 derived from 2304×1296 (2K 3MP class); official table gives pixels only. Pan/tilt range not given in spec table."
+}

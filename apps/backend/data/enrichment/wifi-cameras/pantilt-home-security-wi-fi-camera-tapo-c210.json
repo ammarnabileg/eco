@@ -1,0 +1,90 @@
+{
+  "handle": "pantilt-home-security-wi-fi-camera-tapo-c210",
+  "title_ar": "كاميرا مراقبة واي فاي متحركة 2K بدقة 3 ميجا للمنزل Tapo C210",
+  "title_en": "Tapo C210 2K 3MP Pan/Tilt Home Security Wi-Fi Camera",
+  "subtitle_ar": "صورة 2K أوضح من 1080p مع دوران 360° وكشف بكاء الطفل وصوت باتجاهين",
+  "subtitle_en": "2K video sharper than 1080p, 360° pan, baby-cry alerts and two-way talk",
+  "description_ar": "Tapo C210 من أكثر كاميرات المنزل الداخلية انتشاراً من TP-Link، وهي خطوة فوق كاميرات 1080p: دقتها 2304 × 1296 بكسل (2K، 3 ميجا) مع تكبير رقمي حتى 10.8 مرة، فتظهر الوجوه والتفاصيل بوضوح أكبر عند التكبير.\n\nتتحرك أفقياً لتغطي 360 درجة وتغطي رأسياً نحو 117 درجة، وتتحكم بالاتجاه من تطبيق Tapo على الجوال. الرؤية الليلية بالأشعة تحت الحمراء حتى 9 أمتار، وهو مدى مناسب لغرفة نوم أو صالة متوسطة.\n\nتكشف الحركة وتميز وجود الإنسان، وتتعرف على صوت بكاء الطفل وترسل إشعاراً فورياً، لذلك يستخدمها كثير من الأهالي لمتابعة غرف الأطفال. يمكن تحديد مناطق النشاط ووضع الخصوصية، والتحدث عبر الميكروفون والسماعة المدمجين، وتشغيل صفارة إنذار 88 ديسيبل عند الحاجة.\n\nتتصل بواي فاي 2.4 جيجاهرتز وتعمل بمحول 9 فولت مرفق. تسجل على بطاقة microSD حتى 512 جيجابايت (تُشترى منفصلة) أو على سحابة Tapo Care باشتراك، وتدعم RTSP وONVIF وAlexa وGoogle Assistant. تُركب على طاولة أو سقف داخل البيت.",
+  "description_en": "The Tapo C210 is one of TP-Link's most popular indoor home cameras and a step up from 1080p: it records 2304 × 1296 (2K, 3MP) with up to 10.8x digital zoom, so faces and details hold up better when you zoom.\n\nIt pans for 360° horizontal coverage and about 117° vertically, steered from the Tapo app. IR night vision reaches 9 m, which suits a bedroom or mid-size living room.\n\nIt detects motion and people and recognizes a baby crying, sending an instant alert, which is why many parents use it in a child's room. Activity zones, privacy mode, two-way audio through the built-in mic and speaker, and an 88 dB siren are included.\n\nIt connects to 2.4 GHz Wi-Fi and uses the included 9 V adapter. Record to a microSD card up to 512 GB (sold separately) or Tapo Care cloud (subscription). RTSP, ONVIF, Alexa and Google Assistant are supported. Mount it on a table or ceiling indoors.",
+  "highlights_ar": [
+    "دقة 2K بـ 3 ميجا (2304 × 1296) وتكبير رقمي 10.8x",
+    "تغطية دوران 360° أفقياً",
+    "رؤية ليلية بالأشعة تحت الحمراء حتى 9 أمتار",
+    "كشف الإنسان وبكاء الطفل مع إشعار فوري",
+    "صوت باتجاهين وصفارة 88 ديسيبل",
+    "microSD حتى 512 جيجا ودعم RTSP وONVIF"
+  ],
+  "highlights_en": [
+    "2K 3MP (2304 × 1296) with 10.8x digital zoom",
+    "360° horizontal pan coverage",
+    "IR night vision up to 9 m",
+    "Person and baby-cry detection with instant alerts",
+    "Two-way audio and 88 dB siren",
+    "microSD up to 512 GB, RTSP and ONVIF"
+  ],
+  "specs": {
+    "resolution_mp": 3,
+    "video_resolution": "2304×1296 (2K)",
+    "pan_tilt": true,
+    "dual_lens": false,
+    "placement": "indoor",
+    "power_source": [
+      "plug"
+    ],
+    "connectivity": [
+      "wifi_2_4"
+    ],
+    "night_vision": [
+      "ir"
+    ],
+    "night_range_m": 9,
+    "smart_detection": [
+      "person",
+      "baby_cry"
+    ],
+    "two_way_audio": true,
+    "siren": true,
+    "storage_options": [
+      "microsd",
+      "cloud"
+    ],
+    "max_microsd_gb": 512
+  },
+  "faq": [
+    {
+      "question_ar": "هل تصلح لمراقبة غرفة الطفل؟",
+      "answer_ar": "نعم، فيها كشف بكاء الطفل ورؤية ليلية حتى 9 أمتار وصوت باتجاهين للتحدث معه من الجوال.",
+      "question_en": "Is it good as a baby monitor?",
+      "answer_en": "Yes. It has baby-cry detection, 9 m night vision and two-way audio from your phone."
+    },
+    {
+      "question_ar": "هل أحتاج اشتراكاً للتسجيل؟",
+      "answer_ar": "لا، يكفي تركيب بطاقة microSD حتى 512 جيجابايت. الاشتراك في Tapo Care اختياري للتخزين السحابي.",
+      "question_en": "Do I need a subscription to record?",
+      "answer_en": "No, a microSD card up to 512 GB is enough. Tapo Care cloud storage is optional."
+    },
+    {
+      "question_ar": "هل يمكن ربطها بجهاز NVR؟",
+      "answer_ar": "تدعم RTSP وONVIF، فيمكن إضافتها إلى جهاز تسجيل أو برنامج متوافق مع هذه البروتوكولات.",
+      "question_en": "Can I add it to an NVR?",
+      "answer_en": "It supports RTSP and ONVIF, so it can be added to a recorder or software that supports those protocols."
+    },
+    {
+      "question_ar": "هل تعمل على واي فاي 5 جيجاهرتز؟",
+      "answer_ar": "لا، تتصل بشبكة 2.4 جيجاهرتز فقط.",
+      "question_en": "Does it use 5 GHz Wi-Fi?",
+      "answer_en": "No, it connects to 2.4 GHz only."
+    }
+  ],
+  "seo_title_ar": "كاميرا Tapo C210 متحركة 2K واي فاي للمنزل",
+  "seo_title_en": "Tapo C210 2K 3MP Pan/Tilt Wi-Fi Home Camera",
+  "seo_description_ar": "كاميرا Tapo C210 داخلية بدقة 2K 3 ميجا، دوران 360°، رؤية ليلية 9 م، كشف بكاء الطفل، صوت باتجاهين، وتسجيل على microSD حتى 512 جيجا. مناسبة لغرف الأطفال.",
+  "seo_description_en": "Tapo C210 indoor Wi-Fi camera: 2K 3MP, 360° pan, 9 m night vision, baby-cry and person alerts, two-way audio and microSD up to 512 GB.",
+  "mpn": "Tapo C210",
+  "source_url": "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c210/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c210/",
+    "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c210/#specifications"
+  ],
+  "notes": "Specs from the TP-Link UAE spec table: max resolution 2304×1296 (overview calls it 2K 3MP; one overview line also shows 1920×1080 from shared assets). Not Starlight sensor. Pan 340° mechanical (360° coverage), tilt 70° (116.65° coverage); overview says 114° vertical. Night vision 850 nm IR 9 m (30 ft). Hardware version not stated; older C210 versions were 1080p/2K variants."
+}

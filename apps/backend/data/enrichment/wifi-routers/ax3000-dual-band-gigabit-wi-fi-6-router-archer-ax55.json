@@ -1,0 +1,82 @@
+{
+  "handle": "ax3000-dual-band-gigabit-wi-fi-6-router-archer-ax55",
+  "title_ar": "راوتر واي فاي 6 AX3000 بمنفذ USB 3.0 من TP-Link Archer AX55",
+  "title_en": "TP-Link Archer AX55 AX3000 Dual-Band Gigabit Wi-Fi 6 Router",
+  "subtitle_ar": "واي فاي 6 حتى 3 جيجابت/ث مع منفذ USB 3.0 وOneMesh وEasyMesh وحماية HomeShield",
+  "subtitle_en": "Wi-Fi 6 up to 3 Gbps with USB 3.0, OneMesh, EasyMesh and HomeShield security",
+  "description_ar": "Archer AX55 راوتر واي فاي 6 من TP-Link بفئة AX3000: حتى 2402 ميجابت/ث على 5 جيجاهرتز بقنوات 160 ميجاهرتز و574 ميجابت/ث على 2.4 جيجاهرتز. معالج ثنائي النواة وأربعة هوائيات مع Beamforming ومضخمات High-Power FEM، وتصنفه TP-Link لبيوت من 3 غرف نوم.\n\nما يضيفه مقارنة بالفئة نفسها منفذ USB 3.0 لتوصيل قرص خارجي ومشاركة الملفات على الشبكة كخادم FTP أو Samba أو وسائط، ودعم نسخ Apple Time Machine. وفيه منفذ WAN جيجابت و4 منافذ LAN جيجابت، مع إمكانية تجميع منفذين LAN (Link Aggregation) لجهاز NAS يدعم ذلك.\n\nللتغطية الأوسع في الفلل يدعم OneMesh مع مقويات TP-Link وEasyMesh مع الأجهزة المتوافقة. حزمة HomeShield تحمي أجهزة البيت الذكي وتحجب المواقع الضارة وتوفر رقابة أبوية بملفات لكل فرد وأوقات للنوم. ويدعم VPN كخادم (OpenVPN وPPTP) وعميل (OpenVPN وPPTP وL2TP).\n\nOFDMA وDFS وAirtime Fairness تحافظ على أداء الشبكة مع كثرة الأجهزة، والإعداد من تطبيق Tether أو صفحة الويب، مع IPTV وIPv6 وWPA3. يعمل بمحول 12 فولت 2 أمبير.",
+  "description_en": "The Archer AX55 is a TP-Link Wi-Fi 6 router in the AX3000 class: up to 2402 Mbps on 5 GHz with 160 MHz channels and 574 Mbps on 2.4 GHz. It pairs a dual-core CPU with four antennas, beamforming and high-power FEMs, and TP-Link rates it for 3-bedroom homes.\n\nWhat it adds over similar routers is a USB 3.0 port: plug in a drive to share files over FTP, Samba or a media server, or use Apple Time Machine backups. There is a Gigabit WAN port and four Gigabit LAN ports, and two LAN ports can be aggregated for a NAS that supports it.\n\nFor larger villas it supports both OneMesh with TP-Link extenders and EasyMesh with compatible devices. HomeShield protects smart-home devices, blocks malicious sites and gives per-person parental controls with bedtimes. VPN runs as a server (OpenVPN, PPTP) and client (OpenVPN, PPTP, L2TP).\n\nOFDMA, DFS and Airtime Fairness keep a busy network smooth. Set up via the Tether app or web, with IPTV, IPv6 and WPA3; powered by a 12 V 2 A adapter.",
+  "highlights_ar": [
+    "واي فاي 6 AX3000: حتى 2402 ميجابت/ث على 5 GHz بقنوات 160 MHz",
+    "منفذ USB 3.0 لمشاركة الملفات وApple Time Machine",
+    "منفذ WAN جيجابت و4 منافذ LAN مع تجميع منفذين",
+    "يدعم OneMesh وEasyMesh",
+    "حماية HomeShield ورقابة أبوية",
+    "خادم وعميل VPN وتشفير WPA3"
+  ],
+  "highlights_en": [
+    "AX3000 Wi-Fi 6: up to 2402 Mbps on 5 GHz with 160 MHz channels",
+    "USB 3.0 for file sharing and Apple Time Machine",
+    "Gigabit WAN plus 4 Gigabit LAN with link aggregation",
+    "OneMesh and EasyMesh support",
+    "HomeShield security and parental controls",
+    "VPN server and client, WPA3"
+  ],
+  "specs": {
+    "wifi_standard": "wifi6",
+    "speed_class": "AX3000",
+    "bands": "dual",
+    "max_speed_mbps": 2976,
+    "internet_connection": [
+      "fiber"
+    ],
+    "wan_speed": "1g",
+    "lan_ports": 4,
+    "mesh": [
+      "easymesh",
+      "onemesh"
+    ],
+    "mounting": "desktop",
+    "gaming": false,
+    "poe_powered": false,
+    "vpn": true,
+    "usb_ports": "1× USB 3.0"
+  },
+  "faq": [
+    {
+      "question_ar": "ماذا أستفيد من منفذ USB 3.0؟",
+      "answer_ar": "توصل قرصاً خارجياً وتشاركه على الشبكة كخادم FTP أو Samba أو وسائط، أو تستخدمه لنسخ Apple Time Machine.",
+      "question_en": "What is the USB 3.0 port for?",
+      "answer_en": "Connect an external drive and share it as an FTP, Samba or media server, or use it for Apple Time Machine backups."
+    },
+    {
+      "question_ar": "هل يغطي فيلا؟",
+      "answer_ar": "تصنفه TP-Link لبيوت من 3 غرف نوم. للفلل أضف مقوي OneMesh أو جهازاً متوافقاً مع EasyMesh.",
+      "question_en": "Will it cover a villa?",
+      "answer_en": "TP-Link rates it for 3-bedroom homes. For a villa, add a OneMesh extender or an EasyMesh-compatible device."
+    },
+    {
+      "question_ar": "هل يدعم WireGuard؟",
+      "answer_ar": "المواصفات الرسمية لهذا الموديل تذكر OpenVPN وPPTP كخادم، وOpenVPN وPPTP وL2TP كعميل، ولا تذكر WireGuard.",
+      "question_en": "Does it support WireGuard?",
+      "answer_en": "The official specs list OpenVPN and PPTP server, and OpenVPN, PPTP and L2TP client; WireGuard is not listed."
+    },
+    {
+      "question_ar": "هل يعمل مع خط الفايبر؟",
+      "answer_ar": "نعم، يوصل منفذ WAN الجيجابت بجهاز الفايبر ويدعم PPPoE وDynamic IP وStatic IP.",
+      "question_en": "Does it work with fiber?",
+      "answer_en": "Yes. The Gigabit WAN port connects to your ONT and supports PPPoE, Dynamic IP and Static IP."
+    }
+  ],
+  "seo_title_ar": "راوتر TP-Link Archer AX55 واي فاي 6 AX3000 USB 3.0",
+  "seo_title_en": "TP-Link Archer AX55 AX3000 Wi-Fi 6 Router with USB 3.0",
+  "seo_description_ar": "راوتر TP-Link Archer AX55 واي فاي 6 AX3000 بقنوات 160 MHz، منفذ USB 3.0، منافذ جيجابت، OneMesh وEasyMesh، حماية HomeShield وVPN وWPA3.",
+  "seo_description_en": "TP-Link Archer AX55 AX3000 Wi-Fi 6 router: 160 MHz channels, USB 3.0, Gigabit ports, OneMesh and EasyMesh, HomeShield security, VPN and WPA3.",
+  "mpn": "Archer AX55",
+  "source_url": "https://www.tp-link.com/ae/home-networking/wifi-router/archer-ax55/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/wifi-router/archer-ax55/",
+    "https://www.tp-link.com/ae/home-networking/wifi-router/archer-ax55/#specifications"
+  ],
+  "notes": "Specs from the TP-Link UAE page. max_speed_mbps = 2402 + 574 = 2976 (marketed AX3000). Coverage only '3 Bedroom Houses', so coverage_sqm and max_devices omitted. USB 3.0 with FTP/Samba/media server/Time Machine. VPN clients listed: OpenVPN, PPTP, L2TP (no WireGuard on this page). Hardware version not stated (AX55 has several versions, e.g. AX55 Pro is a different product)."
+}

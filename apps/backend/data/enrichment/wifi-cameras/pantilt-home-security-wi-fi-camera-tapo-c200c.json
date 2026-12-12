@@ -1,0 +1,90 @@
+{
+  "handle": "pantilt-home-security-wi-fi-camera-tapo-c200c",
+  "title_ar": "كاميرا مراقبة واي فاي متحركة 1080p للمنزل Tapo C200C",
+  "title_en": "Tapo C200C 1080p Pan/Tilt Home Security Wi-Fi Camera",
+  "subtitle_ar": "كاميرا منزلية اقتصادية بدقة Full HD ودوران 360° ورؤية ليلية حتى 12 متراً",
+  "subtitle_en": "An affordable Full HD home camera with 360° pan and night vision up to 12 m",
+  "description_ar": "Tapo C200C كاميرا داخلية بسيطة من TP-Link لمن يريد مراقبة البيت أو غرفة الطفل أو العاملة المنزلية أو محل صغير بتكلفة منخفضة. تسجل بدقة 1080p Full HD (1920 × 1080 بكسل) مع تكبير رقمي حتى 9 مرات.\n\nتتحرك أفقياً بمدى ميكانيكي 340 درجة يعطي تغطية 360 درجة، ورأسياً بتغطية تقارب 111 درجة، فتوجّهها من الجوال إلى أي زاوية في الغرفة. الرؤية الليلية بالأشعة تحت الحمراء تصل إلى 12 متراً، وهذا مدى جيد لصالة واسعة.\n\nتكشف الحركة وتميز الإنسان وتتعرف على بكاء الطفل، وترسل إشعاراً إلى تطبيق Tapo. يمكن تحديد مناطق النشاط لتقليل التنبيهات غير المهمة، وتفعيل وضع الخصوصية. فيها ميكروفون وسماعة للتحدث في الاتجاهين وصفارة إنذار 93 ديسيبل.\n\nتتصل بشبكة واي فاي 2.4 جيجاهرتز وتعمل بمحول 9 فولت مرفق. للتسجيل ركّب بطاقة microSD حتى 512 جيجابايت (غير مرفقة)، أو اشترك في سحابة Tapo Care. تدعم RTSP وONVIF، وتُركب على طاولة أو سقف. مستشعرها ليس من نوع Starlight، لذلك أداؤها في الإضاءة الخافتة أقل من موديلات Tapo الأعلى.",
+  "description_en": "The Tapo C200C is a simple indoor camera from TP-Link for watching a home, nursery or small shop on a budget. It records 1080p Full HD (1920 × 1080) with up to 9x digital zoom.\n\nIt pans through 340° mechanically for full 360° coverage and tilts for about 111° of vertical coverage. IR night vision reaches 12 m, enough for a large living room.\n\nIt detects motion, recognizes people and baby crying, and sends alerts to the Tapo app. Activity zones cut down unwanted alerts and privacy mode can be switched on when needed. A built-in mic and speaker give two-way audio, and there is a 93 dB siren.\n\nIt joins 2.4 GHz Wi-Fi and uses the included 9 V adapter. Add a microSD card up to 512 GB (not included) or subscribe to Tapo Care cloud. RTSP and ONVIF are supported, and it mounts on a table or ceiling. The sensor is not a Starlight type, so low-light performance is below higher Tapo models.",
+  "highlights_ar": [
+    "دقة 1080p Full HD مع تكبير رقمي 9x",
+    "تغطية دوران 360° أفقياً",
+    "رؤية ليلية بالأشعة تحت الحمراء حتى 12 متراً",
+    "كشف الإنسان وبكاء الطفل مع مناطق نشاط",
+    "صوت باتجاهين وصفارة 93 ديسيبل",
+    "microSD حتى 512 جيجا أو سحابة Tapo Care"
+  ],
+  "highlights_en": [
+    "1080p Full HD with 9x digital zoom",
+    "360° horizontal pan coverage",
+    "IR night vision up to 12 m",
+    "Person and baby-cry detection with activity zones",
+    "Two-way audio and 93 dB siren",
+    "microSD up to 512 GB or Tapo Care cloud"
+  ],
+  "specs": {
+    "resolution_mp": 2,
+    "video_resolution": "1920×1080 (1080p)",
+    "pan_tilt": true,
+    "dual_lens": false,
+    "placement": "indoor",
+    "power_source": [
+      "plug"
+    ],
+    "connectivity": [
+      "wifi_2_4"
+    ],
+    "night_vision": [
+      "ir"
+    ],
+    "night_range_m": 12,
+    "smart_detection": [
+      "person",
+      "baby_cry"
+    ],
+    "two_way_audio": true,
+    "siren": true,
+    "storage_options": [
+      "microsd",
+      "cloud"
+    ],
+    "max_microsd_gb": 512
+  },
+  "faq": [
+    {
+      "question_ar": "هل تأتي مع بطاقة ذاكرة؟",
+      "answer_ar": "لا، البطاقة غير مرفقة. تدعم microSD حتى 512 جيجابايت.",
+      "question_en": "Does it come with a memory card?",
+      "answer_en": "No. It takes a microSD card up to 512 GB, sold separately."
+    },
+    {
+      "question_ar": "هل تنبهني إذا بكى الطفل؟",
+      "answer_ar": "نعم، فيها كشف بكاء الطفل وترسل إشعاراً إلى تطبيق Tapo.",
+      "question_en": "Will it alert me if my baby cries?",
+      "answer_en": "Yes. Baby-cry detection sends a notification to the Tapo app."
+    },
+    {
+      "question_ar": "ما الفرق بينها وبين Tapo C210؟",
+      "answer_ar": "C200C بدقة 1080p ورؤية ليلية حتى 12 متراً، أما C210 فبدقة 2304 × 1296 (2K 3 ميجا) ورؤية ليلية حتى 9 أمتار.",
+      "question_en": "How does it compare with the Tapo C210?",
+      "answer_en": "The C200C is 1080p with 12 m night vision; the C210 is 2304 × 1296 (2K 3MP) with 9 m night vision."
+    },
+    {
+      "question_ar": "هل تعمل على 5 جيجاهرتز؟",
+      "answer_ar": "لا، تحتاج شبكة واي فاي 2.4 جيجاهرتز.",
+      "question_en": "Does it work on 5 GHz?",
+      "answer_en": "No, it needs 2.4 GHz Wi-Fi."
+    }
+  ],
+  "seo_title_ar": "كاميرا Tapo C200C متحركة 1080p واي فاي للمنزل",
+  "seo_title_en": "Tapo C200C 1080p Pan/Tilt Wi-Fi Home Camera",
+  "seo_description_ar": "كاميرا Tapo C200C داخلية بدقة 1080p، دوران 360°، رؤية ليلية حتى 12 م، كشف الإنسان وبكاء الطفل، صوت باتجاهين، وتسجيل على microSD حتى 512 جيجا.",
+  "seo_description_en": "Tapo C200C indoor Wi-Fi camera: 1080p, 360° pan, 12 m night vision, person and baby-cry alerts, two-way audio and microSD recording up to 512 GB.",
+  "mpn": "Tapo C200C",
+  "source_url": "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c200c/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c200c/",
+    "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c200c/#specifications"
+  ],
+  "notes": "Specs from the TP-Link UAE spec table. resolution_mp=2 from 1920×1080 (~2.1 MP). Spec says 'Not Starlight Sensor'. Pan 340° mechanical (360° coverage), tilt 70° mechanical (110.8° coverage); overview says 114° vertical. Night vision 850 nm IR 12 m (40 ft). Spec has no dimensions. Hardware version not stated."
+}
