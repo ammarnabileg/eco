@@ -1,0 +1,46 @@
+{
+  "handle": "2-mp-acusense-varifocal-dome-network-camera-ds-2cd2726g2t-izs28-12mmd",
+  "title_ar": "كاميرا مراقبة دوم 2 ميجا AcuSense بعدسة زووم بمحرك 2.8-12 مم Hikvision DS-2CD2726G2T-IZS",
+  "title_en": "Hikvision DS-2CD2726G2T-IZS 2 MP AcuSense Motorized Varifocal Dome (2.8-12 mm)",
+  "subtitle_ar": "دوم Full HD بعدسة زووم بمحرك تُضبط عن بُعد، مع تمييز الإنسان والمركبة ومنافذ صوت وإنذار",
+  "subtitle_en": "Full HD dome with a remotely set motorized zoom, human/vehicle detection and audio/alarm I/O",
+  "description_ar": "Hikvision DS-2CD2726G2T-IZS كاميرا دوم شبكية (IP) بدقة 2 ميجابكسل وعدسة متغيرة بمحرك من 2.8 إلى 12 مم، يُضبط فيها الزووم والتركيز عن بُعد بعد التركيب. هذا يسمح باختيار منظر واسع لساحة أو تقريب على بوابة أو موقف دون فك الكاميرا.\n\nتعتمد على AcuSense لتمييز الإنسان والمركبة، فتأتي التنبيهات من الحركة المهمة بدل كل ظل أو حيوان. ويدل الحرف S في اسم الموديل على منافذ صوت وإنذار لربطها بسماعة أو حساسات.\n\nتناسب مواقف السيارات وبوابات الفلل وساحات المستودعات والممرات الطويلة. تُربط بجهاز NVR من Hikvision وتُشاهد عبر Hik-Connect.\n\nلم نتمكن من قراءة النشرة الفنية الرسمية لهذا الموديل (نسخة T) بالتحديد، والنسخة بدون T لها نشرة مستقلة قد تختلف أرقامها. لذلك لا نذكر هنا أرقام الرؤية الليلية أو الحماية أو الطاقة. تواصل معنا لتأكيد المواصفات قبل الشراء.",
+  "description_en": "The Hikvision DS-2CD2726G2T-IZS is a 2 MP dome network camera with a 2.8-12 mm motorized varifocal lens; zoom and focus are set remotely after installation. That lets you choose a wide view of a yard or zoom in on a gate or parking bay without touching the camera.\n\nAcuSense classifies humans and vehicles so alerts come from relevant motion rather than shadows or animals. The S in the model name denotes audio and alarm terminals for a speaker or sensors.\n\nIt suits car parks, villa gates, warehouse yards and long corridors. Pair it with a Hikvision NVR and view on Hik-Connect.\n\nWe could not read Hikvision's official datasheet for this exact T version, and the non-T model has its own sheet whose figures may differ. Night range, protection and power figures are therefore not listed. Contact us to confirm specifications before buying.",
+  "highlights_ar": [
+    "دقة 2 ميجابكسل Full HD",
+    "عدسة زووم بمحرك 2.8-12 مم تُضبط عن بُعد",
+    "تمييز الإنسان والمركبة AcuSense",
+    "منافذ صوت وإنذار"
+  ],
+  "highlights_en": [
+    "2 MP Full HD",
+    "2.8-12 mm motorized zoom, set remotely",
+    "AcuSense human/vehicle classification",
+    "Audio and alarm I/O"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "لماذا لا تظهر المواصفات الكاملة؟",
+      "answer_ar": "لم نتمكن من الوصول إلى النشرة الفنية الرسمية لهذا الموديل بالتحديد، ولا ننشر أرقاماً غير مؤكدة. تواصل معنا وسنؤكد لك المواصفات.",
+      "question_en": "Why are full specifications not shown?",
+      "answer_en": "We could not access Hikvision's official datasheet for this exact model, and we do not publish unconfirmed figures. Contact us and we will confirm them."
+    },
+    {
+      "question_ar": "هل تعمل مع تطبيق الجوال؟",
+      "answer_ar": "نعم، كاميرات Hikvision الشبكية تُشاهد عبر تطبيق Hik-Connect، مباشرة أو من خلال جهاز NVR.",
+      "question_en": "Does it work with the phone app?",
+      "answer_en": "Yes. Hikvision network cameras are viewed in Hik-Connect, directly or through an NVR."
+    }
+  ],
+  "seo_title_ar": "كاميرا دوم زووم 2 ميجا Hikvision DS-2CD2726G2T-IZS",
+  "seo_title_en": "Hikvision DS-2CD2726G2T-IZS 2MP Varifocal Dome 2.8-12mm",
+  "seo_description_ar": "كاميرا مراقبة دوم 2 ميجا من Hikvision بعدسة زووم بمحرك 2.8-12 مم تُضبط عن بُعد، تمييز الإنسان والمركبة AcuSense، ومنافذ صوت وإنذار.",
+  "seo_description_en": "Hikvision DS-2CD2726G2T-IZS 2MP dome camera with 2.8-12 mm motorized zoom set remotely, AcuSense human/vehicle detection and audio/alarm I/O.",
+  "mpn": "DS-2CD2726G2T-IZS",
+  "source_url": "https://assets.hikvision.com/prd/public/all/files/202305/Network%20Camera-V5.7.13_SP1%20Release%20Note-G5.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/files/202305/Network%20Camera-V5.7.13_SP1%20Release%20Note-G5.pdf"
+  ],
+  "notes": "No official datasheet for the exact DS-2CD2726G2T-IZS could be read. assets.hikvision.com search returns only DS-2CD2726G2-IZS (non-T, V5.7.0 2022-06-07) and the T model appears only in firmware release notes. Did not copy non-T values because Hikvision treats T as a separate model. specs left empty; copy limited to the model name (2MP, AcuSense, motorized 2.8-12 mm, -S audio/alarm)."
+}

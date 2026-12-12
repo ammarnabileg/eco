@@ -1,0 +1,46 @@
+{
+  "handle": "12mp-acusense-powered-by-darkfighter-motorized-varifocal-dome-network-camera-ds-2cd27126g3-iptrzsy28-12mm",
+  "title_ar": "كاميرا مراقبة دوم 12 ميجا AcuSense DarkFighter بعدسة زووم بمحرك 2.8-12 مم Hikvision DS-2CD27126G3-IPTRZSY",
+  "title_en": "Hikvision DS-2CD27126G3-IPTRZSY 12 MP AcuSense DarkFighter Motorized Varifocal Dome (2.8-12 mm)",
+  "subtitle_ar": "دوم 12 ميجا من الجيل G3 بعدسة زووم بمحرك وتقنية DarkFighter للإضاءة المنخفضة",
+  "subtitle_en": "12 MP G3 dome with a motorized zoom lens and DarkFighter low-light imaging",
+  "description_ar": "Hikvision DS-2CD27126G3-IPTRZSY كاميرا دوم شبكية (IP) بدقة 12 ميجابكسل من سلسلة Pro بالجيل G3، بعدسة متغيرة بمحرك من 2.8 إلى 12 مم. يشير الحرفان PTRZ في اسم الموديل إلى إمكانية التوجيه والتدوير والزووم عن بُعد بعد التركيب، فيضبط الفني الزاوية من الجوال أو المتصفح دون صعود السلم.\n\nتجمع الكاميرا بين تقنية AcuSense لتمييز الإنسان والمركبة وتقليل الإنذارات الكاذبة، وتقنية DarkFighter لتحسين الصورة في الإضاءة الضعيفة، إلى جانب الأشعة تحت الحمراء للظلام التام.\n\nتناسب مداخل العمارات والفلل الكبيرة ومواقف السيارات والمستودعات حيث تحتاج تفاصيل عالية مع مرونة في اختيار مجال الرؤية. تُربط بجهاز NVR من Hikvision يدعم دقة 12 ميجا وتُشاهد عبر تطبيق Hik-Connect.\n\nلم نتمكن من قراءة النشرة الفنية الرسمية لهذا الموديل بالتحديد، لذلك لا نذكر هنا أرقام مدى الرؤية الليلية أو الحماية أو الطاقة. تواصل معنا لتأكيد المواصفات قبل الشراء.",
+  "description_en": "The Hikvision DS-2CD27126G3-IPTRZSY is a 12 MP Pro Series G3 dome network camera with a 2.8-12 mm motorized varifocal lens. PTRZ in the model name means pan, tilt, rotate and zoom are adjusted remotely after installation, so the view is set from a phone or browser without a ladder.\n\nIt combines AcuSense human and vehicle classification to cut false alarms with DarkFighter low-light imaging and infrared for total darkness.\n\nIt suits building entrances, large villas, car parks and warehouses where you want high detail and a flexible field of view. Pair it with a 12 MP-capable Hikvision NVR and view on Hik-Connect.\n\nWe could not read Hikvision's official datasheet for this exact model, so night range, protection ratings and power figures are not listed here. Contact us to confirm specifications before buying.",
+  "highlights_ar": [
+    "دقة 12 ميجابكسل",
+    "عدسة زووم بمحرك 2.8-12 مم مع ضبط PTRZ عن بُعد",
+    "DarkFighter للإضاءة المنخفضة",
+    "تمييز الإنسان والمركبة AcuSense"
+  ],
+  "highlights_en": [
+    "12 MP resolution",
+    "2.8-12 mm motorized zoom with remote PTRZ",
+    "DarkFighter low-light imaging",
+    "AcuSense human/vehicle classification"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "لماذا لا تظهر المواصفات الكاملة؟",
+      "answer_ar": "لم نتمكن من الوصول إلى النشرة الفنية الرسمية لهذا الموديل بالتحديد، ولا ننشر أرقاماً غير مؤكدة. تواصل معنا وسنؤكد لك المواصفات.",
+      "question_en": "Why are full specifications not shown?",
+      "answer_en": "We could not access Hikvision's official datasheet for this exact model, and we do not publish unconfirmed figures. Contact us and we will confirm them."
+    },
+    {
+      "question_ar": "هل تعمل مع تطبيق الجوال؟",
+      "answer_ar": "نعم، كاميرات Hikvision الشبكية تُشاهد عبر تطبيق Hik-Connect، مباشرة أو من خلال جهاز NVR.",
+      "question_en": "Does it work with the phone app?",
+      "answer_en": "Yes. Hikvision network cameras are viewed in Hik-Connect, directly or through an NVR."
+    }
+  ],
+  "seo_title_ar": "كاميرا دوم 12 ميجا زووم Hikvision DS-2CD27126G3-IPTRZSY",
+  "seo_title_en": "Hikvision DS-2CD27126G3-IPTRZSY 12MP Varifocal Dome",
+  "seo_description_ar": "كاميرا مراقبة دوم 12 ميجا من Hikvision بعدسة زووم بمحرك 2.8-12 مم وضبط PTRZ عن بُعد، تقنية DarkFighter وتمييز الإنسان والمركبة AcuSense.",
+  "seo_description_en": "Hikvision DS-2CD27126G3-IPTRZSY 12MP dome camera with 2.8-12 mm motorized zoom, remote PTRZ adjustment, DarkFighter low light and AcuSense detection.",
+  "mpn": "DS-2CD27126G3-IPTRZSY",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/files/202511/releasenote%5CNetwork_Camera-V5.8.2_251103_Release_Note-IPCE_G9.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/files/202511/releasenote%5CNetwork_Camera-V5.8.2_251103_Release_Note-IPCE_G9.pdf"
+  ],
+  "notes": "No official datasheet for the exact DS-2CD27126G3-IPTRZSY could be read: searches of assets.hikvision.com returned only siblings (DS-2CD27166G3-IPTRZSY 16MP, DS-2CD26126G3-IZSY 12MP bullet), and guessed document URLs returned 403. The model is confirmed only in Hikvision firmware release note V5.8.2 (IPCE G9). specs left empty; copy limited to what the official model name states (12MP, AcuSense, DarkFighter, motorized 2.8-12 mm, PTRZ). Re-run when the datasheet is reachable."
+}

@@ -1,0 +1,46 @@
+{
+  "handle": "2-mp-hdmi-fixed-dome-network-camera-ds-2cd2125g0-ims4mm",
+  "title_ar": "كاميرا مراقبة دوم 2 ميجا بمخرج HDMI للعرض المباشر عدسة 4 مم Hikvision DS-2CD2125G0-IMS",
+  "title_en": "Hikvision DS-2CD2125G0-IMS 2 MP HDMI Fixed Dome Network Camera (4 mm)",
+  "subtitle_ar": "كاميرا دوم يمكن توصيلها مباشرة بشاشة أو تلفزيون عبر HDMI لعرض البث الحي",
+  "subtitle_en": "Dome camera that connects straight to a monitor or TV over HDMI for live view",
+  "description_ar": "Hikvision DS-2CD2125G0-IMS كاميرا دوم شبكية (IP) بدقة 2 ميجابكسل وعدسة ثابتة 4 مم، من موديلات Hikvision التي تحتوي على مخرج HDMI. يتيح هذا المخرج توصيل الكاميرا مباشرة بتلفزيون أو شاشة لعرض البث الحي، وهو مفيد عند كاونتر المحل أو في غرفة الحارس أو الاستقبال.\n\nالعدسة 4 مم أضيق من 2.8 مم، فتقرّب الوجوه والتفاصيل في المداخل والممرات.\n\nهذا موديل من جيل G0 الأقدم، وقد حلّ محله في كتالوج Hikvision الحالي الموديل DS-2CD2126G2-IMS. تُربط بجهاز NVR من Hikvision وتُشاهد عبر تطبيق Hik-Connect.\n\nلم نتمكن من قراءة نشرة فنية رسمية حالية لهذا الموديل، لذلك لا نذكر أرقام الرؤية الليلية أو الحماية أو الطاقة. تواصل معنا لتأكيد المواصفات والتوفر قبل الشراء.",
+  "description_en": "The Hikvision DS-2CD2125G0-IMS is a 2 MP dome network camera with a fixed 4 mm lens and an HDMI output. HDMI lets you connect it straight to a TV or monitor for live view, useful at a shop counter, guard room or reception.\n\nThe 4 mm lens is narrower than 2.8 mm, bringing faces and detail closer at entrances and corridors.\n\nThis is an older G0-generation model; Hikvision's current catalogue lists the DS-2CD2126G2-IMS as the HDMI dome in this range. Pair it with a Hikvision NVR and view on Hik-Connect.\n\nWe could not read a current official datasheet for this model, so night range, protection and power figures are not listed. Contact us to confirm specifications and availability before buying.",
+  "highlights_ar": [
+    "مخرج HDMI للعرض المباشر على الشاشة",
+    "دقة 2 ميجابكسل",
+    "عدسة ثابتة 4 مم",
+    "موديل G0 أقدم، والبديل الحالي DS-2CD2126G2-IMS"
+  ],
+  "highlights_en": [
+    "HDMI output for direct live view",
+    "2 MP resolution",
+    "Fixed 4 mm lens",
+    "Older G0 model; current successor is DS-2CD2126G2-IMS"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "لماذا لا تظهر المواصفات الكاملة؟",
+      "answer_ar": "لم نتمكن من الوصول إلى النشرة الفنية الرسمية لهذا الموديل بالتحديد، ولا ننشر أرقاماً غير مؤكدة. تواصل معنا وسنؤكد لك المواصفات.",
+      "question_en": "Why are full specifications not shown?",
+      "answer_en": "We could not access Hikvision's official datasheet for this exact model, and we do not publish unconfirmed figures. Contact us and we will confirm them."
+    },
+    {
+      "question_ar": "هل تعمل مع تطبيق الجوال؟",
+      "answer_ar": "نعم، كاميرات Hikvision الشبكية تُشاهد عبر تطبيق Hik-Connect، مباشرة أو من خلال جهاز NVR.",
+      "question_en": "Does it work with the phone app?",
+      "answer_en": "Yes. Hikvision network cameras are viewed in Hik-Connect, directly or through an NVR."
+    }
+  ],
+  "seo_title_ar": "كاميرا دوم 2 ميجا بمخرج HDMI DS-2CD2125G0-IMS",
+  "seo_title_en": "Hikvision DS-2CD2125G0-IMS 2MP HDMI Dome Camera 4mm",
+  "seo_description_ar": "كاميرا دوم 2 ميجا من Hikvision بمخرج HDMI لعرض البث مباشرة على الشاشة، عدسة ثابتة 4 مم، تُربط بجهاز NVR وتطبيق Hik-Connect.",
+  "seo_description_en": "Hikvision DS-2CD2125G0-IMS 2MP dome camera with HDMI output for direct live view on a monitor, fixed 4 mm lens, works with Hikvision NVRs.",
+  "mpn": "DS-2CD2125G0-IMS",
+  "source_url": "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/DS-2CD2125G0-IMS",
+  "sources": [
+    "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/DS-2CD2125G0-IMS"
+  ],
+  "notes": "No official datasheet could be read. The only official PDF is Hikvision USA's legacy sheet (us-legacy.hikvision.com/sites/default/files/data_sheet/ds-2cd2125g0-ims_070119na.pdf, 2019), whose host is blocked in this session (DNS not allowed). Search snippets of that sheet and a reseller disagree on IP rating (IP42 vs IP67), so nothing was copied. Likely legacy/discontinued: assets.hikvision.com lists DS-2CD2126G2-IMS as the current HDMI dome. specs left empty."
+}

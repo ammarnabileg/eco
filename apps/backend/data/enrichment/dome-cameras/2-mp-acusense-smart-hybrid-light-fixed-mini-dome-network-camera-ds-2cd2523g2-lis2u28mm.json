@@ -1,0 +1,46 @@
+{
+  "handle": "2-mp-acusense-smart-hybrid-light-fixed-mini-dome-network-camera-ds-2cd2523g2-lis2u28mm",
+  "title_ar": "كاميرا مراقبة ميني دوم 2 ميجا بإضاءة هجينة ذكية وميكروفون عدسة 2.8 مم Hikvision DS-2CD2523G2-LIS2U",
+  "title_en": "Hikvision DS-2CD2523G2-LIS2U 2 MP AcuSense Smart Hybrid Light Mini Dome (2.8 mm)",
+  "subtitle_ar": "ميني دوم صغيرة تجمع الأشعة تحت الحمراء والضوء الأبيض، مع ميكروفون مزدوج ومنافذ صوت وإنذار",
+  "subtitle_en": "Compact mini dome combining IR and white light, with a dual mic and audio/alarm I/O",
+  "description_ar": "Hikvision DS-2CD2523G2-LIS2U كاميرا ميني دوم شبكية (IP) بدقة 2 ميجابكسل وعدسة ثابتة 2.8 مم، بحجم صغير يناسب الأسقف المنخفضة والممرات ومداخل الشقق والمحلات.\n\nتستخدم الإضاءة الهجينة الذكية Smart Hybrid Light التي تجمع بين الأشعة تحت الحمراء والضوء الأبيض، فيمكن أن تراقب بالأشعة تحت الحمراء ثم تشغّل الضوء الأبيض عند اكتشاف حركة لتسجيل صورة ملونة. تقنية AcuSense تميّز الإنسان والمركبة لتقليل الإنذارات الكاذبة.\n\nفي اسم الموديل يدل الحرف S على منافذ صوت وإنذار، ويدل 2U على ميكروفون مزدوج مدمج.\n\nتُربط بجهاز NVR من Hikvision وتُشاهد عبر تطبيق Hik-Connect. لم نتمكن من قراءة النشرة الفنية الرسمية لهذا الموديل بالتحديد، لذلك لا نذكر أرقام مدى الإضاءة أو الحماية أو الطاقة. تواصل معنا لتأكيد المواصفات قبل الشراء.",
+  "description_en": "The Hikvision DS-2CD2523G2-LIS2U is a 2 MP mini dome network camera with a fixed 2.8 mm lens, small enough for low ceilings, corridors, flat entrances and shops.\n\nIt uses Smart Hybrid Light, which combines IR and white light: it can watch in IR and switch on white light when it detects motion to record in colour. AcuSense classifies humans and vehicles to cut false alarms.\n\nIn the model name, S denotes audio and alarm terminals and 2U denotes a built-in dual microphone.\n\nPair it with a Hikvision NVR and view on Hik-Connect. We could not read Hikvision's official datasheet for this exact model, so light range, protection and power figures are not listed. Contact us to confirm specifications before buying.",
+  "highlights_ar": [
+    "دقة 2 ميجابكسل بعدسة 2.8 مم",
+    "إضاءة هجينة ذكية: IR وضوء أبيض",
+    "ميكروفون مزدوج مدمج ومنافذ صوت وإنذار",
+    "تمييز الإنسان والمركبة AcuSense"
+  ],
+  "highlights_en": [
+    "2 MP, 2.8 mm lens",
+    "Smart Hybrid Light: IR and white light",
+    "Built-in dual mic, audio and alarm I/O",
+    "AcuSense human/vehicle classification"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "لماذا لا تظهر المواصفات الكاملة؟",
+      "answer_ar": "لم نتمكن من الوصول إلى النشرة الفنية الرسمية لهذا الموديل بالتحديد، ولا ننشر أرقاماً غير مؤكدة. تواصل معنا وسنؤكد لك المواصفات.",
+      "question_en": "Why are full specifications not shown?",
+      "answer_en": "We could not access Hikvision's official datasheet for this exact model, and we do not publish unconfirmed figures. Contact us and we will confirm them."
+    },
+    {
+      "question_ar": "هل تعمل مع تطبيق الجوال؟",
+      "answer_ar": "نعم، كاميرات Hikvision الشبكية تُشاهد عبر تطبيق Hik-Connect، مباشرة أو من خلال جهاز NVR.",
+      "question_en": "Does it work with the phone app?",
+      "answer_en": "Yes. Hikvision network cameras are viewed in Hik-Connect, directly or through an NVR."
+    }
+  ],
+  "seo_title_ar": "كاميرا ميني دوم 2 ميجا هجينة DS-2CD2523G2-LIS2U",
+  "seo_title_en": "Hikvision DS-2CD2523G2-LIS2U 2MP Hybrid Light Mini Dome",
+  "seo_description_ar": "كاميرا ميني دوم 2 ميجا من Hikvision بإضاءة هجينة ذكية IR وضوء أبيض، ميكروفون مزدوج، منافذ صوت وإنذار، وتمييز الإنسان والمركبة AcuSense.",
+  "seo_description_en": "Hikvision DS-2CD2523G2-LIS2U 2MP mini dome with Smart Hybrid Light (IR and white light), dual mic, audio/alarm I/O and AcuSense detection.",
+  "mpn": "DS-2CD2523G2-LIS2U",
+  "source_url": "https://www.hikvision.com/fr/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2523g2-li-w--s--2u-",
+  "sources": [
+    "https://www.hikvision.com/fr/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2523g2-li-w--s--2u-"
+  ],
+  "notes": "No official datasheet for DS-2CD2523G2-LI(W)(S)(2U) could be read: assets.hikvision.com searches returned only the dome DS-2CD2123G2-LIS2U and 4/8 MP mini-dome siblings (DS-2CD2543G2/2583G2-LIWS2U); hikvision.com product page (fr) renders empty to WebFetch. specs left empty; copy limited to the official product name (Smart Hybrid Light, AcuSense, mini dome) and Hikvision suffix meanings (S = audio/alarm, 2U = dual mic) taken from the sibling sheets."
+}
