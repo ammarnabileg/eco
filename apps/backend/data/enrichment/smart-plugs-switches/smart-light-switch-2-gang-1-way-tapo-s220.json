@@ -1,0 +1,68 @@
+{
+  "handle": "smart-light-switch-2-gang-1-way-tapo-s220",
+  "title_ar": "مفتاح إنارة ذكي خطين بدون سلك نيوترال من Tapo S220",
+  "title_en": "Tapo S220 Smart Light Switch, 2-Gang 1-Way, No Neutral",
+  "subtitle_ar": "تحكم في إنارتين من مفتاح واحد، بدون نيوترال وبدون تغيير التمديدات",
+  "subtitle_en": "Control two lights from one switch, with no neutral wire and no rewiring",
+  "description_ar": "Tapo S220 مفتاح إنارة ذكي بخطين (2-Gang)، أي أنه يتحكم في دائرتي إنارة منفصلتين من نفس المكان، مثل ضوء السقف والإنارة المخفية في الصالة، أو ضوء الحمام والمروحة. يركب مكان المفتاح المزدوج العادي ولا يحتاج إلى سلك نيوترال، فيناسب البيوت والشقق التي لا يتوفر فيها النيوترال داخل علبة المفتاح.\n\nيعمل ببطاريتين AAA تكفيان أكثر من سنة، وتغييرهما لا يحتاج إلى أدوات. يرتبط لاسلكيًا بتردد 868 ميغاهرتز عبر هب Tapo الذي يباع منفصلًا. بعد الربط تتحكم في كل خط على حدة من تطبيق Tapo، وتضبط جداول التشغيل، وتفعّل وضع الغياب أثناء السفر، وتستخدم الأوامر الصوتية عبر Amazon Alexa أو Google Assistant.\n\nكل خط مصنف 250 فولت و4 أمبير، والحمل الأقصى 600 واط لمبات LED أو CFL، و1000 واط للمتوهج والفلورسنت، و50 واط للمروحة. الأبعاد 87.1 × 86 × 41 مم، ومرفق معه براغي التثبيت والبطاريات. التركيب يُفضّل أن يتم عن طريق كهربائي.",
+  "description_en": "The Tapo S220 is a 2-gang smart light switch: it controls two separate lighting circuits from one spot, such as a ceiling light and cove lighting, or a bathroom light and fan. It replaces a standard double switch and needs no neutral wire, so it suits homes and flats where the switch box has no neutral.\n\nTwo AAA batteries last over a year and swap out without tools. It connects over 868 MHz through a Tapo hub, sold separately. Once paired, you control each gang separately in the Tapo app, set schedules, use Away Mode while travelling, and give voice commands with Amazon Alexa or Google Assistant.\n\nEach gang is rated 250 V, 4 A. Max load is 600 W LED or CFL, 1000 W incandescent or fluorescent, and 50 W for a fan. It measures 87.1 x 86 x 41 mm and comes with screws and batteries. Electrician installation is recommended.",
+  "highlights_ar": [
+    "خطان مستقلان 2-Gang في مفتاح واحد",
+    "لا يحتاج سلك نيوترال",
+    "بطاريتان AAA تدوم أكثر من سنة",
+    "تحكم بكل خط على حدة وجدولة عبر هب Tapo",
+    "يعمل مع Alexa وGoogle Assistant",
+    "4 أمبير لكل خط وحمل حتى 600 واط LED"
+  ],
+  "highlights_en": [
+    "Two independent gangs in one switch",
+    "No neutral wire needed",
+    "Two AAA batteries last over a year",
+    "Per-gang control and schedules via a Tapo hub",
+    "Works with Alexa and Google Assistant",
+    "4 A per gang, up to 600 W LED"
+  ],
+  "specs": {
+    "device_type": "light_switch",
+    "works_with": [
+      "alexa",
+      "google"
+    ],
+    "connectivity": "sub_ghz",
+    "requires_hub": true,
+    "battery": {
+      "ar": "بطاريتان AAA",
+      "en": "2 × AAA"
+    }
+  },
+  "faq": [
+    {
+      "question_ar": "هل أقدر أتحكم في كل خط لحاله؟",
+      "answer_ar": "نعم، كل خط له تحكم مستقل من التطبيق وتصنيف 4 أمبير.",
+      "question_en": "Can I control each gang separately?",
+      "answer_en": "Yes. Each gang is controlled independently in the app and rated 4 A."
+    },
+    {
+      "question_ar": "هل يحتاج هب؟",
+      "answer_ar": "نعم، يتطلب هب Tapo يباع منفصلًا.",
+      "question_en": "Does it need a hub?",
+      "answer_en": "Yes, it requires a Tapo hub, sold separately."
+    },
+    {
+      "question_ar": "هل يشغل مروحة الحمام؟",
+      "answer_ar": "نعم، حتى 50 واط للمروحة حسب المواصفات الرسمية.",
+      "question_en": "Can it run a bathroom fan?",
+      "answer_en": "Yes, up to 50 W for a fan per the official specs."
+    }
+  ],
+  "seo_title_ar": "مفتاح ذكي Tapo S220 خطين بدون نيوترال",
+  "seo_title_en": "Tapo S220 Smart Light Switch 2-Gang No Neutral",
+  "seo_description_ar": "مفتاح إنارة ذكي Tapo S220 بخطين لا يحتاج نيوترال، يعمل ببطاريات عبر هب Tapo، تحكم بكل خط وجدولة ويعمل مع Alexa وGoogle. متوفر في الكويت.",
+  "seo_description_en": "Tapo S220 2-gang smart light switch, no neutral wire needed. Battery powered via a Tapo hub, per-gang control, schedules, Alexa and Google. In Kuwait.",
+  "mpn": "Tapo S220",
+  "source_url": "https://www.tp-link.com/ae/home-networking/smart-switch/tapo-s220/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/smart-switch/tapo-s220/"
+  ],
+  "notes": "Specs from tp-link.com/ae Tapo S220 page (hub required, 868 MHz, 250 V 4 A per gang, max load 600 W LED/CFL, 1000 W INC/FTL, 50 W fan; 2x AAA). max_load_w omitted because the limit depends on load type. Faceplate/back-box standard not stated."
+}

@@ -1,0 +1,65 @@
+{
+  "handle": "omada-access-10-port-gigabit-switch-with-8-port-poe-sg2210mp-v526sg2210mp-v420sg2210mp-v526sg2210mp-v560",
+  "title_ar": "سويتش Omada ذكي 10 منافذ جيجابت مع 8 منافذ PoE+ بقدرة 150 واط TP-Link SG2210MP",
+  "title_en": "TP-Link Omada SG2210MP 10-Port Gigabit Smart Switch with 8-Port PoE+ (150 W)",
+  "subtitle_ar": "8 منافذ PoE+ و2 SFP مع إدارة سحابية عبر Omada لكاميرات ونقاط وصول المكتب",
+  "subtitle_en": "8 PoE+ ports and 2 SFP slots with Omada cloud management for office cameras and APs",
+  "description_ar": "TP-Link SG2210MP سويتش ذكي من منظومة Omada بثمانية منافذ جيجابت تدعم PoE+ بمعيار 802.3at/af، ومنفذين SFP بسرعة 100/1000 ميجابت للربط بالألياف. ميزانية PoE الكلية 150 واط، مع ميزتي Fast PoE وPerpetual PoE اللتين تبقيان الكهرباء للأجهزة أثناء إعادة تشغيل السويتش.\n\nخيار مناسب للفلل والمحلات والمكاتب في الكويت التي تريد تشغيل كاميرات مراقبة ونقاط وصول Omada وهواتف IP من جهاز واحد. يمكن إدارته منفرداً من واجهة الويب، أو ضمن منظومة Omada SDN عبر وحدة تحكم مادية أو برمجية أو سحابية وتطبيق Omada، مع إعداد تلقائي Zero-Touch.\n\nيدعم VLAN وأولوية الترافيك وتوجيه ثابت (32 مسار IPv4/IPv6) وخادم DHCP. سعة التبديل 20 جيجابت. حماية من الصواعق ±6 كيلوفولت، وقفل أمان مادي.\n\nحجمه 294 × 180 × 44 مم، ويوضع على المكتب أو يُركب في راك، ومزود الطاقة داخلي 100–240 فولت.",
+  "description_en": "The TP-Link SG2210MP is an Omada smart switch with eight Gigabit 802.3at/af PoE+ ports and two 100/1000 Mbps SFP slots for fibre uplinks. Total PoE budget is 150 W, with Fast PoE and Perpetual PoE keeping devices powered while the switch reboots.\n\nIt fits villas, shops and offices that run cameras, Omada access points and IP phones from one box. Manage it standalone through the web UI, or within Omada SDN via a hardware, software or cloud controller and the Omada app, with zero-touch provisioning.\n\nVLANs, QoS, static routing (32 IPv4/IPv6 routes) and a DHCP server are supported, on 20 Gbps switching capacity. It has ±6 kV surge protection and a physical security lock.\n\nThe 294 × 180 × 44 mm chassis sits on a desk or mounts in a rack, with an internal 100–240 VAC supply.",
+  "highlights_ar": [
+    "8 منافذ جيجابت PoE+ ومنفذان SFP",
+    "ميزانية PoE كلية 150 واط مع Fast وPerpetual PoE",
+    "إدارة Omada السحابية وتطبيق Omada",
+    "توجيه ثابت وVLAN وQoS",
+    "حماية من الصواعق ±6 كيلوفولت",
+    "مكتبي أو راك بمزود طاقة داخلي"
+  ],
+  "highlights_en": [
+    "8 Gigabit PoE+ ports + 2 SFP slots",
+    "150 W PoE budget, Fast and Perpetual PoE",
+    "Omada cloud management and app",
+    "Static routing, VLAN, QoS",
+    "±6 kV surge protection",
+    "Desktop or rackmount, internal PSU"
+  ],
+  "specs": {
+    "ports_total": 10,
+    "port_speed": "1g",
+    "poe_ports": 8,
+    "poe_budget_w": 150,
+    "sfp_ports": 2,
+    "management": "smart",
+    "form_factor": "desktop_rackmount"
+  },
+  "faq": [
+    {
+      "question_ar": "هل أحتاج وحدة تحكم Omada؟",
+      "answer_ar": "لا، يعمل منفرداً بواجهة الويب. وحدة التحكم أو السحابة اختيارية للإدارة المركزية.",
+      "question_en": "Do I need an Omada controller?",
+      "answer_en": "No. It works standalone via web UI; a controller or cloud adds central management."
+    },
+    {
+      "question_ar": "كم كاميرا يشغّل؟",
+      "answer_ar": "حتى 8 أجهزة PoE بشرط ألا يتجاوز المجموع 150 واط.",
+      "question_en": "How many cameras can it power?",
+      "answer_en": "Up to eight PoE devices within a 150 W total."
+    },
+    {
+      "question_ar": "هل يعمل بدون مروحة؟",
+      "answer_ar": "نسخة الصفحة العالمية (/en) بدون مروحة، بينما نسخة أخرى تذكر مروحة واحدة؛ يختلف ذلك حسب إصدار الجهاز.",
+      "question_en": "Is it fanless?",
+      "answer_en": "The global (/en) spec lists a fanless design, while another regional spec lists one fan; it depends on hardware version."
+    }
+  ],
+  "seo_title_ar": "سويتش Omada بـ 8 منافذ PoE+ تي بي لينك SG2210MP",
+  "seo_title_en": "TP-Link Omada SG2210MP 8-Port PoE+ Smart Switch",
+  "seo_description_ar": "سويتش TP-Link Omada SG2210MP ذكي بعشرة منافذ: 8 جيجابت PoE+ بميزانية 150 واط و2 SFP، إدارة سحابية، توجيه ثابت، مكتبي أو راك.",
+  "seo_description_en": "TP-Link Omada SG2210MP smart switch: 8 Gigabit PoE+ ports with 150 W budget, 2 SFP slots, cloud management, static routing, desktop or rackmount.",
+  "mpn": "SG2210MP",
+  "source_url": "https://www.omadanetworks.com/en/business-networking/omada-switch-access/sg2210mp/",
+  "sources": [
+    "https://www.omadanetworks.com/en/business-networking/omada-switch-access/sg2210mp/",
+    "https://www.tp-link.com/ae/business-networking/omada-switch-poe/sg2210mp/"
+  ],
+  "notes": "MISMATCH: store MPN/title suffix say \"LS105G\" and SKU \"LS105G-2\", but the handle and the rest of the title (\"Omada 10-Port Gigabit Smart Switch with 8-Port PoE+\") match SG2210MP. Content written for SG2210MP; fix the MPN/SKU in the store. Specs from the official Omada Networks /en/ page (tp-link.com/ae redirects there). Fan quantity differs by region/hardware version (/en: fanless, /us: 1 fan), so housing and fan claims are not asserted in specs."
+}

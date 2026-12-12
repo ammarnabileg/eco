@@ -1,0 +1,66 @@
+{
+  "handle": "10-gigabit-pci-express-network-adapter-tx401",
+  "title_ar": "كرت شبكة 10 جيجابت PCIe من TP-Link موديل TX401 مع كيبل CAT6A",
+  "title_en": "TP-Link TX401 10 Gigabit PCI Express Network Adapter",
+  "subtitle_ar": "منفذ RJ45 بسرعة 10 جيجابت للكمبيوتر أو السيرفر، متوافق مع 5 و2.5 و1 جيجابت و100 ميجابت",
+  "subtitle_en": "A 10 Gbps RJ45 port for a PC or server, backward compatible with 5/2.5/1 Gbps and 100 Mbps",
+  "description_ar": "TP-Link TX401 كرت شبكة سلكي يركب في منفذ PCI Express 3.0 x4 داخل الكمبيوتر المكتبي أو السيرفر، ويضيف منفذ RJ45 بسرعة 10 جيجابت، أي عشرة أضعاف منافذ الجيجابت المعتادة. مناسب لمحطات العمل التي تنقل ملفات فيديو كبيرة، وأجهزة التخزين الشبكي NAS، والسيرفرات في المكاتب والشركات الصغيرة.\n\nيعتمد على تقنية 10GBASE-T ويتفاوض تلقائياً على السرعة المناسبة: 10 أو 5 أو 2.5 أو 1 جيجابت أو 100 ميجابت، فيعمل مع السويتش الحالي ويستفيد من الـ10 جيجابت عند الترقية لاحقاً. يدعم التحكم في التدفق 802.3x وتوفير الطاقة 802.3az، ومؤشرات LED توضح سرعة الاتصال.\n\nفي العلبة كيبل CAT6A بطول 1.5 متر مصنف لسرعة 10 جيجابت، وحاملان: قياسي وLow-Profile للصناديق الصغيرة. الأنظمة المدعومة Windows 10 و8.1 و8 و7، وWindows Server 2019 و2016 و2012 R2، وLinux. للحصول على 10 جيجابت فعلياً تحتاج سويتش أو جهازاً في الطرف الآخر يدعم 10G، وكيبل Cat6A أو أفضل.",
+  "description_en": "The TP-Link TX401 is a wired network card for a PCI Express 3.0 x4 slot that gives a desktop or server one 10 Gbps RJ45 port, ten times faster than standard Gigabit. It fits workstations moving large video files, NAS setups and small-office servers.\n\nUsing 10GBASE-T, it auto-negotiates 10, 5, 2.5 or 1 Gbps and 100 Mbps, so it works with your current switch and is ready when you upgrade. It supports 802.3x flow control and 802.3az energy-efficient Ethernet, with LEDs showing link speed.\n\nThe box includes a 1.5 m CAT6A cable rated for 10 Gbps plus standard and low-profile brackets. Supported systems are Windows 10/8.1/8/7, Windows Server 2019/2016/2012 R2 and Linux. Real 10 Gbps needs a 10G switch or device on the other end and Cat6A or better cabling.",
+  "highlights_ar": [
+    "منفذ RJ45 بسرعة 10 جيجابت (10GBASE-T)",
+    "يتفاوض تلقائياً على 10/5/2.5/1 جيجابت و100 ميجابت",
+    "واجهة PCI Express 3.0 x4",
+    "كيبل CAT6A بطول 1.5 متر مرفق",
+    "حامل قياسي وحامل Low-Profile",
+    "يدعم Windows وWindows Server وLinux"
+  ],
+  "highlights_en": [
+    "One 10 Gbps RJ45 port (10GBASE-T)",
+    "Auto-negotiates 10/5/2.5/1 Gbps and 100 Mbps",
+    "PCI Express 3.0 x4 interface",
+    "1.5 m CAT6A cable included",
+    "Standard and low-profile brackets",
+    "Windows, Windows Server and Linux support"
+  ],
+  "specs": {
+    "interface": "pcie",
+    "ethernet_speed": "10g",
+    "os_support": "Windows 10/8.1/8/7, Windows Server 2019/2016/2012 R2, Linux"
+  },
+  "faq": [
+    {
+      "question_ar": "هل يعمل مع راوتر أو سويتش جيجابت عادي؟",
+      "answer_ar": "نعم، يتفاوض تلقائياً وينزل إلى 1 جيجابت أو 100 ميجابت، لكن 10 جيجابت تتطلب جهازاً يدعمها في الطرف الآخر.",
+      "question_en": "Will it work with a normal Gigabit router or switch?",
+      "answer_en": "Yes. It auto-negotiates down to 1 Gbps or 100 Mbps; 10 Gbps needs a 10G device on the other end."
+    },
+    {
+      "question_ar": "أي كيبل أحتاج؟",
+      "answer_ar": "يأتي معه كيبل CAT6A بطول 1.5 متر مصنف لـ10 جيجابت؛ لمسافات أطول استخدم Cat6A أو أعلى.",
+      "question_en": "Which cable do I need?",
+      "answer_en": "A 1.5 m CAT6A cable rated for 10 Gbps is included; for longer runs use Cat6A or better."
+    },
+    {
+      "question_ar": "هل يركب في صندوق صغير؟",
+      "answer_ar": "نعم، يأتي مع حامل Low-Profile إضافة إلى الحامل القياسي.",
+      "question_en": "Will it fit a small case?",
+      "answer_en": "Yes. A low-profile bracket is included along with the standard one."
+    },
+    {
+      "question_ar": "أي منفذ يحتاج في اللوحة الأم؟",
+      "answer_ar": "منفذ PCI Express؛ الكرت بواجهة PCIe 3.0 x4.",
+      "question_en": "Which motherboard slot does it need?",
+      "answer_en": "A PCI Express slot; the card uses PCIe 3.0 x4."
+    }
+  ],
+  "seo_title_ar": "كرت شبكة 10 جيجابت PCIe من TP-Link TX401",
+  "seo_title_en": "TP-Link TX401 10 Gigabit PCIe Network Adapter",
+  "seo_description_ar": "TP-Link TX401 كرت شبكة 10 جيجابت PCIe 3.0 x4 بمنفذ RJ45، يدعم 5 و2.5 و1 جيجابت، مع كيبل CAT6A وحامل Low-Profile ودعم Windows وLinux.",
+  "seo_description_en": "TP-Link TX401 10 Gigabit PCIe 3.0 x4 network card with RJ45, 10/5/2.5/1G auto-negotiation, CAT6A cable and low-profile bracket. Windows and Linux.",
+  "mpn": "TX401",
+  "source_url": "https://www.tp-link.com/ae/home-networking/pci-adapter/tx401/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/pci-adapter/tx401/"
+  ],
+  "notes": "Wired Ethernet card: wifi_standard, max_speed_mbps, bluetooth and antenna not applicable and left out. Official OS list does not mention Windows 11."
+}

@@ -1,0 +1,88 @@
+{
+  "handle": "4-mp-dual-lens-fixed-point-zoom-turret-network-camera-ds-2cd2343g2d-liz2uysl284mm",
+  "title_ar": "كاميرا مراقبة تريت بعدستين 4 ميجا مع زووم نقطي 2.8/4 مم Hikvision DS-2CD2343G2D-LIZ2UY/SL",
+  "title_en": "Hikvision DS-2CD2343G2D-LIZ2UY/SL 4 MP Dual-Lens Point-Zoom Turret Camera (2.8/4 mm)",
+  "subtitle_ar": "قناتان مستقلتان بكيبل واحد وعنوان IP واحد، كل عدسة توجَّه لمكان مختلف",
+  "subtitle_en": "Two independent 4 MP channels on one cable and one IP, each aimed separately",
+  "description_ar": "Hikvision DS-2CD2343G2D-LIZ2UY/SL كاميرا تريت من سلسلة Pro تحتوي على عدستين مستقلتين في جسم واحد، كل منهما بدقة 4 ميجابكسل (2688 × 1520) ومستشعر 1/3 بوصة. القناتان تعملان بكيبل شبكة واحد وعنوان IP واحد، فتراقب بالكاميرا نفسها اتجاهين مختلفين، مثل باب البيت والممر الجانبي، أو مدخل المحل والكاشير.\n\nكل عدسة بمحرك تنتقل بين بعدين بؤريين فقط: 2.8 مم بزاوية أفقية 99.3 درجة، أو 4 مم بزاوية 80 درجة لتقريب أكثر، وهذا ما تسميه Hikvision الزووم النقطي.\n\nإضاءة Smart Hybrid Light تجمع الأشعة تحت الحمراء والضوء الأبيض بمدى حتى 30 متراً لكل منهما، مع WDR بقوة 120 dB. تصنف الإنسان والمركبة بالتعلم العميق لتنبيهات عبور الخط والتسلل، وتطلق فلاشاً وإنذاراً صوتياً، ومعها مايكروفونان وسماعة للصوت باتجاهين.\n\nهيكل معدني IP67 ومقاوم للتآكل NEMA 4X، ويعمل من -30 إلى 60 درجة. الطاقة PoE 802.3at أو 12 فولت. القناتان تأخذان قناتين في جهاز NVR، والتخزين الداخلي على microSD حتى 512 جيجابايت.",
+  "description_en": "The Hikvision DS-2CD2343G2D-LIZ2UY/SL is a Pro Series turret with two independent lenses in one housing, each 4 MP (2688 × 1520) on a 1/3\" sensor. Both channels share one cable and one IP address, so one camera can watch a front door and a side path, or a shop entrance and the till.\n\nEach motorised lens switches between two focal points: 2.8 mm with a 99.3° horizontal view, or 4 mm at 80.0° for a tighter shot. Hikvision calls this point-to-point zoom.\n\nSmart Hybrid Light combines IR and white light, each up to 30 m, with 120 dB WDR. Deep-learning human/vehicle classification drives line crossing and intrusion alerts, with a strobe, siren, speaker and dual microphones for two-way audio.\n\nThe metal body is IP67 and NEMA 4X, rated -30 °C to 60 °C. Power by 802.3at PoE or 12 VDC. It uses two NVR channels and supports microSD up to 512 GB.",
+  "highlights_ar": [
+    "عدستان مستقلتان بدقة 4 ميجا لكل قناة",
+    "كيبل واحد وعنوان IP واحد",
+    "زووم نقطي بمحرك بين 2.8 و4 مم",
+    "إضاءة هجينة IR وضوء أبيض حتى 30 متراً",
+    "فلاش وإنذار صوتي وصوت باتجاهين",
+    "IP67 وNEMA 4X وPoE 802.3at"
+  ],
+  "highlights_en": [
+    "Two independent 4 MP channels",
+    "One cable, one IP address",
+    "Motorised point zoom, 2.8 or 4 mm",
+    "Hybrid IR and white light up to 30 m",
+    "Strobe, siren, two-way audio",
+    "IP67, NEMA 4X, 802.3at PoE"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "form_factor": "turret",
+    "lens_type": "varifocal_motorized",
+    "focal_length": "2.8 mm / 4 mm",
+    "field_of_view": "99.3° (2.8 mm), 80.0° (4 mm)",
+    "wdr_db": 120,
+    "night_technologies": [
+      "smart_hybrid",
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter"
+    ],
+    "audio": "two_way",
+    "active_deterrence": true,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, NEMA 4X",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل هي كاميرا واحدة أم اثنتان في جهاز التسجيل؟",
+      "answer_ar": "تظهر كقناتين مستقلتين بعنوان IP واحد، فتحجز قناتين في جهاز NVR.",
+      "question_en": "Does it count as one or two cameras on the NVR?",
+      "answer_en": "It appears as two independent channels on one IP, so it uses two NVR channels."
+    },
+    {
+      "question_ar": "هل الزووم مستمر؟",
+      "answer_ar": "لا، العدسة بمحرك تنتقل بين وضعين فقط: 2.8 مم و4 مم.",
+      "question_en": "Is the zoom continuous?",
+      "answer_en": "No. The motorised lens switches between two positions only: 2.8 mm and 4 mm."
+    },
+    {
+      "question_ar": "هل تعطي صورة ملونة ليلاً؟",
+      "answer_ar": "عند تشغيل الضوء الأبيض نعم، وفي وضع IR تكون أبيض وأسود. مدى كل منهما حتى 30 متراً.",
+      "question_en": "Is the night picture in colour?",
+      "answer_en": "With the white light on, yes; in IR mode it is black and white. Each reaches up to 30 m."
+    },
+    {
+      "question_ar": "هل تحتاج سويتش PoE قوي؟",
+      "answer_ar": "تحتاج PoE بمعيار 802.3at (Class 4)، أو محول 12 فولت.",
+      "question_en": "Does it need a strong PoE switch?",
+      "answer_en": "It needs 802.3at PoE (Class 4), or a 12 VDC supply."
+    }
+  ],
+  "seo_title_ar": "كاميرا بعدستين 4 ميجا Hikvision DS-2CD2343G2D",
+  "seo_title_en": "Hikvision DS-2CD2343G2D-LIZ2UY/SL Dual-Lens 4MP",
+  "seo_description_ar": "كاميرا تريت بعدستين 4 ميجا من Hikvision بكيبل واحد، زووم نقطي 2.8/4 مم، إضاءة هجينة حتى 30 م، فلاش وإنذار وصوت باتجاهين، IP67.",
+  "seo_description_en": "Hikvision dual-lens 4MP turret: two channels on one cable and IP, 2.8/4 mm point zoom, hybrid light up to 30 m, strobe, siren, two-way audio, IP67, PoE.",
+  "mpn": "DS-2CD2343G2D-LIZ2UY/SL",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000086364/DS-2CD2343G2D-LIZ2UY_SLRB_Datasheet_20250605.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000086364/DS-2CD2343G2D-LIZ2UY_SLRB_Datasheet_20250605.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2343G2D-LIZ2UY/S(L)(RB) datasheet dated 2025-06-05. resolution_mp is per channel (2 × 4 MP). lens_type set to varifocal_motorized; Hikvision calls it \"varifocal, motorized, 2.8 mm and 4 mm\" point-to-point zoom (two positions only), so optical_zoom left out. Category is panoramic-cameras but this is a dual-lens turret, not a stitched panoramic: form_factor = turret."
+}

@@ -1,0 +1,98 @@
+{
+  "handle": "solar-powered-pantilt-security-camera-kit-tapo-c660-kit",
+  "title_ar": "كاميرا مراقبة شمسية 4K 8MP بدوران 360° وواي فاي 5GHz مع لوح شمسي Tapo C660 KIT",
+  "title_en": "Tapo C660 KIT 4K 8MP Solar Pan/Tilt Security Camera Kit with Dual-Band Wi-Fi",
+  "subtitle_ar": "أعلى دقة في كاميرات Tapo الشمسية: 4K مع تقريب رقمي 18× وتتبع ذكي",
+  "subtitle_en": "4K resolution with 18× digital zoom and smart tracking, powered by the sun",
+  "description_ar": "Tapo C660 KIT كاميرا خارجية من TP-Link بدقة 4K 8MP (3840 × 2160) مع لوح شمسي Tapo A201، موجهة لمن يحتاج أدق صورة ممكنة لمساحة واسعة مثل ساحة فيلا أو موقف سيارات أو مزرعة، مع إمكانية التقريب الرقمي حتى 18 مرة لقراءة التفاصيل.\n\nتجمع حساس Starlight وعدسة F1.6 وكشافتين لتعطي صورة ملونة ليلاً، إضافة إلى أشعة تحت حمراء حتى 12 متراً. تدور بتغطية أفقية 360° وتغطية عمودية 98°، وتتابع الأشخاص والسيارات والحيوانات الأليفة تلقائياً، والكشف الذكي مجاني.\n\nمن مزاياها دعم واي فاي ثنائي النطاق: 5GHz لسرعة أعلى عندما يكون الراوتر قريباً، أو 2.4GHz لمسافة أبعد، وهذا مهم مع حجم فيديو 4K. كما تدعم 24/7 Capture لالتقاط صور على فترات عند عدم وجود حركة.\n\nالتخزين على microSD حتى 512GB، وتقول TP-Link إن 512GB تعادل نحو 379 ساعة من فيديو 4K، أو Tapo Care السحابي، أو حتى 16TB عبر هب Tapo H500 غير المرفق. فيها سرينة وصوت باتجاهين، والكاميرا واللوح بمعيار IP65، وتركب على الجدار أو السقف.",
+  "description_en": "Tapo C660 KIT is a TP-Link outdoor camera with 4K 8MP (3840 × 2160) resolution and a Tapo A201 solar panel, aimed at anyone who needs the sharpest picture over a wide area such as a villa courtyard, car park or farm, with up to 18× digital zoom to read details.\n\nA starlight sensor, F1.6 lens and two spotlights deliver colour images at night, with infrared up to 12 m too. It pans with 360° coverage and tilts with 98° coverage, auto-tracking people, vehicles and pets, with free AI detection.\n\nIt supports dual-band Wi-Fi: 5 GHz for more speed near the router or 2.4 GHz for range, useful with 4K video. 24/7 Capture takes stills at intervals when nothing is moving.\n\nStorage is microSD up to 512 GB (TP-Link says about 379 hours of 4K), Tapo Care cloud, or up to 16 TB via a Tapo H500 hub (not included). It has a siren and two-way audio, and camera and panel are IP65 for wall or ceiling mounting.",
+  "highlights_ar": [
+    "دقة 4K 8MP مع تقريب رقمي 18×",
+    "حساس Starlight ورؤية ليلية ملونة وأشعة تحت حمراء حتى 12 متراً",
+    "دوران 360° وتتبع الأشخاص والسيارات والحيوانات",
+    "واي فاي ثنائي النطاق 2.4/5GHz",
+    "لوح شمسي Tapo A201 مرفق",
+    "microSD حتى 512GB ومقاومة IP65"
+  ],
+  "highlights_en": [
+    "4K 8MP with 18× digital zoom",
+    "Starlight colour night vision, IR up to 12 m",
+    "360° pan with person, vehicle and pet tracking",
+    "Dual-band 2.4/5 GHz Wi-Fi",
+    "Tapo A201 solar panel included",
+    "microSD up to 512 GB, IP65"
+  ],
+  "specs": {
+    "resolution_mp": 8,
+    "video_resolution": "3840 × 2160",
+    "pan_tilt": true,
+    "dual_lens": false,
+    "placement": "outdoor",
+    "power_source": [
+      "battery",
+      "solar"
+    ],
+    "connectivity": [
+      "wifi_dual"
+    ],
+    "night_vision": [
+      "ir",
+      "color"
+    ],
+    "night_range_m": 12,
+    "smart_detection": [
+      "person",
+      "vehicle",
+      "pet"
+    ],
+    "two_way_audio": true,
+    "siren": true,
+    "storage_options": [
+      "microsd",
+      "cloud",
+      "hub"
+    ],
+    "max_microsd_gb": 512,
+    "protection": "IP65",
+    "battery": {
+      "ar": "بطارية ليثيوم أيون مدمجة قابلة للشحن",
+      "en": "Built-in rechargeable Li-ion"
+    }
+  },
+  "faq": [
+    {
+      "question_ar": "كم ساعة تسجيل يتسع كارت 512GB؟",
+      "answer_ar": "حسب TP-Link نحو 379 ساعة من فيديو 4K، أي حوالي 16 يوماً كاملة، ويختلف حسب المشهد.",
+      "question_en": "How much does a 512 GB card hold?",
+      "answer_en": "TP-Link estimates about 379 hours of 4K video, roughly 16 full days, depending on the scene."
+    },
+    {
+      "question_ar": "هل تدعم واي فاي 5GHz؟",
+      "answer_ar": "نعم، تتصل على 2.4GHz أو 5GHz. شبكة 5GHz أسرع لكن مداها أقصر.",
+      "question_en": "Does it support 5 GHz?",
+      "answer_en": "Yes, 2.4 GHz or 5 GHz. 5 GHz is faster but has shorter range."
+    },
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "حتى 12 متراً بالأشعة تحت الحمراء، مع وضع ملون بالكشافات.",
+      "question_en": "What is the night range?",
+      "answer_en": "Up to 12 m in infrared, with a colour mode using the spotlights."
+    },
+    {
+      "question_ar": "هل محول الكهرباء مرفق؟",
+      "answer_ar": "لا، الشحن يتم باللوح الشمسي المرفق، ويمكن الشحن بمحول 5V/2A غير مرفق.",
+      "question_en": "Is a power adapter included?",
+      "answer_en": "No. It charges from the included solar panel; a 5 V/2 A adapter (not included) can also be used."
+    }
+  ],
+  "seo_title_ar": "كاميرا Tapo C660 KIT شمسية 4K بدوران 360°",
+  "seo_title_en": "Tapo C660 KIT 4K Solar Pan/Tilt Camera",
+  "seo_description_ar": "Tapo C660 KIT كاميرا شمسية بدقة 4K 8MP وتقريب 18× ودوران 360° وتتبع ذكي، واي فاي 5GHz ورؤية ليلية ملونة ولوح A201 ومقاومة IP65.",
+  "seo_description_en": "Tapo C660 KIT: 4K 8MP solar pan/tilt camera with 18× zoom, smart tracking, dual-band Wi-Fi, starlight colour night vision, A201 panel and IP65.",
+  "mpn": "Tapo C660 KIT",
+  "source_url": "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c660-kit/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c660-kit/"
+  ],
+  "notes": "Battery capacity and battery-life days not stated on the official page. 'hub' storage refers to optional Tapo H500 (not included). Tilt coverage 98° (mechanical 45°)."
+}

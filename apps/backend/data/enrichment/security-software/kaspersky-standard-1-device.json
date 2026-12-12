@@ -1,0 +1,73 @@
+{
+  "handle": "kaspersky-standard-1-device",
+  "title_ar": "برنامج مكافحة الفيروسات Kaspersky Standard لـجهاز واحد",
+  "title_en": "Kaspersky Standard Antivirus, 1 device",
+  "subtitle_ar": "حماية أساسية قوية من الفيروسات والتصيد مع جدار حماية وحماية المدفوعات وأدوات تحسين الأداء",
+  "subtitle_en": "Core antivirus with anti-phishing, firewall, payment protection and performance tools",
+  "description_ar": "Kaspersky Standard هي الباقة الأساسية من Kaspersky، وتصنفها الشركة كبرنامج Antivirus يتجاوز الحماية التقليدية. ترخيص لجهاز واحد يناسب الطالب أو الموظف الذي يحتاج حماية أساسية لكمبيوتر أو جوال.\n\nتعتمد الباقة على حماية متعددة الطبقات من الفيروسات والبرامج الضارة وبرامج الفدية، مع تصفح آمن، وحماية من التصيد، وحماية من الاحتيال بالذكاء الاصطناعي، وجدار حماية ثنائي الاتجاه يمنع الوصول غير المصرح به إلى الكمبيوتر. وعند التسوق أو استخدام تطبيقات البنوك توفر حماية المدفوعات عبر الإنترنت طبقة إضافية، كما تكشف برامج التجسس المثبتة خفية (Stalkerware).\n\nوللأداء تضم تنظيف مساحة الجهاز وإدارة التطبيقات وتحسين السرعة، ووضع عدم الإزعاج أثناء مشاهدة الأفلام أو اللعب.\n\nلا تشمل Standard خدمة VPN أو مدير كلمات المرور؛ هذه متوفرة في Plus وPremium. تحتاج للتفعيل اتصالًا بالإنترنت وحساب My Kaspersky، والأنظمة المدعومة حسب Kaspersky: Windows 11/10/8.1/8/7 SP1، وmacOS 14 إلى 27، وAndroid 11 إلى 17، وiOS 27.",
+  "description_en": "Kaspersky Standard is the entry home plan from Kaspersky, positioned as antivirus that goes beyond the basics. A one-device licence for a student or employee who needs core protection on a single computer or phone.\n\nIt uses multilayered protection against viruses, malware and ransomware, with safe browsing, anti-phishing, AI-powered scam protection and a two-way firewall that blocks unauthorised access to your PC. Online payment protection adds a layer when you shop or use banking apps, and stalkerware detection finds hidden spying apps.\n\nFor performance it includes device space cleanup, app management, speed optimisation and a do-not-disturb mode for films and games.\n\nStandard does not include a VPN or password manager; those come with Plus and Premium. You need an internet connection and a My Kaspersky account to activate. Kaspersky lists Windows 11/10/8.1/8/7 SP1, macOS 14 to 27, Android 11 to 17 and iOS 27.",
+  "highlights_ar": [
+    "ترخيص لـجهاز واحد بأنظمة Windows وmacOS وAndroid وiOS",
+    "حماية من الفيروسات وبرامج الفدية",
+    "حماية من التصيد والاحتيال بالذكاء الاصطناعي",
+    "جدار حماية ثنائي الاتجاه",
+    "حماية المدفوعات وتطبيقات البنوك",
+    "تنظيف الجهاز وتحسين الأداء"
+  ],
+  "highlights_en": [
+    "Licence for 1 device on Windows, macOS, Android or iOS",
+    "Antivirus and anti-ransomware",
+    "AI-powered scam and phishing protection",
+    "Two-way firewall",
+    "Online payment protection",
+    "Device cleanup and performance tools"
+  ],
+  "specs": {
+    "devices": 1,
+    "platforms": [
+      "windows",
+      "mac",
+      "android",
+      "ios"
+    ],
+    "features": [
+      "antivirus"
+    ]
+  },
+  "faq": [
+    {
+      "question_ar": "هل تشمل Kaspersky Standard خدمة VPN؟",
+      "answer_ar": "لا، خدمة VPN غير المحدودة متوفرة في Kaspersky Plus وPremium فقط.",
+      "question_en": "Does Standard include a VPN?",
+      "answer_en": "No. The unlimited VPN is only in Kaspersky Plus and Premium."
+    },
+    {
+      "question_ar": "هل يحمي من برامج الفدية؟",
+      "answer_ar": "نعم، تذكر Kaspersky أن Standard تشمل الحماية من الفيروسات والبرامج الضارة وبرامج الفدية.",
+      "question_en": "Does it protect against ransomware?",
+      "answer_en": "Yes. Kaspersky lists anti-virus, anti-malware and anti-ransomware protection in Standard."
+    },
+    {
+      "question_ar": "هل يعمل على الجوال؟",
+      "answer_ar": "نعم، الترخيص يعمل على Android وiOS إضافة إلى Windows وmacOS، وبعض المزايا تختلف حسب النظام.",
+      "question_en": "Does it work on phones?",
+      "answer_en": "Yes. It runs on Android and iOS as well as Windows and macOS, though some features vary by platform."
+    },
+    {
+      "question_ar": "ماذا أحتاج للتفعيل؟",
+      "answer_ar": "اتصال بالإنترنت وحساب My Kaspersky.",
+      "question_en": "What do I need to activate it?",
+      "answer_en": "An internet connection and a My Kaspersky account."
+    }
+  ],
+  "seo_title_ar": "Kaspersky Standard لـجهاز واحد - برنامج مكافحة فيروسات",
+  "seo_title_en": "Kaspersky Standard Antivirus 1 device",
+  "seo_description_ar": "Kaspersky Standard لـجهاز واحد: حماية من الفيروسات وبرامج الفدية والتصيد مع جدار حماية وحماية المدفوعات لأجهزة Windows وMac وAndroid وiOS.",
+  "seo_description_en": "Kaspersky Standard for 1 device: antivirus, anti-ransomware, anti-phishing, firewall and payment protection for Windows, macOS, Android and iOS.",
+  "mpn": "Kaspersky Standard",
+  "source_url": "https://me-en.kaspersky.com/standard",
+  "sources": [
+    "https://me-en.kaspersky.com/standard"
+  ],
+  "notes": "Input mpn null; used product name. devices=1 from store title. duration_months and delivery omitted: not in title/input. Comparison table on the official page shows Standard excludes VPN, password manager, data leak checker, identity wallet and Safe Kids, so features=[antivirus] only."
+}

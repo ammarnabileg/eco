@@ -1,0 +1,78 @@
+{
+  "handle": "kaspersky-premium-security-3-devices",
+  "title_ar": "Kaspersky Premium لـ3 أجهزة مع VPN وحماية الهوية ودعم فني",
+  "title_en": "Kaspersky Premium Total Security, 3 Devices",
+  "subtitle_ar": "أعلى باقة من Kaspersky: حماية كاملة، VPN غير محدود، مدير كلمات المرور، حماية الهوية ودعم على مدار الساعة",
+  "subtitle_en": "Kaspersky's top plan: full protection, unlimited VPN, password manager, identity protection and 24/7 support",
+  "description_ar": "Kaspersky Premium هي الباقة الأشمل من Kaspersky للمنازل، وتسميها الشركة Total Security. هذا الترخيص يغطي 3 أجهزة. مناسب لشخص يريد حماية الكمبيوتر والجوال والتابلت معًا، أو لزوجين.\n\nتشمل كل ما في Standard وPlus: حماية من الفيروسات وبرامج الفدية، وحماية من التصيد والاحتيال، وجدار حماية ثنائي الاتجاه، وحماية المدفوعات، وVPN غير محدود، ومدير كلمات المرور، وفحص تسرب البيانات ومراقبة صحة القرص الصلب.\n\nوتضيف Premium محفظة لحماية الهوية تحفظ نسخ المستندات المهمة، وكشف أدوات الوصول عن بعد، ومراقبة أجهزة البيت الذكي المتصلة بالشبكة، ودعمًا فنيًا عن بعد على مدار الساعة، وخدمة فحص وإزالة الفيروسات وفحص صحة الكمبيوتر بواسطة خبير. كما تأتي مع Kaspersky Safe Kids مجانًا لمدة سنة للرقابة الأبوية.\n\nتحتاج اتصالًا بالإنترنت وحساب My Kaspersky. الأنظمة المدعومة حسب Kaspersky: Windows 11/10/8.1/8/7 SP1، وmacOS 14 إلى 27، وAndroid 11 إلى 17، وiOS 27، والواجهة بالعربية والإنجليزية.",
+  "description_en": "Kaspersky Premium is Kaspersky's most complete home plan, sold as Total Security. This licence covers 3 devices. Suits one person protecting a laptop, phone and tablet together, or a couple.\n\nIt includes everything in Standard and Plus: antivirus and anti-ransomware, anti-phishing and scam protection, a two-way firewall, payment protection, an unlimited VPN, a password manager, a data leak checker and hard drive health monitoring.\n\nPremium adds an identity protection wallet for copies of key documents, remote access detection, a smart home monitor for devices on your network, 24/7 remote IT support, and expert virus removal and PC health checks. Kaspersky Safe Kids is included free for one year.\n\nYou need an internet connection and a My Kaspersky account. Kaspersky lists Windows 11/10/8.1/8/7 SP1, macOS 14 to 27, Android 11 to 17 and iOS 27, in English and Arabic.",
+  "highlights_ar": [
+    "ترخيص لـ3 أجهزة بأنظمة Windows وmacOS وAndroid وiOS",
+    "حماية كاملة من الفيروسات والتصيد وبرامج الفدية",
+    "VPN غير محدود ومدير كلمات المرور",
+    "محفظة حماية الهوية وكشف الوصول عن بعد",
+    "دعم فني عن بعد على مدار الساعة",
+    "Kaspersky Safe Kids مجانًا لسنة"
+  ],
+  "highlights_en": [
+    "3-device licence for Windows, macOS, Android and iOS",
+    "Full antivirus, anti-phishing and anti-ransomware",
+    "Unlimited VPN and password manager",
+    "Identity protection wallet and remote access detection",
+    "24/7 remote IT support",
+    "Kaspersky Safe Kids free for one year"
+  ],
+  "specs": {
+    "devices": 3,
+    "platforms": [
+      "windows",
+      "mac",
+      "android",
+      "ios"
+    ],
+    "features": [
+      "antivirus",
+      "vpn",
+      "password_manager",
+      "parental",
+      "identity"
+    ]
+  },
+  "faq": [
+    {
+      "question_ar": "هل أستطيع تقسيم الأجهزة بين أفراد العائلة؟",
+      "answer_ar": "نعم، تتيح Kaspersky مشاركة الحماية مع أفراد العائلة من حساب My Kaspersky، ضمن عدد الأجهزة في الترخيص (3).",
+      "question_en": "Can I share the devices with family members?",
+      "answer_en": "Yes. Kaspersky lets you share protection with family from your My Kaspersky account, within the licence's 3 devices."
+    },
+    {
+      "question_ar": "هل الرقابة الأبوية دائمة؟",
+      "answer_ar": "Kaspersky Safe Kids مشمول مجانًا لمدة سنة واحدة مع Premium.",
+      "question_en": "Is the parental control permanent?",
+      "answer_en": "Kaspersky Safe Kids is included free for one year with Premium."
+    },
+    {
+      "question_ar": "ما الذي يميز Premium عن Plus؟",
+      "answer_ar": "تضيف Premium حماية الهوية، وكشف الوصول عن بعد، ومراقبة البيت الذكي، والدعم الفني على مدار الساعة، وSafe Kids لسنة.",
+      "question_en": "What does Premium add over Plus?",
+      "answer_en": "Identity protection, remote access detection, a smart home monitor, 24/7 remote IT support and one year of Safe Kids."
+    },
+    {
+      "question_ar": "هل يدعم العربية؟",
+      "answer_ar": "نعم، تذكر Kaspersky العربية والإنجليزية ضمن اللغات المتاحة.",
+      "question_en": "Is it available in Arabic?",
+      "answer_en": "Yes, Kaspersky lists English and Arabic."
+    }
+  ],
+  "seo_title_ar": "Kaspersky Premium لـ3 أجهزة مع VPN وحماية الهوية",
+  "seo_title_en": "Kaspersky Premium Total Security 3 Devices",
+  "seo_description_ar": "Kaspersky Premium لـ3 أجهزة: حماية من الفيروسات، VPN غير محدود، مدير كلمات المرور، حماية الهوية، دعم على مدار الساعة وSafe Kids لسنة.",
+  "seo_description_en": "Kaspersky Premium for 3 devices: antivirus, unlimited VPN, password manager, identity protection, 24/7 IT support and Safe Kids for a year.",
+  "mpn": "Kaspersky Premium",
+  "source_url": "https://me-en.kaspersky.com/premium",
+  "sources": [
+    "https://me-en.kaspersky.com/premium",
+    "https://me-en.kaspersky.com/plus"
+  ],
+  "notes": "Input mpn null; used product name. devices=3 from store title. duration_months and delivery omitted (not stated). parental = Safe Kids free for 1 year only. Some features vary by platform per Kaspersky. Requirements as on the official page (Dec 2026): Windows 11/10/8.1/8/7 SP1+, macOS 14-27, Android 11-17, iOS 27."
+}

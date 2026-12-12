@@ -1,0 +1,89 @@
+{
+  "handle": "16-mp-panoramic-colorvu-fixed-turret-network-camera-ds-2cd23167g3p-lis2uysl180o-stdblack",
+  "title_ar": "كاميرا مراقبة بانوراما 16 ميجا ColorVu تريت 180° Hikvision DS-2CD23167G3P-LIS2UY/SL",
+  "title_en": "Hikvision DS-2CD23167G3P-LIS2UY/SL 16 MP 180° Panoramic ColorVu Turret Camera",
+  "subtitle_ar": "أعلى دقة في فئتها البانورامية: 16 ميجا بزاوية 182 درجة وصورة ملونة على مدار الساعة",
+  "subtitle_en": "16 MP across a 182° scene with 24/7 colour and active deterrence",
+  "description_ar": "Hikvision DS-2CD23167G3P-LIS2UY/SL كاميرا تريت بانورامية من سلسلة Pro بدقة 16 ميجابكسل (5968 × 2688) ومستشعر كبير 1/1.8 بوصة. بعدسة ثابتة 2.8 مم تغطي زاوية أفقية 182.2 درجة، مع تفاصيل كافية للتكبير الرقمي على جزء من المشهد بعد التسجيل.\n\nمناسبة للمساحات العريضة التي تحتاج دقة عالية: مداخل الفلل والعمارات، ساحات المدارس، مواقف المجمعات التجارية، وواجهات المعارض في الكويت.\n\nتقنية ColorVu 3.0 بفتحة F1.0 تعطي صورة ملونة حتى 0.0008 لوكس، وتوفر ضوءاً أبيض وأشعة IR ووضع Smart Hybrid Light بمدى حتى 30 متراً، مع WDR بقوة 130 dB ومعالجة HikAI-ISP لتقليل التشويش.\n\nتصنف الإنسان والمركبة بالتعلم العميق لتنبيهات عبور الخط والتسلل ودخول المنطقة والخروج منها، وتطلق فلاشاً أبيض وإنذاراً صوتياً، مع سماعة ومايكروفونين للصوت باتجاهين.\n\nهيكل معدني IP67 ومقاوم للتآكل NEMA 4X، والتشغيل من -30 إلى 60 درجة. الطاقة عبر PoE 802.3at أو 12 فولت، والتخزين على microSD حتى 512 جيجابايت أو NVR يدعم 16 ميجا وقرص صلب.",
+  "description_en": "The Hikvision DS-2CD23167G3P-LIS2UY/SL is a Pro Series 16 MP (5968 × 2688) panoramic turret with a 1/1.8\" sensor. Its fixed 2.8 mm lens covers 182.2° horizontally with enough detail to zoom into recordings.\n\nIt suits wide areas that need high resolution: villa and building entrances, school yards, mall car parks and showroom fronts.\n\nColorVu 3.0 at F1.0 holds colour down to 0.0008 lux. White light, IR and Smart Hybrid Light reach up to 30 m, with 130 dB WDR and HikAI-ISP noise reduction.\n\nDeep-learning human/vehicle classification drives line crossing, intrusion and region alerts, with a white strobe, siren, speaker and dual microphones for two-way audio.\n\nThe metal body is IP67 and NEMA 4X, rated -30 °C to 60 °C. Power by 802.3at PoE or 12 VDC; record to microSD up to 512 GB or a 16 MP-capable NVR.",
+  "highlights_ar": [
+    "16 ميجابكسل ومستشعر 1/1.8 بوصة",
+    "زاوية أفقية 182.2° بعدسة 2.8 مم",
+    "ColorVu 3.0 وإضاءة هجينة حتى 30 متراً",
+    "فلاش وإنذار صوتي وصوت باتجاهين",
+    "تمييز الإنسان والمركبة وWDR 130 dB",
+    "IP67 وNEMA 4X وPoE 802.3at"
+  ],
+  "highlights_en": [
+    "16 MP, 1/1.8\" sensor",
+    "182.2° horizontal view, 2.8 mm lens",
+    "ColorVu 3.0, hybrid light up to 30 m",
+    "Strobe, siren, two-way audio",
+    "Human/vehicle classification, 130 dB WDR",
+    "IP67, NEMA 4X, 802.3at PoE"
+  ],
+  "specs": {
+    "resolution_mp": 16,
+    "form_factor": "panoramic",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "182.2°",
+    "wdr_db": 130,
+    "night_technologies": [
+      "colorvu",
+      "smart_hybrid",
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter"
+    ],
+    "audio": "two_way",
+    "active_deterrence": true,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, NEMA 4X",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "ما الفرق بينها وبين نسخة 12 ميجا؟",
+      "answer_ar": "نسخة 16 ميجا بدقة 5968 × 2688 ومستشعر 1/1.8 بوصة، بينما 12 ميجا بدقة 5200 × 2320 ومستشعر 1/2.5 بوصة.",
+      "question_en": "How does it differ from the 12 MP model?",
+      "answer_en": "The 16 MP is 5968 × 2688 on a 1/1.8\" sensor; the 12 MP is 5200 × 2320 on a 1/2.5\" sensor."
+    },
+    {
+      "question_ar": "هل تعمل مع أي جهاز NVR؟",
+      "answer_ar": "تحتاج NVR من Hikvision يدعم دقة 16 ميجا، أو التسجيل على بطاقة microSD حتى 512 جيجابايت.",
+      "question_en": "Will it work with any NVR?",
+      "answer_en": "Use a Hikvision NVR that supports 16 MP, or record to a microSD card up to 512 GB."
+    },
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "حتى 30 متراً بالضوء الأبيض أو IR.",
+      "question_en": "What is the night range?",
+      "answer_en": "Up to 30 m with white light or IR."
+    },
+    {
+      "question_ar": "هل تصلح قرب البحر؟",
+      "answer_ar": "مصنفة IP67 ومقاومة للتآكل NEMA 4X بمستوى حماية متوسط حسب Hikvision، أي لمناطق على بعد نحو 2 كم من الساحل.",
+      "question_en": "Is it suitable near the sea?",
+      "answer_en": "It is IP67 and NEMA 4X; Hikvision rates it moderate anti-corrosion, for areas about 2 km from the coastline."
+    }
+  ],
+  "seo_title_ar": "كاميرا بانوراما 16 ميجا Hikvision DS-2CD23167G3P",
+  "seo_title_en": "Hikvision DS-2CD23167G3P-LIS2UY/SL 16MP Panoramic",
+  "seo_description_ar": "كاميرا تريت بانوراما 16 ميجا من Hikvision بزاوية 182°، ColorVu 3.0، إضاءة حتى 30 م، فلاش وإنذار، صوت باتجاهين، IP67 وNEMA 4X، تعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision 16MP panoramic ColorVu turret: 182.2° view, 1/1.8\" sensor, light up to 30 m, strobe and siren, two-way audio, IP67, NEMA 4X, 802.3at PoE.",
+  "mpn": "DS-2CD23167G3P-LIS2UY/SL",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/sm000107021/DS-2CD23167G3P-LIS2UY_SLRB_Datasheet_20251209.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000107021/DS-2CD23167G3P-LIS2UY_SLRB_Datasheet_20251209.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD23167G3P-LIS2UY/S(L)(RB) datasheet dated 2025-12-09 (lists /SL(180°) and /SL(180°)BLACK). Store suffix \"O-STDBLACK\" = black variant. Anti-corrosion level \"moderate\" per the sheet. No IK rating, vandal_proof left out."
+}

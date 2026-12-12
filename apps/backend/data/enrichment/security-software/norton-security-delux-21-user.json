@@ -1,0 +1,53 @@
+{
+  "handle": "norton-security-delux-21-user",
+  "title_ar": "Norton Security Deluxe لـ3 مستخدمين (2+1)",
+  "title_en": "Norton Security Deluxe, 2+1 Users",
+  "subtitle_ar": "إصدار Norton سابق حلت محله باقات Norton 360؛ يُرجى التأكد من الإصدار قبل الشراء",
+  "subtitle_en": "A former Norton edition replaced by Norton 360 plans; please confirm the edition before buying",
+  "description_ar": "Norton Security Deluxe كان أحد إصدارات Norton المنزلية للحماية على عدة أجهزة، وعنوان المنتج \"2+1\" يشير إلى عرض لمستخدمين اثنين مع مستخدم إضافي، أي ثلاثة تراخيص.\n\nلم تعد Norton تعرض Security Deluxe على موقعها الرسمي، وصفحتها القديمة تعطي خطأ \"غير موجودة\"، وحلت محلها باقات Norton 360 مثل Norton 360 Standard وNorton 360 Deluxe. لهذا لا يوجد مصدر رسمي حالي نعتمد عليه في ذكر مواصفات هذا الإصدار، ولم ندرج مواصفات تقنية.\n\nإذا كنت تبحث عن حماية لعدة أجهزة في البيت، فإن Norton 360 Deluxe الحالية تغطي حسب Norton حتى 5 أجهزة وتشمل VPN ومراقبة الدارك ويب ورقابة أبوية. ننصح بالتأكد من الإصدار المطبوع على العلبة ومن صلاحية التفعيل قبل الشراء، أو التواصل معنا لاقتراح بديل.\n\nتحتاج منتجات Norton اتصالًا بالإنترنت وحساب Norton للتفعيل.",
+  "description_en": "Norton Security Deluxe was one of Norton's multi-device home editions. The \"2+1\" in the title points to a promotional pack of two users plus one extra, three licences in total.\n\nNorton no longer lists Security Deluxe: its old official page returns \"not found\", and it has been replaced by Norton 360 plans such as Norton 360 Standard and Norton 360 Deluxe. There is no current official source for this edition's specifications, so we have not listed technical specs.\n\nIf you need protection for several devices at home, the current Norton 360 Deluxe covers up to 5 devices according to Norton and adds a VPN, dark web monitoring and parental control. Check the edition printed on the box and that it can still be activated before buying, or ask us for an alternative.\n\nNorton products need an internet connection and a Norton account to activate.",
+  "highlights_ar": [
+    "عرض 2+1: ثلاثة تراخيص حسب العنوان",
+    "إصدار Norton سابق",
+    "حلت محله باقات Norton 360",
+    "تأكد من الإصدار وصلاحية التفعيل"
+  ],
+  "highlights_en": [
+    "2+1 pack: three licences per the title",
+    "A former Norton edition",
+    "Replaced by Norton 360 plans",
+    "Confirm the edition and activation validity"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "ماذا يعني 2+1؟",
+      "answer_ar": "يعني حسب عنوان المنتج ترخيصين مع ترخيص إضافي، أي ثلاثة مستخدمين.",
+      "question_en": "What does 2+1 mean?",
+      "answer_en": "Per the product title, two licences plus one extra, so three users."
+    },
+    {
+      "question_ar": "هل ما زال Norton Security Deluxe متوفرًا رسميًا؟",
+      "answer_ar": "لا، لم يعد معروضًا على موقع Norton وحلت محله باقات Norton 360.",
+      "question_en": "Is Norton Security Deluxe still sold officially?",
+      "answer_en": "No. It is no longer listed on Norton's site and has been replaced by Norton 360 plans."
+    },
+    {
+      "question_ar": "ما البديل الحالي؟",
+      "answer_ar": "Norton 360 Deluxe، ويغطي حسب Norton حتى 5 أجهزة مع VPN ورقابة أبوية.",
+      "question_en": "What is the current alternative?",
+      "answer_en": "Norton 360 Deluxe, which Norton says covers up to 5 devices with a VPN and parental control."
+    }
+  ],
+  "seo_title_ar": "Norton Security Deluxe لـ3 مستخدمين 2+1",
+  "seo_title_en": "Norton Security Deluxe 2+1 Users",
+  "seo_description_ar": "Norton Security Deluxe بعرض 2+1 مستخدم. إصدار سابق حلت محله باقات Norton 360؛ تأكد من الإصدار المطبوع وصلاحية التفعيل قبل الشراء.",
+  "seo_description_en": "Norton Security Deluxe 2+1 user pack. A former edition replaced by Norton 360 plans; confirm the printed edition and activation validity before buying.",
+  "mpn": "Norton Security Deluxe",
+  "source_url": "https://us.norton.com/products/norton-360-antivirus-plus",
+  "sources": [
+    "https://us.norton.com/products/norton-security-deluxe",
+    "https://us.norton.com/products/norton-360-antivirus-plus"
+  ],
+  "notes": "DISCONTINUED: us.norton.com/products/norton-security-deluxe returns 404; product replaced by Norton 360. No official spec source, so specs={}. Title typo \"Delux\" kept only in handle. Norton 360 Deluxe facts (5 devices, VPN, parental control) quoted from the current official comparison table. Recommend reviewing whether to keep this listing."
+}

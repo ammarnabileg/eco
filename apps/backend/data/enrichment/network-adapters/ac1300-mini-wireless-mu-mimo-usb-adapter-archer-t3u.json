@@ -1,0 +1,61 @@
+{
+  "handle": "ac1300-mini-wireless-mu-mimo-usb-adapter-archer-t3u",
+  "title_ar": "وصلة واي فاي USB 3.0 صغيرة AC1300 MU-MIMO من TP-Link موديل Archer T3U",
+  "title_en": "TP-Link Archer T3U AC1300 Mini Wireless MU-MIMO USB Adapter",
+  "subtitle_ar": "واي فاي ثنائي النطاق حتى 867 ميجابت على 5 جيجا بحجم صغير ومنفذ USB 3.0",
+  "subtitle_en": "Dual-band Wi-Fi up to 867 Mbps on 5 GHz in a mini USB 3.0 design",
+  "description_ar": "TP-Link Archer T3U وصلة واي فاي صغيرة الحجم تُوصل بمنفذ USB 3.0، وتضيف اتصالاً لاسلكياً ثنائي النطاق للابتوب أو الكمبيوتر المكتبي. حجمها حوالي 40 × 20 × 10 مم، أكبر قليلاً من وصلات النانو لكنها تعطي سرعات أعلى.\n\nتصل إلى 867 ميجابت في الثانية على 5 جيجاهرتز وحتى 400 ميجابت على 2.4 جيجاهرتز وفق معيار 802.11ac، وهو ما يكفي لمشاهدة الفيديو بدقة عالية والألعاب أونلاين ومكالمات العمل. تقنية MU-MIMO تجعل الاتصال أكثر كفاءة مع الراوترات التي تدعمها، ومنفذ USB 3.0 أسرع حتى عشر مرات من USB 2.0 فلا يحد من سرعة الواي فاي.\n\nالأنظمة المدعومة حسب المواصفات الرسمية: Windows 11 و10 و8.1 و8 و7 وXP، وmacOS حتى 10.15. تدعم تشفير WEP وWPA/WPA2. خيار مناسب لمن يريد ترقية جهاز قديم ببطاقة واي فاي بطيئة، أو لابتوب تعطل فيه الواي فاي الداخلي.",
+  "description_en": "The TP-Link Archer T3U is a mini USB 3.0 Wi-Fi adapter that adds dual-band wireless to a laptop or desktop. At about 40 × 20 × 10 mm it is a little larger than a nano adapter but faster.\n\nIt reaches up to 867 Mbps on 5 GHz and up to 400 Mbps on 2.4 GHz using 802.11ac, enough for HD streaming, online gaming and work calls. MU-MIMO makes the link more efficient with routers that support it, and USB 3.0, up to ten times faster than USB 2.0, keeps the port from capping Wi-Fi speed.\n\nOfficial OS support covers Windows 11/10/8.1/8/7/XP and macOS 10.15 and earlier. Security includes WEP and WPA/WPA2. It is a sensible upgrade for an older PC with slow built-in Wi-Fi, or a laptop whose internal Wi-Fi has failed.",
+  "highlights_ar": [
+    "حتى 867 ميجابت على 5 جيجا و400 ميجابت على 2.4 جيجا",
+    "منفذ USB 3.0",
+    "تقنية MU-MIMO",
+    "تصميم صغير سهل الحمل",
+    "Windows 11 حتى XP وmacOS حتى 10.15"
+  ],
+  "highlights_en": [
+    "Up to 867 Mbps (5 GHz) + 400 Mbps (2.4 GHz)",
+    "USB 3.0 interface",
+    "MU-MIMO support",
+    "Compact, portable design",
+    "Windows 11 to XP, macOS 10.15 and earlier"
+  ],
+  "specs": {
+    "interface": "usb3",
+    "wifi_standard": "wifi5",
+    "max_speed_mbps": 1267,
+    "bluetooth": "none",
+    "antenna": "internal",
+    "os_support": "Windows 11/10/8.1/8/7/XP, macOS 10.15 and earlier"
+  },
+  "faq": [
+    {
+      "question_ar": "هل تعمل على Mac؟",
+      "answer_ar": "تذكر TP-Link دعم macOS 10.15 والإصدارات الأقدم فقط، وليس الإصدارات الأحدث.",
+      "question_en": "Does it work on a Mac?",
+      "answer_en": "TP-Link lists macOS 10.15 and earlier only, not newer versions."
+    },
+    {
+      "question_ar": "ما الفرق بينها وبين Archer T4U؟",
+      "answer_ar": "السرعات نفسها تقريباً، لكن T3U صغيرة بهوائي داخلي، وT4U أكبر بهوائيين خارجيين عاليي الكسب لمدى أفضل.",
+      "question_en": "How does it differ from the Archer T4U?",
+      "answer_en": "Similar speeds, but the T3U is compact with an internal antenna while the T4U has two external high-gain antennas for better range."
+    },
+    {
+      "question_ar": "هل أحتاج منفذ USB 3.0؟",
+      "answer_ar": "تعمل على USB 2.0 أيضاً، لكن USB 3.0 يتيح السرعة الكاملة.",
+      "question_en": "Do I need a USB 3.0 port?",
+      "answer_en": "It also works on USB 2.0, but USB 3.0 allows full speed."
+    }
+  ],
+  "seo_title_ar": "وصلة واي فاي USB 3.0 AC1300 من TP-Link Archer T3U",
+  "seo_title_en": "TP-Link Archer T3U AC1300 Mini MU-MIMO USB Wi-Fi Adapter",
+  "seo_description_ar": "TP-Link Archer T3U وصلة واي فاي صغيرة بمنفذ USB 3.0: حتى 867 ميجابت على 5 جيجا و400 على 2.4 جيجا مع MU-MIMO ودعم Windows وmacOS 10.15.",
+  "seo_description_en": "TP-Link Archer T3U mini USB 3.0 Wi-Fi adapter: up to 867 Mbps on 5 GHz + 400 Mbps on 2.4 GHz, MU-MIMO, Windows and macOS 10.15 support.",
+  "mpn": "Archer T3U",
+  "source_url": "https://www.tp-link.com/ae/home-networking/adapter/archer-t3u/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/adapter/archer-t3u/"
+  ],
+  "notes": "max_speed_mbps = 867 + 400 (official per-band rates; marketed AC1300). Antenna listed officially as \"Omni Directional\" with no external antenna; mapped to \"internal\". macOS support only up to 10.15."
+}

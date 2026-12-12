@@ -1,0 +1,90 @@
+{
+  "handle": "16-mp-panoramic-colorvu-fixed-bullet-network-camera-ds-2cd2t167g3p-lis2uysl180",
+  "title_ar": "كاميرا مراقبة بولت بانوراما 16 ميجا ColorVu 180° Hikvision DS-2CD2T167G3P-LIS2UY/SL",
+  "title_en": "Hikvision DS-2CD2T167G3P-LIS2UY/SL 16 MP 180° Panoramic ColorVu Bullet Camera",
+  "subtitle_ar": "بولت بانورامية 16 ميجا بإضاءة حتى 40 متراً لتغطية الأسوار والمواقف الطويلة",
+  "subtitle_en": "16 MP panoramic bullet with light up to 40 m for long walls and car parks",
+  "description_ar": "Hikvision DS-2CD2T167G3P-LIS2UY/SL كاميرا بولت بانورامية خارجية من سلسلة Pro، بدقة 16 ميجابكسل (5968 × 2688) ومستشعر 1/1.8 بوصة، وعدسة ثابتة 2.8 مم بزاوية أفقية 182.2 درجة.\n\nشكل البولت يجعل وجود الكاميرا واضحاً للمارة، وهذا بحد ذاته رادع، ويناسب تركيبها على سور الفيلا أو زاوية المبنى أو عمود في موقف السيارات. وتعطي تقنية DORI مسافة كشف حتى 80 متراً وتمييز حتى 16 متراً بعدسة 2.8 مم حسب النشرة الرسمية.\n\nتقنية ColorVu 3.0 بفتحة F1.0 تبقي الصورة ملونة حتى 0.0005 لوكس، والإضاءة المدمجة (ضوء أبيض وIR بطول موجي 850 نانومتر ووضع Smart Hybrid Light) تصل إلى 40 متراً. WDR بقوة 130 dB.\n\nتصنف الإنسان والمركبة لتنبيهات حماية المحيط، وتطلق فلاشاً أبيض وصفارة بقوة 110 dB على بعد 10 سم، مع مايكروفونين للصوت باتجاهين.\n\nهيكل معدني IP67 وNEMA 4X، من -30 إلى 60 درجة مئوية. الطاقة PoE 802.3at أو 12 فولت، والتخزين على microSD حتى 512 جيجابايت أو NVR يدعم 16 ميجا.",
+  "description_en": "The Hikvision DS-2CD2T167G3P-LIS2UY/SL is a Pro Series outdoor panoramic bullet: 16 MP (5968 × 2688), a 1/1.8\" sensor and a fixed 2.8 mm lens covering 182.2° horizontally.\n\nA visible bullet body is a deterrent in itself and fits villa walls, building corners and car park poles. Hikvision's DORI figures for 2.8 mm are detect 80 m and recognise 16 m.\n\nColorVu 3.0 at F1.0 holds colour to 0.0005 lux, and built-in white light, 850 nm IR and Smart Hybrid Light reach up to 40 m, with 130 dB WDR.\n\nHuman/vehicle classification drives perimeter alerts, with a white strobe, a 110 dB (at 10 cm) siren and dual microphones for two-way audio.\n\nThe metal body is IP67 and NEMA 4X, rated -30 °C to 60 °C. Power by 802.3at PoE or 12 VDC; record to microSD up to 512 GB or a 16 MP NVR.",
+  "highlights_ar": [
+    "16 ميجابكسل بزاوية أفقية 182.2°",
+    "إضاءة بيضاء وIR حتى 40 متراً",
+    "ColorVu 3.0 وWDR بقوة 130 dB",
+    "فلاش وصفارة وصوت باتجاهين",
+    "كشف حتى 80 متراً حسب DORI",
+    "IP67 وNEMA 4X وPoE 802.3at"
+  ],
+  "highlights_en": [
+    "16 MP, 182.2° horizontal view",
+    "White light and IR up to 40 m",
+    "ColorVu 3.0, 130 dB WDR",
+    "Strobe, siren, two-way audio",
+    "DORI detection up to 80 m",
+    "IP67, NEMA 4X, 802.3at PoE"
+  ],
+  "specs": {
+    "resolution_mp": 16,
+    "form_factor": "panoramic",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "182.2°",
+    "wdr_db": 130,
+    "night_technologies": [
+      "colorvu",
+      "smart_hybrid",
+      "ir"
+    ],
+    "night_range_m": 40,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter"
+    ],
+    "audio": "two_way",
+    "active_deterrence": true,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, NEMA 4X",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "حتى 40 متراً بالإضاءة المدمجة، والصورة ملونة في الإضاءة الضعيفة بفضل ColorVu 3.0.",
+      "question_en": "What is the night range?",
+      "answer_en": "Up to 40 m with the built-in light, and ColorVu 3.0 keeps colour in low light."
+    },
+    {
+      "question_ar": "كم إطار في الثانية؟",
+      "answer_ar": "بالدقة الكاملة 5968 × 2688 تصل إلى 12.5 إطاراً (50 هرتز) أو 15 إطاراً (60 هرتز).",
+      "question_en": "What frame rate does it record?",
+      "answer_en": "At full 5968 × 2688 it runs 12.5 fps (50 Hz) or 15 fps (60 Hz)."
+    },
+    {
+      "question_ar": "هل تحتاج محول كهرباء؟",
+      "answer_ar": "لا مع سويتش أو NVR يدعم PoE 802.3at، وتقبل أيضاً 12 فولت.",
+      "question_en": "Does it need a power adapter?",
+      "answer_en": "Not with an 802.3at PoE switch or NVR; it also accepts 12 VDC."
+    },
+    {
+      "question_ar": "هل تعمل بدون NVR؟",
+      "answer_ar": "نعم، تسجل على بطاقة microSD حتى 512 جيجابايت وتُشاهد عبر Hik-Connect.",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Yes, it records to microSD up to 512 GB and works with Hik-Connect."
+    }
+  ],
+  "seo_title_ar": "كاميرا بولت بانوراما 16 ميجا Hikvision DS-2CD2T167G3P",
+  "seo_title_en": "Hikvision DS-2CD2T167G3P-LIS2UY/SL 16MP Panoramic",
+  "seo_description_ar": "كاميرا بولت بانوراما 16 ميجا من Hikvision بزاوية 182°، ColorVu 3.0، إضاءة حتى 40 م، فلاش وصفارة وصوت باتجاهين، IP67 وNEMA 4X، تعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision 16MP 180° panoramic ColorVu bullet: 182.2° view, light up to 40 m, strobe, siren, two-way audio, human/vehicle alerts, IP67, NEMA 4X, PoE.",
+  "mpn": "DS-2CD2T167G3P-LIS2UY/SL",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/sm000107043/DS-2CD2T167G3P-LIS2UY_SLBlack_Datasheet_20260711.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000107043/DS-2CD2T167G3P-LIS2UY_SLBlack_Datasheet_20260711.pdf",
+    "https://assets.hikvision.com/prd/normal/all/doc/m000176345/DS-2CD2T167G3P-LIS2UY_SLRB_Datasheet_20251209.pdf"
+  ],
+  "notes": "Specs read from the official DS-2CD2T167G3P-LIS2UY/SL(Black) datasheet dated 2026-07-11 (pdftotext). Store item has no BLACK suffix; the /S(L)(RB) sheet (2025-12-09) covers the white unit and is listed as a source but was not separately parsed. Supplement light 40 m on the bullet vs 30 m on the turret. No IK rating, vandal_proof left out."
+}

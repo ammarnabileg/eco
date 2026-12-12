@@ -1,0 +1,95 @@
+{
+  "handle": "solar-powered-security-camera-kit-tapo-c410-kit",
+  "title_ar": "كاميرا مراقبة شمسية خارجية 2K برؤية ليلية ملونة مع لوح شمسي Tapo C410 KIT",
+  "title_en": "Tapo C410 KIT 2K Solar-Powered Outdoor Security Camera Kit",
+  "subtitle_ar": "كاميرا ثابتة صغيرة تشحن من الشمس وتصور 2K، بدون أسلاك أو تمديدات",
+  "subtitle_en": "A compact fixed camera that charges from the sun and records 2K with no wiring",
+  "description_ar": "Tapo C410 KIT هي الخيار الأبسط بين كاميرات TP-Link الشمسية: كاميرا ثابتة صغيرة الحجم بدون دوران، تأتي مع لوح شمسي Tapo A201 يشحن بطاريتها المدمجة. تناسب من يريد مراقبة نقطة محددة مثل باب البيت أو البوابة أو مدخل الكراج دون تمديد كهرباء.\n\nتصور بدقة 2K 3MP (2304 × 1296) بعدسة 3.17 ملم وفتحة F1.65 وزاوية أفقية 111 درجة، مع حساس Starlight. ليلاً تعطي الكشافتان صورة ملونة حتى نحو 9 أمتار، وتتوفر الأشعة تحت الحمراء حتى 9.1 متر.\n\nتكشف الأشخاص وترسل تنبيهاً إلى تطبيق Tapo مع لقطة، ويمكن تحديد مناطق نشاط لتجاهل الشارع مثلاً. فيها سرينة 94 ديسيبل وصوت باتجاهين بإلغاء الضوضاء.\n\nتقدّر TP-Link عمر البطارية بحتى 180 يوماً عند 250 ثانية استخدام يومياً، ويكفي نحو 45 دقيقة من الشمس المباشرة. التخزين على microSD حتى 512GB (يُشترى منفصلاً) أو Tapo Care. تتصل بواي فاي 2.4GHz وتعمل مع Alexa وGoogle Assistant، ومقاومة للماء والغبار IP65، وتركب على الجدار أو السقف أو توضع على سطح.",
+  "description_en": "Tapo C410 KIT is the simplest of TP-Link's solar cameras: a compact fixed camera with no pan/tilt, supplied with a Tapo A201 solar panel that charges its built-in battery. It suits watching one spot such as a front door, gate or garage entrance without running power.\n\nIt records 2K 3MP (2304 × 1296) through a 3.17 mm F1.65 lens with a 111° horizontal view and a starlight sensor. At night two spotlights give colour images to about 9 m, and infrared reaches 9.1 m.\n\nIt detects people and sends alerts with snapshots to the Tapo app, and activity zones let you ignore the street. A 94 dB siren and two-way audio with noise cancellation are built in.\n\nTP-Link rates the battery at up to 180 days with 250 s of use per day, needing about 45 minutes of direct sun. Storage is microSD up to 512 GB (sold separately) or Tapo Care. It uses 2.4 GHz Wi-Fi, works with Alexa and Google Assistant, and is IP65 for wall, ceiling or tabletop use.",
+  "highlights_ar": [
+    "دقة 2K 3MP مع حساس Starlight",
+    "رؤية ليلية ملونة وأشعة تحت حمراء حتى 9.1 متر",
+    "لوح شمسي Tapo A201 مرفق وبطارية حتى 180 يوماً حسب TP-Link",
+    "كشف الأشخاص ومناطق نشاط مخصصة",
+    "سرينة 94 ديسيبل وصوت باتجاهين",
+    "مقاومة IP65 وmicroSD حتى 512GB"
+  ],
+  "highlights_en": [
+    "2K 3MP with starlight sensor",
+    "Colour night vision, IR up to 9.1 m",
+    "Tapo A201 solar panel included; battery up to 180 days per TP-Link",
+    "Person detection with custom activity zones",
+    "94 dB siren and two-way audio",
+    "IP65, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 3,
+    "video_resolution": "2304 × 1296",
+    "pan_tilt": false,
+    "dual_lens": false,
+    "placement": "outdoor",
+    "power_source": [
+      "battery",
+      "solar"
+    ],
+    "connectivity": [
+      "wifi_2_4"
+    ],
+    "night_vision": [
+      "ir",
+      "color"
+    ],
+    "night_range_m": 9.1,
+    "smart_detection": [
+      "person"
+    ],
+    "two_way_audio": true,
+    "siren": true,
+    "storage_options": [
+      "microsd",
+      "cloud"
+    ],
+    "max_microsd_gb": 512,
+    "protection": "IP65",
+    "battery": {
+      "ar": "بطارية ليثيوم أيون مدمجة قابلة للشحن",
+      "en": "Built-in rechargeable Li-ion"
+    }
+  },
+  "faq": [
+    {
+      "question_ar": "هل تدور الكاميرا؟",
+      "answer_ar": "لا، C410 كاميرا ثابتة بزاوية أفقية 111°. للدوران اختر C610 أو C630.",
+      "question_en": "Does it pan and tilt?",
+      "answer_en": "No. C410 is fixed with a 111° horizontal view; C610 or C630 add pan/tilt."
+    },
+    {
+      "question_ar": "هل تحتاج إلى كهرباء؟",
+      "answer_ar": "لا، اللوح الشمسي المرفق يشحن البطارية، ويكفي نحو 45 دقيقة شمس مباشرة يومياً حسب TP-Link.",
+      "question_en": "Does it need mains power?",
+      "answer_en": "No. The included panel charges the battery; TP-Link says about 45 minutes of direct sun a day is enough."
+    },
+    {
+      "question_ar": "هل تكشف السيارات؟",
+      "answer_ar": "لا، الكشف الذكي للأشخاص والحركة فقط.",
+      "question_en": "Does it detect vehicles?",
+      "answer_en": "No, smart detection covers people and motion only."
+    },
+    {
+      "question_ar": "ما أقصى كارت ذاكرة؟",
+      "answer_ar": "microSD حتى 512GB ويُشترى منفصلاً.",
+      "question_en": "Maximum memory card?",
+      "answer_en": "microSD up to 512 GB, sold separately."
+    }
+  ],
+  "seo_title_ar": "كاميرا Tapo C410 KIT شمسية 2K رؤية ليلية ملونة",
+  "seo_title_en": "Tapo C410 KIT 2K Solar Outdoor Camera",
+  "seo_description_ar": "Tapo C410 KIT كاميرا خارجية ثابتة بالطاقة الشمسية بدقة 2K ورؤية ليلية ملونة وكشف الأشخاص وسرينة، بطارية حتى 180 يوماً ومقاومة IP65.",
+  "seo_description_en": "Tapo C410 KIT: compact 2K solar outdoor camera with colour night vision, person detection, siren, battery up to 180 days and IP65 rating.",
+  "mpn": "Tapo C410 KIT",
+  "source_url": "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c410-kit/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c410-kit/"
+  ],
+  "notes": "Battery capacity not stated. Night range: spec table says IR 30 ft / 9.1 m; overview says spotlights effective up to 30 ft (9 m). AI detection: motion and person only."
+}

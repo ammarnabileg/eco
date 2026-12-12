@@ -1,0 +1,72 @@
+{
+  "handle": "kaspersky-safe-kids-without-cd-1-parent",
+  "title_ar": "تطبيق الرقابة الأبوية Kaspersky Safe Kids لحساب والد واحد",
+  "title_en": "Kaspersky Safe Kids Parental Control, 1 Parent",
+  "subtitle_ar": "تتبع موقع الطفل بالـGPS، تصفية المواقع، وإدارة وقت الشاشة والتطبيقات من جوالك",
+  "subtitle_en": "GPS location, web filtering, and screen time and app control from your phone",
+  "description_ar": "Kaspersky Safe Kids تطبيق رقابة أبوية يساعد الأهل على متابعة استخدام الأبناء للأجهزة وحمايتهم من المحتوى غير المناسب. هذه نسخة رقمية بدون قرص (Without CD) لحساب والد واحد.\n\nمن جوالك تعرف مكان طفلك عبر GPS مع تنبيهات الموقع، وترى تقارير عن التطبيقات والمواقع ونشاط YouTube، وتصلك تنبيهات عند انخفاض بطارية جهازه. ولحمايته تحجب المواقع غير المناسبة بتصفية الويب والبحث الآمن في YouTube، وتمنع تطبيقات أو مواقع محددة، وتضع حدودًا يومية لوقت الشاشة ولكل تطبيق، وجدولًا لاستخدام الجهاز. ويرى الطفل القواعد والوقت المتبقي في شريط خاص به.\n\nالإعدادات قابلة للتخصيص حسب العمر، من 3 سنوات إلى 18 سنة. التثبيت بسيط: ثبّت التطبيق على جوالك بوضع \"Parent\"، وأنشئ حساب My Kaspersky واحدًا يغطي كل أجهزة الأبناء، ثم ثبّته على أجهزتهم بوضع \"Child\".\n\nيعمل على Windows وmacOS وAndroid وiOS ويحتاج اتصالًا بالإنترنت.",
+  "description_en": "Kaspersky Safe Kids is a parental control app that helps parents follow how children use their devices and keep them away from unsuitable content. This is the no-CD (digital) edition for one parent account.\n\nFrom your phone you can see where your child is with GPS tracking and location alerts, read reports on apps, websites and YouTube activity, and get alerts when their battery is low. To protect them, block unsuitable sites with web filtering and YouTube Safe Search, block specific apps or websites, set daily screen time and per-app limits, and schedule device use. Children see their rules and remaining time in a limit bar.\n\nSettings can be tailored by age, from 3 to 18. Setup is simple: install the app on your phone in Parent mode, create one My Kaspersky account that covers all your children's devices, then install it on their devices in Child mode.\n\nIt works on Windows, macOS, Android and iOS and needs an internet connection.",
+  "highlights_ar": [
+    "تحديد موقع الطفل بالـGPS مع تنبيهات",
+    "تصفية المواقع والبحث الآمن في YouTube",
+    "حدود لوقت الشاشة ولكل تطبيق",
+    "تقارير عن نشاط التطبيقات والويب",
+    "حساب My Kaspersky واحد لكل أجهزة الأبناء",
+    "يعمل على Windows وmacOS وAndroid وiOS"
+  ],
+  "highlights_en": [
+    "GPS child locator with alerts",
+    "Web filtering and YouTube Safe Search",
+    "Screen time and per-app limits",
+    "App, web and YouTube activity reports",
+    "One My Kaspersky account for all children's devices",
+    "Windows, macOS, Android and iOS"
+  ],
+  "specs": {
+    "platforms": [
+      "windows",
+      "mac",
+      "android",
+      "ios"
+    ],
+    "features": [
+      "parental"
+    ]
+  },
+  "faq": [
+    {
+      "question_ar": "كم جهازًا للأبناء أستطيع إضافته؟",
+      "answer_ar": "حسب Kaspersky يكفي حساب My Kaspersky واحد لتغطية كل أجهزة أبنائك.",
+      "question_en": "How many children's devices can I add?",
+      "answer_en": "Kaspersky says one My Kaspersky account covers all of your children's devices."
+    },
+    {
+      "question_ar": "هل يمكنني معرفة مكان طفلي؟",
+      "answer_ar": "نعم، يوفر التطبيق تحديد الموقع بالـGPS وتنبيهات عند تغير الموقع.",
+      "question_en": "Can I see where my child is?",
+      "answer_en": "Yes, it offers GPS tracking and location alerts."
+    },
+    {
+      "question_ar": "هل يعمل على iPhone؟",
+      "answer_ar": "نعم، يدعم iOS إضافة إلى Android وWindows وmacOS، مع اختلاف بعض المزايا حسب النظام.",
+      "question_en": "Does it work on iPhone?",
+      "answer_en": "Yes, it supports iOS as well as Android, Windows and macOS, though some features vary by platform."
+    },
+    {
+      "question_ar": "ما معنى \"بدون CD\"؟",
+      "answer_ar": "يعني أن المنتج يأتي بدون قرص تثبيت، ويتم تنزيل التطبيق من المتجر أو موقع Kaspersky.",
+      "question_en": "What does \"without CD\" mean?",
+      "answer_en": "There is no installation disc; you download the app from the app store or Kaspersky's site."
+    }
+  ],
+  "seo_title_ar": "Kaspersky Safe Kids رقابة أبوية لحساب والد واحد",
+  "seo_title_en": "Kaspersky Safe Kids Parental Control 1 Parent",
+  "seo_description_ar": "Kaspersky Safe Kids: رقابة أبوية مع تحديد موقع الطفل بالـGPS، تصفية المواقع، حدود وقت الشاشة والتطبيقات وتقارير النشاط لأجهزة Android وiOS وWindows وMac.",
+  "seo_description_en": "Kaspersky Safe Kids parental control: GPS child locator, web filtering, screen time and app limits and activity reports for Android, iOS, Windows and Mac.",
+  "mpn": "Kaspersky Safe Kids",
+  "source_url": "https://me-en.kaspersky.com/safe-kids",
+  "sources": [
+    "https://me-en.kaspersky.com/safe-kids"
+  ],
+  "notes": "Input mpn \"1 Parent\" is not a model number; replaced with product name. devices omitted: licence is per parent account and Kaspersky says one account covers all children's devices, so no device count applies. duration omitted (not stated). delivery not set: \"Without CD\" does not say card or digital code. Official requirements list macOS 11-14, Android 11-17, iOS 18/27; some features differ by platform."
+}

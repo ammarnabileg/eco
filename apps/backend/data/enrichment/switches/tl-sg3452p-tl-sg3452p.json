@@ -1,0 +1,65 @@
+{
+  "handle": "tl-sg3452p-tl-sg3452p",
+  "title_ar": "سويتش مُدار L2+ جيجابت 52 منفذ مع 48 منفذ PoE+ TP-Link TL-SG3452P",
+  "title_en": "TP-Link JetStream TL-SG3452P 52-Port Gigabit L2+ Managed Switch, 48-Port PoE+",
+  "subtitle_ar": "48 منفذ PoE+ في جهاز راك واحد للمشاريع الكبيرة من كاميرات ونقاط وصول",
+  "subtitle_en": "48 PoE+ ports in one rack unit for large camera and access point deployments",
+  "description_ar": "TP-Link JetStream TL-SG3452P سويتش مُدار L2+ بثمانية وأربعين منفذ جيجابت RJ45 كلها تدعم PoE+ حتى 30 واط للمنفذ، مع أربعة منافذ SFP جيجابت ومنفذي Console (RJ45 وMicro-USB). ميزانية PoE الكلية 384 واط.\n\nمخصص للمشاريع الكبيرة في الكويت: الأبراج التجارية والمستشفيات والمدارس والمجمعات والمستودعات، حيث يتجمع عدد كبير من الكاميرات ونقاط الوصول والهواتف في غرفة شبكة واحدة. مهم معرفته: الميزانية 384 واط تتوزع على كل الأجهزة، فإذا كانت الأجهزة الـ 48 تستهلك كثيراً يجب حساب المجموع مسبقاً.\n\nيدعم توجيهاً ثابتاً حتى 48 مساراً، وخادم DHCP، و4K مجموعة VLAN مع Voice VLAN وQinQ، وتجميع روابط LACP، وبروتوكولات STP/RSTP/MSTP. سعة التبديل 104 جيجابت ومعدل تمرير 77.4 مليون حزمة في الثانية.\n\nيُدار منفرداً أو عبر منظومة Omada SDN (OC200/OC300 أو برمجية أو سحابية). هيكل راك 19 إنش 1U بمزود طاقة داخلي وثلاث مراوح.",
+  "description_en": "The TP-Link JetStream TL-SG3452P is an L2+ managed switch with 48 Gigabit RJ45 ports, all PoE+ at up to 30 W each, plus four Gigabit SFP slots and RJ45 and Micro-USB console ports. Total PoE budget is 384 W.\n\nIt is built for large sites such as office towers, hospitals, schools, compounds and warehouses, where many cameras, access points and phones meet in one network room. Note that the 384 W budget is shared across all ports, so add up device loads before planning a full 48-device install.\n\nIt offers up to 48 static routes, a DHCP server, 4K VLAN groups with Voice VLAN and QinQ, LACP and STP/RSTP/MSTP. Switching capacity is 104 Gbps with 77.4 Mpps forwarding.\n\nManage it standalone or within Omada SDN via OC200/OC300, software or cloud controller. The 19-inch 1U chassis has an internal power supply and three fans.",
+  "highlights_ar": [
+    "48 منفذ جيجابت PoE+ حتى 30 واط للمنفذ",
+    "ميزانية PoE كلية 384 واط",
+    "4 منافذ SFP جيجابت",
+    "سعة تبديل 104 جيجابت",
+    "إدارة L2+ وتوجيه ثابت وتكامل Omada",
+    "راك 19 إنش 1U"
+  ],
+  "highlights_en": [
+    "48 Gigabit PoE+ ports, up to 30 W each",
+    "384 W total PoE budget",
+    "4 Gigabit SFP slots",
+    "104 Gbps switching capacity",
+    "L2+ management, static routing, Omada",
+    "19-inch 1U rack"
+  ],
+  "specs": {
+    "ports_total": 52,
+    "port_speed": "1g",
+    "poe_ports": 48,
+    "poe_budget_w": 384,
+    "sfp_ports": 4,
+    "management": "l2",
+    "form_factor": "rackmount"
+  },
+  "faq": [
+    {
+      "question_ar": "هل يشغّل 48 كاميرا بالكامل؟",
+      "answer_ar": "الميزانية الكلية 384 واط، أي بمعدل 8 واط تقريباً لكل منفذ عند تشغيل 48 جهازاً. احسب استهلاك الكاميرات قبل التركيب.",
+      "question_en": "Can it power 48 cameras?",
+      "answer_en": "The 384 W budget averages about 8 W per port across 48 devices. Check camera power ratings first."
+    },
+    {
+      "question_ar": "هل يعمل مع Omada؟",
+      "answer_ar": "نعم، يدعم وحدات تحكم OC200/OC300 والبرمجية والسحابية.",
+      "question_en": "Does it work with Omada?",
+      "answer_en": "Yes, with OC200/OC300, software and cloud controllers."
+    },
+    {
+      "question_ar": "ما الفرق عن TL-SG3428MP؟",
+      "answer_ar": "TL-SG3452P فيه 48 منفذ PoE+ بدلاً من 24، بنفس ميزانية 384 واط.",
+      "question_en": "How does it differ from the TL-SG3428MP?",
+      "answer_en": "It has 48 PoE+ ports instead of 24, with the same 384 W budget."
+    }
+  ],
+  "seo_title_ar": "سويتش 48 منفذ PoE+ مُدار TP-Link TL-SG3452P",
+  "seo_title_en": "TP-Link TL-SG3452P 52-Port L2+ PoE+ Managed Switch",
+  "seo_description_ar": "سويتش TP-Link TL-SG3452P مُدار L2+ بـ 48 منفذ جيجابت PoE+ و4 SFP، ميزانية 384 واط، سعة 104 جيجابت، متوافق مع Omada، راك 1U.",
+  "seo_description_en": "TP-Link JetStream TL-SG3452P L2+ managed switch: 48 Gigabit PoE+ ports, 4 SFP, 384 W budget, 104 Gbps capacity, Omada SDN, 1U rackmount.",
+  "mpn": "TL-SG3452P",
+  "source_url": "https://www.tp-link.com/ae/business-networking/managed-switch/tl-sg3452p/",
+  "sources": [
+    "https://www.tp-link.com/ae/business-networking/managed-switch/tl-sg3452p/",
+    "https://www.omadanetworks.com/ae/business-networking/omada-switch-access/tl-sg3452p/"
+  ],
+  "notes": "Specs from the official TP-Link UAE page (canonical: omadanetworks.com). The 8 W/port average in the FAQ is arithmetic from the official 384 W budget. Housing material not stated, so omitted."
+}

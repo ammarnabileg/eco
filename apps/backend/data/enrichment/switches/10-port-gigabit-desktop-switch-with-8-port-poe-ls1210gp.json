@@ -1,0 +1,71 @@
+{
+  "handle": "10-port-gigabit-desktop-switch-with-8-port-poe-ls1210gp",
+  "title_ar": "سويتش PoE+ جيجابت 10 منافذ منها 8 منافذ PoE بقدرة 61 واط TP-Link LS1210GP",
+  "title_en": "TP-Link LS1210GP 10-Port Gigabit Desktop Switch with 8-Port PoE+, 61 W",
+  "subtitle_ar": "شغّل حتى 8 كاميرات مراقبة IP بكيبل شبكة واحد ينقل الطاقة والبيانات",
+  "subtitle_en": "Power up to eight IP cameras over a single network cable carrying power and data",
+  "description_ar": "LS1210GP سويتش PoE+ من TP-Link صُمم لأنظمة كاميرات المراقبة الصغيرة في البيوت والمحلات والمكاتب. فيه 9 منافذ RJ45 جيجابت، المنافذ من 1 إلى 8 منها تعطي طاقة PoE+، إضافة إلى منفذ SFP جيجابت لوصلة فايبر.\n\nكل منفذ PoE يعطي حتى 30 واط، وإجمالي الطاقة المتاحة 61 واط لكل المنافذ. هذا يكفي عادة لعدة كاميرات IP أو نقاط وصول، لكن احسب استهلاك أجهزتك: كاميرات بإضاءة أو بمحركات تستهلك أكثر.\n\nزر Extend Mode يمد مسافة الطاقة والبيانات على المنافذ 1 إلى 4 حتى 250 متراً، مفيد لكاميرا عند بوابة بعيدة، مع ملاحظة أن سرعة هذه المنافذ تنخفض إلى 10 ميجابت في هذا الوضع. زر Isolation يعزل المنافذ عن بعضها لأمان أعلى، وPoE Auto Recovery يعيد تشغيل الكاميرا تلقائياً إذا توقفت عن الاستجابة.\n\nالسويتش غير مُدار ويعمل مباشرة، بهيكل معدني وبدون مروحة، ويوضع على المكتب أو يعلق على الجدار. يحتاج إلى NVR أو راوتر في أحد المنافذ لإكمال النظام.",
+  "description_en": "LS1210GP is a TP-Link PoE+ switch built for small camera systems in homes, shops and offices. It has 9 gigabit RJ45 ports, of which ports 1 to 8 supply PoE+, plus a gigabit SFP port for a fibre uplink.\n\nEach PoE port delivers up to 30 W within a 61 W total budget. That usually covers several IP cameras or access points, but add up your devices: cameras with lights or motors draw more.\n\nExtend Mode stretches power and data on ports 1 to 4 to 250 m, handy for a camera at a distant gate, though those ports drop to 10 Mbps in that mode. Isolation Mode separates ports for security, and PoE Auto Recovery reboots a camera that stops responding.\n\nIt is unmanaged and plug and play, with a metal fanless case for desk or wall mounting. Connect your NVR or router to one of the ports to complete the system.",
+  "highlights_ar": [
+    "8 منافذ PoE+ حتى 30 واط لكل منفذ",
+    "إجمالي طاقة PoE بقدرة 61 واط",
+    "9 منافذ جيجابت ومنفذ SFP جيجابت",
+    "وضع Extend حتى 250 متراً على المنافذ 1-4",
+    "عزل المنافذ وإعادة تشغيل تلقائية PoE Auto Recovery",
+    "هيكل معدني بدون مروحة للمكتب أو الجدار"
+  ],
+  "highlights_en": [
+    "8 PoE+ ports, up to 30 W each",
+    "61 W total PoE budget",
+    "9 gigabit RJ45 ports plus 1 gigabit SFP",
+    "Extend Mode up to 250 m on ports 1-4",
+    "Isolation Mode and PoE Auto Recovery",
+    "Fanless metal case, desk or wall mount"
+  ],
+  "specs": {
+    "ports_total": 10,
+    "port_speed": "1g",
+    "poe_ports": 8,
+    "poe_budget_w": 61,
+    "sfp_ports": 1,
+    "management": "unmanaged",
+    "form_factor": "desktop",
+    "housing": "metal"
+  },
+  "faq": [
+    {
+      "question_ar": "كم كاميرا يمكن تشغيلها؟",
+      "answer_ar": "حتى 8 كاميرات على المنافذ PoE، بشرط ألا يتجاوز مجموع استهلاكها 61 واط.",
+      "question_en": "How many cameras can it power?",
+      "answer_en": "Up to 8 on the PoE ports, as long as their combined draw stays within 61 W."
+    },
+    {
+      "question_ar": "ما أقصى مسافة للكيبل؟",
+      "answer_ar": "100 متر عادة، وحتى 250 متراً على المنافذ 1-4 في وضع Extend مع سرعة 10 ميجابت.",
+      "question_en": "What is the maximum cable length?",
+      "answer_en": "100 m normally, or up to 250 m on ports 1-4 in Extend Mode at 10 Mbps."
+    },
+    {
+      "question_ar": "هل يحتاج إلى إعدادات؟",
+      "answer_ar": "لا، سويتش غير مُدار يعمل مباشرة، والأزرار الأمامية تفعّل الأوضاع الإضافية.",
+      "question_en": "Does it need setup?",
+      "answer_en": "No. It is unmanaged; front switches enable the extra modes."
+    },
+    {
+      "question_ar": "هل يعمل مع كاميرات Hikvision أو VIGI؟",
+      "answer_ar": "نعم مع أي كاميرا تدعم معيار 802.3af أو 802.3at.",
+      "question_en": "Does it work with Hikvision or VIGI cameras?",
+      "answer_en": "Yes, with any camera compliant with 802.3af or 802.3at."
+    }
+  ],
+  "seo_title_ar": "سويتش TP-Link LS1210GP بـ8 منافذ PoE+ و61 واط",
+  "seo_title_en": "TP-Link LS1210GP 10-Port Switch, 8 PoE+ 61 W",
+  "seo_description_ar": "سويتش TP-Link LS1210GP بعشرة منافذ جيجابت منها 8 PoE+ بقدرة 61 واط ومنفذ SFP، وضع Extend حتى 250 متراً لكاميرات المراقبة.",
+  "seo_description_en": "TP-Link LS1210GP 10-port gigabit switch with 8 PoE+ ports, 61 W budget, SFP uplink and 250 m Extend Mode for IP camera systems. Fanless metal case.",
+  "mpn": "LS1210GP",
+  "source_url": "https://www.tp-link.com/en/business-networking/soho-switch-poe/ls1210gp/",
+  "sources": [
+    "https://www.tp-link.com/en/business-networking/soho-switch-poe/ls1210gp/"
+  ],
+  "notes": "No /ae/ page found (404); used tp-link.com/en/. ports_total 10 = 9 RJ45 + 1 SFP (SFP is a separate port, 1 Gbps only). Store category brand null; product is TP-Link. Metal casing per page."
+}

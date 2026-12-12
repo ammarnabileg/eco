@@ -1,0 +1,63 @@
+{
+  "handle": "ax1800-nano-wi-fi-6-wireless-usb-adapter-archer-tx20u-nano",
+  "title_ar": "وصلة واي فاي 6 USB نانو AX1800 من TP-Link موديل Archer TX20U Nano",
+  "title_en": "TP-Link Archer TX20U Nano AX1800 Nano Wi-Fi 6 Wireless USB Adapter",
+  "subtitle_ar": "سرعات واي فاي 6 تتجاوز الجيجابت في وصلة نانو صغيرة بتعريف محمل مسبقاً",
+  "subtitle_en": "Gigabit-plus Wi-Fi 6 speeds in a nano dongle with a pre-loaded driver",
+  "description_ar": "TP-Link Archer TX20U Nano تجلب واي فاي 6 إلى اللابتوب أو الكمبيوتر المكتبي في وصلة نانو صغيرة بأبعاد حوالي 27 × 16 × 7.5 مم. مناسبة لمن اشترى راوتر واي فاي 6 أو نظام ميش حديثاً وجهازه ما زال ببطاقة واي فاي قديمة، ويريد حلاً لا يبرز من المنفذ.\n\nتصل سرعتها إلى 1201 ميجابت في الثانية على 5 جيجاهرتز و574 ميجابت على 2.4 جيجاهرتز وفق معيار 802.11ax، وفي داخلها هوائيان ثنائيا النطاق. تقنيتا OFDMA وMU-MIMO تجعلان الاتصال أكثر كفاءة وتقللان التأخير في الألعاب، بشرط أن يدعمهما الراوتر.\n\nالتعريف محمل مسبقاً داخل الوصلة، فيكفي توصيلها وتثبيته. تدعم تشفير WPA3، والأنظمة المدعومة Windows 10 و11. واجهتها حسب المواصفات الرسمية USB 2.0، وهي نقطة يجب معرفتها: السرعة الفعلية قد تكون أقل من السرعة الاسمية بسبب حدود منفذ USB 2.0. إن كنت تحتاج أقصى أداء فاختر وصلة بمنفذ USB 3.0 مثل Archer TX20U Plus.",
+  "description_en": "The TP-Link Archer TX20U Nano brings Wi-Fi 6 to a laptop or desktop in a nano dongle of about 27 × 16 × 7.5 mm. It suits someone who has a new Wi-Fi 6 router or mesh system but an older Wi-Fi card, and wants something that does not stick out.\n\nIt is rated up to 1201 Mbps on 5 GHz and 574 Mbps on 2.4 GHz using 802.11ax, with two dual-band antennas inside. OFDMA and MU-MIMO make the link more efficient and cut gaming latency when the router supports them.\n\nThe driver is pre-loaded on the dongle for easy installation. It supports WPA3 on Windows 10 and 11. Note that TP-Link lists its interface as USB 2.0, so real throughput can fall short of the rated speed. For maximum performance choose a USB 3.0 model such as the Archer TX20U Plus.",
+  "highlights_ar": [
+    "واي فاي 6: حتى 1201 ميجابت على 5 جيجا و574 على 2.4 جيجا",
+    "حجم نانو حوالي 27 × 16 × 7.5 مم",
+    "OFDMA وMU-MIMO لتأخير أقل",
+    "تعريف محمل مسبقاً",
+    "تشفير WPA3",
+    "Windows 10 و11"
+  ],
+  "highlights_en": [
+    "Wi-Fi 6: up to 1201 Mbps (5 GHz) + 574 Mbps (2.4 GHz)",
+    "Nano size, about 27 × 16 × 7.5 mm",
+    "OFDMA and MU-MIMO",
+    "Pre-loaded driver",
+    "WPA3 security",
+    "Windows 10/11"
+  ],
+  "specs": {
+    "interface": "usb2",
+    "wifi_standard": "wifi6",
+    "max_speed_mbps": 1775,
+    "bluetooth": "none",
+    "antenna": "internal",
+    "os_support": "Windows 11/10"
+  },
+  "faq": [
+    {
+      "question_ar": "هل أحصل على 1201 ميجابت فعلياً؟",
+      "answer_ar": "هذه السرعة الاسمية على 5 جيجا؛ واجهة الوصلة USB 2.0 والسرعة الفعلية تعتمد على المنفذ والراوتر والمسافة.",
+      "question_en": "Will I really get 1201 Mbps?",
+      "answer_en": "That is the rated 5 GHz speed; the interface is USB 2.0 and real throughput depends on the port, router and distance."
+    },
+    {
+      "question_ar": "هل أحتاج قرص تعريف؟",
+      "answer_ar": "لا، التعريف محمل مسبقاً داخل الوصلة.",
+      "question_en": "Do I need a driver disc?",
+      "answer_en": "No, the driver is pre-loaded on the adapter."
+    },
+    {
+      "question_ar": "هل تعمل على Windows 7؟",
+      "answer_ar": "لا، الأنظمة المدعومة رسمياً Windows 10 و11.",
+      "question_en": "Does it work on Windows 7?",
+      "answer_en": "No. Official support is Windows 10 and 11."
+    }
+  ],
+  "seo_title_ar": "وصلة واي فاي 6 USB نانو AX1800 TP-Link TX20U Nano",
+  "seo_title_en": "TP-Link Archer TX20U Nano AX1800 Wi-Fi 6 Nano USB Adapter",
+  "seo_description_ar": "TP-Link Archer TX20U Nano وصلة واي فاي 6 نانو: حتى 1201 ميجابت على 5 جيجا و574 على 2.4 جيجا، OFDMA وMU-MIMO وWPA3، لنظام Windows 10 و11.",
+  "seo_description_en": "TP-Link Archer TX20U Nano Wi-Fi 6 nano USB adapter: up to 1201 Mbps on 5 GHz + 574 Mbps on 2.4 GHz, OFDMA, MU-MIMO and WPA3. Windows 10/11.",
+  "mpn": "Archer TX20U Nano",
+  "source_url": "https://www.tp-link.com/ae/home-networking/adapter/archer-tx20u-nano/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/adapter/archer-tx20u-nano/"
+  ],
+  "notes": "Official spec table lists Interface \"USB 2.0\" for this AX1800 model; rated 1201 Mbps exceeds what USB 2.0 can carry, so the copy warns that real throughput is lower. Antennas are 2 internal dual-band antennas; mapped to \"internal\". max_speed_mbps = 1201 + 574."
+}

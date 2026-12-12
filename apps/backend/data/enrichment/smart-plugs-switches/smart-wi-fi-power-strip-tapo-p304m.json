@@ -1,0 +1,75 @@
+{
+  "handle": "smart-wi-fi-power-strip-tapo-p304m",
+  "title_ar": "مشترك كهرباء ذكي واي فاي 4 مخارج مع قياس الطاقة وMatter من Tapo P304M",
+  "title_en": "Tapo P304M Smart Wi-Fi Power Strip, 4 Outlets, Energy Monitoring, Matter",
+  "subtitle_ar": "4 مخارج بتحكم مستقل، حماية من ارتفاع الجهد، قياس استهلاك، حتى 3250 واط",
+  "subtitle_en": "4 individually controlled outlets, surge protection and energy tracking, up to 3250 W",
+  "description_ar": "Tapo P304M مشترك كهرباء ذكي من TP-Link بأربعة مخارج ذكية، كل مخرج منها تتحكم فيه بشكل مستقل من التطبيق أو بالصوت. مناسب لمكتب العمل، وركن التلفزيون والألعاب، وأحواض الأسماك، وأي مكان فيه عدة أجهزة تريد جدولتها أو مراقبة استهلاكها.\n\nيقيس المشترك استهلاك الكهرباء ويعرضه برسوم واضحة، ويمكنك إدخال سعر الكيلوواط لتقدير الفاتورة، وضبط حد أعلى للقدرة يطفئ الجهاز تلقائيًا عند تجاوزه، أو إيقاف شحن الجوال عند اكتماله. فيه حماية من ارتفاع الجهد المفاجئ، وتقنية Zero-Crossing التي تقلل التصاق نقاط الريليه وتطيل عمرها.\n\nالمشترك معتمد Matter، فيعمل مع Apple Home وAmazon Alexa وGoogle Assistant وSmartThings (يتطلب هب المنصة التي تختارها)، إضافة إلى تطبيق Tapo. يتصل بالواي فاي 2.4GHz مباشرة، ويبقى التحكم متاحًا عبر الشبكة المحلية عند انقطاع الإنترنت. تجد فيه أيضًا الجدولة والمؤقت والإطفاء التلقائي ووضع الغياب.\n\nالحمل الأقصى 3250 واط و13 أمبير، وطول السلك 1.5 متر، مع أغطية حماية للأطفال وهيكل مقاوم للاشتعال UL94 V-0.",
+  "description_en": "The Tapo P304M is a TP-Link smart power strip with four smart outlets, each controlled separately by app or voice. It suits a home office, TV and gaming corner, aquarium setup, or anywhere with several devices you want to schedule or monitor.\n\nIt tracks energy use with clear charts, lets you enter your electricity rate to estimate bills, and can cut power when a set threshold is exceeded or stop charging a phone once full. Surge protection guards against sudden spikes, and Zero-Crossing Detection reduces relay contact welding to extend relay life.\n\nIt is Matter certified, working with Apple Home, Amazon Alexa, Google Assistant and SmartThings (a hub for the chosen platform is required), as well as the Tapo app. It joins 2.4 GHz Wi-Fi directly and stays controllable on the local network if the internet drops. Schedules, timers, auto-off and Away Mode are included.\n\nMax load is 3250 W, 13 A, with a 1.5 m cord, child safety shutters and UL94 V-0 flame-retardant housing.",
+  "highlights_ar": [
+    "4 مخارج ذكية بتحكم مستقل",
+    "قياس استهلاك الكهرباء وتقدير الفاتورة",
+    "حماية من ارتفاع الجهد وتقنية Zero-Crossing",
+    "معتمد Matter ويعمل مع Apple Home وAlexa وGoogle وSmartThings",
+    "حمل أقصى 3250 واط / 13 أمبير",
+    "سلك 1.5 متر وأغطية حماية للأطفال"
+  ],
+  "highlights_en": [
+    "4 individually controlled smart outlets",
+    "Energy monitoring and bill estimates",
+    "Surge protection and Zero-Crossing Detection",
+    "Matter certified: Apple Home, Alexa, Google, SmartThings",
+    "Max load 3250 W / 13 A",
+    "1.5 m cord and child safety shutters"
+  ],
+  "specs": {
+    "device_type": "power_strip",
+    "works_with": [
+      "matter",
+      "apple_home",
+      "alexa",
+      "google",
+      "smartthings"
+    ],
+    "connectivity": "wifi",
+    "requires_hub": false,
+    "energy_monitoring": true,
+    "max_load_w": 3250
+  },
+  "faq": [
+    {
+      "question_ar": "هل أتحكم في كل فيش لحاله؟",
+      "answer_ar": "نعم، المخارج الأربعة يمكن التحكم بكل واحد منها بشكل مستقل من التطبيق أو بالصوت.",
+      "question_en": "Can I control each outlet separately?",
+      "answer_en": "Yes, each of the four outlets can be controlled individually by app or voice."
+    },
+    {
+      "question_ar": "هل يعمل مع Apple Home؟",
+      "answer_ar": "نعم عبر Matter، ويتطلب وجود هب للمنصة مثل HomePod أو Apple TV.",
+      "question_en": "Does it work with Apple Home?",
+      "answer_en": "Yes, via Matter, which requires a hub for that platform such as a HomePod or Apple TV."
+    },
+    {
+      "question_ar": "هل يقيس استهلاك الكهرباء؟",
+      "answer_ar": "نعم، يعرض الاستهلاك ويقدّر الفاتورة حسب سعر الكهرباء الذي تدخله.",
+      "question_en": "Does it measure energy use?",
+      "answer_en": "Yes. It shows consumption and estimates your bill from the rate you enter."
+    },
+    {
+      "question_ar": "كم الحمل الأقصى؟",
+      "answer_ar": "3250 واط و13 أمبير للمشترك.",
+      "question_en": "What is the maximum load?",
+      "answer_en": "3250 W and 13 A for the strip."
+    }
+  ],
+  "seo_title_ar": "مشترك ذكي Tapo P304M 4 مخارج وقياس الطاقة",
+  "seo_title_en": "Tapo P304M Smart Wi-Fi Power Strip, Matter",
+  "seo_description_ar": "مشترك ذكي Tapo P304M بأربعة مخارج مستقلة، قياس استهلاك وحماية من ارتفاع الجهد، معتمد Matter ويعمل مع Alexa وGoogle وApple Home. في الكويت.",
+  "seo_description_en": "Tapo P304M smart power strip: 4 individually controlled outlets, energy monitoring, surge protection, Matter for Apple Home, Alexa and Google. In Kuwait.",
+  "mpn": "Tapo P304M",
+  "source_url": "https://www.tp-link.com/ae/home-networking/smart-plug/tapo-p304m/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/smart-plug/tapo-p304m/"
+  ],
+  "notes": "Specs from tp-link.com/ae Tapo P304M page (250 V, 3250 W / 13 A, 1.5 m cord, 2.4 GHz + BT setup, Matter/Apple Home/Alexa/Google Assistant/SmartThings, energy monitoring, surge protection). Page shows 4 smart outlets; any USB ports are not listed in the specs, so none are claimed. Socket standard (UK type G) shown by UKCA cert but not explicitly stated."
+}

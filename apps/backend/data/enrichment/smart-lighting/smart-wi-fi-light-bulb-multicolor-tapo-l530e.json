@@ -1,0 +1,72 @@
+{
+  "handle": "smart-wi-fi-light-bulb-multicolor-tapo-l530e",
+  "title_ar": "لمبة ذكية ملونة واي فاي Tapo L530E بـ16 مليون لون وقاعدة E27",
+  "title_en": "Tapo L530E Smart Wi-Fi Light Bulb, Multicolour, E27, 806 lm",
+  "subtitle_ar": "16 مليون لون وأبيض من 2500 إلى 6500K، تحكم من الجوال أو بالصوت بدون هب",
+  "subtitle_en": "16 million colours and 2500-6500K white, controlled by app or voice with no hub",
+  "description_ar": "Tapo L530E لمبة LED ذكية ملونة تتيح لك تغيير جو الغرفة بالكامل: اختر من بين 16 مليون لون، أو اضبط الإضاءة البيضاء من الدافئ 2500K إلى البارد 6500K، مع التحكم في شدة الإضاءة. مناسبة لغرف الجلوس وغرف الألعاب وغرف الأطفال، وللسهرات والمناسبات.\n\nتُركّب في لمبادير E27 العادي وتتصل مباشرة بالواي فاي دون هب. من تطبيق Tapo تصمم مشاهد جاهزة مثل السينما أو العشاء أو الحفلة، وتضع جداول ومؤقتات مثل خفض الإضاءة إلى 5% قبل النوم، أو تشغيلها مع الشروق والغروب. ويقوم وضع Away بتشغيل الإضاءة عشوائيًا أثناء السفر.\n\nتعمل مع Amazon Alexa وGoogle Assistant، فتقول مثلًا \"Alexa, change the light to yellow\". الإضاءة 806 لومن، والاستهلاك 9 واط حسب جدول المواصفات، والعمر الافتراضي 15,000 ساعة.\n\nتحتاج شبكة واي فاي 2.4 GHz وتطبيق Tapo، وتعمل على جهد 220-240 فولت المناسب للكويت.",
+  "description_en": "Tapo L530E is a multicolour LED smart bulb that changes the feel of a room: pick from 16 million colours or tune white light from warm 2500K to cool 6500K, and dim it as you like. It suits living rooms, gaming rooms, kids' rooms and gatherings.\n\nIt fits a standard E27 socket and connects straight to Wi-Fi with no hub. In the Tapo app you can build scenes such as theatre, dinner or party, set schedules and timers like dimming to 5% at bedtime, or follow sunrise and sunset. Away Mode switches it on and off at random while you travel.\n\nIt works with Amazon Alexa and Google Assistant. Output is 806 lumens, the spec table lists 9 W input power, and rated life is 15,000 hours.\n\nYou need 2.4 GHz Wi-Fi and the Tapo app. It runs on 220-240 V, which suits Kuwait.",
+  "highlights_ar": [
+    "16 مليون لون",
+    "أبيض قابل للتعديل 2500-6500K",
+    "806 لومن وقابلة للتعتيم",
+    "تعمل مع Alexa وGoogle Assistant",
+    "لا تحتاج هب، واي فاي 2.4 GHz",
+    "مشاهد وجداول ووضع Away"
+  ],
+  "highlights_en": [
+    "16 million colours",
+    "Tunable white 2500-6500K",
+    "806 lm, dimmable",
+    "Works with Alexa and Google Assistant",
+    "No hub, 2.4 GHz Wi-Fi",
+    "Scenes, schedules and Away Mode"
+  ],
+  "specs": {
+    "device_type": "bulb",
+    "works_with": [
+      "alexa",
+      "google"
+    ],
+    "connectivity": "wifi",
+    "requires_hub": false,
+    "light_color": "multicolor",
+    "brightness_lm": 806
+  },
+  "faq": [
+    {
+      "question_ar": "كم لونًا تدعم؟",
+      "answer_ar": "حسب TP-Link تدعم 16 مليون لون، إضافة إلى أبيض من 2500 إلى 6500K.",
+      "question_en": "How many colours does it support?",
+      "answer_en": "TP-Link lists 16 million colours plus white from 2500K to 6500K."
+    },
+    {
+      "question_ar": "هل تحتاج هب؟",
+      "answer_ar": "لا، تتصل مباشرة بالواي فاي 2.4 GHz.",
+      "question_en": "Does it need a hub?",
+      "answer_en": "No, it connects directly to 2.4 GHz Wi-Fi."
+    },
+    {
+      "question_ar": "هل أستطيع التحكم بها بالصوت؟",
+      "answer_ar": "نعم، تعمل مع Amazon Alexa وGoogle Assistant.",
+      "question_en": "Can I control it by voice?",
+      "answer_en": "Yes, with Amazon Alexa and Google Assistant."
+    },
+    {
+      "question_ar": "هل تناسب كهرباء الكويت؟",
+      "answer_ar": "نعم، النسخة بقاعدة E27 وتعمل على 220-240 فولت.",
+      "question_en": "Does it suit Kuwait's power?",
+      "answer_en": "Yes, the E27 version runs on 220-240 V."
+    }
+  ],
+  "seo_title_ar": "لمبة ذكية ملونة Tapo L530E واي فاي E27",
+  "seo_title_en": "Tapo L530E Multicolour Smart Wi-Fi Bulb E27",
+  "seo_description_ar": "لمبة Tapo L530E الذكية: 16 مليون لون، أبيض 2500-6500K، 806 لومن، تعمل مع Alexa وGoogle بدون هب، قاعدة E27 وجهد 220-240 فولت.",
+  "seo_description_en": "Tapo L530E smart bulb: 16 million colours, 2500-6500K white, 806 lm, works with Alexa and Google, no hub, E27 base, 220-240 V.",
+  "mpn": "Tapo L530E",
+  "source_url": "https://www.tp-link.com/ae/home-networking/smart-bulb/tapo-l530e/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/smart-bulb/tapo-l530e/"
+  ],
+  "notes": "Power: page marketing text says 8.7 W for 806 lm, spec table says 9 W input power; copy uses the spec-table figure. E27 is the EU/TW version (E26 for US/KR/JP) - confirm the stocked unit is E27. energy_monitoring not mentioned, omitted; max_load_w/battery not applicable."
+}

@@ -1,0 +1,62 @@
+{
+  "handle": "300-mbps-wi-fi-range-extender",
+  "title_ar": "مقوي واي فاي 300 ميجابت بثلاثة هوائيات Mercusys MW300RE",
+  "title_en": "Mercusys MW300RE 300 Mbps Wi-Fi Range Extender",
+  "subtitle_ar": "مقوي صغير يركب في الفيش ويوصل الواي فاي للغرف البعيدة بضغطة زر",
+  "subtitle_en": "A compact plug-in booster that carries Wi-Fi to far rooms at the push of a button",
+  "description_ar": "Mercusys MW300RE مقوي إشارة واي فاي اقتصادي يعمل على نطاق 2.4 جيجاهرتز بسرعة تصل إلى 300 ميجابت في الثانية. يُركب مباشرة في فيش الكهرباء، ويلتقط إشارة الراوتر ويعيد بثها إلى الغرفة البعيدة أو الطابق الثاني أو المجلس حيث تضعف الشبكة.\n\nفيه ثلاثة هوائيات خارجية بتقنية MIMO لتحسين ثبات الاتصال. الإعداد سهل: اضغط زر WPS في الراوتر ثم زر WPS في المقوي، وبعدها انقله إلى مكان مناسب مستعيناً بالضوء الملون الذي يبين قوة الإشارة. يمكن أيضاً إعداده من تطبيق MERCUSYS على الجوال.\n\nيعمل مع أغلب الراوترات، ومنها راوترات شركات الإنترنت في الكويت، لأنه يتصل لاسلكياً ولا يهتم بنوع الخط (فايبر أو 4G أو 5G).\n\nهو خيار مناسب لتصفح الإنترنت والمكالمات ومشاهدة الفيديو العادي في شقة أو بيت صغير. إذا كنت تحتاج سرعات أعلى أو نطاق 5 جيجاهرتز، فالأفضل اختيار مقوي ثنائي النطاق. صفحة المواصفات الرسمية لا تذكر منفذ شبكة سلكي لهذا الإصدار.",
+  "description_en": "The Mercusys MW300RE is a budget Wi-Fi range extender working on 2.4 GHz at up to 300 Mbps. It plugs straight into a wall socket, picks up your router's signal and repeats it into the far bedroom, upstairs or the diwaniya where coverage drops.\n\nThree external antennas with MIMO help keep the link stable. Setup is simple: press WPS on the router, then WPS on the extender, and move it using the multicolour signal light. You can also set it up in the MERCUSYS app.\n\nBecause it connects wirelessly, it works with most routers, including ISP routers on fibre, 4G or 5G.\n\nIt suits browsing, calls and everyday video in a flat or small house. If you need higher speeds or the 5 GHz band, a dual-band extender is the better choice. The official spec page lists no Ethernet port for this version.",
+  "highlights_ar": [
+    "واي فاي 2.4 جيجاهرتز بسرعة حتى 300 ميجابت",
+    "ثلاثة هوائيات خارجية بتقنية MIMO",
+    "إعداد بضغطة زر WPS أو من تطبيق MERCUSYS",
+    "ضوء ملون يساعدك على اختيار أفضل مكان",
+    "يركب مباشرة في فيش الكهرباء"
+  ],
+  "highlights_en": [
+    "2.4 GHz Wi-Fi up to 300 Mbps",
+    "Three external MIMO antennas",
+    "WPS one-touch or MERCUSYS app setup",
+    "Multicolour light to find the best spot",
+    "Plugs straight into the wall"
+  ],
+  "specs": {
+    "wifi_standard": "wifi4",
+    "speed_class": "N300",
+    "bands": "single",
+    "max_speed_mbps": 300,
+    "mounting": "plug",
+    "gaming": false,
+    "poe_powered": false
+  },
+  "faq": [
+    {
+      "question_ar": "هل يعمل مع راوتر شركة الإنترنت؟",
+      "answer_ar": "نعم، يتصل لاسلكياً بأغلب الراوترات بغض النظر عن نوع الخط.",
+      "question_en": "Does it work with my ISP router?",
+      "answer_en": "Yes. It connects wirelessly to most routers whatever the line type."
+    },
+    {
+      "question_ar": "هل يدعم 5 جيجاهرتز؟",
+      "answer_ar": "لا، يعمل على نطاق 2.4 جيجاهرتز فقط.",
+      "question_en": "Does it support 5 GHz?",
+      "answer_en": "No, 2.4 GHz only."
+    },
+    {
+      "question_ar": "كيف أعرف أفضل مكان له؟",
+      "answer_ar": "الضوء الأخضر يعني اتصالاً جيداً، والضوء الذي يدل على البعد يعني أنه بعيد عن الراوتر فقرّبه قليلاً.",
+      "question_en": "How do I find the best spot?",
+      "answer_en": "Green means a good connection; the other colour means it is too far from the router, so move it closer."
+    }
+  ],
+  "seo_title_ar": "مقوي واي فاي 300 ميجابت Mercusys MW300RE",
+  "seo_title_en": "Mercusys MW300RE 300Mbps Wi-Fi Range Extender",
+  "seo_description_ar": "مقوي واي فاي Mercusys MW300RE بسرعة 300 ميجابت على 2.4 جيجاهرتز وثلاثة هوائيات، إعداد بزر WPS أو التطبيق، يركب في الفيش ويعمل مع أي راوتر.",
+  "seo_description_en": "Mercusys MW300RE 300 Mbps 2.4 GHz Wi-Fi range extender with three antennas, WPS or app setup, wall-plug design, works with most routers.",
+  "mpn": "MW300RE",
+  "source_url": "https://www.mercusys.com/en/product/details/mw300re",
+  "sources": [
+    "https://www.mercusys.com/en/product/details/mw300re"
+  ],
+  "notes": "Store listing has no MPN. Identified as MW300RE because it is the only 300 Mbps range extender on mercusys.com; confirm the box before publishing. Specs from the official page (currently V4). The spec table lists no Ethernet port, so lan_ports omitted. Coverage, device count not given. speed_class \"N300\" is a standard class label for 300 Mbps 802.11n."
+}

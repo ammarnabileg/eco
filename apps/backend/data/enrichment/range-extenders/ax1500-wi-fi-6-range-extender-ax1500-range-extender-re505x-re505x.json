@@ -1,0 +1,70 @@
+{
+  "handle": "ax1500-wi-fi-6-range-extender-ax1500-range-extender-re505x-re505x",
+  "title_ar": "مقوي واي فاي 6 بسرعة AX1500 يدعم OneMesh من TP-Link RE505X",
+  "title_en": "TP-Link RE505X AX1500 Wi-Fi 6 Range Extender with OneMesh",
+  "subtitle_ar": "واي فاي 6 بسرعة 1200 + 300 ميجابت، منفذ جيجابت، وشبكة ميش مع راوترات OneMesh",
+  "subtitle_en": "Wi-Fi 6 at 1200 + 300 Mbps, gigabit port, mesh with OneMesh routers",
+  "description_ar": "TP-Link RE505X مقوي واي فاي 6 بسرعة 1200 ميجابت على 5 جيجاهرتز و300 ميجابت على 2.4 جيجاهرتز. واي فاي 6 يقلل التأخير ويخدم أجهزة أكثر بكفاءة، وهو مناسب للبيوت التي فيها عدد كبير من الأجهزة المتصلة.\n\nإذا كان الراوتر من TP-Link ويدعم OneMesh، يكوّن RE505X معه شبكة ميش باسم واحد، فتنتقل الأجهزة بين الراوتر والمقوي دون انقطاع، وتديرهما معاً من تطبيق Tether. ومع الراوترات الأخرى يعمل كمقوٍّ عادي.\n\nفيه هوائيان خارجيان ومنفذ جيجابت لتوصيل تلفزيون ذكي أو كمبيوتر أو جهاز ألعاب بالكيبل، ويمكن تحويله إلى نقطة وصول. الضوء الذكي يساعد على اختيار المكان.\n\nالإعداد بزر WPS أو من تطبيق Tether. أبعاده 74 × 46 × 124.8 مم وأقصى استهلاك 10 واط. يعمل مع أي راوتر واي فاي، سواء كان الخط فايبر أو 4G أو 5G.",
+  "description_en": "The TP-Link RE505X is a Wi-Fi 6 extender with 1200 Mbps on 5 GHz and 300 Mbps on 2.4 GHz. Wi-Fi 6 lowers latency and serves more devices efficiently, which suits busy homes.\n\nWith a TP-Link OneMesh router, the RE505X forms one mesh network under a single name, so devices roam without drops and both are managed in the Tether app. With other routers it works as a standard extender.\n\nIt has two external antennas and a gigabit Ethernet port for a smart TV, PC or console, and can act as an access point. The intelligent signal light helps placement.\n\nSet up with WPS or Tether. It measures 74 × 46 × 124.8 mm and draws up to 10 W. It works with any Wi-Fi router on fibre, 4G or 5G.",
+  "highlights_ar": [
+    "واي فاي 6 بسرعة 1200 + 300 ميجابت",
+    "يدعم TP-Link OneMesh",
+    "منفذ جيجابت ووضع نقطة وصول",
+    "هوائيان خارجيان وضوء ذكي",
+    "إعداد بزر WPS أو تطبيق Tether"
+  ],
+  "highlights_en": [
+    "Wi-Fi 6 at 1200 + 300 Mbps",
+    "TP-Link OneMesh support",
+    "Gigabit port and AP mode",
+    "Two antennas, intelligent signal light",
+    "WPS or Tether setup"
+  ],
+  "specs": {
+    "wifi_standard": "wifi6",
+    "speed_class": "AX1500",
+    "bands": "dual",
+    "max_speed_mbps": 1500,
+    "lan_ports": 1,
+    "mesh": [
+      "onemesh"
+    ],
+    "mounting": "plug",
+    "gaming": false,
+    "poe_powered": false,
+    "usb_ports": {
+      "ar": "لا يوجد",
+      "en": "None"
+    }
+  },
+  "faq": [
+    {
+      "question_ar": "هل يعمل مع راوتر شركة الإنترنت عندي؟",
+      "answer_ar": "نعم، تذكر TP-Link أنه يعمل مع أي راوتر واي فاي أو نقطة وصول، وقد لا يتوافق مع راوترات بأنظمة معدلة أو قديمة جداً.",
+      "question_en": "Will it work with my ISP router?",
+      "answer_en": "Yes. TP-Link says it works with any Wi-Fi router or access point; routers on modified or very outdated firmware may not be compatible."
+    },
+    {
+      "question_ar": "هل يعمل ميش مع أي راوتر؟",
+      "answer_ar": "الميش يعمل مع راوترات TP-Link التي تدعم OneMesh. مع غيرها يعمل كمقوٍّ عادي.",
+      "question_en": "Does mesh work with any router?",
+      "answer_en": "Mesh works with TP-Link OneMesh routers; with others it acts as a normal extender."
+    },
+    {
+      "question_ar": "هل فيه منفذ جيجابت؟",
+      "answer_ar": "نعم، منفذ جيجابت واحد.",
+      "question_en": "Does it have a gigabit port?",
+      "answer_en": "Yes, one gigabit port."
+    }
+  ],
+  "seo_title_ar": "مقوي واي فاي 6 AX1500 من TP-Link RE505X",
+  "seo_title_en": "TP-Link RE505X AX1500 Wi-Fi 6 Range Extender",
+  "seo_description_ar": "مقوي واي فاي 6 من TP-Link RE505X بسرعة 1500 ميجابت، يدعم OneMesh، منفذ جيجابت، وضع نقطة وصول، إعداد سهل بزر WPS أو تطبيق Tether.",
+  "seo_description_en": "TP-Link RE505X AX1500 Wi-Fi 6 extender: 1200+300 Mbps, OneMesh, gigabit Ethernet port, AP mode, easy WPS or Tether app setup.",
+  "mpn": "RE505X",
+  "source_url": "https://www.tp-link.com/ae/home-networking/range-extender/re505x/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/range-extender/re505x/"
+  ],
+  "notes": "Specs from the TP-Link UAE RE505X page. max_speed_mbps = 1200 + 300 as stated. Mesh: OneMesh per page. Coverage/device count not given."
+}

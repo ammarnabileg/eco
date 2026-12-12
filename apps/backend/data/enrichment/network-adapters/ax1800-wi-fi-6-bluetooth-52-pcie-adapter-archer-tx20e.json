@@ -1,0 +1,63 @@
+{
+  "handle": "ax1800-wi-fi-6-bluetooth-52-pcie-adapter-archer-tx20e",
+  "title_ar": "كرت واي فاي 6 وبلوتوث 5.2 PCIe بسرعة AX1800 من TP-Link موديل Archer TX20E",
+  "title_en": "TP-Link Archer TX20E AX1800 Wi-Fi 6 Bluetooth 5.2 PCIe Adapter",
+  "subtitle_ar": "يضيف واي فاي 6 وبلوتوث 5.2 للكمبيوتر المكتبي مع هوائيين عاليي الكسب وحامل Low-Profile",
+  "subtitle_en": "Adds Wi-Fi 6 and Bluetooth 5.2 to a desktop, with two high-gain antennas and a low-profile bracket",
+  "description_ar": "TP-Link Archer TX20E كرت يركب في منفذ PCIe داخل الكمبيوتر المكتبي، ويضيف إليه واي فاي 6 وبلوتوث 5.2 معاً. خيار مناسب لأجهزة الألعاب والعمل التي تحتاج اتصالاً لاسلكياً سريعاً وتوصيل سماعات ويدات بلوتوث في نفس الوقت.\n\nيعتمد على شريحة Realtek لواي فاي 6، ويصل إلى 1201 ميجابت في الثانية على 5 جيجاهرتز و574 ميجابت على 2.4 جيجاهرتز، مع دعم 1024-QAM والتوافق مع معايير ac/a/b/g/n الأقدم. الهوائيان الخارجيان عاليا الكسب يوسعان التغطية ويحسنان الثبات في الغرف البعيدة. البلوتوث 5.2 يعمل بعد توصيل كيبل Bluetooth Header المرفق بمنفذ USB داخلي في اللوحة الأم.\n\nفي العلبة حامل Low-Profile للصناديق الصغيرة. يدعم تشفير WPA3، والنظام المدعوم Windows 11 و10 بنسخة 64 بت فقط. للاستفادة من سرعات واي فاي 6 تحتاج راوتر أو نظام ميش يدعم واي فاي 6.",
+  "description_en": "The TP-Link Archer TX20E is a PCIe card that adds Wi-Fi 6 and Bluetooth 5.2 to a desktop in one slot. It suits gaming and work PCs that need fast wireless plus Bluetooth headsets and controllers.\n\nBuilt on a Realtek Wi-Fi 6 chipset, it reaches up to 1201 Mbps on 5 GHz and 574 Mbps on 2.4 GHz, supports 1024-QAM and stays compatible with ac/a/b/g/n routers. Two external high-gain antennas widen coverage and steady the link in distant rooms. Bluetooth 5.2 works once the included Bluetooth header cable is connected to an internal USB header on the motherboard.\n\nA low-profile bracket is included for small cases. It supports WPA3 and runs on Windows 11 and 10, 64-bit only. Wi-Fi 6 speeds need a Wi-Fi 6 router or mesh system.",
+  "highlights_ar": [
+    "واي فاي 6: حتى 1201 ميجابت على 5 جيجا و574 على 2.4 جيجا",
+    "بلوتوث 5.2",
+    "هوائيان خارجيان عاليا الكسب",
+    "شريحة Realtek لواي فاي 6",
+    "حامل Low-Profile وكيبل بلوتوث مرفقان",
+    "Windows 11 و10 (64 بت)"
+  ],
+  "highlights_en": [
+    "Wi-Fi 6: 1201 Mbps (5 GHz) + 574 Mbps (2.4 GHz)",
+    "Bluetooth 5.2",
+    "Two external high-gain antennas",
+    "Realtek Wi-Fi 6 chipset",
+    "Low-profile bracket and Bluetooth header cable included",
+    "Windows 11/10 64-bit"
+  ],
+  "specs": {
+    "interface": "pcie",
+    "wifi_standard": "wifi6",
+    "max_speed_mbps": 1775,
+    "bluetooth": "5.2",
+    "antenna": "high_gain",
+    "os_support": "Windows 11/10 (64-bit)"
+  },
+  "faq": [
+    {
+      "question_ar": "هل يعمل البلوتوث بدون توصيل إضافي؟",
+      "answer_ar": "لا، يجب توصيل كيبل Bluetooth Header المرفق بمنفذ USB داخلي في اللوحة الأم.",
+      "question_en": "Does Bluetooth work without extra wiring?",
+      "answer_en": "No. Connect the included Bluetooth header cable to an internal USB header on the motherboard."
+    },
+    {
+      "question_ar": "هل يركب في صندوق صغير؟",
+      "answer_ar": "نعم، يأتي مع حامل Low-Profile.",
+      "question_en": "Does it fit a small case?",
+      "answer_en": "Yes, a low-profile bracket is included."
+    },
+    {
+      "question_ar": "هل يعمل على Windows 7 أو 32 بت؟",
+      "answer_ar": "لا، النظام المدعوم Windows 11 و10 بنسخة 64 بت فقط.",
+      "question_en": "Does it support Windows 7 or 32-bit?",
+      "answer_en": "No. Only Windows 11 and 10 64-bit are supported."
+    }
+  ],
+  "seo_title_ar": "كرت واي فاي 6 بلوتوث 5.2 PCIe من TP-Link TX20E",
+  "seo_title_en": "TP-Link Archer TX20E AX1800 Wi-Fi 6 Bluetooth 5.2 PCIe",
+  "seo_description_ar": "TP-Link Archer TX20E كرت PCIe بواي فاي 6 حتى 1201 ميجابت على 5 جيجا وبلوتوث 5.2، هوائيان عاليا الكسب وحامل Low-Profile، لنظام Windows 11 و10.",
+  "seo_description_en": "TP-Link Archer TX20E PCIe card: Wi-Fi 6 up to 1201 Mbps on 5 GHz + 574 Mbps on 2.4 GHz, Bluetooth 5.2, high-gain antennas, Windows 11/10 64-bit.",
+  "mpn": "Archer TX20E",
+  "source_url": "https://www.tp-link.com/ae/home-networking/pci-adapter/archer-tx20e/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/pci-adapter/archer-tx20e/"
+  ],
+  "notes": "max_speed_mbps = 1201 + 574. PCIe generation/lane width not stated on the official page."
+}

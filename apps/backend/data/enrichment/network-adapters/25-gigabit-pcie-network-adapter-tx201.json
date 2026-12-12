@@ -1,0 +1,60 @@
+{
+  "handle": "25-gigabit-pcie-network-adapter-tx201",
+  "title_ar": "كرت شبكة 2.5 جيجابت PCIe من TP-Link موديل TX201",
+  "title_en": "TP-Link TX201 2.5 Gigabit PCIe Network Adapter",
+  "subtitle_ar": "يرقّي الكمبيوتر إلى منفذ RJ45 بسرعة 2.5 جيجابت للاستفادة من الراوترات والإنترنت متعدد الجيجا",
+  "subtitle_en": "Upgrades a PC to a 2.5 Gbps RJ45 port to use multi-gig routers and internet plans",
+  "description_ar": "TP-Link TX201 كرت شبكة سلكي يركب في منفذ PCI Express داخل الكمبيوتر المكتبي، ويضيف منفذ RJ45 بسرعة 2.5 جيجابت، أي مرتين ونصف أسرع من منفذ الجيجابت المدمج في أغلب اللوحات الأم. مفيد لمن لديه راوتر أو نظام ميش أو سويتش بمنافذ 2.5G، أو اشتراك فايبر بسرعات تتجاوز 1 جيجابت، أو جهاز تخزين NAS في البيت أو المكتب.\n\nالمنفذ يتفاوض تلقائياً على 2.5 أو 1 جيجابت أو 100 أو 10 ميجابت، فيعمل مع أي جهاز شبكة حالي. يدعم التحكم في التدفق 802.3x، وفيه مؤشرات LED لكل سرعة. واجهته PCIe 2.1 x1، فتناسب أي منفذ PCIe متاح بما فيه المنافذ الصغيرة.\n\nفي العلبة حامل قياسي وحامل Low-Profile للصناديق الصغيرة. الأنظمة المدعومة Windows 11 و10 و8.1 و8 و7، وWindows Server من 2008 R2 حتى 2022، وLinux. لتحصل على 2.5 جيجابت فعلياً يجب أن يدعمها الجهاز في الطرف الآخر، ويكفي غالباً كيبل Cat5e أو Cat6.",
+  "description_en": "The TP-Link TX201 is a wired network card for a PCI Express slot that gives a desktop one 2.5 Gbps RJ45 port, 2.5 times the speed of the Gigabit port on most motherboards. It is useful with a router, mesh system or switch that has 2.5G ports, a fibre plan faster than 1 Gbps, or a NAS at home or in the office.\n\nThe port auto-negotiates 2.5 or 1 Gbps and 100 or 10 Mbps, so it works with existing equipment. It supports 802.3x flow control and has LEDs for each speed. The PCIe 2.1 x1 interface fits any free PCIe slot.\n\nStandard and low-profile brackets are included. Supported systems: Windows 11/10/8.1/8/7, Windows Server 2008 R2 through 2022, and Linux. 2.5 Gbps requires a 2.5G-capable device on the other end.",
+  "highlights_ar": [
+    "منفذ RJ45 بسرعة 2.5 جيجابت",
+    "يتفاوض تلقائياً على 2.5/1 جيجابت و100/10 ميجابت",
+    "واجهة PCIe 2.1 x1",
+    "حامل قياسي وحامل Low-Profile",
+    "مؤشرات LED لكل سرعة",
+    "Windows 11 وWindows Server وLinux"
+  ],
+  "highlights_en": [
+    "One 2.5 Gbps RJ45 port",
+    "Auto-negotiates 2.5/1 Gbps and 100/10 Mbps",
+    "PCIe 2.1 x1 interface",
+    "Standard and low-profile brackets",
+    "LED per link speed",
+    "Windows 11, Windows Server and Linux"
+  ],
+  "specs": {
+    "interface": "pcie",
+    "ethernet_speed": "2_5g",
+    "os_support": "Windows 11/10/8.1/8/7, Windows Server 2022/2019/2016/2012 R2/2012/2008 R2, Linux"
+  },
+  "faq": [
+    {
+      "question_ar": "هل أستفيد منه مع اشتراك فايبر 1 جيجا؟",
+      "answer_ar": "الفائدة تظهر عندما يكون الراوتر أو السويتش بمنفذ 2.5G وسرعة الخط أو الشبكة المحلية تتجاوز 1 جيجابت.",
+      "question_en": "Does it help on a 1 Gbps fibre plan?",
+      "answer_en": "The gain shows when your router or switch has a 2.5G port and your line or local network exceeds 1 Gbps."
+    },
+    {
+      "question_ar": "هل يعمل مع سويتش جيجابت عادي؟",
+      "answer_ar": "نعم، يتفاوض تلقائياً إلى 1 جيجابت أو أقل.",
+      "question_en": "Will it work with a normal Gigabit switch?",
+      "answer_en": "Yes. It auto-negotiates down to 1 Gbps or lower."
+    },
+    {
+      "question_ar": "هل يدعم Linux؟",
+      "answer_ar": "نعم، تذكر TP-Link دعم Linux إلى جانب Windows وWindows Server.",
+      "question_en": "Does it support Linux?",
+      "answer_en": "Yes. TP-Link lists Linux along with Windows and Windows Server."
+    }
+  ],
+  "seo_title_ar": "كرت شبكة 2.5 جيجابت PCIe من TP-Link TX201",
+  "seo_title_en": "TP-Link TX201 2.5 Gigabit PCIe Network Adapter",
+  "seo_description_ar": "TP-Link TX201 كرت شبكة PCIe بمنفذ RJ45 بسرعة 2.5 جيجابت، يتفاوض على 1 جيجابت و100 ميجابت، مع حامل Low-Profile ودعم Windows 11 وLinux.",
+  "seo_description_en": "TP-Link TX201 PCIe network card with a 2.5 Gbps RJ45 port, auto-negotiating to 1G/100M, low-profile bracket, Windows 11, Windows Server and Linux.",
+  "mpn": "TX201",
+  "source_url": "https://www.tp-link.com/ae/home-networking/pci-adapter/tx201/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/pci-adapter/tx201/"
+  ],
+  "notes": "Handle says \"25-gigabit\" but the product is 2.5 Gigabit (title and official page agree). Wired card: Wi-Fi/Bluetooth/antenna fields left out. Cable category advice (Cat5e/Cat6) is general guidance, not from the TP-Link page."
+}

@@ -1,0 +1,69 @@
+{
+  "handle": "ax1800-high-gain-wireless-dual-band-usb-adapter",
+  "title_ar": "وصلة واي فاي 6 USB بهوائيين عاليي الكسب AX1800 من Mercusys موديل MA72XH",
+  "title_en": "Mercusys MA72XH AX1800 High-Gain Wireless Dual-Band USB Adapter",
+  "subtitle_ar": "واي فاي 6 حتى 1201 ميجابت على 5 جيجا مع هوائيين خارجيين ومنفذ USB 3.0 لالتقاط أقوى من الغرف البعيدة",
+  "subtitle_en": "Wi-Fi 6 up to 1201 Mbps on 5 GHz, two external high-gain antennas and USB 3.0 for distant rooms",
+  "description_ar": "Mercusys MA72XH وصلة واي فاي 6 خارجية تُوصل بمنفذ USB 3.0، ومزودة بهوائيين خارجيين عاليي الكسب. هي مناسبة لكمبيوتر مكتبي في غرفة بعيدة عن الراوتر، أو في الطابق العلوي من فيلا أو شقة، حيث تكون إشارة الوصلات الصغيرة ضعيفة.\n\nتعمل على نطاقين: حتى 1201 ميجابت في الثانية على 5 جيجاهرتز وحتى 574 ميجابت على 2.4 جيجاهرتز وفق معيار 802.11ax، مع توافق كامل مع الراوترات الأقدم (ac/a/b/g/n). عند استخدامها مع راوتر يدعم MU-MIMO وOFDMA يستقبل الكمبيوتر البيانات بالتزامن مع باقي الأجهزة، ما يقلل التأخير في الألعاب والمكالمات. ومنفذ USB 3.0 يضمن ألا يكون المنفذ نفسه عنق زجاجة أمام سرعات الواي فاي 6.\n\nالتعريف محمل مسبقاً داخل الوصلة، فالتثبيت يتم مباشرة بعد التوصيل. الأنظمة المدعومة Windows 11 و10. تدعم تشفير WPA3 لحماية الشبكة. للاستفادة الكاملة من سرعات واي فاي 6 تحتاج راوتر أو نظام ميش يدعم واي فاي 6، ومع راوتر أقدم تعمل بسرعته.",
+  "description_en": "The Mercusys MA72XH is an external Wi-Fi 6 adapter that plugs into USB 3.0 and carries two external high-gain antennas. It is aimed at desktops in rooms far from the router, such as an upstairs room in a villa, where small nano adapters struggle.\n\nIt runs on two bands: up to 1201 Mbps on 5 GHz and up to 574 Mbps on 2.4 GHz using 802.11ax, and stays compatible with older ac/a/b/g/n routers. Paired with a router that supports MU-MIMO and OFDMA, the PC receives data alongside other devices for lower latency in games and calls. USB 3.0 keeps the port from limiting Wi-Fi 6 speeds.\n\nThe driver is pre-loaded on the adapter for quick installation on Windows 11 and 10, and WPA3 is supported. To get Wi-Fi 6 speeds you need a Wi-Fi 6 router or mesh system; with an older router it runs at that router's speed.",
+  "highlights_ar": [
+    "واي فاي 6: حتى 1201 ميجابت على 5 جيجا و574 ميجابت على 2.4 جيجا",
+    "هوائيان خارجيان عاليا الكسب لالتقاط أفضل من بعيد",
+    "منفذ USB 3.0",
+    "MU-MIMO وOFDMA لتأخير أقل مع الراوترات الداعمة",
+    "تعريف محمل مسبقاً للتثبيت السريع",
+    "تشفير WPA3 ودعم Windows 11 و10"
+  ],
+  "highlights_en": [
+    "Wi-Fi 6: up to 1201 Mbps (5 GHz) + 574 Mbps (2.4 GHz)",
+    "Two external high-gain antennas",
+    "USB 3.0 interface",
+    "MU-MIMO and OFDMA with supporting routers",
+    "Pre-loaded driver for easy setup",
+    "WPA3, Windows 11/10"
+  ],
+  "specs": {
+    "interface": "usb3",
+    "wifi_standard": "wifi6",
+    "max_speed_mbps": 1775,
+    "bluetooth": "none",
+    "antenna": "high_gain",
+    "os_support": "Windows 11/10 (32/64-bit)"
+  },
+  "faq": [
+    {
+      "question_ar": "هل أحتاج راوتر واي فاي 6؟",
+      "answer_ar": "تعمل مع أي راوتر ac أو n، لكن سرعات واي فاي 6 وميزات OFDMA وMU-MIMO تتطلب راوتر يدعم واي فاي 6.",
+      "question_en": "Do I need a Wi-Fi 6 router?",
+      "answer_en": "It works with ac and n routers, but Wi-Fi 6 speeds and OFDMA/MU-MIMO need a Wi-Fi 6 router."
+    },
+    {
+      "question_ar": "هل أوصلها بمنفذ USB 2.0؟",
+      "answer_ar": "ستعمل، لكن واجهتها USB 3.0 ويفضل توصيلها بمنفذ USB 3.0 (أزرق غالباً) للحصول على السرعة الكاملة.",
+      "question_en": "Can I use a USB 2.0 port?",
+      "answer_en": "USB 3.0 is backward compatible, but use a USB 3.0 port for full speed."
+    },
+    {
+      "question_ar": "ما أنظمة التشغيل المدعومة؟",
+      "answer_ar": "Windows 11 و10 حسب صفحة Mercusys الرسمية.",
+      "question_en": "Which operating systems are supported?",
+      "answer_en": "Windows 11 and 10, according to Mercusys."
+    },
+    {
+      "question_ar": "ما الفرق بينها وبين وصلة نانو؟",
+      "answer_ar": "الهوائيان الخارجيان عاليا الكسب يلتقطان الإشارة من مسافة أبعد، بينما وصلة النانو أصغر لكن مداها أقصر.",
+      "question_en": "How is it different from a nano adapter?",
+      "answer_en": "Its two external high-gain antennas pick up a signal from farther away; a nano adapter is smaller but shorter-range."
+    }
+  ],
+  "seo_title_ar": "وصلة واي فاي 6 USB عالية الكسب Mercusys MA72XH",
+  "seo_title_en": "Mercusys MA72XH AX1800 High-Gain Wi-Fi 6 USB Adapter",
+  "seo_description_ar": "Mercusys MA72XH وصلة واي فاي 6 بمنفذ USB 3.0 وهوائيين عاليي الكسب: 1201 ميجابت على 5 جيجا و574 على 2.4 جيجا، مع WPA3 وMU-MIMO.",
+  "seo_description_en": "Mercusys MA72XH AX1800 Wi-Fi 6 USB 3.0 adapter with two high-gain antennas: 1201 Mbps on 5 GHz + 574 Mbps on 2.4 GHz, WPA3 and MU-MIMO.",
+  "mpn": "MA72XH",
+  "source_url": "https://www.mercusys.com/en/product/details/ma72xh/",
+  "sources": [
+    "https://www.mercusys.com/en/product/details/ma72xh/"
+  ],
+  "notes": "Store listing has no model number; matched to Mercusys MA72XH v1 by its exact official name. max_speed_mbps = 1201 + 574 (sum of official per-band rates; marketed as AX1800). Official dimensions 77 × 45.2 × 12.4 mm."
+}

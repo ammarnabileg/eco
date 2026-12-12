@@ -1,0 +1,74 @@
+{
+  "handle": "kaspersky-small-office-security-5-users",
+  "title_ar": "برنامج حماية الشركات الصغيرة Kaspersky Small Office Security - 5 مستخدمين",
+  "title_en": "Kaspersky Small Office Security, 5 Users",
+  "subtitle_ar": "حماية للمكاتب الصغيرة من التصيد وبرامج الفدية مع VPN ومدير كلمات المرور وحماية الخوادم دون الحاجة لقسم IT",
+  "subtitle_en": "Small-business protection against phishing and ransomware, with VPN, password tools and server protection, no IT team needed",
+  "description_ar": "Kaspersky Small Office Security مصمم للشركات والمكاتب الصغيرة التي لا يوجد فيها موظف تقنية معلومات متفرغ، مثل المحلات والعيادات ومكاتب المحاسبة والمكاتب الهندسية. هذا الإصدار لـ5 مستخدمين حسب عنوان المنتج.\n\nيحمي من تهديدات الملفات والويب والبريد الإلكتروني، ويحجب روابط التصيد قبل أن يضغط عليها الموظف، ويوفر حماية من برامج الفدية مع إمكانية استعادة الملفات. ويضم فحصًا للثغرات وحماية للأجهزة المحمولة.\n\nتذكر Kaspersky أن المنتج يجمع مكافحة الفيروسات وVPN خاص لتشفير الاتصال من أي مكان، ومدير كلمات المرور، والتشفير، والنسخ الاحتياطي المشفر، وحماية خادم الملفات في حل واحد. وتتم إدارة الحماية لكل الفريق من لوحة تحكم سحابية بسيطة، ويمكن إرسال رابط دعوة واحد لتثبيته عند كل موظف.\n\nيعمل على Windows وmacOS وAndroid. لا يحتاج أجهزة إضافية ولا تدريبًا للإداريين، ويتطلب اتصالًا بالإنترنت للتفعيل والتحديثات.",
+  "description_en": "Kaspersky Small Office Security is built for small businesses with no dedicated IT staff, such as shops, clinics, accounting firms and engineering offices. This edition is for 5 users according to the store title.\n\nIt protects against file, web and mail threats, blocks phishing links before staff click them, and adds ransomware protection with file recovery, plus a vulnerability scan and mobile device protection.\n\nKaspersky describes it as antivirus, a private VPN for encrypted connections anywhere, a password manager, encryption, encrypted backups and file server protection in one solution. Protection for the whole team is managed from a simple cloud dashboard, and one invite link installs it for each team member.\n\nIt runs on Windows, macOS and Android. No extra hardware or admin training is needed; an internet connection is required for activation and updates.",
+  "highlights_ar": [
+    "مصمم للمكاتب الصغيرة بدون قسم IT",
+    "حماية الملفات والويب والبريد من التهديدات",
+    "حماية من برامج الفدية والتصيد",
+    "VPN ومدير كلمات المرور ونسخ احتياطي مشفر",
+    "حماية خادم الملفات",
+    "إدارة سحابية من لوحة واحدة"
+  ],
+  "highlights_en": [
+    "Built for small offices with no IT team",
+    "File, web and mail threat protection",
+    "Ransomware and phishing protection",
+    "VPN, password manager and encrypted backup",
+    "File server protection",
+    "Cloud management from one dashboard"
+  ],
+  "specs": {
+    "platforms": [
+      "windows",
+      "mac",
+      "android"
+    ],
+    "features": [
+      "antivirus",
+      "vpn",
+      "password_manager"
+    ]
+  },
+  "faq": [
+    {
+      "question_ar": "هل أحتاج موظف IT لتشغيله؟",
+      "answer_ar": "لا، تصفه Kaspersky بأنه \"ثبّت وانسَ\" ولا يحتاج متخصص تقنية معلومات.",
+      "question_en": "Do I need an IT person?",
+      "answer_en": "No. Kaspersky describes it as install-and-forget, with no IT specialist required."
+    },
+    {
+      "question_ar": "هل يدعم iPhone؟",
+      "answer_ar": "الأنظمة المذكورة رسميًا لهذا المنتج هي Windows وmacOS وAndroid فقط.",
+      "question_en": "Does it support iPhone?",
+      "answer_en": "The officially listed platforms for this product are Windows, macOS and Android only."
+    },
+    {
+      "question_ar": "هل يحمي السيرفر؟",
+      "answer_ar": "نعم، تذكر Kaspersky حماية خادم ملفات ضمن الترخيص. تأكد من عدد الخوادم المسموح في ترخيصك.",
+      "question_en": "Does it protect a server?",
+      "answer_en": "Yes, Kaspersky lists file server protection. Check how many servers your licence allows."
+    },
+    {
+      "question_ar": "كيف أثبّته عند الموظفين؟",
+      "answer_ar": "ترسل رابط دعوة واحدًا للفريق وتدير الحماية من لوحة تحكم سحابية.",
+      "question_en": "How do I roll it out to staff?",
+      "answer_en": "Send one invite link to the team and manage protection from the cloud dashboard."
+    }
+  ],
+  "seo_title_ar": "Kaspersky Small Office Security لـ5 مستخدمين",
+  "seo_title_en": "Kaspersky Small Office Security 5 Users",
+  "seo_description_ar": "Kaspersky Small Office Security للمكاتب الصغيرة: حماية من التصيد وبرامج الفدية، VPN، مدير كلمات المرور وحماية خادم الملفات، لـWindows وMac وAndroid.",
+  "seo_description_en": "Kaspersky Small Office Security for small offices: phishing and ransomware protection, VPN, password manager and file server protection.",
+  "mpn": "Kaspersky Small Office Security",
+  "source_url": "https://me-en.kaspersky.com/small-business-security/small-office-security",
+  "sources": [
+    "https://me-en.kaspersky.com/small-business-security/small-office-security",
+    "https://me-en.kaspersky.com/small-business-security"
+  ],
+  "notes": "devices omitted: store title says \"5 Users\"; KSOS is licensed per device/server and the official page mentions \"up to 5 devices, including 1 file server\" for its example tier - exact pack contents (PCs, mobiles, servers) could not be confirmed for this SKU, so not set. Current official page also sells \"Small Office Security Premium\" (adds remote IT support, security awareness); this listing is assumed to be the standard edition. iOS not listed officially. duration/delivery omitted. Product version on box not stated."
+}

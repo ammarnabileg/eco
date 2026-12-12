@@ -1,0 +1,67 @@
+{
+  "handle": "ac750-wi-fi-range-extender-re205",
+  "title_ar": "مقوي واي فاي ثنائي النطاق AC750 من TP-Link RE205",
+  "title_en": "TP-Link RE205 AC750 Dual-Band Wi-Fi Range Extender",
+  "subtitle_ar": "نطاقان بسرعة مجمعة 750 ميجابت بسعر مناسب، مع منفذ شبكة ووضع نقطة وصول",
+  "subtitle_en": "Affordable dual band at a combined 750 Mbps, with Ethernet port and AP mode",
+  "description_ar": "TP-Link RE205 هو المدخل الاقتصادي لمقويات الواي فاي ثنائية النطاق: 433 ميجابت على 5 جيجاهرتز و300 ميجابت على 2.4 جيجاهرتز بسرعة مجمعة تصل إلى 750 ميجابت. مناسب لشقة أو بيت صغير يعاني من ضعف الإشارة في غرفة أو غرفتين.\n\nوجود نطاق 5 جيجاهرتز يعني أن الجوالات والتلفزيونات تستطيع الاتصال بنطاق أقل ازدحاماً لمشاهدة الفيديو، بينما يبقى 2.4 جيجاهرتز للأجهزة البعيدة. الوضع المتزامن يقوي النطاقين معاً.\n\nله هوائيان خارجيان، ومنفذ شبكة 10/100 ميجابت لجهاز سلكي، ووضع نقطة وصول. الضوء الذكي يبين إن كان المقوي قريباً بما يكفي من الراوتر.\n\nالإعداد بضغطة WPS أو من تطبيق Tether، مع التحكم بالوصول والتحكم بالإضاءة. يعمل مع أي راوتر، وأبعاده 80 × 78 × 77 مم وأقصى استهلاك 7.3 واط.",
+  "description_en": "The TP-Link RE205 is the entry-level dual-band extender: 433 Mbps on 5 GHz plus 300 Mbps on 2.4 GHz, for a combined 750 Mbps. It suits a flat or small house with one or two weak rooms.\n\nThe 5 GHz band gives phones and TVs a less crowded channel for video, while 2.4 GHz serves distant devices. Concurrent Mode boosts both bands at once.\n\nIt has two external antennas, a 10/100 Mbps Ethernet port for a wired device, and Access Point mode. The intelligent light shows whether it is close enough to the router.\n\nSet up with WPS or the Tether app, with access control and LED control. It works with any router, measures 80 × 78 × 77 mm and draws at most 7.3 W.",
+  "highlights_ar": [
+    "سرعة مجمعة 750 ميجابت (433 + 300)",
+    "نطاقا 5 و2.4 جيجاهرتز",
+    "هوائيان خارجيان ومنفذ شبكة 10/100",
+    "وضع نقطة وصول",
+    "إعداد بزر WPS أو تطبيق Tether"
+  ],
+  "highlights_en": [
+    "Combined 750 Mbps (433 + 300)",
+    "5 GHz and 2.4 GHz bands",
+    "Two antennas, 10/100 Ethernet port",
+    "Access Point mode",
+    "WPS or Tether app setup"
+  ],
+  "specs": {
+    "wifi_standard": "wifi5",
+    "speed_class": "AC750",
+    "bands": "dual",
+    "max_speed_mbps": 733,
+    "lan_ports": 1,
+    "mounting": "plug",
+    "gaming": false,
+    "poe_powered": false,
+    "usb_ports": {
+      "ar": "لا يوجد",
+      "en": "None"
+    }
+  },
+  "faq": [
+    {
+      "question_ar": "هل يعمل مع راوتر شركة الإنترنت عندي؟",
+      "answer_ar": "نعم، تذكر TP-Link أنه يعمل مع أي راوتر واي فاي أو نقطة وصول، وقد لا يتوافق مع راوترات بأنظمة معدلة أو قديمة جداً.",
+      "question_en": "Will it work with my ISP router?",
+      "answer_en": "Yes. TP-Link says it works with any Wi-Fi router or access point; routers on modified or very outdated firmware may not be compatible."
+    },
+    {
+      "question_ar": "هل يناسب مشاهدة الفيديو؟",
+      "answer_ar": "نعم، استخدم نطاق 5 جيجاهرتز (حتى 433 ميجابت) للفيديو بالقرب من المقوي.",
+      "question_en": "Is it good for streaming?",
+      "answer_en": "Yes. Use the 5 GHz band (up to 433 Mbps) near the extender."
+    },
+    {
+      "question_ar": "ما الفرق بينه وبين RE305؟",
+      "answer_ar": "RE305 يصل إلى 867 ميجابت على 5 جيجاهرتز، بينما RE205 يصل إلى 433 ميجابت.",
+      "question_en": "How does it compare to the RE305?",
+      "answer_en": "The RE305 reaches 867 Mbps on 5 GHz; the RE205 reaches 433 Mbps."
+    }
+  ],
+  "seo_title_ar": "مقوي واي فاي AC750 من TP-Link RE205",
+  "seo_title_en": "TP-Link RE205 AC750 Dual-Band Wi-Fi Range Extender",
+  "seo_description_ar": "مقوي واي فاي TP-Link RE205 بسرعة 750 ميجابت على نطاقين، هوائيان، منفذ شبكة، وضع نقطة وصول، إعداد سهل بزر WPS أو تطبيق Tether.",
+  "seo_description_en": "TP-Link RE205 AC750 dual-band Wi-Fi extender: 433+300 Mbps, two antennas, Ethernet port, AP mode, easy WPS or Tether app setup.",
+  "mpn": "RE205",
+  "source_url": "https://www.tp-link.com/ae/home-networking/range-extender/re205/v1/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/range-extender/re205/v1/"
+  ],
+  "notes": "Specs from the TP-Link UAE RE205 V1 page (V4 also exists). The page's package content line mistakenly says \"RE305\"; ignored. max_speed_mbps = 433 + 300. No mesh listed."
+}

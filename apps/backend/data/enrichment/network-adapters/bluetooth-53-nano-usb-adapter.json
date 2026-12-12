@@ -1,0 +1,58 @@
+{
+  "handle": "bluetooth-53-nano-usb-adapter",
+  "title_ar": "وصلة بلوتوث 5.3 USB نانو من Mercusys موديل MA530",
+  "title_en": "Mercusys MA530 Bluetooth 5.3 Nano USB Adapter",
+  "subtitle_ar": "يضيف بلوتوث 5.3 للكمبيوتر أو اللابتوب لتوصيل السماعات والماوس ويدات الألعاب",
+  "subtitle_en": "Adds Bluetooth 5.3 to a PC or laptop for headphones, mice and game controllers",
+  "description_ar": "Mercusys MA530 وصلة بلوتوث صغيرة جداً تُوصل بمنفذ USB في الكمبيوتر المكتبي أو اللابتوب، فتضيف له بلوتوث 5.3 إذا لم يكن مدمجاً فيه أو كان إصداره قديماً. بعد تركيبها يمكنك توصيل السماعات اللاسلكية والسبيكرات، ولوحات المفاتيح والماوس، ويدات الألعاب، ونقل الملفات من الجوال.\n\nبلوتوث 5.3 يحسن السرعة والمدى والأمان والثبات مقارنة بالإصدارات السابقة، مع توافق كامل مع الأجهزة التي تعمل بإصدارات بلوتوث أقدم. حجمها حوالي 19 × 15 × 7 مم، فيمكن تركها في منفذ اللابتوب أثناء التنقل دون أن تعيق الحركة.\n\nالأنظمة المدعومة رسمياً Windows 11 و10 و8.1 و7. هذه الوصلة للبلوتوث فقط ولا تضيف واي فاي؛ إن كنت تحتاج الاثنين معاً فاختر وصلة واي فاي مع بلوتوث. مناسبة لأجهزة المكاتب والبيوت التي تحتاج اتصالاً لاسلكياً بسيطاً بالملحقات دون تغيير أي قطعة داخل الجهاز.",
+  "description_en": "The Mercusys MA530 is a tiny USB dongle that adds Bluetooth 5.3 to a desktop or laptop that has no Bluetooth, or only an older version. Once plugged in, you can pair wireless headphones and speakers, keyboards and mice, game controllers, and transfer files from a phone.\n\nBluetooth 5.3 improves speed, coverage, security and reliability over earlier generations, and it stays compatible with devices that use older Bluetooth versions. At about 19 × 15 × 7 mm it can stay in a laptop port while you travel.\n\nOfficial support covers Windows 11, 10, 8.1 and 7. This adapter is Bluetooth only and does not add Wi-Fi; if you need both, choose a Wi-Fi plus Bluetooth adapter instead. It is a simple way to give office and home PCs wireless accessories without opening the case.",
+  "highlights_ar": [
+    "بلوتوث 5.3 بسرعة ومدى وثبات أفضل",
+    "حجم نانو حوالي 19 × 15 × 7 مم",
+    "متوافق مع أجهزة البلوتوث الأقدم",
+    "لتوصيل السماعات والماوس والكيبورد ويدات الألعاب",
+    "يدعم Windows 11 و10 و8.1 و7"
+  ],
+  "highlights_en": [
+    "Bluetooth 5.3 for better speed, range and stability",
+    "Nano size, about 19 × 15 × 7 mm",
+    "Backward compatible with older Bluetooth devices",
+    "For headphones, mice, keyboards and controllers",
+    "Windows 11/10/8.1/7"
+  ],
+  "specs": {
+    "bluetooth": "5.3",
+    "antenna": "internal",
+    "os_support": "Windows 11/10/8.1/7"
+  },
+  "faq": [
+    {
+      "question_ar": "هل تضيف واي فاي للجهاز؟",
+      "answer_ar": "لا، MA530 وصلة بلوتوث فقط.",
+      "question_en": "Does it add Wi-Fi?",
+      "answer_en": "No. The MA530 is Bluetooth only."
+    },
+    {
+      "question_ar": "هل تعمل مع سماعات بلوتوث قديمة؟",
+      "answer_ar": "نعم، بلوتوث 5.3 متوافق مع الأجهزة التي تعمل بإصدارات بلوتوث سابقة.",
+      "question_en": "Will it work with older Bluetooth headphones?",
+      "answer_en": "Yes. Bluetooth 5.3 is backward compatible with earlier Bluetooth versions."
+    },
+    {
+      "question_ar": "هل تعمل على Mac أو Linux؟",
+      "answer_ar": "الصفحة الرسمية تذكر Windows 11 و10 و8.1 و7 فقط.",
+      "question_en": "Does it work on Mac or Linux?",
+      "answer_en": "The official page lists Windows 11, 10, 8.1 and 7 only."
+    }
+  ],
+  "seo_title_ar": "وصلة بلوتوث 5.3 USB نانو Mercusys MA530",
+  "seo_title_en": "Mercusys MA530 Bluetooth 5.3 Nano USB Adapter",
+  "seo_description_ar": "Mercusys MA530 وصلة بلوتوث 5.3 USB صغيرة تضيف البلوتوث للكمبيوتر واللابتوب لتوصيل السماعات والماوس واليدات. تدعم Windows 11 و10 و8.1 و7.",
+  "seo_description_en": "Mercusys MA530 nano USB dongle adds Bluetooth 5.3 to a PC or laptop for headphones, mice and controllers. Supports Windows 11, 10, 8.1 and 7.",
+  "mpn": "MA530",
+  "source_url": "https://www.mercusys.com/en/product/details/ma530/",
+  "sources": [
+    "https://www.mercusys.com/en/product/details/ma530/"
+  ],
+  "notes": "Store listing has no model number; matched to Mercusys MA530 (V1/V1.20) by its exact official name. USB version is not stated on the official page, so \"interface\" is left out. Antenna set to \"internal\" because it is a nano dongle with no external antenna. Bluetooth-only product: wifi_standard and max_speed_mbps left out. Official dimensions 19.15 × 14.94 × 7.19 mm."
+}

@@ -1,0 +1,61 @@
+{
+  "handle": "ac600-nano-wireless-usb-adapter-archer-t2u-nano",
+  "title_ar": "وصلة واي فاي USB نانو ثنائية النطاق AC600 من TP-Link موديل Archer T2U Nano",
+  "title_en": "TP-Link Archer T2U Nano AC600 Nano Wireless USB Adapter",
+  "subtitle_ar": "وصلة صغيرة جداً تضيف واي فاي 5 جيجا و2.4 جيجا لأجهزة Windows وMac القديمة",
+  "subtitle_en": "A tiny dongle that adds 5 GHz and 2.4 GHz Wi-Fi to Windows PCs and older Macs",
+  "description_ar": "TP-Link Archer T2U Nano من أصغر وصلات الواي فاي، بأبعاد حوالي 15 × 7 × 19 مم. تُوصل بمنفذ USB وتنسى وجودها، وهي مناسبة للابتوب الذي تعطل فيه الواي فاي، أو الكمبيوتر المكتبي الذي لا يحتوي على بطاقة لاسلكية، وللاستخدام أثناء السفر.\n\nتستقبل الواي فاي على نطاقين: حتى 433 ميجابت في الثانية على 5 جيجاهرتز لمشاهدة الفيديو بدقة عالية والألعاب، وحتى 200 ميجابت على 2.4 جيجاهرتز بفضل تقنية 256QAM، المناسب للتصفح ولمسافات أبعد. تدعم معيار 802.11ac مع التوافق مع a/b/g/n.\n\nمن مزاياها دعم أنظمة أوسع من كثير من الوصلات الحديثة: Windows 11 و10 و8.1 و8 و7 وXP، إضافة إلى macOS حتى 10.15. التشفير المدعوم WEP وWPA/WPA2 و802.1x. واجهتها USB 2.0 وهوائيها مدمج، فتعطي أفضل أداء على مسافة قريبة أو متوسطة من الراوتر. إن كانت الغرفة بعيدة جداً فوصلة بهوائي خارجي ستكون أنسب.",
+  "description_en": "The TP-Link Archer T2U Nano is one of the smallest Wi-Fi adapters, at about 15 × 7 × 19 mm. Plug it into USB and forget it is there; it suits a laptop with failed Wi-Fi, a desktop with no wireless card, or travel.\n\nIt receives on two bands: up to 433 Mbps on 5 GHz for HD video and gaming, and up to 200 Mbps on 2.4 GHz thanks to 256QAM, better for browsing and longer reach. It supports 802.11ac with a/b/g/n compatibility.\n\nIts OS support is wider than many newer adapters: Windows 11/10/8.1/8/7/XP plus macOS 10.15 and earlier. Security covers WEP, WPA/WPA2 and 802.1x. It uses USB 2.0 and a built-in antenna, so it performs best at short to medium range; for a very distant room, an adapter with an external antenna is a better fit.",
+  "highlights_ar": [
+    "حتى 433 ميجابت على 5 جيجا و200 ميجابت على 2.4 جيجا",
+    "حجم نانو حوالي 15 × 7 × 19 مم",
+    "يدعم Windows من XP حتى 11 وmacOS حتى 10.15",
+    "تقنية 256QAM على 2.4 جيجا",
+    "منفذ USB 2.0"
+  ],
+  "highlights_en": [
+    "Up to 433 Mbps (5 GHz) + 200 Mbps (2.4 GHz)",
+    "Nano size, about 15 × 7 × 19 mm",
+    "Windows XP to 11, macOS 10.15 and earlier",
+    "256QAM on 2.4 GHz",
+    "USB 2.0 interface"
+  ],
+  "specs": {
+    "interface": "usb2",
+    "wifi_standard": "wifi5",
+    "max_speed_mbps": 633,
+    "bluetooth": "none",
+    "antenna": "internal",
+    "os_support": "Windows 11/10/8.1/8/7/XP (32/64-bit), macOS 10.15 and earlier"
+  },
+  "faq": [
+    {
+      "question_ar": "هل تعمل على MacBook؟",
+      "answer_ar": "تدعم macOS حتى إصدار 10.15 فقط حسب TP-Link، والإصدارات الأحدث غير مذكورة.",
+      "question_en": "Does it work on a MacBook?",
+      "answer_en": "TP-Link lists macOS 10.15 and earlier only; newer versions are not listed."
+    },
+    {
+      "question_ar": "هل فيها بلوتوث؟",
+      "answer_ar": "لا، هذه وصلة واي فاي فقط. النسخة التي فيها بلوتوث هي Archer T2UB Nano.",
+      "question_en": "Does it have Bluetooth?",
+      "answer_en": "No, it is Wi-Fi only. The Bluetooth version is the Archer T2UB Nano."
+    },
+    {
+      "question_ar": "هل تعمل على Windows 11؟",
+      "answer_ar": "نعم، Windows 11 ضمن الأنظمة المدعومة.",
+      "question_en": "Does it support Windows 11?",
+      "answer_en": "Yes, Windows 11 is supported."
+    }
+  ],
+  "seo_title_ar": "وصلة واي فاي USB نانو AC600 من TP-Link Archer T2U Nano",
+  "seo_title_en": "TP-Link Archer T2U Nano AC600 Dual Band USB Wi-Fi Adapter",
+  "seo_description_ar": "TP-Link Archer T2U Nano وصلة واي فاي نانو ثنائية النطاق: 433 ميجابت على 5 جيجا و200 على 2.4 جيجا، تدعم Windows من XP حتى 11 وmacOS 10.15.",
+  "seo_description_en": "TP-Link Archer T2U Nano dual-band nano USB Wi-Fi adapter: 433 Mbps on 5 GHz + 200 Mbps on 2.4 GHz. Supports Windows XP to 11 and macOS 10.15.",
+  "mpn": "Archer T2U Nano",
+  "source_url": "https://www.tp-link.com/ae/home-networking/adapter/archer-t2u-nano/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/adapter/archer-t2u-nano/"
+  ],
+  "notes": "max_speed_mbps = 433 + 200. Antenna officially \"Omni Directional\", no external antenna; mapped to \"internal\". Official dimensions 15 × 7.1 × 18.6 mm."
+}

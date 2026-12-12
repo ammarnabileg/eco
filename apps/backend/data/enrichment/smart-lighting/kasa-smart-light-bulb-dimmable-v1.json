@@ -1,0 +1,72 @@
+{
+  "handle": "kasa-smart-light-bulb-dimmable-v1",
+  "title_ar": "لمبة Kasa الذكية القابلة للتعتيم KL110 واي فاي 800 لومن",
+  "title_en": "Kasa Smart Light Bulb, Dimmable KL110, Wi-Fi, 800 lm",
+  "subtitle_ar": "لمبة بيضاء دافئة 2700K قابلة للتعتيم من تطبيق Kasa أو بالصوت؛ قاعدة E26 وجهد 120 فولت",
+  "subtitle_en": "Warm white 2700K bulb dimmable from the Kasa app or by voice; E26 base, 120 V",
+  "description_ar": "Kasa Smart Light Bulb, Dimmable (الموديل KL110) لمبة LED ذكية من TP-Link بإضاءة بيضاء دافئة 2700K، تتصل بالواي فاي مباشرة دون هب، وتتحكم بها من تطبيق Kasa Smart على iOS أو Android.\n\nتستطيع تعتيم الإضاءة بسلاسة من أي مكان، ووضع جداول للتشغيل والإطفاء عندما تكون في البيت أو خارجه، وإنشاء مشاهد مثل السينما أو الحفلة أو \"تصبح على خير\". وتعمل مع Amazon Alexa وGoogle Assistant للتحكم الصوتي. شدة الإضاءة 800 لومن والاستهلاك الفعلي 10 واط، وزاوية الإضاءة 220 درجة.\n\nتنبيه مهم قبل الشراء: حسب صفحة TP-Link الرسمية، قاعدة هذه اللمبة E26 وجهدها المقنن 120 فولت 60 هرتز، وهي مواصفات أمريكية. الكهرباء في الكويت 240 فولت والقاعدة الشائعة E27، لذلك قد لا تعمل اللمبة مباشرة على اللمبادير العادي في البيت. تأكد من المواصفات المطبوعة على العلبة قبل الشراء.\n\nتحتاج شبكة واي فاي 2.4 GHz آمنة، والتطبيق يتطلب iOS 10 أو Android 5.0 فما فوق.",
+  "description_en": "Kasa Smart Light Bulb, Dimmable (model KL110) is a warm white 2700K LED smart bulb from TP-Link that connects straight to Wi-Fi with no hub and is controlled from the Kasa Smart app on iOS or Android.\n\nYou can dim it smoothly from anywhere, schedule it to switch on and off whether you are home or away, and create scenes such as theatre, party or good night. It works with Amazon Alexa and Google Assistant. Output is 800 lumens at an actual 10 W draw, with a 220° beam angle.\n\nImportant before buying: according to TP-Link's official page, this bulb has an E26 base and is rated 120 V, 60 Hz, which are US specifications. Kuwait uses 240 V and mostly E27 sockets, so it may not work directly in standard fittings. Check the specs printed on the box before buying.\n\nIt needs a secured 2.4 GHz Wi-Fi network, and the app requires iOS 10 or Android 5.0 and later.",
+  "highlights_ar": [
+    "إضاءة بيضاء دافئة 2700K قابلة للتعتيم",
+    "800 لومن باستهلاك 10 واط",
+    "تعمل مع Alexa وGoogle Assistant",
+    "لا تحتاج هب، واي فاي 2.4 GHz",
+    "جداول ومشاهد من تطبيق Kasa",
+    "تنبيه: قاعدة E26 وجهد 120 فولت"
+  ],
+  "highlights_en": [
+    "Dimmable warm white 2700K",
+    "800 lm at 10 W",
+    "Works with Alexa and Google Assistant",
+    "No hub, 2.4 GHz Wi-Fi",
+    "Schedules and scenes in the Kasa app",
+    "Note: E26 base, 120 V rating"
+  ],
+  "specs": {
+    "device_type": "bulb",
+    "works_with": [
+      "alexa",
+      "google"
+    ],
+    "connectivity": "wifi",
+    "requires_hub": false,
+    "light_color": "white",
+    "brightness_lm": 800
+  },
+  "faq": [
+    {
+      "question_ar": "هل تعمل على كهرباء الكويت 240 فولت؟",
+      "answer_ar": "الصفحة الرسمية تذكر جهدًا مقننًا 120 فولت وقاعدة E26، لذلك تأكد من المواصفات على العلبة قبل الاستخدام.",
+      "question_en": "Will it run on Kuwait's 240 V?",
+      "answer_en": "The official page lists a 120 V rating and an E26 base, so check the box specs before use."
+    },
+    {
+      "question_ar": "هل تحتاج هب؟",
+      "answer_ar": "لا، تتصل مباشرة بشبكة واي فاي 2.4 GHz.",
+      "question_en": "Does it need a hub?",
+      "answer_en": "No, it connects directly to 2.4 GHz Wi-Fi."
+    },
+    {
+      "question_ar": "هل يمكن تغيير لون الإضاءة؟",
+      "answer_ar": "لا، إضاءتها بيضاء دافئة 2700K قابلة للتعتيم فقط.",
+      "question_en": "Can it change colour?",
+      "answer_en": "No, it is dimmable warm white at 2700K only."
+    },
+    {
+      "question_ar": "هل التعتيم يعمل من مفتاح الحائط؟",
+      "answer_ar": "حسب TP-Link، التعتيم عبر التطبيق والسحابة فقط.",
+      "question_en": "Can I dim it with a wall dimmer?",
+      "answer_en": "According to TP-Link, dimming is via the app and cloud only."
+    }
+  ],
+  "seo_title_ar": "لمبة Kasa KL110 الذكية قابلة للتعتيم واي فاي",
+  "seo_title_en": "Kasa KL110 Dimmable Smart Wi-Fi Light Bulb",
+  "seo_description_ar": "لمبة Kasa KL110 الذكية: أبيض 2700K قابل للتعتيم، 800 لومن، تعمل مع Alexa وGoogle بدون هب. تنبيه: قاعدة E26 وجهد 120 فولت حسب TP-Link.",
+  "seo_description_en": "Kasa KL110 smart bulb: dimmable 2700K white, 800 lm, works with Alexa and Google, no hub. Note: E26 base and 120 V rating per TP-Link.",
+  "mpn": "KL110",
+  "source_url": "https://www.tp-link.com/ae/home-networking/smart-bulb/kl110/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/smart-bulb/kl110/"
+  ],
+  "notes": "Store title has no model; matched to KL110 because the official package contents name \"Kasa Smart Light Bulb, Dimmer\" and the page is titled the dimmable Kasa bulb. (LB110 is an older, different dimmable model.) \"V1\" is the hardware version and was not verified. SAFETY/COMPATIBILITY FLAG: official specs are E26 base, 120V~ 60Hz (US market) - unsuitable for Kuwait 240 V/E27 unless the stocked unit is a different regional version; confirm the box. The page header also shows a \"Tunable White\" badge that contradicts its 2700K spec; light_color=white follows the spec table. energy_monitoring not listed, omitted."
+}

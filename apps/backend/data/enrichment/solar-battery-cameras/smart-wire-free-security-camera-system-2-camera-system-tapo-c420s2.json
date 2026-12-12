@@ -1,0 +1,96 @@
+{
+  "handle": "smart-wire-free-security-camera-system-2-camera-system-tapo-c420s2",
+  "title_ar": "نظام كاميرات مراقبة لاسلكية بالبطارية 2K بكاميرتين ورؤية ليلية ملونة Tapo C420S2",
+  "title_en": "Tapo C420S2 2K QHD Wire-Free Battery Camera System, 2 Cameras + Hub, Color Night Vision",
+  "subtitle_ar": "كاميرتان 2K بالبطارية مع حساس Starlight ورؤية ليلية ملونة وهب للتخزين المحلي",
+  "subtitle_en": "Two 2K battery cameras with a starlight sensor, colour night vision and a hub for local storage",
+  "description_ar": "Tapo C420S2 من TP-Link يجمع كاميرتين Tapo C420 لاسلكيتين بالبطارية مع هب Tapo H200 في علبة واحدة، وهو خيار مناسب لمن يريد مراقبة واجهة الفيلا والحوش أو مدخلين للمحل بدون تمديد أسلاك.\n\nتصور الكاميرا بدقة 2K QHD (2560 × 1440) أي نحو 1.7 مرة من بكسلات 1080p، مع عدسة بفتحة F1.61 وزاوية 113 درجة. في الليل يعطيك حساس Starlight مع الإضاءة المدمجة صورة ملونة، أو يمكنك الاعتماد على الأشعة تحت الحمراء حتى 15 متراً.\n\nالبطارية قابلة للشحن والفك وتقدّر TP-Link عمرها بحتى 180 يوماً عند 10 إلى 20 حدثاً يومياً. يتعرف الذكاء الاصطناعي على الأشخاص والحيوانات الأليفة والسيارات، ويطلق إنذاراً بالصوت والضوء عند رصد حركة، مع صوت باتجاهين ومناطق نشاط قابلة للتخصيص. الكاميرا مقاومة للماء والغبار IP65 وتعمل بين -20 و45 درجة مئوية.\n\nالتسجيل يكون على كارت microSD في الهب حتى 256GB (يُشترى منفصلاً) أو عبر Tapo Care السحابي باشتراك، والإدارة من تطبيق Tapo. الكاميرا تتصل عبر واي فاي 2.4GHz.",
+  "description_en": "Tapo C420S2 bundles two wire-free Tapo C420 battery cameras with a Tapo H200 hub, a good fit for covering a villa front and yard, or two shop entrances, without running cables.\n\nThe cameras record 2K QHD (2560 × 1440), about 1.7 times the pixels of 1080p, through an F1.61 lens with a 113° view. At night the starlight sensor and built-in light give colour images, with infrared night vision up to 15 m as an alternative.\n\nThe removable rechargeable battery is rated by TP-Link for up to 180 days at 10 to 20 events per day. AI detection recognises people, pets and vehicles, and a light and sound alarm can trigger on motion, with two-way audio and custom activity zones. The cameras are IP65 rated and work from -20 to 45 °C.\n\nRecordings go to a microSD card in the hub, up to 256 GB (sold separately), or to Tapo Care cloud by subscription, all managed in the Tapo app. The cameras use 2.4 GHz Wi-Fi.",
+  "highlights_ar": [
+    "كاميرتان Tapo C420 بالبطارية مع هب Tapo H200",
+    "دقة 2K QHD بحجم 2560 × 1440",
+    "رؤية ليلية ملونة بحساس Starlight وأشعة تحت حمراء حتى 15 متراً",
+    "بطارية قابلة للفك حتى 180 يوماً حسب اختبارات TP-Link",
+    "كشف للأشخاص والحيوانات والسيارات مع إنذار صوتي وضوئي",
+    "مقاومة IP65 وتخزين microSD في الهب حتى 256GB أو سحابي"
+  ],
+  "highlights_en": [
+    "Two Tapo C420 battery cameras plus Tapo H200 hub",
+    "2K QHD 2560 × 1440 video",
+    "Starlight colour night vision, plus IR up to 15 m",
+    "Removable battery, up to 180 days per TP-Link testing",
+    "Person, pet and vehicle detection with light and sound alarm",
+    "IP65; hub microSD up to 256 GB or Tapo Care cloud"
+  ],
+  "specs": {
+    "video_resolution": "2560 × 1440",
+    "pan_tilt": false,
+    "dual_lens": false,
+    "placement": "both",
+    "power_source": [
+      "battery"
+    ],
+    "connectivity": [
+      "wifi_2_4"
+    ],
+    "night_vision": [
+      "ir",
+      "color"
+    ],
+    "night_range_m": 15,
+    "smart_detection": [
+      "person",
+      "vehicle",
+      "pet"
+    ],
+    "two_way_audio": true,
+    "siren": true,
+    "storage_options": [
+      "microsd",
+      "hub",
+      "cloud"
+    ],
+    "max_microsd_gb": 256,
+    "protection": "IP65",
+    "battery": {
+      "ar": "قابلة للشحن والفك",
+      "en": "Removable rechargeable"
+    }
+  },
+  "faq": [
+    {
+      "question_ar": "هل الرؤية الليلية ملونة؟",
+      "answer_ar": "نعم، حساس Starlight مع الإضاءة المدمجة يعطي صورة ملونة ليلاً، ويمكن استخدام الأشعة تحت الحمراء حتى 15 متراً.",
+      "question_en": "Is night vision in colour?",
+      "answer_en": "Yes. The starlight sensor and built-in light give colour night images, and infrared works up to 15 m."
+    },
+    {
+      "question_ar": "كم تدوم البطارية؟",
+      "answer_ar": "حتى 180 يوماً حسب اختبارات TP-Link مع 10 إلى 20 حدثاً يومياً، وتقل مع الاستخدام الأكثر.",
+      "question_en": "How long does the battery last?",
+      "answer_en": "Up to 180 days per TP-Link testing at 10 to 20 events a day; heavier use shortens it."
+    },
+    {
+      "question_ar": "هل أحتاج اشتراكاً للتسجيل؟",
+      "answer_ar": "لا، يمكن التسجيل على كارت microSD حتى 256GB في الهب، والاشتراك في Tapo Care اختياري للتخزين السحابي.",
+      "question_en": "Do I need a subscription to record?",
+      "answer_en": "No. You can record to a microSD card up to 256 GB in the hub; Tapo Care cloud is optional."
+    },
+    {
+      "question_ar": "هل تناسب الأماكن الخارجية في الكويت؟",
+      "answer_ar": "الكاميرا مصنفة IP65 ضد الماء والغبار ونطاق تشغيلها من -20 إلى 45 درجة مئوية، فيُفضل تركيبها في مكان مظلل.",
+      "question_en": "Is it suitable outdoors in Kuwait?",
+      "answer_en": "It is IP65 rated and works from -20 to 45 °C, so a shaded mounting spot is advisable in summer."
+    }
+  ],
+  "seo_title_ar": "نظام كاميرات Tapo C420S2 بالبطارية 2K بكاميرتين",
+  "seo_title_en": "Tapo C420S2 2K Wire-Free 2-Camera System",
+  "seo_description_ar": "Tapo C420S2 كاميرتان لاسلكيتان بالبطارية بدقة 2K ورؤية ليلية ملونة مع هب H200، كشف للأشخاص والسيارات وإنذار ومقاومة IP65.",
+  "seo_description_en": "Tapo C420S2: two wire-free 2K battery cameras with H200 hub, starlight colour night vision, person/pet/vehicle detection, alarm and IP65 rating.",
+  "mpn": "Tapo C420S2",
+  "source_url": "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c420s2/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c420s2/"
+  ],
+  "notes": "resolution_mp omitted (page gives 2560x1440 without MP figure). microSD 256 GB is from the page feature list (hub-installed). Ethernet not listed in the C420S2 spec table although an RJ45 cable is in the box; connectivity limited to camera 2.4 GHz Wi-Fi. Battery capacity not stated on this page. Night range 15 m is the IR figure; colour night range not stated."
+}

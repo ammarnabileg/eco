@@ -1,0 +1,62 @@
+{
+  "handle": "8-port-25g-multi-gigabit-desktop-switch-tl-sg108s-m2",
+  "title_ar": "سويتش 2.5 جيجابت 8 منافذ مكتبي TP-Link TL-SG108S-M2",
+  "title_en": "TP-Link TL-SG108S-M2 8-Port 2.5G Multi-Gigabit Desktop Switch",
+  "subtitle_ar": "سرعة 2.5 جيجابت على كل منفذ بدون تغيير كيبلات Cat5e الموجودة",
+  "subtitle_en": "2.5 Gbps on every port without replacing your existing Cat5e cabling",
+  "description_ar": "TP-Link TL-SG108S-M2 سويتش غير مُدار بثمانية منافذ 2.5 جيجابت، أي أسرع بمرتين ونصف من السويتش الجيجابت العادي. يعمل على كيبلات Cat5e وCat6 وCat6a الموجودة فلا تحتاج إلى إعادة تمديد.\n\nيناسب البيوت والمكاتب الصغيرة في الكويت التي فيها راوتر فايبر بمنفذ 2.5G أو جهاز NAS أو كمبيوتر ألعاب أو نقطة وصول WiFi 6 بمنفذ 2.5G. كل منفذ يدعم 100 ميجابت و1 و2.5 جيجابت تلقائياً، فتبقى الأجهزة القديمة متوافقة.\n\nسعة التبديل 40 جيجابت، مع 802.1p/DSCP QoS لأولوية الترافيك وIGMP Snooping لتحسين بث IPTV والفيديو المتعدد. الهيكل معدني وبدون مروحة فيعمل بصمت، ويوضع على المكتب أو يثبت على الجدار. أبعاده 158 × 101 × 25.4 مم وأقصى استهلاك 8.87 واط.\n\nيعمل بمحول 12 فولت مرفق، ولا يوفر PoE.\n\nفي العلبة: السويتش ومحول الكهرباء ودليل التركيب وأرجل مطاطية.",
+  "description_en": "The TP-Link TL-SG108S-M2 is an unmanaged switch with eight 2.5 Gbps ports, 2.5 times faster than a standard Gigabit switch. It runs over existing Cat5e, Cat6 and Cat6a cable, so there is no need to rewire.\n\nIt suits homes and small offices with a 2.5G fibre router port, a NAS, a gaming PC or a WiFi 6 access point with a 2.5G uplink. Each port auto-negotiates 100 Mbps, 1 or 2.5 Gbps, keeping older devices compatible.\n\n40 Gbps switching capacity, 802.1p/DSCP QoS and IGMP snooping for IPTV and multicast video are built in. The metal case is fanless and silent, sits on a desk or mounts on a wall, measures 158 × 101 × 25.4 mm and draws at most 8.87 W.\n\nIt runs from the included 12 V adapter and has no PoE.",
+  "highlights_ar": [
+    "8 منافذ بسرعة 2.5 جيجابت",
+    "يعمل على كيبلات Cat5e الحالية",
+    "سعة تبديل 40 جيجابت",
+    "QoS وIGMP Snooping",
+    "هيكل معدني بدون مروحة، مكتبي أو جداري"
+  ],
+  "highlights_en": [
+    "8 × 2.5 Gbps ports",
+    "Works over existing Cat5e",
+    "40 Gbps switching capacity",
+    "QoS and IGMP snooping",
+    "Fanless metal case, desk or wall"
+  ],
+  "specs": {
+    "ports_total": 8,
+    "port_speed": "2_5g",
+    "poe_ports": 0,
+    "sfp_ports": 0,
+    "management": "unmanaged",
+    "form_factor": "desktop",
+    "housing": "metal"
+  },
+  "faq": [
+    {
+      "question_ar": "هل أحتاج كيبلات جديدة لسرعة 2.5 جيجابت؟",
+      "answer_ar": "لا، TP-Link تذكر أنه يعمل على كيبلات Cat5e وCat6 وCat6a.",
+      "question_en": "Do I need new cables for 2.5 Gbps?",
+      "answer_en": "No. TP-Link states it works over Cat5e, Cat6 and Cat6a."
+    },
+    {
+      "question_ar": "هل يفيدني مع خط الفايبر؟",
+      "answer_ar": "نعم إذا كان الراوتر أو الأجهزة فيها منافذ 2.5G، وإلا تعمل المنافذ بسرعة 1 جيجابت.",
+      "question_en": "Will it help with my fibre line?",
+      "answer_en": "Yes if your router or devices have 2.5G ports; otherwise ports run at 1 Gbps."
+    },
+    {
+      "question_ar": "هل فيه مروحة؟",
+      "answer_ar": "لا، تصميمه بدون مروحة ويعمل بصمت.",
+      "question_en": "Does it have a fan?",
+      "answer_en": "No, it is fanless and silent."
+    }
+  ],
+  "seo_title_ar": "سويتش 2.5 جيجابت 8 منافذ TP-Link TL-SG108S-M2",
+  "seo_title_en": "TP-Link TL-SG108S-M2 8-Port 2.5G Desktop Switch",
+  "seo_description_ar": "سويتش TP-Link TL-SG108S-M2 بثمانية منافذ 2.5 جيجابت، يعمل على كيبلات Cat5e، سعة 40 جيجابت، QoS وIGMP، هيكل معدني صامت بدون مروحة.",
+  "seo_description_en": "TP-Link TL-SG108S-M2 8-port 2.5G multi-gigabit switch: works over Cat5e, 40 Gbps capacity, QoS and IGMP snooping, silent fanless metal case.",
+  "mpn": "TL-SG108S-M2",
+  "source_url": "https://www.tp-link.com/en/business-networking/unmanaged-switch/tl-sg108s-m2/",
+  "sources": [
+    "https://www.tp-link.com/en/business-networking/unmanaged-switch/tl-sg108s-m2/"
+  ],
+  "notes": "No /ae/ page found; specs from the official TP-Link /en/ page. Store MPN written as \"TL-SG108S M2\"; official model is TL-SG108S-M2."
+}

@@ -1,0 +1,93 @@
+{
+  "handle": "solar-powered-pantilt-4g-lte-security-camera-kit-tapo-c615g-kit",
+  "title_ar": "كاميرا مراقبة 4G بشريحة ودوران 360° بالطاقة الشمسية 2K Tapo C615G KIT",
+  "title_en": "Tapo C615G KIT 2K Solar Pan/Tilt 4G LTE SIM Security Camera Kit",
+  "subtitle_ar": "تعمل بشريحة 4G بدون واي فاي وبدون كهرباء، مثالية للمزارع والجواخير والمواقع البعيدة",
+  "subtitle_en": "Runs on a 4G SIM with no Wi-Fi or mains power, ideal for farms and remote sites",
+  "description_ar": "Tapo C615G KIT من TP-Link كاميرا خارجية تتصل بالإنترنت عبر شريحة 4G LTE بدلاً من الواي فاي، وتأتي مع لوح شمسي Tapo A201. بهذا تصلح للأماكن التي لا يوجد فيها راوتر ولا كهرباء مثل المزارع في الوفرة والعبدلي، والجواخير، والشاليهات، ومواقع البناء.\n\nتدعم نطاقات LTE-FDD B1/3/5/7/8/20/28 وLTE-TDD B38/40/41، ومنها النطاقان 3 و20 المستخدمان في شبكات 4G في الكويت، فتحتاج فقط إلى شريحة بيانات من زين أو stc أو أوريدو. استهلاك البيانات يعتمد على عدد التسجيلات والمشاهدة المباشرة.\n\nتصور بدقة 2K 3MP مع حساس Starlight، وتدور أفقياً بتغطية 360° وعمودياً حتى 90° مع تتبع آلي للأشخاص والحيوانات الأليفة والسيارات، والكشف الذكي مجاني. ليلاً تعطي كشافتان صورة ملونة، مع سرينة 93.3 ديسيبل وصوت باتجاهين.\n\nالبطارية المدمجة 6700 mAh تقدّر TP-Link أنها تدوم حتى 120 يوماً، ويكفي نحو 45 دقيقة من الشمس المباشرة يومياً حسب اختباراتها. التخزين على microSD حتى 512GB أو Tapo Care، والكاميرا واللوح بمعيار IP65.",
+  "description_en": "Tapo C615G KIT is a TP-Link outdoor camera that connects through a 4G LTE SIM instead of Wi-Fi and comes with a Tapo A201 solar panel. That makes it suited to places with no router and no power, such as farms, livestock pens, chalets and building sites.\n\nIt supports LTE-FDD B1/3/5/7/8/20/28 and LTE-TDD B38/40/41, which include bands 3 and 20 used by Kuwait's 4G networks, so you only need a data SIM. Data use depends on how much it records and how often you watch live.\n\nIt records 2K 3MP with a starlight sensor and pans with 360° coverage and tilts up to 90°, with free auto-tracking of people, pets and vehicles. Two spotlights give colour night images, plus a 93.3 dB siren and two-way audio.\n\nThe built-in 6700 mAh battery is rated for up to 120 days, and TP-Link says about 45 minutes of direct sun a day keeps it running. Storage is microSD up to 512 GB or Tapo Care, and both camera and panel are IP65.",
+  "highlights_ar": [
+    "اتصال عبر شريحة 4G LTE ويدعم النطاقين 3 و20 في الكويت",
+    "لوح شمسي Tapo A201 مع بطارية 6700 mAh",
+    "دقة 2K 3MP بحساس Starlight",
+    "دوران 360° أفقياً مع تتبع آلي",
+    "كشف مجاني للأشخاص والحيوانات والسيارات",
+    "رؤية ليلية ملونة ومقاومة IP65"
+  ],
+  "highlights_en": [
+    "4G LTE SIM connection, includes LTE bands 3 and 20 used in Kuwait",
+    "Tapo A201 solar panel and 6700 mAh battery",
+    "2K 3MP starlight sensor",
+    "360° pan coverage with auto-tracking",
+    "Free person, pet and vehicle detection",
+    "Colour night vision, IP65"
+  ],
+  "specs": {
+    "resolution_mp": 3,
+    "video_resolution": "2304 × 1296",
+    "pan_tilt": true,
+    "dual_lens": false,
+    "placement": "outdoor",
+    "power_source": [
+      "battery",
+      "solar"
+    ],
+    "connectivity": [
+      "4g"
+    ],
+    "night_vision": [
+      "ir",
+      "color"
+    ],
+    "smart_detection": [
+      "person",
+      "vehicle",
+      "pet"
+    ],
+    "two_way_audio": true,
+    "siren": true,
+    "storage_options": [
+      "microsd",
+      "cloud"
+    ],
+    "max_microsd_gb": 512,
+    "protection": "IP65",
+    "battery": "6700 mAh"
+  },
+  "faq": [
+    {
+      "question_ar": "هل تعمل مع شرائح الكويت؟",
+      "answer_ar": "تدعم نطاقات LTE منها النطاق 3 والنطاق 20 المستخدمان في شبكات 4G بالكويت، فتعمل مع شريحة بيانات 4G من زين أو stc أو أوريدو.",
+      "question_en": "Does it work with Kuwaiti SIMs?",
+      "answer_en": "Its LTE bands include band 3 and band 20 used by Kuwait's 4G networks, so a 4G data SIM from Zain, stc or Ooredoo should work."
+    },
+    {
+      "question_ar": "هل تحتاج واي فاي؟",
+      "answer_ar": "لا، الاتصال بالكامل عبر شريحة 4G، والصفحة الرسمية لا تذكر واي فاي لهذه الكاميرا.",
+      "question_en": "Does it need Wi-Fi?",
+      "answer_en": "No. It connects entirely over 4G; the official page lists no Wi-Fi for this model."
+    },
+    {
+      "question_ar": "كم تدوم البطارية بدون شمس؟",
+      "answer_ar": "حتى 120 يوماً بشحنة واحدة حسب اختبارات TP-Link، وتقل مع كثرة التسجيل والمشاهدة.",
+      "question_en": "How long without sun?",
+      "answer_en": "Up to 120 days per charge in TP-Link testing; more recording and live viewing shortens it."
+    },
+    {
+      "question_ar": "هل كارت الذاكرة مرفق؟",
+      "answer_ar": "لا، تدعم microSD حتى 512GB ويُشترى منفصلاً.",
+      "question_en": "Is a memory card included?",
+      "answer_en": "No. It takes microSD up to 512 GB, sold separately."
+    }
+  ],
+  "seo_title_ar": "كاميرا Tapo C615G KIT شريحة 4G شمسية 2K دوران 360°",
+  "seo_title_en": "Tapo C615G KIT 4G LTE Solar Pan/Tilt Camera",
+  "seo_description_ar": "Tapo C615G KIT كاميرا بشريحة 4G مع لوح شمسي، دقة 2K ودوران 360° وتتبع ذكي، تدعم نطاقات 4G في الكويت وبطارية 6700 mAh وIP65.",
+  "seo_description_en": "Tapo C615G KIT: 4G LTE SIM camera with solar panel, 2K, 360° pan and tracking, Kuwait LTE bands 3 and 20, 6700 mAh battery and IP65 build.",
+  "mpn": "Tapo C615G KIT",
+  "source_url": "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c615g-kit/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c615g-kit/"
+  ],
+  "notes": "Night vision range not stated on the official page; night_range_m omitted. 120-day battery is TP-Link lab figure. SIM size and data usage not stated. Kuwait carrier mention inferred from official LTE band list (B3, B20)."
+}

@@ -1,0 +1,84 @@
+{
+  "handle": "vigi-4mp-outdoor-full-color-wi-fi-pan-tilt-network-camera",
+  "title_ar": "كاميرا مراقبة دوارة خارجية واي فاي 4 ميجا رؤية ليلية ملونة VIGI C540-W",
+  "title_en": "VIGI C540-W 4MP Outdoor Full-Color Wi-Fi Pan/Tilt Network Camera",
+  "subtitle_ar": "تتصل بالواي فاي أو بكيبل الشبكة، دوران 350° ورؤية ليلية ملونة 30 متراً",
+  "subtitle_en": "Wi-Fi or wired, 350° pan and colour night vision up to 30 m",
+  "description_ar": "VIGI C540-W هي النسخة اللاسلكية من كاميرا VIGI C540: كاميرا خارجية دوارة بدقة 4 ميجابكسل (2560 × 1440) تتصل بالراوتر عبر واي فاي 2.4 جيجاهرتز بهوائيين خارجيين، أو بكيبل شبكة عادي عند الحاجة. مناسبة عندما يصعب تمديد كيبل إلى السور أو السطح في البيت أو الشاليه.\n\nتنبيه مهم: هذه النسخة لا تعمل بـ PoE، وتحتاج إلى نقطة كهرباء قريبة؛ محول 12 فولت موجود في العلبة.\n\nتدور أفقياً حتى 350 درجة وعمودياً حتى 120 درجة، مع 300 نقطة محفوظة و8 مسارات دورية. عدستها 4 مم بفتحة F1.6 وزاوية أفقية 79 درجة، ومعها لمبتا ضوء أبيض ولمبتا أشعة تحت الحمراء بمدى 30 متراً للحصول على صورة ملونة ليلاً.\n\nتكشف الحركة والتسلل وعبور الخط وتغطية الكاميرا والأشخاص، وتطلق صوت تحذير وضوءاً وامضاً، مع ميكروفون وسماعة للمحادثة. تسجل على microSD حتى 256 جيجابايت أو NVR من VIGI، وتدار من تطبيق VIGI. مصنفة IP66.",
+  "description_en": "The VIGI C540-W is the wireless version of the VIGI C540: a 4 MP (2560 × 1440) outdoor pan/tilt camera that joins your router over 2.4 GHz Wi-Fi with two external antennas, or over an Ethernet cable if you prefer. It helps where running cable to a wall or roof is hard.\n\nNote: this version is not PoE powered. It needs a nearby socket; a 12 V adapter is included in the box.\n\nIt pans up to 350° and tilts up to 120°, with 300 presets and 8 patrol routes. The 4 mm F1.6 lens gives a 79° horizontal view, and two white plus two IR LEDs reach 30 m for colour at night.\n\nIt detects motion, intrusion, line crossing, tampering and people, can sound a warning and flash its light, and has a mic and speaker for two-way talk. Record to microSD up to 256 GB or a VIGI NVR and manage it in the VIGI app. IP66 rated.",
+  "highlights_ar": [
+    "اتصال واي فاي 2.4 جيجاهرتز أو كيبل شبكة",
+    "دوران أفقي 350° وعمودي 120°",
+    "عدسة 4 مم بزاوية 79° ورؤية ليلية ملونة 30 متراً",
+    "كشف الأشخاص والتسلل مع ردع بالصوت والضوء",
+    "صوت في الاتجاهين وmicroSD حتى 256 جيجابايت",
+    "محول 12 فولت في العلبة، بدون PoE، IP66"
+  ],
+  "highlights_en": [
+    "2.4 GHz Wi-Fi or Ethernet",
+    "Pan 350°, tilt 120°",
+    "4 mm lens, 79° view, colour night vision to 30 m",
+    "People/intrusion detection with sound and light alarm",
+    "Two-way audio, microSD up to 256 GB",
+    "12 V adapter included, no PoE, IP66"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "form_factor": "ptz",
+    "lens_type": "fixed",
+    "focal_length": "4 mm",
+    "field_of_view": "79°",
+    "night_technologies": [
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "perimeter"
+    ],
+    "audio": "two_way",
+    "active_deterrence": true,
+    "power": [
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 256 GB",
+    "protection": "IP66",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل تعمل بكيبل PoE؟",
+      "answer_ar": "لا، هذه النسخة تعمل بمحول 12 فولت فقط وهو موجود في العلبة. البيانات عبر الواي فاي أو كيبل الشبكة.",
+      "question_en": "Does it support PoE?",
+      "answer_en": "No. It runs on the included 12 V adapter only; data goes over Wi-Fi or Ethernet."
+    },
+    {
+      "question_ar": "هل تدعم واي فاي 5 جيجاهرتز؟",
+      "answer_ar": "لا، تدعم 2.4 جيجاهرتز فقط بمعيار 802.11b/g/n.",
+      "question_en": "Does it support 5 GHz Wi-Fi?",
+      "answer_en": "No, 2.4 GHz only (802.11b/g/n)."
+    },
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "حتى 30 متراً بالضوء الأبيض أو الأشعة تحت الحمراء.",
+      "question_en": "What is the night range?",
+      "answer_en": "Up to 30 m with white light or IR."
+    },
+    {
+      "question_ar": "أين تسجل الفيديو؟",
+      "answer_ar": "على بطاقة microSD حتى 256 جيجابايت داخل الكاميرا، أو على NVR من VIGI.",
+      "question_en": "Where does it record?",
+      "answer_en": "To a microSD card up to 256 GB, or to a VIGI NVR."
+    }
+  ],
+  "seo_title_ar": "كاميرا واي فاي دوارة 4 ميجا VIGI C540-W",
+  "seo_title_en": "VIGI C540-W 4MP Wi-Fi Outdoor Pan/Tilt Camera",
+  "seo_description_ar": "كاميرا VIGI C540-W خارجية دوارة واي فاي 4 ميجا، دوران 350°، رؤية ليلية ملونة 30 م، صوت في الاتجاهين، microSD وIP66.",
+  "seo_description_en": "VIGI C540-W 4MP Wi-Fi outdoor pan/tilt camera: 350° pan, 30 m colour night vision, two-way audio, microSD up to 256 GB, IP66 rated.",
+  "mpn": "VIGI C540-W",
+  "source_url": "https://www.vigi.com/ae/business-networking/vigi-network-camera/vigi-c540-w/",
+  "sources": [
+    "https://www.vigi.com/ae/business-networking/vigi-network-camera/vigi-c540-w/"
+  ],
+  "notes": "Specs from the official VIGI UAE product page. Power is 12 V DC only (no PoE line in the sheet; adapter in package). Lens fixed 4 mm, HFOV 79°. Marketing text mentions auto tracking, but the spec table smart events are area intrusion, line crossing and people detection, so auto_tracking and human_vehicle left out. night_technologies \"ir\" only (IR + white LEDs). WDR is DWDR, no dB."
+}

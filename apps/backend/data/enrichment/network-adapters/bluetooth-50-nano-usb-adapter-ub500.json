@@ -1,0 +1,64 @@
+{
+  "handle": "bluetooth-50-nano-usb-adapter-ub500",
+  "title_ar": "محول بلوتوث 5.0 نانو USB من TP-Link UB500",
+  "title_en": "TP-Link UB500 Bluetooth 5.0 Nano USB Adapter",
+  "subtitle_ar": "يضيف البلوتوث لأي كمبيوتر أو لابتوب بقطعة صغيرة تبقى في منفذ USB",
+  "subtitle_en": "Adds Bluetooth 5.0 to any Windows PC with a tiny plug-and-leave adapter",
+  "description_ar": "UB500 من TP-Link محول بلوتوث صغير جداً بحجم نانو، يُركّب في منفذ USB فيجعل الكمبيوتر المكتبي أو اللابتوب الذي لا يحتوي على بلوتوث قادراً على الاتصال بالسماعات اللاسلكية ولوحات المفاتيح والماوس ويد التحكم والجوال.\n\nيعتمد على البلوتوث 5.0، وهو متوافق مع الإصدارات الأقدم 4.0 و3.0 و2.1 و2.0 و1.1. تقول TP-Link إن هذا الجيل أسرع بمرتين ومداه أوسع بأربع مرات مقارنة بالبلوتوث 4.0 حسب مواصفة البلوتوث، وأن المحول يتصل بما يصل إلى 7 أجهزة في وقت واحد، مع ملاحظة أن هذه الأرقام من اختبارات مخبرية.\n\nأبعاده 14.8 × 6.8 × 18.9 ملم فقط، لذلك يمكن تركه في الجهاز دائماً حتى عند حمل اللابتوب في الحقيبة. يناسب الطلاب والموظفين في البيت والمكتب ومن يريد سماع الموسيقى بسماعة بلوتوث بعيداً عن الكمبيوتر.\n\nيدعم Windows 11 و10 و8.1 و7، ويحتاج Windows 7 إلى تنزيل التعريف من موقع TP-Link. لا تذكر الشركة دعماً لأنظمة macOS أو Linux.",
+  "description_en": "The TP-Link UB500 is a nano-sized USB adapter that makes a desktop or laptop without Bluetooth work with wireless headphones, keyboards, mice, game controllers and phones.\n\nIt uses Bluetooth 5.0 and is backward compatible with 4.0, 3.0, 2.1, 2.0 and 1.1. TP-Link cites the Bluetooth 5.0 specification for 2x the speed and 4x the range of Bluetooth 4.0, and says the adapter connects up to 7 devices at once; these are lab figures.\n\nAt 14.8 × 6.8 × 18.9 mm it can stay plugged in, even when the laptop goes in a bag. It suits students, home offices and anyone who wants to listen through Bluetooth headphones away from the desk.\n\nSupported systems are Windows 11, 10, 8.1 and 7; Windows 7 needs the driver from TP-Link. macOS and Linux are not listed.",
+  "highlights_ar": [
+    "بلوتوث 5.0 متوافق مع الإصدارات الأقدم حتى 1.1",
+    "تصميم نانو 14.8 × 6.8 × 18.9 ملم",
+    "حتى 7 أجهزة بلوتوث في وقت واحد",
+    "للسماعات والماوس ولوحة المفاتيح ويد التحكم",
+    "يدعم Windows 11/10/8.1/7"
+  ],
+  "highlights_en": [
+    "Bluetooth 5.0, backward compatible to 1.1",
+    "Nano design, 14.8 × 6.8 × 18.9 mm",
+    "Up to 7 Bluetooth devices at once",
+    "For headphones, mice, keyboards, controllers",
+    "Windows 11/10/8.1/7"
+  ],
+  "specs": {
+    "bluetooth": "5.0",
+    "antenna": "internal",
+    "os_support": "Windows 11/10/8.1/7"
+  },
+  "faq": [
+    {
+      "question_ar": "هل يحتاج تعريف؟",
+      "answer_ar": "على Windows 8.1 و10 و11 لا تذكر TP-Link الحاجة إلى تعريف، أما Windows 7 فيحتاج تنزيله من موقع TP-Link.",
+      "question_en": "Does it need a driver?",
+      "answer_en": "Windows 7 needs the driver from TP-Link; TP-Link does not mention one for newer Windows versions."
+    },
+    {
+      "question_ar": "هل يعمل مع Mac أو Linux؟",
+      "answer_ar": "لا، الأنظمة المذكورة رسمياً هي Windows 11 و10 و8.1 و7 فقط.",
+      "question_en": "Does it work with Mac or Linux?",
+      "answer_en": "TP-Link lists only Windows 11, 10, 8.1 and 7."
+    },
+    {
+      "question_ar": "كم جهاز أقدر أوصل؟",
+      "answer_ar": "حتى 7 أجهزة بلوتوث في وقت واحد حسب TP-Link.",
+      "question_en": "How many devices can connect?",
+      "answer_en": "Up to 7 Bluetooth devices at once, according to TP-Link."
+    },
+    {
+      "question_ar": "هل يضيف واي فاي؟",
+      "answer_ar": "لا، هو محول بلوتوث فقط.",
+      "question_en": "Does it add Wi-Fi?",
+      "answer_en": "No, it is Bluetooth only."
+    }
+  ],
+  "seo_title_ar": "محول بلوتوث 5.0 USB نانو TP-Link UB500",
+  "seo_title_en": "TP-Link UB500 Bluetooth 5.0 Nano USB Adapter",
+  "seo_description_ar": "محول بلوتوث 5.0 صغير من TP-Link يضيف البلوتوث للكمبيوتر واللابتوب، يتصل حتى 7 أجهزة، تصميم نانو، يدعم Windows 11 و10 و8.1 و7.",
+  "seo_description_en": "TP-Link UB500 nano USB adapter adds Bluetooth 5.0 to Windows PCs and laptops, connects up to 7 devices, backward compatible, Windows 11/10/8.1/7.",
+  "mpn": "UB500",
+  "source_url": "https://www.tp-link.com/ae/home-networking/adapter/ub500/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/adapter/ub500/"
+  ],
+  "notes": "Specs from the TP-Link /ae/ product page. The page does not state the USB version, so \"interface\" is left out. Antenna set to internal (nano design). Speed/range/7-device figures are TP-Link lab claims."
+}

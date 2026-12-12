@@ -1,0 +1,59 @@
+{
+  "handle": "httpswwwtp-linkcomaehome-networkingcomputer-accessoryue300",
+  "title_ar": "محول USB 3.0 إلى منفذ شبكة جيجابت من TP-Link UE300",
+  "title_en": "TP-Link UE300 USB 3.0 to Gigabit Ethernet Network Adapter",
+  "subtitle_ar": "اتصال إنترنت سلكي بسرعة حتى 1000 ميجابت للابتوب بدون منفذ شبكة",
+  "subtitle_en": "Wired Gigabit internet for laptops that have no Ethernet port",
+  "description_ar": "UE300 من TP-Link محول صغير يحوّل منفذ USB 3.0 في اللابتوب أو الكمبيوتر إلى منفذ شبكة RJ45 بسرعة جيجابت (10/100/1000 ميجابت). مفيد لأجهزة Ultrabook وMacBook Air وغيرها من الأجهزة الرفيعة التي لا تحتوي على منفذ كيبل شبكة.\n\nالاتصال السلكي أثبت من الواي فاي في الاجتماعات المرئية والألعاب وتنزيل الملفات الكبيرة، خاصة عندما يكون الراوتر أو مقوي الشبكة في غرفة أخرى، أو في المكاتب التي توفر كيبل شبكة على كل مكتب.\n\nيعتمد على شريحة Realtek RTL8153، والكيبل قابل للطي ليسهل حمله في الجيب أو الحقيبة، وأبعاده 71 × 26 × 16.2 ملم. وهو متوافق أيضاً مع منافذ USB 2.0 و1.1 لكن بسرعة أقل.\n\nيعمل بالتوصيل والتشغيل دون تعريف على Windows 11/10/8.1/8 وmacOS 10.9 وما بعده وChrome OS وLinux. أنظمة macOS من 10.6 إلى 10.8 تحتاج تعريفاً من موقع TP-Link. ما تحتاجه معه هو كيبل شبكة يصل إلى الراوتر أو السويتش.",
+  "description_en": "The TP-Link UE300 turns a USB 3.0 port into a 10/100/1000 Mbps RJ45 Ethernet port. It is handy for ultrabooks, MacBook Air and other thin laptops with no network socket.\n\nA wired link is steadier than Wi-Fi for video calls, gaming and large downloads, especially when the router is in another room or the office has a cable at every desk.\n\nIt uses a Realtek RTL8153 chipset and has a foldable cable for carrying; it measures 71 × 26 × 16.2 mm. It also works on USB 2.0 and 1.1 ports at lower speed.\n\nIt is plug and play on Windows 11/10/8.1/8, macOS 10.9 and later, Chrome OS and Linux. macOS 10.6 to 10.8 needs the TP-Link driver. You just need a network cable to your router or switch.",
+  "highlights_ar": [
+    "منفذ شبكة جيجابت RJ45 10/100/1000 ميجابت",
+    "يتصل بمنفذ USB 3.0 ومتوافق مع USB 2.0",
+    "شريحة Realtek RTL8153",
+    "كيبل قابل للطي وحجم صغير",
+    "توصيل وتشغيل على Windows وmacOS وChrome OS وLinux"
+  ],
+  "highlights_en": [
+    "Gigabit RJ45 port, 10/100/1000 Mbps",
+    "USB 3.0, backward compatible with USB 2.0",
+    "Realtek RTL8153 chipset",
+    "Foldable, compact design",
+    "Plug and play on Windows, macOS, Chrome OS, Linux"
+  ],
+  "specs": {
+    "interface": "usb3",
+    "max_speed_mbps": 1000,
+    "ethernet_speed": "1g",
+    "os_support": "Windows 11/10/8.1/8/7/Vista/XP, macOS, Chrome OS, Linux"
+  },
+  "faq": [
+    {
+      "question_ar": "هل يعمل مع MacBook؟",
+      "answer_ar": "نعم، يعمل دون تعريف على macOS 10.9 وما بعده إذا كان في الجهاز منفذ USB-A. لأجهزة Mac بمنافذ USB-C فقط اختر الموديل UE300C.",
+      "question_en": "Does it work with a MacBook?",
+      "answer_en": "Yes, driver-free on macOS 10.9 and later if the Mac has a USB-A port. For USB-C-only Macs choose the UE300C."
+    },
+    {
+      "question_ar": "هل يحتاج تعريف؟",
+      "answer_ar": "لا على Windows 11/10/8.1/8 وmacOS 10.9+ وChrome OS وLinux. macOS 10.6–10.8 يحتاج تعريفاً.",
+      "question_en": "Does it need a driver?",
+      "answer_en": "Not on Windows 11/10/8.1/8, macOS 10.9+, Chrome OS or Linux. macOS 10.6–10.8 needs one."
+    },
+    {
+      "question_ar": "هل أحصل على 1000 ميجابت على USB 2.0؟",
+      "answer_ar": "لا، السرعة الكاملة تحتاج منفذ USB 3.0.",
+      "question_en": "Will I get 1000 Mbps on USB 2.0?",
+      "answer_en": "No, full speed needs a USB 3.0 port."
+    }
+  ],
+  "seo_title_ar": "محول USB 3.0 إلى شبكة جيجابت TP-Link UE300",
+  "seo_title_en": "TP-Link UE300 USB 3.0 to Gigabit Ethernet Adapter",
+  "seo_description_ar": "محول TP-Link UE300 يضيف منفذ شبكة جيجابت RJ45 للابتوب عبر USB 3.0، شريحة RTL8153، كيبل قابل للطي، توصيل وتشغيل على Windows وmacOS.",
+  "seo_description_en": "TP-Link UE300 adds a Gigabit RJ45 port to laptops over USB 3.0: RTL8153 chipset, foldable cable, plug and play on Windows, macOS, Chrome OS and Linux.",
+  "mpn": "UE300",
+  "source_url": "https://www.tp-link.com/ae/home-networking/computer-accessory/ue300/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/computer-accessory/ue300/"
+  ],
+  "notes": "Specs from the TP-Link /ae/ page (hardware V3 shown). The page is inconsistent on OS: the overview says driver-free on Windows 11/10/8.1/8 and macOS 10.9+, the spec table lists Windows 11...XP and Mac OS 10.6-10.14. The store handle is a malformed URL slug; mpn is UE300."
+}

@@ -1,0 +1,64 @@
+{
+  "handle": "quick-heal-antivirus-1-user",
+  "title_ar": "برنامج مكافحة الفيروسات Quick Heal AntiVirus Pro لمستخدم واحد",
+  "title_en": "Quick Heal AntiVirus Pro, 1 User",
+  "subtitle_ar": "حماية لكمبيوتر Windows من الفيروسات وبرامج الفدية والتصيد مع تقنية GoDeep.AI",
+  "subtitle_en": "Windows PC protection against viruses, ransomware and phishing, powered by GoDeep.AI",
+  "description_ar": "Quick Heal AntiVirus Pro برنامج حماية لأجهزة الكمبيوتر بنظام Windows من شركة Quick Heal الهندية، وهذا الترخيص لمستخدم واحد. يناسب كمبيوتر البيت أو لابتوب الطالب أو جهاز المكتب الذي يحتاج حماية أساسية خفيفة.\n\nيعتمد على تقنية GoDeep.AI التي تحاول كشف التهديدات الجديدة قبل وقوعها، مع حماية فورية من الفيروسات والبرامج الضارة وبرامج التجسس، وحماية متقدمة من برامج الفدية تمنع تشفير ملفاتك. ويحجب المواقع المشبوهة أثناء التصفح، ويفلتر رسائل التصيد والبريد الضار.\n\nيتيح الفحص الذكي فحص النظام كاملًا أو مجلدات محددة أو أقراص USB والشبكة والذاكرة، إضافة إلى فحص وقت الإقلاع. ويضم مساعدًا ذكيًا باسم SIA يشرح التنبيهات بلغة بسيطة، ومؤشر \"Security & Privacy Score\" لقياس مستوى الحماية.\n\nتذكر Quick Heal أن البرنامج خفيف على النظام ويعمل في الخلفية دون إبطاء الألعاب. يحتاج اتصالًا بالإنترنت للتحديثات.",
+  "description_en": "Quick Heal AntiVirus Pro is antivirus software for Windows PCs from Quick Heal, an Indian security company. This licence is for one user, suiting a home PC, a student laptop or an office computer that needs light, core protection.\n\nIt uses GoDeep.AI to anticipate new threats, with real-time protection against viruses, malware and spyware, and advanced anti-ransomware that stops files being encrypted. Browsing protection blocks suspicious sites, and email protection filters phishing and malicious mail.\n\nSmart Scan can check the whole system, custom folders, USB and network drives, memory, and run boot-time scans. A built-in assistant called SIA explains alerts in plain language, and a Security & Privacy Score shows your protection level.\n\nQuick Heal says it is light on the system and runs quietly in the background, even while gaming. An internet connection is needed for updates.",
+  "highlights_ar": [
+    "ترخيص لمستخدم واحد لنظام Windows",
+    "تقنية GoDeep.AI لكشف التهديدات",
+    "حماية متقدمة من برامج الفدية",
+    "حماية التصفح والبريد من التصيد",
+    "فحص ذكي يشمل USB ووقت الإقلاع",
+    "مساعد SIA لشرح التنبيهات"
+  ],
+  "highlights_en": [
+    "1-user licence for Windows",
+    "GoDeep.AI threat detection",
+    "Advanced anti-ransomware",
+    "Browsing and email phishing protection",
+    "Smart Scan including USB and boot time",
+    "SIA assistant explains alerts"
+  ],
+  "specs": {
+    "devices": 1,
+    "platforms": [
+      "windows"
+    ],
+    "features": [
+      "antivirus"
+    ]
+  },
+  "faq": [
+    {
+      "question_ar": "هل يعمل على Mac أو الجوال؟",
+      "answer_ar": "AntiVirus Pro مخصص لأجهزة Windows. لدى Quick Heal منتجات منفصلة لـMac وAndroid.",
+      "question_en": "Does it work on Mac or phones?",
+      "answer_en": "AntiVirus Pro is for Windows PCs. Quick Heal sells separate products for Mac and Android."
+    },
+    {
+      "question_ar": "هل يفحص أقراص USB؟",
+      "answer_ar": "نعم، الفحص الذكي يشمل أقراص USB ومحركات الشبكة والذاكرة، إضافة إلى فحص وقت الإقلاع.",
+      "question_en": "Does it scan USB drives?",
+      "answer_en": "Yes. Smart Scan covers USB and network drives and memory, and can run a boot-time scan."
+    },
+    {
+      "question_ar": "هل يحمي من برامج الفدية؟",
+      "answer_ar": "نعم، يتضمن حماية متقدمة من برامج الفدية تكشفها وتمنعها قبل تشفير البيانات.",
+      "question_en": "Does it stop ransomware?",
+      "answer_en": "Yes, it includes advanced anti-ransomware that detects and blocks it before data is encrypted."
+    }
+  ],
+  "seo_title_ar": "Quick Heal AntiVirus Pro لمستخدم واحد",
+  "seo_title_en": "Quick Heal AntiVirus Pro 1 User for Windows",
+  "seo_description_ar": "Quick Heal AntiVirus Pro لمستخدم واحد: حماية Windows من الفيروسات وبرامج الفدية والتصيد مع GoDeep.AI وفحص ذكي ومساعد SIA.",
+  "seo_description_en": "Quick Heal AntiVirus Pro for 1 user: Windows protection against viruses, ransomware and phishing with GoDeep.AI, Smart Scan and the SIA assistant.",
+  "mpn": "Quick Heal AntiVirus Pro",
+  "source_url": "https://us.quickheal.com/home-users/quick-heal-antivirus-pro",
+  "sources": [
+    "https://us.quickheal.com/home-users/quick-heal-antivirus-pro"
+  ],
+  "notes": "Store title \"QUICK HEAL Antivirus 1 User\" assumed to be Quick Heal AntiVirus Pro (the only Quick Heal \"AntiVirus\" product for Windows PCs on the official site) - confirm the box edition/version. Official page is the US site (us.quickheal.com); no Middle East site found. Dark Web Monitoring on the page is described with India-specific identifiers (Aadhaar, PAN) and is not mentioned in the copy. The comparison table placement of firewall/parenting/banking was not fully unambiguous; firewall is not claimed. duration omitted (store variant not stated, official site sells 1 year)."
+}

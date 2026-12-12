@@ -1,0 +1,62 @@
+{
+  "handle": "smart-button-tapo-s200b",
+  "title_ar": "زر ذكي لاسلكي بضغطة ودوران من Tapo S200B",
+  "title_en": "Tapo S200B Smart Button",
+  "subtitle_ar": "تحكم بإضاءة وأجهزة Tapo بضغطة أو دوران، أو استخدمه زر طوارئ للعائلة",
+  "subtitle_en": "Control Tapo lights and devices with a tap or twist, or use it as a family alert button",
+  "description_ar": "Tapo S200B زر ذكي صغير يعمل بالبطارية، يمنحك تحكمًا سريعًا في أجهزة Tapo دون فتح التطبيق أو استخدام الأوامر الصوتية. ضعه بجانب السرير لإطفاء كل الإضاءات قبل النوم، أو عند باب البيت لتشغيل مشهد الوصول.\n\nيدعم الزر ثلاثة أوامر: ضغطة واحدة، وضغطتان، ودوران، ويمكن ربط كل أمر بإجراء ذكي مختلف في تطبيق Tapo يشمل عدة لمبات ومقابس وأجهزة. ويمكنك توزيع أكثر من زر في البيت للتحكم في نفس الأجهزة من أماكن مختلفة. ومن الاستخدامات المفيدة جعله زر استغاثة لكبار السن أو أفراد العائلة، بحيث يطلق تنبيهًا عند الحاجة. وإذا ربطته مع هب Tapo يمكنه أن يعمل كزر جرس باب.\n\nيتصل الزر بتردد 868/922 ميغاهرتز عبر هب Tapo (يباع منفصلًا)، ويعمل ببطارية CR2032 تدوم أكثر من سنة. قطره 43.5 مم وسمكه 16.9 مم، ومرفق معه لاصق مزدوج وشريط مانع للانزلاق لتثبيته على الجدار أو الطاولة.",
+  "description_en": "The Tapo S200B is a small battery-powered button for quick control of Tapo devices without opening the app or speaking to a voice assistant. Keep one by the bed to turn everything off at night, or by the front door to run an arrival scene.\n\nIt supports single tap, double tap and rotation, and each can trigger a different Smart Action in the Tapo app across several lights, plugs and devices. Spread several buttons around the home to control the same devices from different rooms. It also works as a one-click alarm so elderly relatives or family members can call for help, and paired with a Tapo hub it can act as a doorbell button.\n\nIt connects over 868/922 MHz through a Tapo hub (sold separately) and runs on a CR2032 battery that lasts over a year. It is 43.5 mm across and 16.9 mm thick, with double-sided and anti-slip tape for a wall or table.",
+  "highlights_ar": [
+    "ضغطة وضغطتان ودوران لثلاثة إجراءات",
+    "يتحكم في عدة أجهزة Tapo معًا",
+    "زر استغاثة بضغطة واحدة لأفراد العائلة",
+    "بطارية CR2032 تدوم أكثر من سنة",
+    "صغير بقطر 43.5 مم مع لاصق للتثبيت",
+    "يتطلب هب Tapo"
+  ],
+  "highlights_en": [
+    "Tap, double tap and twist for three actions",
+    "Controls several Tapo devices at once",
+    "One-click alarm for family members",
+    "CR2032 battery lasts over a year",
+    "Compact 43.5 mm with mounting tape",
+    "Requires a Tapo hub"
+  ],
+  "specs": {
+    "device_type": "button",
+    "connectivity": "sub_ghz",
+    "requires_hub": true,
+    "battery": "CR2032"
+  },
+  "faq": [
+    {
+      "question_ar": "هل يعمل بدون هب؟",
+      "answer_ar": "لا، المواصفات الرسمية تشترط هب Tapo.",
+      "question_en": "Does it work without a hub?",
+      "answer_en": "No, the official specs require a Tapo hub."
+    },
+    {
+      "question_ar": "هل أقدر أستخدمه جرس باب؟",
+      "answer_ar": "نعم، عند ربطه مع هب Tapo H100 الذي يحتوي على نغمات جرس.",
+      "question_en": "Can I use it as a doorbell?",
+      "answer_en": "Yes, when paired with the Tapo H100 hub, which has built-in chimes."
+    },
+    {
+      "question_ar": "كم تدوم البطارية؟",
+      "answer_ar": "أكثر من سنة حسب TP-Link، وتستخدم بطارية CR2032.",
+      "question_en": "How long does the battery last?",
+      "answer_en": "Over a year according to TP-Link, using a CR2032 cell."
+    }
+  ],
+  "seo_title_ar": "زر ذكي Tapo S200B للتحكم بأجهزة Tapo",
+  "seo_title_en": "Tapo S200B Smart Button for Tapo Devices",
+  "seo_description_ar": "زر ذكي Tapo S200B بضغطة وضغطتين ودوران للتحكم بإضاءة وأجهزة Tapo، زر استغاثة للعائلة، بطارية CR2032 ويعمل عبر هب Tapo. في الكويت.",
+  "seo_description_en": "Tapo S200B smart button: tap, double tap or twist to control Tapo lights and devices, or use as a family alert. CR2032 battery, needs a Tapo hub. Kuwait.",
+  "mpn": "Tapo S200B",
+  "source_url": "https://www.tp-link.com/ae/home-networking/smart-switch/tapo-s200b/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/smart-switch/tapo-s200b/",
+    "https://www.tp-link.com/ae/home-networking/smart-hub/tapo-h100/"
+  ],
+  "notes": "Specs from tp-link.com/ae Tapo S200B page (hub required, 868/922 MHz, CR2032, dia 43.5 x 16.9 mm). Doorbell use is from the Tapo H100 page (\"Pair it with Tapo Smart Button to build your smart doorbell system\"). No third-party platforms listed, so works_with omitted."
+}

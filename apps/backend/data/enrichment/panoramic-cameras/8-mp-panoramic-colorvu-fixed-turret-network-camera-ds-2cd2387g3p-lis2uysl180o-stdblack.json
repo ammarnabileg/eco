@@ -1,0 +1,88 @@
+{
+  "handle": "8-mp-panoramic-colorvu-fixed-turret-network-camera-ds-2cd2387g3p-lis2uysl180o-stdblack",
+  "title_ar": "كاميرا مراقبة بانورامية 180° تورت 8 ميجا ColorVu 3.0 أسود Hikvision DS-2CD2387G3P-LIS2UY/SL",
+  "title_en": "Hikvision DS-2CD2387G3P-LIS2UY/SL 8 MP 180° Panoramic ColorVu Turret Camera (Black)",
+  "subtitle_ar": "مشهد 180° بكاميرا واحدة، صورة ملونة ليلاً، إنذار ضوئي وصوتي وميكروفون مزدوج",
+  "subtitle_en": "One camera for a 180° view, colour at night, strobe and audio alarm, dual-mic audio",
+  "description_ar": "كاميرا Hikvision DS-2CD2387G3P-LIS2UY/SL هي كاميرا تورت شبكية (IP) بانورامية بدقة 4256 × 1888، تجمع مشهداً أفقياً عرضه 182.6 درجة في صورة واحدة عبر عدسة ثابتة 2.8 مم بفتحة F1.0. كاميرا واحدة منها تغطي ساحة فيلا أو واجهة محل أو موقف سيارات كان يحتاج عادة إلى كاميرتين أو ثلاث، وهذه النسخة باللون الأسود.\n\nتقنية ColorVu 3.0 مع حساس 1/2.5 بوصة تحافظ على الألوان حتى 0.0005 لوكس، وعند الحاجة تعمل الإضاءة الهجينة الذكية بالضوء الأبيض أو الأشعة تحت الحمراء لمدى يصل إلى 30 متراً. تقنية WDR بقوة 130 dB تعالج الإضاءة الخلفية القوية.\n\nتميّز الإنسان والمركبة بالتعلم العميق في كشف الحركة وعبور الخط والتسلل ودخول المنطقة والخروج منها، وعند الإنذار تطلق ضوءاً وامضاً أبيض وصوت تحذير من السماعة المدمجة. فيها ميكروفون مزدوج مدمج للصوت في الاتجاهين، ومدخل ومخرج إنذار.\n\nالهيكل معدني مصنف IP67 ومقاوم للتآكل بمعيار NEMA 4X. تعمل بكيبل شبكة PoE (802.3at) أو محول 12 فولت، وتسجل على بطاقة microSD حتى 512 جيجابايت أو على NVR من Hikvision، وتُشاهد من تطبيق Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2387G3P-LIS2UY/SL is a panoramic turret network camera that stitches a 182.6° horizontal view into one 4256 × 1888 image through a fixed 2.8 mm F1.0 lens. One unit can watch a villa yard, a shop frontage or a car park that would otherwise need two or three cameras. This is the black version.\n\nColorVu 3.0 and a 1/2.5\" sensor keep colour down to 0.0005 lux, and Smart Hybrid Light switches between white light and IR with a range of up to 30 m. 130 dB WDR copes with strong backlight.\n\nDeep-learning human and vehicle classification filters motion detection, line crossing, intrusion and region entrance/exit alarms. When triggered, it can flash its white strobe and sound a warning through the built-in speaker. An arrayed dual microphone supports two-way audio, and there is one alarm input and output.\n\nThe metal housing is IP67 and NEMA 4X anti-corrosion rated. Power it by PoE (802.3at) or 12 VDC, record to microSD up to 512 GB or a Hikvision NVR, and view in Hik-Connect.",
+  "highlights_ar": [
+    "مشهد بانورامي أفقي 182.6° بدقة 4256 × 1888",
+    "ColorVu 3.0 بفتحة F1.0 وإضاءة هجينة ذكية حتى 30 متراً",
+    "تمييز الإنسان والمركبة مع حماية المحيط",
+    "ضوء وامض أبيض وإنذار صوتي لردع المتسللين",
+    "ميكروفون مزدوج وسماعة مدمجة للصوت في الاتجاهين",
+    "هيكل معدني IP67 ومقاوم للتآكل NEMA 4X"
+  ],
+  "highlights_en": [
+    "182.6° horizontal panoramic view at 4256 × 1888",
+    "ColorVu 3.0, F1.0 lens, Smart Hybrid Light up to 30 m",
+    "Human/vehicle classification with perimeter protection",
+    "White strobe and audio alarm to deter intruders",
+    "Dual-mic array and built-in speaker for two-way audio",
+    "Metal IP67 housing, NEMA 4X anti-corrosion"
+  ],
+  "specs": {
+    "form_factor": "panoramic",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "182.6°",
+    "wdr_db": 130,
+    "night_technologies": [
+      "colorvu",
+      "smart_hybrid",
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter"
+    ],
+    "audio": "two_way",
+    "active_deterrence": true,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, NEMA 4X",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "كم تغطي هذه الكاميرا؟",
+      "answer_ar": "زاوية الرؤية الأفقية 182.6 درجة، لذلك تغطي واجهة أو ساحة كاملة بكاميرا واحدة، مع مدى إضاءة ليلية حتى 30 متراً.",
+      "question_en": "How much area does it cover?",
+      "answer_en": "The horizontal field of view is 182.6°, so one camera covers a full frontage or yard, with night illumination up to 30 m."
+    },
+    {
+      "question_ar": "هل الصورة ملونة في الليل؟",
+      "answer_ar": "نعم، ColorVu 3.0 تعطي صورة ملونة حتى 0.0005 لوكس، ويمكن تشغيل الضوء الأبيض أو الأشعة تحت الحمراء أو الوضع الهجين الذكي.",
+      "question_en": "Is the picture in colour at night?",
+      "answer_en": "Yes. ColorVu 3.0 keeps colour down to 0.0005 lux, and you can choose white light, IR or Smart Hybrid Light."
+    },
+    {
+      "question_ar": "هل تتكلم وتسمع؟",
+      "answer_ar": "نعم، فيها ميكروفون مزدوج مدمج وسماعة مدمجة، فتدعم الصوت في الاتجاهين والتحذير الصوتي.",
+      "question_en": "Does it have audio?",
+      "answer_en": "Yes. It has a built-in dual microphone and speaker for two-way audio and audible warnings."
+    },
+    {
+      "question_ar": "هل تحتاج إلى محول كهرباء؟",
+      "answer_ar": "لا مع سويتش أو NVR يدعم PoE بمعيار 802.3at، وتقبل أيضاً 12 فولت DC.",
+      "question_en": "Does it need a power adapter?",
+      "answer_en": "Not with an 802.3at PoE switch or NVR. It also accepts 12 VDC."
+    }
+  ],
+  "seo_title_ar": "كاميرا بانورامية 8 ميجا Hikvision DS-2CD2387G3P-LIS2UY/SL",
+  "seo_title_en": "Hikvision DS-2CD2387G3P-LIS2UY/SL 180° ColorVu Camera",
+  "seo_description_ar": "كاميرا تورت بانورامية 180° من Hikvision بتقنية ColorVu 3.0، إضاءة هجينة 30 م، تمييز الإنسان والمركبة، إنذار ضوئي وصوتي، IP67 وتعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD2387G3P-LIS2UY/SL 180° panoramic turret: ColorVu 3.0, 30 m hybrid light, human/vehicle detection, strobe alarm, IP67, PoE.",
+  "mpn": "DS-2CD2387G3P-LIS2UY/SL",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/m000176340/DS-2CD2387G3P-LIS2UY_SLRB_Datasheet_20251209.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/m000176340/DS-2CD2387G3P-LIS2UY_SLRB_Datasheet_20251209.pdf"
+  ],
+  "notes": "Specs from the official datasheet dated 2025-12-09 (assets.hikvision.com, WebFetch + pdftotext). Store variant is the /SL(180°) BLACK model listed in the sheet. resolution_mp left out: the sheet gives 4256 × 1888 (about 8.0 MP) but no MP figure, and the store title says 8 MP. form_factor set to panoramic (it is a turret housing). Smart Supplement Light/white light+IR, range 30 m. Audio two_way: built-in dual mic (-2U) and built-in speaker. No IK rating in the sheet, so vandal_proof omitted. Face capture: No per sheet."
+}

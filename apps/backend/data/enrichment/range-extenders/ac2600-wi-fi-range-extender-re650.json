@@ -1,0 +1,68 @@
+{
+  "handle": "ac2600-wi-fi-range-extender-re650",
+  "title_ar": "مقوي واي فاي AC2600 بأربعة هوائيات وMU-MIMO من TP-Link RE650",
+  "title_en": "TP-Link RE650 AC2600 4×4 MU-MIMO Wi-Fi Range Extender",
+  "subtitle_ar": "أربعة هوائيات ومعالج ثنائي النواة ومنفذ جيجابت لتغطية تصل إلى 14,000 قدم مربع",
+  "subtitle_en": "Four antennas, dual-core CPU and gigabit port for up to 14,000 sq ft of coverage",
+  "description_ar": "TP-Link RE650 مقوي واي فاي قوي بفئة AC2600: حتى 1733 ميجابت على 5 جيجاهرتز و800 ميجابت على 2.4 جيجاهرتز في نفس الوقت. فيه أربعة هوائيات خارجية ثابتة وتقنية 4×4 MU-MIMO لخدمة عدة أجهزة في الوقت نفسه، ومعالج ثنائي النواة بتردد 880 ميجاهرتز.\n\nتقول TP-Link إنه يوسع التغطية حتى 14,000 قدم مربع (حوالي 1300 متر مربع) في ظروف الاختبار، لذلك يناسب الفلل والبيوت الكبيرة في الكويت أكثر من المقويات الصغيرة. تقنية Beamforming توجه الإشارة نحو الأجهزة لاتصال أقوى.\n\nمنفذ الجيجابت يوصل تلفزيوناً ذكياً أو كمبيوتراً أو جهاز ألعاب بالكيبل بسرعة عالية، ويمكن استخدامه في وضع نقطة الوصول. الضوء الذكي يساعد على اختيار المكان، والإعداد بزر WPS أو تطبيق Tether.\n\nفيه أزرار للتشغيل والإضاءة، ويعمل مع أي راوتر واي فاي. حجمه أكبر من المقويات العادية (163 × 86 × 40 مم)، فخطط لمكانه على الفيش.",
+  "description_en": "The TP-Link RE650 is an AC2600 extender: up to 1733 Mbps on 5 GHz and 800 Mbps on 2.4 GHz simultaneously. Four fixed external antennas, 4×4 MU-MIMO to serve several devices at once, and an 880 MHz dual-core CPU.\n\nTP-Link quotes coverage extension of up to 14,000 sq ft under test conditions, so it suits villas and large homes better than small plug-in boosters. Beamforming focuses the signal on your devices.\n\nThe gigabit Ethernet port gives a smart TV, PC or console a fast wired link, and AP mode is available. An intelligent signal light helps placement, and setup is by WPS or the Tether app.\n\nIt has power and LED buttons and works with any Wi-Fi router. It is larger than typical extenders (163 × 86 × 40 mm), so plan the socket.",
+  "highlights_ar": [
+    "AC2600: حتى 1733 + 800 ميجابت",
+    "أربعة هوائيات و4×4 MU-MIMO",
+    "تغطية حتى 14,000 قدم مربع حسب TP-Link",
+    "Beamforming ومعالج ثنائي النواة 880 ميجاهرتز",
+    "منفذ جيجابت ووضع نقطة وصول"
+  ],
+  "highlights_en": [
+    "AC2600: up to 1733 + 800 Mbps",
+    "Four antennas, 4×4 MU-MIMO",
+    "Up to 14,000 sq ft per TP-Link",
+    "Beamforming, 880 MHz dual-core CPU",
+    "Gigabit port and AP mode"
+  ],
+  "specs": {
+    "wifi_standard": "wifi5",
+    "speed_class": "AC2600",
+    "bands": "dual",
+    "max_speed_mbps": 2533,
+    "lan_ports": 1,
+    "coverage_sqm": 1300,
+    "mounting": "plug",
+    "gaming": false,
+    "poe_powered": false,
+    "usb_ports": {
+      "ar": "لا يوجد",
+      "en": "None"
+    }
+  },
+  "faq": [
+    {
+      "question_ar": "هل يعمل مع راوتر شركة الإنترنت عندي؟",
+      "answer_ar": "نعم، تذكر TP-Link أنه يعمل مع أي راوتر واي فاي أو نقطة وصول، وقد لا يتوافق مع راوترات بأنظمة معدلة أو قديمة جداً.",
+      "question_en": "Will it work with my ISP router?",
+      "answer_en": "Yes. TP-Link says it works with any Wi-Fi router or access point; routers on modified or very outdated firmware may not be compatible."
+    },
+    {
+      "question_ar": "هل يكفي لفيلا؟",
+      "answer_ar": "تذكر TP-Link تغطية ممتدة حتى 14,000 قدم مربع في ظروف الاختبار، وتختلف التغطية الفعلية حسب الجدران الخرسانية ومكان التركيب.",
+      "question_en": "Is it enough for a villa?",
+      "answer_en": "TP-Link quotes up to 14,000 sq ft under test conditions; real coverage depends on concrete walls and placement."
+    },
+    {
+      "question_ar": "هل فيه منفذ جيجابت؟",
+      "answer_ar": "نعم، منفذ جيجابت واحد.",
+      "question_en": "Does it have a gigabit port?",
+      "answer_en": "Yes, one gigabit Ethernet port."
+    }
+  ],
+  "seo_title_ar": "مقوي واي فاي AC2600 من TP-Link RE650",
+  "seo_title_en": "TP-Link RE650 AC2600 MU-MIMO Wi-Fi Range Extender",
+  "seo_description_ar": "مقوي واي فاي TP-Link RE650 فئة AC2600 بأربعة هوائيات و4×4 MU-MIMO وBeamforming، منفذ جيجابت، تغطية حتى 14,000 قدم مربع للفلل.",
+  "seo_description_en": "TP-Link RE650 AC2600 extender: 1733+800 Mbps, four antennas, 4×4 MU-MIMO, beamforming, gigabit port, up to 14,000 sq ft coverage.",
+  "mpn": "RE650",
+  "source_url": "https://www.tp-link.com/ae/home-networking/range-extender/re650/v1/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/range-extender/re650/v1/"
+  ],
+  "notes": "Specs from the TP-Link UAE RE650 V1 page (V2 also exists). max_speed_mbps = 1733 + 800. coverage_sqm 1300 converted from TP-Link's \"up to 14,000 square feet\" (14,000 sq ft ≈ 1,300 m²); lab figure. No mesh listed on the page."
+}

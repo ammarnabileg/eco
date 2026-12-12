@@ -1,0 +1,71 @@
+{
+  "handle": "smart-wi-fi-light-strip-multicolor-tapo-l920-5",
+  "title_ar": "شريط إضاءة ذكي ملون واي فاي 5 متر RGBIC من Tapo L920-5",
+  "title_en": "Tapo L920-5 Smart Wi-Fi Light Strip, Multicolour RGBIC, 5 m",
+  "subtitle_ar": "50 منطقة لونية مستقلة ووضع الموسيقى وطبقة حماية PU، يعمل بدون هب",
+  "subtitle_en": "50 independently coloured zones, music sync and PU coating, no hub needed",
+  "description_ar": "Tapo L920-5 شريط إضاءة LED ذكي بطول 5 أمتار من TP-Link بتقنية RGBIC، أي أن الشريط الواحد يعرض عدة ألوان في الوقت نفسه بدلًا من لون واحد على كامل الطول. يمكنك التحكم في 50 منطقة لونية بشكل منفصل والاختيار من أكثر من 16 مليون لون، وهو مناسب لإضاءة خلف التلفزيون، أو غرفة الألعاب، أو استوديو التصوير والبث، أو ديكور المجلس والديوانية.\n\nيتصل الشريط بشبكة الواي فاي 2.4GHz في البيت مباشرة دون هب، ويُدار من تطبيق Tapo المجاني: جدولة ومؤقت، وحفظ إعدادات مفضلة مثل وضع مشاهدة الأفلام، ووضع الغياب الذي يشغل الإضاءة ويطفئها ليبدو البيت مسكونًا. وفي وضع الموسيقى يتفاعل الشريط مع إيقاع الصوت من حوله. كما يدعم التحكم الصوتي عبر Amazon Alexa وGoogle Assistant، ويمكن ربطه بحساسات Tapo ليضيء تلقائيًا عند الحركة ليلًا.\n\nالشريط مغطى بطبقة PU تحميه وتسهّل تنظيفه، ويمكن قصّه بالطول المطلوب ولصقه بشريط 3M المرفق. الاستهلاك الأقصى 20.5 واط، والإضاءة قابلة للتعتيم من 1% إلى 100% عبر التطبيق. يحتاج فقط إلى فيش كهرباء قريب وشبكة واي فاي 2.4GHz.",
+  "description_en": "The Tapo L920-5 is a 5-metre TP-Link smart LED strip with RGBIC, meaning one strip can show several colours at once instead of a single colour along its length. You can control 50 colour zones separately and choose from over 16 million colours, which suits TV backlighting, gaming rooms, streaming setups or a diwaniya feature wall.\n\nIt joins your 2.4 GHz home Wi-Fi directly, with no hub, and runs from the free Tapo app: schedules and timers, saved presets such as a movie scene, and Away Mode to make the home look occupied. Music mode syncs the lights to the beat around it. Voice control works with Amazon Alexa and Google Assistant, and it can be paired with Tapo sensors to glow automatically at night.\n\nA PU coating protects the LEDs and makes cleaning easy. Cut the strip to length and mount it with the included 3M adhesive. Maximum power draw is 20.5 W, dimmable from 1% to 100% in the app.",
+  "highlights_ar": [
+    "تقنية RGBIC مع 50 منطقة لونية مستقلة",
+    "أكثر من 16 مليون لون ووضع تفاعل مع الموسيقى",
+    "طبقة PU لحماية حبات LED وسهولة التنظيف",
+    "واي فاي 2.4GHz مباشر بدون هب",
+    "تحكم صوتي عبر Alexa وGoogle Assistant",
+    "قابل للقص مع لاصق 3M، طول 5 متر"
+  ],
+  "highlights_en": [
+    "RGBIC with 50 independent colour zones",
+    "16 million+ colours and music sync mode",
+    "PU coating protects the LEDs and is easy to clean",
+    "Direct 2.4 GHz Wi-Fi, no hub required",
+    "Voice control with Alexa and Google Assistant",
+    "Cuttable 5 m strip with 3M adhesive"
+  ],
+  "specs": {
+    "device_type": "light_strip",
+    "works_with": [
+      "alexa",
+      "google"
+    ],
+    "connectivity": "wifi",
+    "requires_hub": false,
+    "light_color": "multicolor"
+  },
+  "faq": [
+    {
+      "question_ar": "ما الفرق بين L920-5 وL900-5؟",
+      "answer_ar": "L920-5 يعتمد تقنية RGBIC مع 50 منطقة لونية يمكن التحكم بكل منها، ومغطى بطبقة PU للحماية، ويستهلك حتى 20.5 واط مقابل 13.5 واط لـ L900-5.",
+      "question_en": "What is the difference between the L920-5 and L900-5?",
+      "answer_en": "The L920-5 uses RGBIC with 50 individually controlled colour zones and a protective PU coating, drawing up to 20.5 W versus 13.5 W for the L900-5."
+    },
+    {
+      "question_ar": "هل يحتاج هب؟",
+      "answer_ar": "لا، يتصل مباشرة بشبكة الواي فاي 2.4GHz ويُدار من تطبيق Tapo.",
+      "question_en": "Does it need a hub?",
+      "answer_en": "No. It connects straight to 2.4 GHz Wi-Fi and is managed in the Tapo app."
+    },
+    {
+      "question_ar": "هل يمكن قص الشريط؟",
+      "answer_ar": "نعم، يمكن قصه بالطول المناسب لمكان التركيب وتثبيته بلاصق 3M المرفق.",
+      "question_en": "Can I cut the strip?",
+      "answer_en": "Yes. You can cut it to the length you need and mount it with the included 3M adhesive."
+    },
+    {
+      "question_ar": "كم يستهلك من الكهرباء؟",
+      "answer_ar": "الاستهلاك الأقصى حسب الموقع الرسمي 20.5 واط.",
+      "question_en": "How much power does it use?",
+      "answer_en": "The official maximum power consumption is 20.5 W."
+    }
+  ],
+  "seo_title_ar": "شريط إضاءة ذكي Tapo L920-5 ملون RGBIC",
+  "seo_title_en": "Tapo L920-5 Smart RGBIC Wi-Fi Light Strip 5 m",
+  "seo_description_ar": "شريط إضاءة ذكي Tapo L920-5 بطول 5 متر بتقنية RGBIC و50 منطقة لونية، وضع الموسيقى، واي فاي بدون هب، يعمل مع Alexa وGoogle. متوفر في الكويت.",
+  "seo_description_en": "Tapo L920-5 5 m smart RGBIC light strip with 50 colour zones, music sync, PU coating and Wi-Fi with no hub. Works with Alexa and Google. In Kuwait.",
+  "mpn": "Tapo L920-5",
+  "source_url": "https://www.tp-link.com/ae/home-networking/smart-bulb/tapo-l920-5/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/smart-bulb/tapo-l920-5/"
+  ],
+  "notes": "Specs from tp-link.com/ae Tapo L920-5 page (2.4 GHz Wi-Fi, 20.5 W max, 12 V DC 1.5 A, 5000x10x3.0 mm, dimmable 1-100%, 50 colour zones, RGBIC). Store MPN \"Tapo L920 5\" normalised to \"Tapo L920-5\". Page lists no lumen value (only 2100 mcd LED intensity), so brightness_lm omitted. One marketing line mentions Apple Home, but the page has no compatibility table and no HomeKit/Matter claim, so only Alexa/Google Assistant are set in works_with. Plug type of the adapter not stated."
+}

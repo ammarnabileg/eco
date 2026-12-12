@@ -1,0 +1,59 @@
+{
+  "handle": "usb-type-c-to-25-gigabit-ethernet-network-adapter-ue302c",
+  "title_ar": "محول USB Type-C إلى منفذ شبكة 2.5 جيجابت من TP-Link UE302C",
+  "title_en": "TP-Link UE302C USB Type-C to 2.5 Gigabit Ethernet Network Adapter",
+  "subtitle_ar": "اتصال سلكي حتى 2.5 جيجابت لأجهزة USB-C مثل اللابتوب والآيباد",
+  "subtitle_en": "Up to 2.5 Gbps wired networking for USB-C laptops and iPads",
+  "description_ar": "UE302C من TP-Link محول يحوّل منفذ USB-C (USB 3.0) إلى منفذ شبكة RJ45 بسرعة 2.5 جيجابت، أي أسرع بمرتين ونصف من منفذ الجيجابت المعتاد. يناسب اللابتوبات الحديثة وأجهزة Mac والآيباد التي تحتوي على USB-C فقط.\n\nتظهر فائدته عند وجود راوتر أو سويتش أو جهاز تخزين NAS بمنفذ 2.5 جيجابت، أو اشتراك ألياف ضوئية بسرعات عالية، فيتم نقل الملفات الكبيرة والنسخ الاحتياطي بسرعة أكبر من الواي فاي. ومع الراوتر العادي بمنفذ جيجابت يعمل أيضاً لكن بسرعة ذلك المنفذ.\n\nيعمل بالتوصيل والتشغيل على Windows 11/10/8.1/8/7 وmacOS 10.15 وما بعده وChrome OS وLinux بنواة 5.13 وما بعدها وiOS وiPadOS 13.3 وما بعده. أبعاده 68 × 24 × 19 ملم.\n\nللوصول إلى السرعة القصوى تنصح TP-Link باستخدام كيبل شبكة Cat5e أو أعلى، والسرعة الفعلية تختلف حسب الجهاز والكيبل والشبكة.",
+  "description_en": "The TP-Link UE302C turns a USB-C (USB 3.0) port into a 2.5 Gigabit RJ45 port, two and a half times the speed of a standard Gigabit port. It suits modern laptops, Macs and iPads that only have USB-C.\n\nIt pays off with a 2.5G router, switch or NAS, or a fast fibre plan, where large file transfers and backups run quicker than over Wi-Fi. On a regular Gigabit router it still works at that port's speed.\n\nIt is plug and play on Windows 11/10/8.1/8/7, macOS 10.15 and later, Chrome OS, Linux kernel 5.13 and later, and iOS/iPadOS 13.3 and later. It measures 68 × 24 × 19 mm.\n\nTP-Link says peak speed needs Cat5e or better cable; real throughput depends on the computer, cable and network.",
+  "highlights_ar": [
+    "منفذ شبكة 2.5 جيجابت RJ45",
+    "وصلة USB-C بمعيار USB 3.0",
+    "توصيل وتشغيل على Windows وmacOS وiPadOS وChrome OS وLinux",
+    "مناسب مع راوتر أو NAS بمنفذ 2.5 جيجابت",
+    "حجم صغير 68 × 24 × 19 ملم"
+  ],
+  "highlights_en": [
+    "2.5 Gigabit RJ45 port",
+    "USB 3.0 Type-C connector",
+    "Plug and play on Windows, macOS, iPadOS, Chrome OS, Linux",
+    "Ideal with a 2.5G router or NAS",
+    "Compact 68 × 24 × 19 mm"
+  ],
+  "specs": {
+    "interface": "usb_c",
+    "max_speed_mbps": 2500,
+    "ethernet_speed": "2_5g",
+    "os_support": "Windows 11/10/8.1/8/7, macOS 10.15+, iOS/iPadOS 13.3+, Chrome OS, Linux (kernel 5.13+)"
+  },
+  "faq": [
+    {
+      "question_ar": "هل يعمل مع الآيباد؟",
+      "answer_ar": "نعم، يدعم iOS وiPadOS 13.3 وما بعده للأجهزة التي فيها منفذ USB-C.",
+      "question_en": "Does it work with an iPad?",
+      "answer_en": "Yes, iOS/iPadOS 13.3 and later on USB-C devices."
+    },
+    {
+      "question_ar": "هل أستفيد منه مع راوتر جيجابت عادي؟",
+      "answer_ar": "يعمل، لكن السرعة تكون حسب منفذ الراوتر (حتى 1 جيجابت). الـ2.5 جيجابت تحتاج راوتر أو سويتش يدعمها.",
+      "question_en": "Is it useful with a normal Gigabit router?",
+      "answer_en": "It works, but at the router port's speed. 2.5 Gbps needs a 2.5G router or switch."
+    },
+    {
+      "question_ar": "أي كيبل أستخدم؟",
+      "answer_ar": "Cat5e أو أعلى حسب TP-Link للحصول على أعلى أداء.",
+      "question_en": "Which cable should I use?",
+      "answer_en": "Cat5e or better, per TP-Link, for peak performance."
+    }
+  ],
+  "seo_title_ar": "محول USB-C إلى شبكة 2.5 جيجابت TP-Link UE302C",
+  "seo_title_en": "TP-Link UE302C USB-C to 2.5G Ethernet Adapter",
+  "seo_description_ar": "محول TP-Link UE302C يضيف منفذ شبكة 2.5 جيجابت لأجهزة USB-C مثل اللابتوب وMac والآيباد، توصيل وتشغيل، يتطلب كيبل Cat5e أو أعلى.",
+  "seo_description_en": "TP-Link UE302C adds a 2.5 Gigabit Ethernet port to USB-C laptops, Macs and iPads. Plug and play on Windows, macOS, iPadOS, Chrome OS and Linux.",
+  "mpn": "UE302C",
+  "source_url": "https://www.tp-link.com/uk/products/details/ue302c.html",
+  "sources": [
+    "https://www.tp-link.com/uk/products/details/ue302c.html"
+  ],
+  "notes": "No /ae/ or /en/ page reachable; specs from the TP-Link UK product page. Weight (27 g) seen only in search summaries of other regional pages, so not used."
+}

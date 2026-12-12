@@ -1,0 +1,61 @@
+{
+  "handle": "smart-remote-dimmer-switch-tapo-s200d",
+  "title_ar": "مفتاح ديمر ذكي لاسلكي بعجلة دوارة من Tapo S200D",
+  "title_en": "Tapo S200D Smart Remote Dimmer Switch",
+  "subtitle_ar": "تعتيم وتحكم بلمبات Tapo الذكية بلمسة أو دوران، بدون أسلاك وبدون جوال",
+  "subtitle_en": "Dim and control Tapo smart lights with a tap or twist, wire-free and phone-free",
+  "description_ar": "Tapo S200D مفتاح ديمر لاسلكي يعمل بالبطارية، مخصص للتحكم في لمبات Tapo الذكية وأجهزة Tapo الأخرى دون فتح التطبيق. لا يحتاج إلى أي تمديد كهربائي؛ تثبته على الجدار بلاصق مزدوج مع الإطار المرفق، أو تتركه على الطاولة بجانب السرير.\n\nيدعم ثلاثة أنواع من الأوامر: ضغطة واحدة، وضغطتان، ودوران العجلة لتعتيم الإضاءة أو رفعها. وكل أمر يمكن ربطه بإجراء ذكي (Smart Action) في تطبيق Tapo، مثل إطفاء كل إضاءات الصالة أو تشغيل مشهد الأفلام. ويمكنك تركيب أكثر من مفتاح في أماكن مختلفة للتحكم في نفس الإضاءة، مثل أول الدرج وآخره.\n\nيتصل المفتاح بتردد 868/922 ميغاهرتز عبر هب Tapo (يباع منفصلًا)، والتحكم محلي وفوري. يعمل ببطارية CR2032 تدوم أكثر من سنة، وأبعاده 86 × 86 × 23.7 مم.\n\nمهم: هذا المفتاح لا يحل مكان مفتاح الكهرباء ولا يتصل بأسلاك الإنارة، بل يرسل أوامر لاسلكية لأجهزة Tapo الذكية فقط.",
+  "description_en": "The Tapo S200D is a battery-powered wireless dimmer for controlling Tapo smart lights and other Tapo devices without opening the app. No wiring is involved: stick it to a wall with the included plate and tape, or keep it on a bedside table.\n\nIt supports single tap, double tap and rotation to dim up or down, and each gesture can trigger a Smart Action in the Tapo app, such as switching off all the living-room lights or starting a movie scene. Add more than one to control the same lights from several places, like the top and bottom of the stairs.\n\nIt connects over 868/922 MHz through a Tapo hub (sold separately) for fast local control. A CR2032 battery lasts over a year, and it measures 86 x 86 x 23.7 mm.\n\nNote: it does not replace a wall switch or connect to mains wiring; it only sends commands to Tapo smart devices.",
+  "highlights_ar": [
+    "ضغطة وضغطتان ودوران لتعتيم الإضاءة",
+    "يتحكم في عدة أجهزة Tapo بإجراءات ذكية",
+    "تحكم محلي فوري دون فتح التطبيق",
+    "تركيب بلاصق بدون أسلاك",
+    "بطارية CR2032 تدوم أكثر من سنة",
+    "يتطلب هب Tapo"
+  ],
+  "highlights_en": [
+    "Tap, double tap and twist to dim",
+    "Triggers Smart Actions across Tapo devices",
+    "Instant local control without the app",
+    "Adhesive mounting, no wiring",
+    "CR2032 battery lasts over a year",
+    "Requires a Tapo hub"
+  ],
+  "specs": {
+    "device_type": "dimmer",
+    "connectivity": "sub_ghz",
+    "requires_hub": true,
+    "battery": "CR2032"
+  },
+  "faq": [
+    {
+      "question_ar": "هل يعتّم اللمبات العادية؟",
+      "answer_ar": "لا، يتحكم في لمبات وأجهزة Tapo الذكية فقط لأنه لا يتصل بأسلاك الكهرباء.",
+      "question_en": "Can it dim ordinary bulbs?",
+      "answer_en": "No. It only controls Tapo smart lights and devices, as it is not wired to the mains."
+    },
+    {
+      "question_ar": "هل يحتاج هب؟",
+      "answer_ar": "نعم، يتطلب هب Tapo يباع منفصلًا.",
+      "question_en": "Does it need a hub?",
+      "answer_en": "Yes, it needs a Tapo hub, sold separately."
+    },
+    {
+      "question_ar": "كيف أركبه؟",
+      "answer_ar": "يثبت بالشريط اللاصق المزدوج مع الإطار المرفق، أو يوضع على أي سطح.",
+      "question_en": "How do I mount it?",
+      "answer_en": "Fix it with the included double-sided tape and wall plate, or just place it on a surface."
+    }
+  ],
+  "seo_title_ar": "مفتاح ديمر ذكي لاسلكي Tapo S200D",
+  "seo_title_en": "Tapo S200D Smart Remote Dimmer Switch",
+  "seo_description_ar": "مفتاح ديمر لاسلكي Tapo S200D للتحكم بلمبات Tapo الذكية بالضغط والدوران، يعمل ببطارية CR2032 عبر هب Tapo بدون أسلاك. متوفر في الكويت.",
+  "seo_description_en": "Tapo S200D wireless remote dimmer: tap, double tap or twist to control Tapo smart lights. CR2032 battery, adhesive mount, needs a Tapo hub. In Kuwait.",
+  "mpn": "Tapo S200D",
+  "source_url": "https://www.tp-link.com/ae/home-networking/smart-switch/tapo-s200d/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/smart-switch/tapo-s200d/"
+  ],
+  "notes": "Specs from tp-link.com/ae Tapo S200D page (hub required, 868/922 MHz, CR2032, 86x86x23.7 mm, wall plate included). Page lists no third-party voice platform, so works_with omitted. device_type \"dimmer\" chosen; it is a battery remote dimmer for Tapo smart lights, not an in-wall mains dimmer."
+}

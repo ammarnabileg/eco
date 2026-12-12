@@ -1,0 +1,97 @@
+{
+  "handle": "smart-wire-free-security-camera-tapo-c425",
+  "title_ar": "كاميرا مراقبة خارجية بالبطارية 2K 4MP برؤية ليلية ملونة Tapo C425",
+  "title_en": "Tapo C425 2K 4MP Battery Outdoor Security Camera with Color Night Vision",
+  "subtitle_ar": "كاميرا بدون أسلاك بقاعدة مغناطيسية وزاوية 142° وكشف ذكي بدون اشتراك",
+  "subtitle_en": "Wire-free camera with a magnetic base, 142° view and free AI detection",
+  "description_ar": "Tapo C425 كاميرا مراقبة خارجية من TP-Link تعمل ببطارية مدمجة قابلة للشحن، فلا تحتاج إلى سلك كهرباء ولا كيبل شبكة. القاعدة المغناطيسية تسهل تعديل الزاوية وإخراج الكاميرا للشحن، ويمكن وضعها على طاولة أو تثبيتها على الجدار أو السقف.\n\nتصور بدقة 2K QHD بحجم 4MP (2560 × 1440) مع حساس Starlight وعدسة F1.6 وزاوية قطرية واسعة 142 درجة، لتغطية مدخل البيت أو الحوش أو موقف السيارات بكاميرا واحدة. في الليل تعطي كشافتان مدمجتان صورة ملونة، أو تستخدم الأشعة تحت الحمراء حتى 15 متراً.\n\nالكشف الذكي عن الأشخاص والحيوانات الأليفة والسيارات مجاني بدون اشتراك، مع مناطق نشاط مخصصة وسرينة 94 ديسيبل وصوت باتجاهين بخاصية إلغاء الضوضاء. وتنبهك ميزة مكافحة السرقة إذا أزال أحد الكاميرا من مكانها، ويمكن قفل كارت microSD بكلمة مرور.\n\nالتخزين على كارت microSD حتى 512GB (يُشترى منفصلاً) أو عبر Tapo Care السحابي. تتصل بواي فاي 2.4GHz وتدار من تطبيق Tapo، ومقاومة للماء والغبار بمعيار IP66. للشحن المستمر يمكن إضافة لوح شمسي متوافق.",
+  "description_en": "Tapo C425 is a TP-Link outdoor camera powered by a built-in rechargeable battery, so it needs no power or network cable. Its magnetic base makes it easy to aim and to remove for charging, and it can sit on a table or mount on a wall or ceiling.\n\nIt records 2K QHD 4MP (2560 × 1440) with a starlight sensor, F1.6 lens and a wide 142° diagonal view, enough to cover a front door, yard or driveway with one camera. At night two built-in spotlights give colour images, or infrared works up to 15 m.\n\nPerson, pet and vehicle detection is free with no subscription, with activity zones, a 94 dB siren and two-way audio with noise cancellation. An anti-theft alert warns you if the camera is removed, and the microSD card can be password-locked.\n\nStorage is a microSD card up to 512 GB (sold separately) or Tapo Care cloud. It uses 2.4 GHz Wi-Fi, is managed in the Tapo app and is IP66 rated. A compatible solar panel can keep it charged.",
+  "highlights_ar": [
+    "دقة 2K QHD بحجم 4MP مع حساس Starlight",
+    "زاوية رؤية قطرية واسعة 142°",
+    "رؤية ليلية ملونة بكشافتين وأشعة تحت حمراء حتى 15 متراً",
+    "بطارية مدمجة وقاعدة مغناطيسية بدون أسلاك",
+    "كشف مجاني للأشخاص والحيوانات والسيارات وتنبيه ضد السرقة",
+    "مقاومة IP66 وmicroSD حتى 512GB"
+  ],
+  "highlights_en": [
+    "2K QHD 4MP with starlight sensor",
+    "Wide 142° diagonal field of view",
+    "Colour night vision with two spotlights, IR up to 15 m",
+    "Built-in battery and magnetic base, fully wire-free",
+    "Free person, pet and vehicle detection plus anti-theft alert",
+    "IP66 weatherproof, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "video_resolution": "2560 × 1440",
+    "pan_tilt": false,
+    "dual_lens": false,
+    "placement": "outdoor",
+    "power_source": [
+      "battery"
+    ],
+    "connectivity": [
+      "wifi_2_4"
+    ],
+    "night_vision": [
+      "ir",
+      "color"
+    ],
+    "night_range_m": 15,
+    "smart_detection": [
+      "person",
+      "vehicle",
+      "pet"
+    ],
+    "two_way_audio": true,
+    "siren": true,
+    "storage_options": [
+      "microsd",
+      "cloud"
+    ],
+    "max_microsd_gb": 512,
+    "protection": "IP66",
+    "battery": {
+      "ar": "بطارية ليثيوم أيون مدمجة قابلة للشحن",
+      "en": "Built-in rechargeable Li-ion"
+    }
+  },
+  "faq": [
+    {
+      "question_ar": "هل يحتاج الكشف الذكي إلى اشتراك؟",
+      "answer_ar": "لا، كشف الأشخاص والحيوانات الأليفة والسيارات مجاني. الاشتراك في Tapo Care فقط للتخزين السحابي.",
+      "question_en": "Does AI detection need a subscription?",
+      "answer_en": "No. Person, pet and vehicle detection is free; Tapo Care is only needed for cloud storage."
+    },
+    {
+      "question_ar": "هل تعمل بشبكة 5GHz؟",
+      "answer_ar": "لا، تتصل بواي فاي 2.4GHz فقط.",
+      "question_en": "Does it work on 5 GHz Wi-Fi?",
+      "answer_en": "No, it connects over 2.4 GHz Wi-Fi only."
+    },
+    {
+      "question_ar": "ما أقصى سعة كارت ذاكرة؟",
+      "answer_ar": "تدعم microSD حتى 512GB، والكارت يُشترى منفصلاً.",
+      "question_en": "What is the maximum memory card?",
+      "answer_en": "Up to 512 GB microSD, sold separately."
+    },
+    {
+      "question_ar": "هل يمكن شحنها بالطاقة الشمسية؟",
+      "answer_ar": "نعم، صفحة V2 تذكر لوح Tapo A202 الاختياري، وصفحة Tapo A200 تذكر توافقه مع C425 الإصدار 1.0/1.20. تأكد من إصدار الكاميرا قبل شراء اللوح.",
+      "question_en": "Can it charge from solar?",
+      "answer_en": "Yes. The V2 page lists the optional Tapo A202 panel, while the Tapo A200 page lists C425 v1.0/1.20 as compatible. Check the camera version before buying a panel."
+    }
+  ],
+  "seo_title_ar": "كاميرا Tapo C425 بالبطارية 2K رؤية ليلية ملونة",
+  "seo_title_en": "Tapo C425 2K Battery Outdoor Camera",
+  "seo_description_ar": "كاميرا Tapo C425 خارجية بالبطارية بدقة 2K 4MP وزاوية 142° ورؤية ليلية ملونة، كشف مجاني للأشخاص والسيارات وIP66 وmicroSD حتى 512GB.",
+  "seo_description_en": "Tapo C425 wire-free outdoor camera: 2K 4MP, 142° view, colour night vision, free person/pet/vehicle detection, IP66, microSD up to 512 GB.",
+  "mpn": "Tapo C425",
+  "source_url": "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c425/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c425/",
+    "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-a200/"
+  ],
+  "notes": "Official page currently shows Tapo C425 V2 (V1 also listed); specs used are from the V2 page. V2 lists 300-day battery and optional Tapo A202 solar panel, while A200 page lists compatibility with C425 v1.0/1.20 - store unit hardware version unknown. Battery capacity not stated. Night range 15 m is IR; colour range not stated."
+}

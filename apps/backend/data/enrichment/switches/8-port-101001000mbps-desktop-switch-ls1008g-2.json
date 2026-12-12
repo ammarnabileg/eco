@@ -1,0 +1,62 @@
+{
+  "handle": "8-port-101001000mbps-desktop-switch-ls1008g-2",
+  "title_ar": "سويتش جيجابت 8 منافذ مكتبي بلاستيكي TP-Link LS1008G",
+  "title_en": "TP-Link LS1008G 8-Port Gigabit Desktop Switch",
+  "subtitle_ar": "ثمانية منافذ جيجابت في جهاز صغير وصامت لكل الأجهزة السلكية في البيت",
+  "subtitle_en": "Eight Gigabit ports in a small, silent box for every wired device at home",
+  "description_ar": "TP-Link LS1008G سويتش مكتبي غير مُدار من سلسلة LiteWave بثمانية منافذ جيجابت 10/100/1000 ميجابت. يحل مشكلة قلة منافذ الراوتر عندما تريد توصيل أجهزة كثيرة بالكيبل في البيت أو المكتب أو المحل.\n\nسعة التبديل 16 جيجابت تتيح لكل المنافذ العمل بسرعتها الكاملة معاً، فتنقل الملفات الكبيرة وتبث الفيديو بدون اختناق. كل المنافذ تدعم Auto-MDI/MDIX، ويعمل فور توصيله بدون أي برمجة، مع تحكم بالتدفق 802.3x.\n\nحجمه 127 × 66.5 × 23 مم، بهيكل بلاستيكي وبدون مروحة فلا يصدر أي صوت، ويمكن وضعه على المكتب أو تثبيته على الجدار. تقنية Green Ethernet تعدل الاستهلاك حسب حالة المنافذ وطول الكيبل، وأقصى استهلاك 3.9 واط.\n\nيأتي مع محول كهرباء 9 فولت. لا يحتوي على PoE، فإذا كنت ستشغل كاميرات مراقبة من السويتش اختر موديلاً يدعم PoE.",
+  "description_en": "The TP-Link LS1008G is an unmanaged LiteWave desktop switch with eight 10/100/1000 Mbps ports. It solves the shortage of router ports when you want many devices on cable at home, in an office or a shop.\n\n16 Gbps switching capacity lets all ports run at full speed together, so large file copies and video streams do not choke. Every port supports Auto-MDI/MDIX, and 802.3x flow control is built in. It works as soon as it is plugged in.\n\nThe plastic case measures 127 × 66.5 × 23 mm, has no fan, and can sit on a desk or mount on a wall. Green Ethernet adjusts power to link status and cable length, with a 3.9 W maximum.\n\nA 9 V adapter is included. There is no PoE, so pick a PoE model if the switch must power cameras.",
+  "highlights_ar": [
+    "8 منافذ جيجابت",
+    "سعة تبديل 16 جيجابت",
+    "بدون مروحة وتصميم صامت",
+    "Green Ethernet وأقصى استهلاك 3.9 واط",
+    "تركيب مكتبي أو على الجدار"
+  ],
+  "highlights_en": [
+    "8 × Gigabit ports",
+    "16 Gbps switching capacity",
+    "Fanless and silent",
+    "Green Ethernet, 3.9 W max",
+    "Desktop or wall mount"
+  ],
+  "specs": {
+    "ports_total": 8,
+    "port_speed": "1g",
+    "poe_ports": 0,
+    "sfp_ports": 0,
+    "management": "unmanaged",
+    "form_factor": "desktop",
+    "housing": "plastic"
+  },
+  "faq": [
+    {
+      "question_ar": "ما الفرق بينه وبين LS108G؟",
+      "answer_ar": "كلاهما 8 منافذ جيجابت، لكن LS1008G بهيكل بلاستيكي بينما LS108G بهيكل من الصلب ويدعم QoS.",
+      "question_en": "How does it differ from the LS108G?",
+      "answer_en": "Both have eight Gigabit ports; the LS1008G has a plastic case, the LS108G a steel case with QoS."
+    },
+    {
+      "question_ar": "هل يحتاج إعداداً؟",
+      "answer_ar": "لا، توصيل وتشغيل مباشر.",
+      "question_en": "Does it need setup?",
+      "answer_en": "No, it is plug and play."
+    },
+    {
+      "question_ar": "هل يشغّل الكاميرات بالكهرباء؟",
+      "answer_ar": "لا، لا يدعم PoE.",
+      "question_en": "Can it power cameras?",
+      "answer_en": "No, it has no PoE."
+    }
+  ],
+  "seo_title_ar": "سويتش جيجابت 8 منافذ TP-Link LS1008G",
+  "seo_title_en": "TP-Link LS1008G 8-Port Gigabit Desktop Switch",
+  "seo_description_ar": "سويتش TP-Link LS1008G بثمانية منافذ جيجابت وسعة تبديل 16 جيجابت، بدون مروحة وGreen Ethernet، تركيب مكتبي أو جداري، توصيل وتشغيل فوري.",
+  "seo_description_en": "TP-Link LS1008G 8-port Gigabit unmanaged desktop switch: 16 Gbps switching capacity, fanless plastic case, Green Ethernet, desktop or wall mount.",
+  "mpn": "LS1008G",
+  "source_url": "https://www.tp-link.com/ae/business-networking/unmanaged-switch/ls1008g/",
+  "sources": [
+    "https://www.tp-link.com/ae/business-networking/unmanaged-switch/ls1008g/"
+  ],
+  "notes": "Specs from the official TP-Link UAE page. Store SKU is \"LS1008G-2\" (store-side duplicate suffix); official model is LS1008G."
+}

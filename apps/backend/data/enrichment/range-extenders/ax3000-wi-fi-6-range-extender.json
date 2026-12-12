@@ -1,0 +1,70 @@
+{
+  "handle": "ax3000-wi-fi-6-range-extender",
+  "title_ar": "مقوي واي فاي 6 بسرعة AX3000 وقناة 160 ميجاهرتز من Mercusys ME80X",
+  "title_en": "Mercusys ME80X AX3000 Wi-Fi 6 Range Extender",
+  "subtitle_ar": "حتى 2402 ميجابت على 5 جيجاهرتز بقناة 160 ميجاهرتز، مع منفذ جيجابت وEasyMesh",
+  "subtitle_en": "Up to 2402 Mbps on 5 GHz with 160 MHz channels, gigabit port and EasyMesh",
+  "description_ar": "Mercusys ME80X هو أسرع مقويات واي فاي 6 من Mercusys في هذه الفئة: 2402 ميجابت على 5 جيجاهرتز و574 ميجابت على 2.4 جيجاهرتز، بسرعة إجمالية تصل إلى 3000 ميجابت. دعم قنوات 160 ميجاهرتز على نطاق 5 جيجاهرتز يرفع السرعة مع الجوالات واللابتوبات الحديثة.\n\nمناسب إذا كان عندك خط فايبر سريع وتريد أن تصل السرعة إلى غرفة الألعاب أو المكتب أو الطابق العلوي. منفذ الجيجابت يوصل جهاز ألعاب أو تلفزيون بالكيبل، ويمكن استخدامه نقطة وصول عند توفر كيبل من الراوتر.\n\nيدعم EasyMesh لتكوين شبكة واحدة مع راوتر متوافق، وBeamforming لتقوية الإشارة نحو الأجهزة، وتشفير WPA3، وتعديل QAM 1024. فيه هوائيان قابلان للتوجيه وضوء يبين قوة الإشارة، ويُعد بزر WPS أو تطبيق MERCUSYS.\n\nيعمل مع أي راوتر ويتوافق مع الأجهزة الأقدم. لاحظ أن صفحة Mercusys تذكر إصدارين V1 وV2 لهذا الموديل.",
+  "description_en": "The Mercusys ME80X is the fastest Wi-Fi 6 extender in this Mercusys range: 2402 Mbps on 5 GHz plus 574 Mbps on 2.4 GHz, up to 3000 Mbps in total. Support for 160 MHz channels on 5 GHz lifts speeds with modern phones and laptops.\n\nIt suits homes with fast fibre that want that speed in a gaming room, office or upper floor. The gigabit port connects a console or TV by cable, or turns the unit into an access point from a router cable.\n\nIt supports EasyMesh for one network with a compatible router, beamforming, WPA3 and 1024-QAM. Two adjustable antennas and a signal light help placement, and setup is by WPS or the MERCUSYS app.\n\nIt works with any router and older devices. Mercusys lists V1 and V2 hardware versions of this model.",
+  "highlights_ar": [
+    "واي فاي 6 بسرعة 2402 + 574 ميجابت",
+    "قنوات 160 ميجاهرتز وتعديل 1024-QAM",
+    "منفذ جيجابت ووضع نقطة وصول",
+    "EasyMesh وBeamforming وWPA3",
+    "هوائيان قابلان للتوجيه"
+  ],
+  "highlights_en": [
+    "Wi-Fi 6 at 2402 + 574 Mbps",
+    "160 MHz channels, 1024-QAM",
+    "Gigabit port and AP mode",
+    "EasyMesh, beamforming, WPA3",
+    "Two adjustable antennas"
+  ],
+  "specs": {
+    "wifi_standard": "wifi6",
+    "speed_class": "AX3000",
+    "bands": "dual",
+    "max_speed_mbps": 2976,
+    "lan_ports": 1,
+    "mesh": [
+      "easymesh"
+    ],
+    "mounting": "plug",
+    "gaming": false,
+    "poe_powered": false,
+    "usb_ports": {
+      "ar": "لا يوجد",
+      "en": "None"
+    }
+  },
+  "faq": [
+    {
+      "question_ar": "ما الفرق بينه وبين AX1500؟",
+      "answer_ar": "هذا يصل إلى 2402 ميجابت على 5 جيجاهرتز بقنوات 160 ميجاهرتز، بينما AX1500 يصل إلى 1201 ميجابت.",
+      "question_en": "How does it differ from AX1500?",
+      "answer_en": "It reaches 2402 Mbps on 5 GHz with 160 MHz channels, versus 1201 Mbps on AX1500."
+    },
+    {
+      "question_ar": "هل يعمل مع خط الفايبر؟",
+      "answer_ar": "نعم، يتصل لاسلكياً براوتر الفايبر أو أي راوتر آخر.",
+      "question_en": "Does it work with fibre?",
+      "answer_en": "Yes. It connects wirelessly to your fibre router or any other router."
+    },
+    {
+      "question_ar": "هل يدعم الميش؟",
+      "answer_ar": "نعم، متوافق مع EasyMesh.",
+      "question_en": "Does it support mesh?",
+      "answer_en": "Yes, EasyMesh compatible."
+    }
+  ],
+  "seo_title_ar": "مقوي واي فاي 6 AX3000 من Mercusys ME80X",
+  "seo_title_en": "Mercusys ME80X AX3000 Wi-Fi 6 Range Extender",
+  "seo_description_ar": "مقوي واي فاي 6 من Mercusys ME80X بسرعة 3000 ميجابت وقنوات 160 ميجاهرتز، منفذ جيجابت، EasyMesh وWPA3، مناسب لخطوط الفايبر السريعة.",
+  "seo_description_en": "Mercusys ME80X AX3000 Wi-Fi 6 extender: 2402+574 Mbps, 160 MHz, gigabit port, EasyMesh, beamforming, WPA3. Built for fast fibre homes.",
+  "mpn": "ME80X",
+  "source_url": "https://www.mercusys.com/en/product/details/me80x",
+  "sources": [
+    "https://www.mercusys.com/en/product/details/me80x"
+  ],
+  "notes": "Store listing has no MPN. Identified as ME80X, the AX3000 Wi-Fi 6 extender on mercusys.com (ME70X is AX1800, not AX3000); confirm the box. Specs from the V1 page; a V2 exists. max_speed_mbps = 2402 + 574. Coverage and device count not given."
+}

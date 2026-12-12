@@ -1,0 +1,62 @@
+{
+  "handle": "8-port-101001000mbps-desktop-switch-ls1008g-1",
+  "title_ar": "سويتش جيجابت 5 منافذ مكتبي TP-Link LS1005G",
+  "title_en": "TP-Link LS1005G 5-Port Gigabit Desktop Switch",
+  "subtitle_ar": "أصغر طريقة لإضافة أربعة أجهزة سلكية بسرعة جيجابت إلى الراوتر",
+  "subtitle_en": "A small, silent way to add four more Gigabit wired devices to your router",
+  "description_ar": "TP-Link LS1005G سويتش صغير غير مُدار بخمسة منافذ جيجابت 10/100/1000 ميجابت من سلسلة LiteWave. أبعاده 90 × 72 × 23 مم فقط، فيوضع بسهولة خلف التلفزيون أو بجانب الراوتر أو على مكتب الدراسة.\n\nمناسب للبيوت والشقق وغرف السكن والمكاتب الصغيرة في الكويت عندما لا تكفي منافذ الراوتر. منفذ واحد للراوتر وأربعة منافذ للأجهزة، مثل الكمبيوتر وجهاز البلايستيشن والتلفزيون وجهاز IPTV أو جهاز تسجيل الكاميرات.\n\nسعة التبديل 10 جيجابت تكفي لتشغيل كل المنافذ بسرعتها الكاملة في نفس الوقت، مع تحكم بالتدفق 802.3x. تقنية Green Ethernet تخفض الاستهلاك تلقائياً، وأقصى استهلاك 3.7 واط. هيكله بلاستيكي ويعمل بدون مروحة، ويمكن وضعه على المكتب أو تعليقه على الجدار.\n\nيعمل بمحول 5 فولت مرفق. لا يوفر كهرباء PoE.\n\nفي العلبة: السويتش ومحول الكهرباء ودليل التركيب.",
+  "description_en": "The TP-Link LS1005G is a small unmanaged LiteWave switch with five 10/100/1000 Mbps ports. At just 90 × 72 × 23 mm it fits behind a TV, beside a router or on a study desk.\n\nIt is for homes, flats, dorm rooms and small offices that have run out of router ports: one port goes to the router and four serve devices such as a PC, PlayStation, smart TV, IPTV box or NVR.\n\n10 Gbps switching capacity lets every port run at full speed at once, with 802.3x flow control. Green Ethernet cuts power automatically, with a 3.7 W maximum. The plastic case is fanless and can sit on a desk or mount on a wall.\n\nIt runs from the included 5 V adapter and does not provide PoE.",
+  "highlights_ar": [
+    "5 منافذ جيجابت 10/100/1000 ميجابت",
+    "سعة تبديل 10 جيجابت",
+    "حجم صغير 90 × 72 × 23 مم",
+    "بدون مروحة وGreen Ethernet",
+    "تركيب مكتبي أو على الجدار"
+  ],
+  "highlights_en": [
+    "5 × Gigabit ports",
+    "10 Gbps switching capacity",
+    "Compact 90 × 72 × 23 mm",
+    "Fanless with Green Ethernet",
+    "Desktop or wall mount"
+  ],
+  "specs": {
+    "ports_total": 5,
+    "port_speed": "1g",
+    "poe_ports": 0,
+    "sfp_ports": 0,
+    "management": "unmanaged",
+    "form_factor": "desktop",
+    "housing": "plastic"
+  },
+  "faq": [
+    {
+      "question_ar": "كم جهازاً يمكن توصيله؟",
+      "answer_ar": "خمسة منافذ: واحد للراوتر وأربعة للأجهزة.",
+      "question_en": "How many devices can I connect?",
+      "answer_en": "Five ports: one to the router, four for devices."
+    },
+    {
+      "question_ar": "هل يعمل مع راوتر الفايبر؟",
+      "answer_ar": "نعم، يوصل بأي منفذ LAN في الراوتر ويعمل مباشرة بدون إعداد.",
+      "question_en": "Does it work with my fibre router?",
+      "answer_en": "Yes. Plug it into any LAN port on the router; no setup needed."
+    },
+    {
+      "question_ar": "هل فيه PoE للكاميرات؟",
+      "answer_ar": "لا، هذا الموديل بدون PoE.",
+      "question_en": "Does it have PoE for cameras?",
+      "answer_en": "No, this model has no PoE."
+    }
+  ],
+  "seo_title_ar": "سويتش جيجابت 5 منافذ TP-Link LS1005G",
+  "seo_title_en": "TP-Link LS1005G 5-Port Gigabit Desktop Switch",
+  "seo_description_ar": "سويتش TP-Link LS1005G بخمسة منافذ جيجابت وسعة تبديل 10 جيجابت، صغير وبدون مروحة مع Green Ethernet، توصيل وتشغيل للبيت والمكتب.",
+  "seo_description_en": "TP-Link LS1005G 5-port Gigabit unmanaged desktop switch: 10 Gbps switching, compact fanless plastic case, Green Ethernet, plug and play for home and office.",
+  "mpn": "LS1005G",
+  "source_url": "https://www.tp-link.com/ae/business-networking/unmanaged-switch/ls1005g/",
+  "sources": [
+    "https://www.tp-link.com/ae/business-networking/unmanaged-switch/ls1005g/"
+  ],
+  "notes": "MISMATCH: the store handle says \"8-port ... ls1008g-1\" but the store title, MPN and SKU are the 5-port LS1005G. Content written for LS1005G (title/MPN/SKU agree); check which product is actually stocked and consider fixing the handle. Specs from the official TP-Link UAE page."
+}

@@ -1,0 +1,72 @@
+{
+  "handle": "kasa-smart-light-bulb-tunable-v1",
+  "title_ar": "لمبة Kasa الذكية بأبيض قابل للتعديل KL120 واي فاي 800 لومن",
+  "title_en": "Kasa Smart Light Bulb, Tunable White KL120, Wi-Fi, 800 lm",
+  "subtitle_ar": "اضبط الإضاءة من أبيض دافئ 2700K إلى بارد 5000K من تطبيق Kasa أو بالصوت؛ قاعدة E26 وجهد 120 فولت",
+  "subtitle_en": "Tune from warm 2700K to cool 5000K white via the Kasa app or voice; E26 base, 120 V",
+  "description_ar": "Kasa Smart Light Bulb, Tunable (الموديل KL120) لمبة LED ذكية من TP-Link تتيح ضبط درجة حرارة اللون الأبيض من الدافئ 2700K إلى البارد 5000K، إضافة إلى التحكم في شدة الإضاءة. الفكرة أن تحاكي ضوء النهار: إضاءة هادئة في الصباح وإضاءة كاملة عند العمل أو القراءة.\n\nتتصل بالواي فاي مباشرة دون هب، وتتحكم بها من تطبيق Kasa Smart: جداول للتشغيل والإطفاء، ومشاهد جاهزة مثل السينما والحفلة و\"تصبح على خير\"، وتحكم عن بعد من أي مكان. وتعمل مع Amazon Alexa وGoogle Assistant. شدة الإضاءة 800 لومن والاستهلاك الفعلي 10 واط، وزاوية الإضاءة 220 درجة.\n\nتنبيه مهم: حسب صفحة TP-Link الرسمية، قاعدة اللمبة E26 وجهدها المقنن 120 فولت 60 هرتز، وهي مواصفات السوق الأمريكي. في الكويت الكهرباء 240 فولت والقاعدة الشائعة E27، فتأكد من المواصفات المطبوعة على العلبة قبل الشراء والتركيب.\n\nتحتاج شبكة واي فاي 2.4 GHz آمنة، والتطبيق يتطلب iOS 10 أو Android 5.0 فما فوق.",
+  "description_en": "Kasa Smart Light Bulb, Tunable (model KL120) is a TP-Link LED smart bulb that lets you set white light anywhere from warm 2700K to cool 5000K, and dim it as needed. The idea is to follow natural light: soft in the morning, full and crisp for work or reading.\n\nIt connects straight to Wi-Fi with no hub. The Kasa Smart app gives you schedules, scenes such as theatre, party and good night, and remote control from anywhere. It also works with Amazon Alexa and Google Assistant. Output is 800 lumens at an actual 10 W draw, with a 220° beam angle.\n\nImportant: TP-Link's official page lists an E26 base and a 120 V, 60 Hz rating, which are US-market specs. Kuwait uses 240 V and mostly E27 sockets, so check the specs printed on the box before buying and installing.\n\nIt needs a secured 2.4 GHz Wi-Fi network, and the app requires iOS 10 or Android 5.0 and later.",
+  "highlights_ar": [
+    "أبيض قابل للتعديل من 2700K إلى 5000K",
+    "قابلة للتعتيم، 800 لومن",
+    "تعمل مع Alexa وGoogle Assistant",
+    "لا تحتاج هب، واي فاي 2.4 GHz",
+    "جداول ومشاهد من تطبيق Kasa",
+    "تنبيه: قاعدة E26 وجهد 120 فولت"
+  ],
+  "highlights_en": [
+    "Tunable white 2700K to 5000K",
+    "Dimmable, 800 lm",
+    "Works with Alexa and Google Assistant",
+    "No hub, 2.4 GHz Wi-Fi",
+    "Schedules and scenes in the Kasa app",
+    "Note: E26 base, 120 V rating"
+  ],
+  "specs": {
+    "device_type": "bulb",
+    "works_with": [
+      "alexa",
+      "google"
+    ],
+    "connectivity": "wifi",
+    "requires_hub": false,
+    "light_color": "tunable",
+    "brightness_lm": 800
+  },
+  "faq": [
+    {
+      "question_ar": "ما نطاق درجة حرارة اللون؟",
+      "answer_ar": "من 2700K الدافئ إلى 5000K البارد حسب TP-Link.",
+      "question_en": "What is the colour temperature range?",
+      "answer_en": "2700K warm to 5000K cool, according to TP-Link."
+    },
+    {
+      "question_ar": "هل تدعم الألوان؟",
+      "answer_ar": "لا، تدعم درجات الأبيض فقط مع التعتيم.",
+      "question_en": "Does it do colours?",
+      "answer_en": "No, it offers shades of white with dimming only."
+    },
+    {
+      "question_ar": "هل تناسب كهرباء الكويت؟",
+      "answer_ar": "الصفحة الرسمية تذكر 120 فولت وقاعدة E26، لذلك تأكد من العلبة قبل التركيب.",
+      "question_en": "Is it suitable for Kuwait's power?",
+      "answer_en": "The official page lists 120 V and an E26 base, so check the box before installing."
+    },
+    {
+      "question_ar": "هل تحتاج هب؟",
+      "answer_ar": "لا، تتصل مباشرة بشبكة واي فاي 2.4 GHz.",
+      "question_en": "Does it need a hub?",
+      "answer_en": "No, it connects directly to 2.4 GHz Wi-Fi."
+    }
+  ],
+  "seo_title_ar": "لمبة Kasa KL120 الذكية أبيض قابل للتعديل",
+  "seo_title_en": "Kasa KL120 Tunable White Smart Wi-Fi Bulb",
+  "seo_description_ar": "لمبة Kasa KL120 الذكية: أبيض من 2700K إلى 5000K، 800 لومن، تعمل مع Alexa وGoogle بدون هب. تنبيه: قاعدة E26 وجهد 120 فولت حسب TP-Link.",
+  "seo_description_en": "Kasa KL120 smart bulb: tunable 2700-5000K white, 800 lm, works with Alexa and Google, no hub. Note: E26 base and 120 V rating per TP-Link.",
+  "mpn": "KL120",
+  "source_url": "https://www.tp-link.com/ae/home-networking/smart-bulb/kl120/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/smart-bulb/kl120/"
+  ],
+  "notes": "Store title has no model; matched to KL120 (official package contents: \"Kasa Smart Light Bulb, Tunable\"). LB120 is an older tunable model - confirm the box. \"V1\" hardware version not verified. COMPATIBILITY FLAG: official specs E26, 120V~ 60Hz (US market), not suited to Kuwait 240 V/E27 unless a different regional version is stocked. energy_monitoring not listed, omitted."
+}

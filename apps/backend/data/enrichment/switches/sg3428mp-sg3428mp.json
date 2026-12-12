@@ -1,0 +1,65 @@
+{
+  "handle": "sg3428mp-sg3428mp",
+  "title_ar": "سويتش مُدار L2+ جيجابت 28 منفذ مع 24 منفذ PoE+ بقدرة 384 واط TP-Link TL-SG3428MP",
+  "title_en": "TP-Link JetStream TL-SG3428MP 28-Port Gigabit L2+ Managed Switch, 24-Port PoE+",
+  "subtitle_ar": "384 واط PoE لأربعة وعشرين جهازاً مع إدارة L2+ وتوجيه ثابت وتكامل Omada",
+  "subtitle_en": "384 W of PoE for 24 devices, with L2+ management, static routing and Omada integration",
+  "description_ar": "TP-Link JetStream TL-SG3428MP سويتش مُدار من فئة L2+ بأربعة وعشرين منفذ جيجابت RJ45 تدعم كلها PoE+ (حتى 30 واط للمنفذ)، وأربعة منافذ SFP جيجابت للربط بالألياف، إضافة إلى منفذي Console من نوع RJ45 وMicro-USB. ميزانية PoE الكلية 384 واط، وهي كافية لتشغيل عدد كبير من الكاميرات ونقاط الوصول معاً.\n\nمصمم للشركات والمباني التجارية والمجمعات والمدارس في الكويت التي تحتاج شبكة منظمة وآمنة. يدعم توجيهاً ثابتاً حتى 48 مساراً، وخادم DHCP، وحتى 4K مجموعة VLAN مع Voice VLAN وQinQ، وتجميع روابط LACP حتى 8 مجموعات، وحماية STP/RSTP/MSTP واكتشاف الحلقات.\n\nيُدار منفرداً، أو ضمن منظومة Omada SDN عبر وحدة تحكم OC200/OC300 أو البرمجية أو السحابية، مع ترقية وإعداد جماعي ومراقبة ذكية للشبكة. سعة التبديل 56 جيجابت.\n\nهيكل راك 19 إنش 1U (440 × 330 × 44 مم) بمزود طاقة داخلي 100–240 فولت ومروحتين.",
+  "description_en": "The TP-Link JetStream TL-SG3428MP is an L2+ managed switch with 24 Gigabit RJ45 ports, all PoE+ at up to 30 W each, four Gigabit SFP slots for fibre, and RJ45 plus Micro-USB console ports. Its 384 W PoE budget can run many cameras and access points at once.\n\nIt is aimed at businesses, commercial buildings, compounds and schools that need an organised, secure network. Features include up to 48 static routes, a DHCP server, up to 4K VLAN groups with Voice VLAN and QinQ, LACP with up to 8 groups, STP/RSTP/MSTP and loopback detection.\n\nRun it standalone or inside Omada SDN through an OC200/OC300, software or cloud controller, with batch configuration, batch firmware upgrades and network monitoring. Switching capacity is 56 Gbps.\n\nThe 19-inch 1U chassis (440 × 330 × 44 mm) has an internal 100–240 VAC supply and two fans.",
+  "highlights_ar": [
+    "24 منفذ جيجابت PoE+ حتى 30 واط للمنفذ",
+    "ميزانية PoE كلية 384 واط",
+    "4 منافذ SFP جيجابت",
+    "إدارة L2+ مع توجيه ثابت و4K VLAN",
+    "تكامل كامل مع Omada SDN",
+    "راك 1U بمزود طاقة داخلي"
+  ],
+  "highlights_en": [
+    "24 Gigabit PoE+ ports, up to 30 W each",
+    "384 W total PoE budget",
+    "4 Gigabit SFP slots",
+    "L2+ management, static routing, 4K VLANs",
+    "Full Omada SDN integration",
+    "1U rack, internal PSU"
+  ],
+  "specs": {
+    "ports_total": 28,
+    "port_speed": "1g",
+    "poe_ports": 24,
+    "poe_budget_w": 384,
+    "sfp_ports": 4,
+    "management": "l2",
+    "form_factor": "rackmount"
+  },
+  "faq": [
+    {
+      "question_ar": "هل يكفي لتشغيل 24 كاميرا؟",
+      "answer_ar": "نعم في معظم الحالات، بشرط ألا يتجاوز مجموع استهلاك الأجهزة 384 واط.",
+      "question_en": "Can it power 24 cameras?",
+      "answer_en": "In most cases yes, provided total draw stays within 384 W."
+    },
+    {
+      "question_ar": "هل يحتاج وحدة تحكم Omada؟",
+      "answer_ar": "لا، يمكن إدارته منفرداً، ووحدة التحكم أو السحابة تضيف الإدارة المركزية لعدة أجهزة.",
+      "question_en": "Does it need an Omada controller?",
+      "answer_en": "No. It can be managed standalone; a controller or cloud adds central management."
+    },
+    {
+      "question_ar": "هل يدعم التوجيه بين الشبكات؟",
+      "answer_ar": "نعم، يدعم توجيهاً ثابتاً حتى 48 مساراً وواجهات IPv4/IPv6.",
+      "question_en": "Does it route between VLANs?",
+      "answer_en": "Yes. It supports up to 48 static routes with IPv4/IPv6 interfaces."
+    }
+  ],
+  "seo_title_ar": "سويتش L2+ بـ 24 منفذ PoE+ تي بي لينك TL-SG3428MP",
+  "seo_title_en": "TP-Link TL-SG3428MP 28-Port L2+ PoE+ Managed Switch",
+  "seo_description_ar": "سويتش TP-Link TL-SG3428MP مُدار L2+ بـ 24 منفذ جيجابت PoE+ و4 SFP، ميزانية 384 واط، توجيه ثابت وVLAN، متوافق مع Omada، راك 1U.",
+  "seo_description_en": "TP-Link JetStream TL-SG3428MP L2+ managed switch: 24 Gigabit PoE+ ports, 4 SFP, 384 W budget, static routing, VLANs, Omada SDN, 1U rack.",
+  "mpn": "TL-SG3428MP",
+  "source_url": "https://www.tp-link.com/ae/business-networking/managed-switch/tl-sg3428mp/",
+  "sources": [
+    "https://www.tp-link.com/ae/business-networking/managed-switch/tl-sg3428mp/",
+    "https://www.omadanetworks.com/ae/business-networking/omada-switch-access/tl-sg3428mp/"
+  ],
+  "notes": "Specs from the official TP-Link UAE page (canonical: omadanetworks.com). Some feature limits differ by hardware version (e.g. ARP/MAC VLAN entries on V2.0); only version-independent values used. Housing material not stated, so omitted."
+}

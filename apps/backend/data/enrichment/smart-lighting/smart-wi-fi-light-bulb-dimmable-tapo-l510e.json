@@ -1,0 +1,72 @@
+{
+  "handle": "smart-wi-fi-light-bulb-dimmable-tapo-l510e",
+  "title_ar": "لمبة ذكية واي فاي قابلة للتعتيم Tapo L510E بقاعدة E27 و806 لومن",
+  "title_en": "Tapo L510E Smart Wi-Fi Light Bulb, Dimmable, E27, 806 lm",
+  "subtitle_ar": "تحكم بالإضاءة وشدتها من الجوال أو بالصوت مع Alexa وGoogle، بدون هب",
+  "subtitle_en": "Control brightness from your phone or by voice with Alexa and Google, no hub needed",
+  "description_ar": "Tapo L510E لمبة LED ذكية بإضاءة بيضاء دافئة (2700K) تُركّب في أي لمبادير بقاعدة E27 المنتشرة في البيوت بالكويت، وتتصل مباشرة بشبكة الواي فاي في البيت دون الحاجة إلى هب.\n\nمن تطبيق Tapo تشغّل اللمبة وتطفئها من أي مكان، وتتحكم في شدة الإضاءة لتناسب القراءة أو مشاهدة فيلم، وتحفظ الإعداد المفضل لاستخدامه بضغطة. ويمكنك وضع جداول للتشغيل والإطفاء، أو ربطها بوقت الشروق والغروب. وعند السفر يقوم وضع Away بتشغيل الإضاءة وإطفائها عشوائيًا لتبدو كأن في البيت أحدًا.\n\nتعمل مع Amazon Alexa وGoogle Assistant للتحكم الصوتي. شدة الإضاءة 806 لومن، والاستهلاك الفعلي 9 واط، وزاوية الإضاءة 220 درجة، والعمر الافتراضي 15,000 ساعة.\n\nما تحتاجه: شبكة واي فاي 2.4 GHz وتطبيق Tapo على الجوال. الجهد المدعوم 220-240 فولت، وهو المناسب لكهرباء الكويت.",
+  "description_en": "Tapo L510E is a warm white (2700K) LED smart bulb that fits any standard E27 socket and connects straight to your home Wi-Fi with no hub.\n\nIn the Tapo app you can switch it on and off from anywhere, dim it for reading or a film, and save favourite settings as presets. Schedules and timers can follow sunrise and sunset, and Away Mode switches the light on and off at random while you travel so the home looks occupied.\n\nIt works with Amazon Alexa and Google Assistant for voice control. Output is 806 lumens at an actual 9 W draw, with a 220° beam angle and a rated life of 15,000 hours.\n\nYou need 2.4 GHz Wi-Fi and the Tapo app. It runs on 220-240 V, 50/60 Hz, which suits Kuwait's mains supply.",
+  "highlights_ar": [
+    "إضاءة بيضاء دافئة 2700K قابلة للتعتيم",
+    "806 لومن باستهلاك 9 واط",
+    "يعمل مع Alexa وGoogle Assistant",
+    "لا يحتاج هب، واي فاي 2.4 GHz",
+    "جداول ووضع Away للسفر",
+    "قاعدة E27 وجهد 220-240 فولت"
+  ],
+  "highlights_en": [
+    "Dimmable warm white 2700K",
+    "806 lm at 9 W",
+    "Works with Alexa and Google Assistant",
+    "No hub, 2.4 GHz Wi-Fi",
+    "Schedules and Away Mode",
+    "E27 base, 220-240 V"
+  ],
+  "specs": {
+    "device_type": "bulb",
+    "works_with": [
+      "alexa",
+      "google"
+    ],
+    "connectivity": "wifi",
+    "requires_hub": false,
+    "light_color": "white",
+    "brightness_lm": 806
+  },
+  "faq": [
+    {
+      "question_ar": "هل تحتاج اللمبة هب؟",
+      "answer_ar": "لا، تتصل مباشرة بشبكة الواي فاي في البيت.",
+      "question_en": "Does it need a hub?",
+      "answer_en": "No, it connects directly to your home Wi-Fi."
+    },
+    {
+      "question_ar": "هل تعمل مع واي فاي 5 GHz؟",
+      "answer_ar": "لا، تدعم شبكة 2.4 GHz فقط.",
+      "question_en": "Does it work on 5 GHz Wi-Fi?",
+      "answer_en": "No, it supports 2.4 GHz only."
+    },
+    {
+      "question_ar": "هل يمكن تغيير لون الإضاءة؟",
+      "answer_ar": "لا، إضاءتها بيضاء دافئة 2700K قابلة للتعتيم. للألوان اختر Tapo L530E.",
+      "question_en": "Can it change colour?",
+      "answer_en": "No, it is dimmable warm white at 2700K. For colours, choose the Tapo L530E."
+    },
+    {
+      "question_ar": "هل تناسب اللمبادير في الكويت؟",
+      "answer_ar": "نعم، قاعدتها E27 وتعمل على 220-240 فولت.",
+      "question_en": "Will it fit sockets in Kuwait?",
+      "answer_en": "Yes, it has an E27 base and runs on 220-240 V."
+    }
+  ],
+  "seo_title_ar": "لمبة ذكية Tapo L510E واي فاي قابلة للتعتيم E27",
+  "seo_title_en": "Tapo L510E Dimmable Smart Wi-Fi Bulb E27",
+  "seo_description_ar": "لمبة Tapo L510E الذكية: إضاءة بيضاء 2700K قابلة للتعتيم، 806 لومن، تعمل مع Alexa وGoogle بدون هب، قاعدة E27 وجهد 220-240 فولت.",
+  "seo_description_en": "Tapo L510E smart bulb: dimmable 2700K white, 806 lm, works with Alexa and Google, no hub required, E27 base and 220-240 V.",
+  "mpn": "Tapo L510E",
+  "source_url": "https://www.tp-link.com/ae/home-networking/smart-bulb/tapo-l510e/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/smart-bulb/tapo-l510e/"
+  ],
+  "notes": "Official /ae/ page header says \"Tapo L510E (2-pack)\" while package contents list \"Tapo L510E x 4\"; store sells a single unit - confirm pack size. energy_monitoring not mentioned on the page so omitted; max_load_w and battery not applicable. Energy consumption 9 kWh/1000h, CRI >= 80."
+}

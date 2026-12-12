@@ -1,0 +1,63 @@
+{
+  "handle": "ac1200-wireless-wi-fi-bluetooth-pcie-adapter-archer-t4e",
+  "title_ar": "كرت واي فاي PCIe ثنائي النطاق AC1200 من TP-Link موديل Archer T4E",
+  "title_en": "TP-Link Archer T4E AC1200 Wireless Dual Band PCI Express Adapter",
+  "subtitle_ar": "كرت داخلي للكمبيوتر المكتبي بسرعة 867 ميجابت على 5 جيجا وهوائيين خارجيين قابلين للفك",
+  "subtitle_en": "Internal desktop card with 867 Mbps on 5 GHz and two detachable external antennas",
+  "description_ar": "TP-Link Archer T4E كرت واي فاي يركب في منفذ PCI Express داخل الكمبيوتر المكتبي، ليمنحه اتصالاً لاسلكياً ثنائي النطاق بدلاً من تمديد كيبل شبكة إلى الغرفة. مناسب لأجهزة البيت والمكتب التي تُستخدم للتصفح والعمل ومشاهدة الفيديو.\n\nيدعم معيار 802.11ac بسرعة تصل إلى 867 ميجابت في الثانية على 5 جيجاهرتز و300 ميجابت على 2.4 جيجاهرتز، بتقنية 2×2 MIMO. تقنية Beamforming توجّه الإشارة نحو الراوتر لاتصال أكثر ثباتاً، والهوائيان الخارجيان القابلان للفك يحسنان التغطية.\n\nفي العلبة حامل Low-Profile إضافة إلى الحامل القياسي، فيناسب الصناديق الصغيرة والكاملة. يدعم تشفير WEP وWPA/WPA2 و802.1x. الأنظمة المدعومة رسمياً Windows 10 و8.1 و8 و7 وXP بنسختي 32 و64 بت.\n\nتنبيه مهم: عنوان المنتج في المتجر يذكر البلوتوث، لكن مواصفات Archer T4E الرسمية لا تتضمن بلوتوث؛ هو كرت واي فاي فقط. إن كنت تحتاج البلوتوث فاختر كرتاً مثل Archer TX20E.",
+  "description_en": "The TP-Link Archer T4E is a Wi-Fi card for a PCI Express slot that gives a desktop dual-band wireless instead of running a network cable to the room. It suits home and office PCs used for browsing, work and video.\n\nIt supports 802.11ac with up to 867 Mbps on 5 GHz and 300 Mbps on 2.4 GHz using 2×2 MIMO. Beamforming focuses the signal toward the router for a steadier link, and two detachable external antennas improve coverage.\n\nA low-profile bracket is included with the standard one. Security covers WEP, WPA/WPA2 and 802.1x. Official OS support is Windows 10/8.1/8/7/XP, 32 and 64-bit.\n\nImportant: the store title mentions Bluetooth, but TP-Link's official Archer T4E specifications include no Bluetooth; it is Wi-Fi only. If you need Bluetooth, choose a card such as the Archer TX20E.",
+  "highlights_ar": [
+    "واي فاي AC: حتى 867 ميجابت على 5 جيجا و300 على 2.4 جيجا",
+    "هوائيان خارجيان قابلان للفك",
+    "تقنية Beamforming و2×2 MIMO",
+    "حامل Low-Profile مرفق",
+    "Windows 10/8.1/8/7/XP",
+    "لا يحتوي على بلوتوث"
+  ],
+  "highlights_en": [
+    "Wi-Fi 5: up to 867 Mbps (5 GHz) + 300 Mbps (2.4 GHz)",
+    "Two detachable external antennas",
+    "Beamforming and 2×2 MIMO",
+    "Low-profile bracket included",
+    "Windows 10/8.1/8/7/XP",
+    "No Bluetooth"
+  ],
+  "specs": {
+    "interface": "pcie",
+    "wifi_standard": "wifi5",
+    "max_speed_mbps": 1167,
+    "bluetooth": "none",
+    "antenna": "external",
+    "os_support": "Windows 10/8.1/8/7/XP (32/64-bit)"
+  },
+  "faq": [
+    {
+      "question_ar": "هل فيه بلوتوث؟",
+      "answer_ar": "لا، المواصفات الرسمية لـ Archer T4E لا تتضمن بلوتوث رغم ذكره في عنوان المتجر.",
+      "question_en": "Does it have Bluetooth?",
+      "answer_en": "No. The official Archer T4E specifications include no Bluetooth, despite the store title."
+    },
+    {
+      "question_ar": "هل يعمل على Windows 11؟",
+      "answer_ar": "الصفحة الرسمية تذكر حتى Windows 10؛ Windows 11 غير مذكور.",
+      "question_en": "Does it work on Windows 11?",
+      "answer_en": "The official page lists up to Windows 10; Windows 11 is not mentioned."
+    },
+    {
+      "question_ar": "هل يركب في صندوق صغير؟",
+      "answer_ar": "نعم، يأتي معه حامل Low-Profile.",
+      "question_en": "Will it fit a small case?",
+      "answer_en": "Yes, a low-profile bracket is included."
+    }
+  ],
+  "seo_title_ar": "كرت واي فاي PCIe AC1200 من TP-Link Archer T4E",
+  "seo_title_en": "TP-Link Archer T4E AC1200 Dual Band PCIe Wi-Fi Card",
+  "seo_description_ar": "TP-Link Archer T4E كرت واي فاي PCIe ثنائي النطاق: 867 ميجابت على 5 جيجا و300 على 2.4 جيجا، هوائيان قابلان للفك وحامل Low-Profile. بدون بلوتوث.",
+  "seo_description_en": "TP-Link Archer T4E dual-band PCIe Wi-Fi card: 867 Mbps on 5 GHz + 300 Mbps on 2.4 GHz, two detachable antennas, low-profile bracket. No Bluetooth.",
+  "mpn": "Archer T4E",
+  "source_url": "https://www.tp-link.com/ae/home-networking/pci-adapter/archer-t4e/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/pci-adapter/archer-t4e/"
+  ],
+  "notes": "MISMATCH: store title \"AC1200 Wireless Wi-Fi Bluetooth PCIe Adapter\" claims Bluetooth, but the official Archer T4E is \"AC1200 Wireless Dual Band PCI Express Adapter\" with no Bluetooth in its specs. bluetooth set to \"none\". Store title should drop \"Bluetooth\". max_speed_mbps = 867 + 300. Official OS list stops at Windows 10 (older model)."
+}

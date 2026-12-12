@@ -1,0 +1,70 @@
+{
+  "handle": "ac1200-wi-fi-range-extender",
+  "title_ar": "مقوي واي فاي ثنائي النطاق AC1200 من Mercusys ME30",
+  "title_en": "Mercusys ME30 AC1200 Dual-Band Wi-Fi Range Extender",
+  "subtitle_ar": "نطاقان 5 و2.4 جيجاهرتز بسرعة مجمعة 1200 ميجابت ومنفذ شبكة للتلفزيون أو الرسيفر",
+  "subtitle_en": "5 GHz plus 2.4 GHz at a combined 1200 Mbps, with a port for a TV or receiver",
+  "description_ar": "Mercusys ME30 مقوي واي فاي ثنائي النطاق بسرعة مجمعة تصل إلى 1200 ميجابت (867 ميجابت على 5 جيجاهرتز و300 ميجابت على 2.4 جيجاهرتز). يُركب على فيش الحائط وله هوائيان خارجيان قابلان للتوجيه، ويوصل الواي فاي إلى الأماكن التي لا تصلها إشارة الراوتر.\n\nنطاق 5 جيجاهرتز يناسب مشاهدة الفيديو بدقة عالية والألعاب قرب المقوي، ونطاق 2.4 جيجاهرتز يصل أبعد عبر الجدران. ميزة Adaptive Path Selection تختار المسار الأسرع إلى الراوتر تلقائياً.\n\nفيه منفذ شبكة 10/100 ميجابت لتوصيل تلفزيون أو رسيفر أو جهاز ألعاب بالكيبل، ويمكن تحويله إلى نقطة وصول (Access Point) إذا كان لديك كيبل شبكة ممدود من الراوتر. يدعم EasyMesh، فيكوّن شبكة ميش باسم واحد مع راوتر يدعم EasyMesh.\n\nالإعداد بضغطة زر WPS أو من تطبيق MERCUSYS، والضوء الملون يبين إن كان المكان مناسباً. يعمل مع أي راوتر، سواء كان الخط فايبر أو 4G أو 5G.",
+  "description_en": "The Mercusys ME30 is a dual-band Wi-Fi extender with a combined speed of up to 1200 Mbps (867 Mbps on 5 GHz plus 300 Mbps on 2.4 GHz). It plugs into a wall socket, has two adjustable external antennas, and carries Wi-Fi into areas your router cannot reach.\n\nUse 5 GHz for HD streaming and gaming near the extender and 2.4 GHz for range through walls. Adaptive Path Selection picks the faster route to the router automatically.\n\nA 10/100 Mbps Ethernet port connects a TV, receiver or console by cable, and Access Point mode turns a wired connection into dual-band Wi-Fi. It is EasyMesh compatible, so it can join an EasyMesh router in one network name.\n\nSet it up with WPS or the MERCUSYS app; the multicolour light shows whether the spot is right. Works with any router on fibre, 4G or 5G.",
+  "highlights_ar": [
+    "سرعة مجمعة 1200 ميجابت على نطاقين",
+    "هوائيان خارجيان قابلان للتوجيه",
+    "منفذ شبكة 10/100 ميجابت ووضع نقطة وصول",
+    "متوافق مع EasyMesh",
+    "إعداد بزر WPS أو تطبيق MERCUSYS"
+  ],
+  "highlights_en": [
+    "Combined 1200 Mbps across two bands",
+    "Two adjustable external antennas",
+    "10/100 Mbps Ethernet port and AP mode",
+    "EasyMesh compatible",
+    "WPS or MERCUSYS app setup"
+  ],
+  "specs": {
+    "wifi_standard": "wifi5",
+    "speed_class": "AC1200",
+    "bands": "dual",
+    "max_speed_mbps": 1167,
+    "lan_ports": 1,
+    "mesh": [
+      "easymesh"
+    ],
+    "mounting": "plug",
+    "gaming": false,
+    "poe_powered": false,
+    "usb_ports": {
+      "ar": "لا يوجد",
+      "en": "None"
+    }
+  },
+  "faq": [
+    {
+      "question_ar": "هل يعمل مع راوتر STC أو زين أو Ooredoo؟",
+      "answer_ar": "نعم، يتصل لاسلكياً بأي راوتر يبث واي فاي.",
+      "question_en": "Will it work with my ISP router?",
+      "answer_en": "Yes. It connects wirelessly to any Wi-Fi router."
+    },
+    {
+      "question_ar": "هل أستطيع توصيل التلفزيون بالكيبل؟",
+      "answer_ar": "نعم، فيه منفذ شبكة 10/100 ميجابت.",
+      "question_en": "Can I connect a TV by cable?",
+      "answer_en": "Yes, through its 10/100 Mbps Ethernet port."
+    },
+    {
+      "question_ar": "هل يكوّن شبكة ميش؟",
+      "answer_ar": "نعم مع راوتر يدعم EasyMesh، فتصبح الشبكة باسم وكلمة مرور واحدة.",
+      "question_en": "Does it make a mesh network?",
+      "answer_en": "Yes, with an EasyMesh router, giving one network name and password."
+    }
+  ],
+  "seo_title_ar": "مقوي واي فاي AC1200 من Mercusys ME30",
+  "seo_title_en": "Mercusys ME30 AC1200 Dual-Band Range Extender",
+  "seo_description_ar": "مقوي واي فاي Mercusys ME30 بسرعة 1200 ميجابت على نطاقين، هوائيان، منفذ شبكة، وضع نقطة وصول، يدعم EasyMesh ويعمل مع أي راوتر في البيت.",
+  "seo_description_en": "Mercusys ME30 AC1200 dual-band Wi-Fi extender: 867+300 Mbps, two antennas, Ethernet port, AP mode, EasyMesh, works with any router.",
+  "mpn": "ME30",
+  "source_url": "https://www.mercusys.com/en/product/details/me30",
+  "sources": [
+    "https://www.mercusys.com/en/product/details/me30"
+  ],
+  "notes": "Store listing has no MPN. Identified as ME30, the AC1200 range extender on mercusys.com; confirm the box. max_speed_mbps = 867 + 300. The page has a typo naming \"MR30\" in the EasyMesh paragraph; EasyMesh attributed to ME30 since it is that product page. Coverage and device count not given."
+}

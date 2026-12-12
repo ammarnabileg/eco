@@ -1,0 +1,66 @@
+{
+  "handle": "centralhub-tapo-h500",
+  "title_ar": "مركز تحكم وتخزين Tapo H500 CentralHub لـ 16 كاميرا مع تعرف على الوجه",
+  "title_en": "Tapo H500 CentralHub, Local Storage and Face Recognition for 16 Cameras",
+  "subtitle_ar": "تخزين محلي 16GB قابل للتوسعة بهارديسك 2.5 إنش، ذكاء اصطناعي محلي، بدون اشتراك شهري",
+  "subtitle_en": "16 GB storage expandable with a 2.5\" drive, local AI and no monthly fees",
+  "description_ar": "Tapo H500 CentralHub هو المركز الذي يجمع كاميرات Tapo وحساساتها في البيت أو المحل. يربط حتى 16 كاميرا أو جرس باب Tapo و64 جهازًا من الحساسات والأزرار والمفاتيح، ويحفظ التسجيلات محليًا بدلًا من الاشتراك في التخزين السحابي.\n\nفيه ذاكرة داخلية 16GB eMMC، ومنفذ لهارديسك أو SSD بحجم 2.5 إنش SATA بسعة حتى 16TB (يباع منفصلًا). يقدم ذكاءً اصطناعيًا يعمل محليًا للتعرف على الوجوه وتمييز الأشخاص والحيوانات والسيارات، ويمكنه إضافة هذه الميزات لكاميرات Tapo التي لا تدعمها، مع البحث عن الأحداث المعلّمة في مكان واحد من التطبيق. حسب TP-Link، تحسين الذكاء الاصطناعي يدعم حاليًا 4 كاميرات في نفس الوقت.\n\nفيه صفارة إنذار 110 ديسيبل، وميكروفون وسماعة للرد على زائر جرس الباب، ومنفذ HDMI لعرض حتى أربع قنوات على شاشة. التسجيلات مشفرة بـ AES 128-bit وTLS 1.2.\n\nيتصل بالراوتر عبر كيبل شبكة أو واي فاي 5GHz فقط، ويتواصل مع الكاميرات عبر 2.4GHz. إذا كان الراوتر لا يدعم 5GHz فاستخدم كيبل الشبكة.",
+  "description_en": "The Tapo H500 CentralHub ties Tapo cameras and sensors together in a home or shop. It connects up to 16 Tapo cameras or doorbells and 64 sensors, buttons or switches, and keeps recordings locally instead of on a cloud subscription.\n\nIt has 16 GB of built-in eMMC plus one 2.5\" SATA HDD/SSD bay for up to 16 TB (drive sold separately). Local AI adds face recognition and person, pet and vehicle detection, including for Tapo cameras without AI, and lets you search tagged events in one place. TP-Link says AI enhancement currently supports 4 cameras at a time.\n\nA 110 dB siren, microphone and speaker for doorbell calls, and HDMI output for up to four combined streams are built in. Recordings are protected with AES 128-bit and TLS 1.2.\n\nIt links to the router by Ethernet or 5 GHz Wi-Fi only, and talks to cameras on 2.4 GHz. If your router lacks 5 GHz, use a network cable.",
+  "highlights_ar": [
+    "يربط حتى 16 كاميرا و64 حساسًا من Tapo",
+    "تخزين 16GB داخلي ومنفذ هارديسك 2.5 إنش حتى 16TB",
+    "تعرف على الوجوه وكشف أشخاص وحيوانات وسيارات محليًا",
+    "صفارة إنذار 110 ديسيبل ومكالمات جرس الباب",
+    "مخرج HDMI لعرض الكاميرات على الشاشة",
+    "تشفير AES 128-bit بدون اشتراك شهري"
+  ],
+  "highlights_en": [
+    "Connects up to 16 Tapo cameras and 64 sensors",
+    "16 GB eMMC plus 2.5\" drive bay up to 16 TB",
+    "Local face recognition and person, pet, vehicle detection",
+    "110 dB siren and doorbell voice calls",
+    "HDMI output to view cameras on a screen",
+    "AES 128-bit encryption, no monthly fees"
+  ],
+  "specs": {
+    "device_type": "hub",
+    "requires_hub": false
+  },
+  "faq": [
+    {
+      "question_ar": "هل يأتي مع هارديسك؟",
+      "answer_ar": "لا، فيه 16GB داخلية فقط، والهارديسك أو SSD بحجم 2.5 إنش يشترى منفصلًا بسعة حتى 16TB.",
+      "question_en": "Does it include a hard drive?",
+      "answer_en": "No. It has 16 GB built in; a 2.5\" HDD or SSD up to 16 TB is bought separately."
+    },
+    {
+      "question_ar": "كم كاميرا أقدر أربط؟",
+      "answer_ar": "حتى 16 كاميرا أو جرس باب Tapo، و64 حساسًا أو زرًا أو مفتاحًا.",
+      "question_en": "How many cameras can I connect?",
+      "answer_en": "Up to 16 Tapo cameras or doorbells, plus 64 sensors, buttons or switches."
+    },
+    {
+      "question_ar": "هل يعمل مع راوتر 2.4GHz فقط؟",
+      "answer_ar": "لا يتصل بالراوتر عبر 2.4GHz؛ استخدم كيبل شبكة أو واي فاي 5GHz.",
+      "question_en": "Will it work with a 2.4 GHz-only router?",
+      "answer_en": "It will not connect to the router over 2.4 GHz; use Ethernet or 5 GHz Wi-Fi."
+    },
+    {
+      "question_ar": "هل يعمل مع كاميرات غير Tapo؟",
+      "answer_ar": "الموقع الرسمي يذكر كاميرات وأجهزة Tapo فقط، مع قائمة توافق منشورة على موقع TP-Link.",
+      "question_en": "Does it work with non-Tapo cameras?",
+      "answer_en": "The official page covers Tapo cameras and devices only, with a published compatibility list on TP-Link's site."
+    }
+  ],
+  "seo_title_ar": "Tapo H500 CentralHub تخزين محلي لكاميرات Tapo",
+  "seo_title_en": "Tapo H500 CentralHub Local Storage for Tapo Cameras",
+  "seo_description_ar": "Tapo H500 CentralHub يربط 16 كاميرا و64 حساسًا، تخزين 16GB وهارديسك حتى 16TB، تعرف على الوجوه وصفارة 110dB بدون اشتراك شهري. في الكويت.",
+  "seo_description_en": "Tapo H500 CentralHub: links 16 cameras and 64 sensors, 16 GB storage plus up to 16 TB drive, local face recognition, 110 dB siren, no fees. In Kuwait.",
+  "mpn": "Tapo H500",
+  "source_url": "https://www.tp-link.com/ae/home-networking/smart-hub/tapo-h500/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/smart-hub/tapo-h500/",
+    "https://www.tp-link.com/support/faq/4191/"
+  ],
+  "notes": "Specs from tp-link.com/ae Tapo H500 page (16 GB eMMC, 1-bay 2.5\" SATA up to 16 TB, 16 cameras + 64 IoT devices, 110 dB siren, HDMI, Ethernet 10/100, 5 GHz to router, 2.4 GHz to cameras, Sub-1 GHz, 12 V 2 A). Matter support is mentioned with a caveat (\"applies to specific device types\"), so works_with left out. connectivity omitted: it uses Ethernet/5 GHz/2.4 GHz/Sub-1G together, no single option fits. Face tracking is marked \"to be released soon\" on the page and is not claimed."
+}

@@ -1,0 +1,70 @@
+{
+  "handle": "ax1500-wi-fi-6-range-extender",
+  "title_ar": "مقوي واي فاي 6 بسرعة AX1500 من Mercusys ME60X",
+  "title_en": "Mercusys ME60X AX1500 Wi-Fi 6 Range Extender",
+  "subtitle_ar": "واي فاي 6 بسرعة 1500 ميجابت ومنفذ جيجابت، ويدعم شبكات EasyMesh",
+  "subtitle_en": "Wi-Fi 6 at 1500 Mbps with a gigabit port and EasyMesh support",
+  "description_ar": "Mercusys ME60X مقوي واي فاي 6 يجمع 1201 ميجابت على نطاق 5 جيجاهرتز و300 ميجابت على 2.4 جيجاهرتز. واي فاي 6 يتعامل مع عدد أكبر من الأجهزة في نفس الوقت بكفاءة أعلى، وهذا مهم في البيوت الكويتية التي فيها جوالات وتلفزيونات وأجهزة ألعاب وكاميرات متصلة معاً.\n\nفيه هوائيان قابلان للتوجيه ومنفذ جيجابت لتوصيل جهاز بالكيبل بسرعة كاملة، أو لتحويله إلى نقطة وصول من كيبل الراوتر. يدعم EasyMesh، فإذا كان الراوتر يدعمه تصبح الشبكة باسم واحد وتنتقل أجهزتك بين الراوتر والمقوي تلقائياً. ويدعم Beamforming لتوجيه الإشارة نحو الأجهزة، وتشفير WPA3.\n\nوضع High Speed يستخدم النطاقين معاً لسرعة أعلى، وميزة Adaptive Path Selection تختار الطريق الأسرع للراوتر. الإعداد بزر WPS أو تطبيق MERCUSYS، والضوء يساعدك في اختيار المكان.\n\nيعمل مع أي راوتر وأي خط (فايبر أو 4G أو 5G)، ويتوافق مع الأجهزة القديمة التي تعمل بمعايير واي فاي سابقة.",
+  "description_en": "The Mercusys ME60X is a Wi-Fi 6 extender combining 1201 Mbps on 5 GHz with 300 Mbps on 2.4 GHz. Wi-Fi 6 handles many devices at once more efficiently, which matters in homes full of phones, TVs, consoles and cameras.\n\nIt has two adjustable antennas and a gigabit Ethernet port for a full-speed wired device, or for Access Point mode from a router cable. With an EasyMesh router it joins one network name so devices roam automatically. Beamforming focuses signal on devices, and WPA3 is supported.\n\nHigh Speed Mode uses both bands together, and Adaptive Path Selection chooses the fastest route to the router. Set up with WPS or the MERCUSYS app, guided by the signal light.\n\nIt works with any router and any line (fibre, 4G or 5G), and stays backward compatible with older Wi-Fi devices.",
+  "highlights_ar": [
+    "واي فاي 6 بسرعة 1201 + 300 ميجابت",
+    "منفذ جيجابت ووضع نقطة وصول",
+    "متوافق مع EasyMesh",
+    "Beamforming وتشفير WPA3",
+    "هوائيان قابلان للتوجيه وإعداد بزر WPS"
+  ],
+  "highlights_en": [
+    "Wi-Fi 6 at 1201 + 300 Mbps",
+    "Gigabit port and AP mode",
+    "EasyMesh compatible",
+    "Beamforming and WPA3",
+    "Two adjustable antennas, WPS setup"
+  ],
+  "specs": {
+    "wifi_standard": "wifi6",
+    "speed_class": "AX1500",
+    "bands": "dual",
+    "max_speed_mbps": 1501,
+    "lan_ports": 1,
+    "mesh": [
+      "easymesh"
+    ],
+    "mounting": "plug",
+    "gaming": false,
+    "poe_powered": false,
+    "usb_ports": {
+      "ar": "لا يوجد",
+      "en": "None"
+    }
+  },
+  "faq": [
+    {
+      "question_ar": "هل أحتاج راوتر واي فاي 6؟",
+      "answer_ar": "لا، يعمل مع أي راوتر، لكن الاستفادة الكاملة من واي فاي 6 تكون مع راوتر وأجهزة تدعمه.",
+      "question_en": "Do I need a Wi-Fi 6 router?",
+      "answer_en": "No, it works with any router, but you get the full Wi-Fi 6 benefit with a Wi-Fi 6 router and devices."
+    },
+    {
+      "question_ar": "هل فيه منفذ للكمبيوتر؟",
+      "answer_ar": "نعم، منفذ جيجابت واحد.",
+      "question_en": "Does it have a port for a PC?",
+      "answer_en": "Yes, one gigabit Ethernet port."
+    },
+    {
+      "question_ar": "هل يدعم الميش؟",
+      "answer_ar": "نعم، متوافق مع EasyMesh.",
+      "question_en": "Does it support mesh?",
+      "answer_en": "Yes, it is EasyMesh compatible."
+    }
+  ],
+  "seo_title_ar": "مقوي واي فاي 6 AX1500 من Mercusys ME60X",
+  "seo_title_en": "Mercusys ME60X AX1500 Wi-Fi 6 Range Extender",
+  "seo_description_ar": "مقوي واي فاي 6 من Mercusys ME60X بسرعة 1500 ميجابت، منفذ جيجابت، EasyMesh وBeamforming وWPA3، إعداد سهل بزر WPS ويعمل مع أي راوتر.",
+  "seo_description_en": "Mercusys ME60X AX1500 Wi-Fi 6 extender: 1201+300 Mbps, gigabit port, EasyMesh, beamforming, WPA3, WPS setup, works with any router.",
+  "mpn": "ME60X",
+  "source_url": "https://www.mercusys.com/en/product/details/me60x",
+  "sources": [
+    "https://www.mercusys.com/en/product/details/me60x"
+  ],
+  "notes": "Store listing has no MPN. Identified as ME60X, the AX1500 Wi-Fi 6 extender on mercusys.com; confirm the box. max_speed_mbps = 1201 + 300. Coverage and device count not given."
+}

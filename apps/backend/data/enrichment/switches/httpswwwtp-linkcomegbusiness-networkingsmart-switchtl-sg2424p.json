@@ -1,0 +1,62 @@
+{
+  "handle": "httpswwwtp-linkcomegbusiness-networkingsmart-switchtl-sg2424p",
+  "title_ar": "سويتش ذكي جيجابت 24 منفذ PoE+ مع 4 منافذ SFP كومبو TP-Link TL-SG2424P",
+  "title_en": "TP-Link TL-SG2424P 24-Port Gigabit Smart PoE+ Switch with 4 Combo SFP Slots",
+  "subtitle_ar": "24 منفذ PoE+ بميزانية 180 واط لتشغيل الكاميرات ونقاط الوصول مع إدارة VLAN وQoS",
+  "subtitle_en": "24 PoE+ ports with a 180 W budget for cameras and APs, plus VLAN and QoS management",
+  "description_ar": "TP-Link TL-SG2424P سويتش ذكي (Smart) قابل للإدارة بأربعة وعشرين منفذ جيجابت RJ45، كلها تدعم PoE+ بمعيار 802.3at/af، مع أربعة منافذ SFP كومبو 100/1000 ميجابت لربط الألياف الضوئية. الميزانية الكلية للـ PoE هي 180 واط.\n\nمناسب للمشاريع المتوسطة في الكويت: مجمعات سكنية وفلل كبيرة بعدد كبير من كاميرات المراقبة، ومكاتب وشركات ومحلات تستخدم نقاط وصول وهواتف IP. كيبل شبكة واحد ينقل البيانات والكهرباء لكل جهاز، فلا حاجة لمحولات عند الكاميرات.\n\nيُدار من واجهة ويب أو سطر أوامر CLI، ويدعم حتى 512 شبكة VLAN في نفس الوقت، وVoice VLAN للهواتف، وتجميع الروابط 802.3ad وبروتوكولات STP/RSTP/MSTP. عرض النطاق الداخلي 48 جيجابت ومعدل تمرير 35.7 مليون حزمة في الثانية.\n\nهيكله بحجم راك 19 إنش بارتفاع 1U (440 × 330 × 44 مم) مع طقم التركيب، ومزود طاقة داخلي 100–240 فولت وثلاث مراوح. وزّع استهلاك الأجهزة بحيث لا يتجاوز 180 واط.",
+  "description_en": "The TP-Link TL-SG2424P is a smart managed switch with 24 Gigabit RJ45 ports, all with 802.3at/af PoE+, plus four 100/1000 Mbps combo SFP slots for fibre uplinks. Total PoE budget is 180 W.\n\nIt suits mid-size projects: residential compounds and large villas with many IP cameras, and offices and shops running access points and IP phones. One network cable carries data and power to each device.\n\nManage it by web interface or CLI. It supports up to 512 simultaneous VLANs, Voice VLAN, 802.3ad link aggregation and STP/RSTP/MSTP. Backplane bandwidth is 48 Gbps with 35.7 Mpps forwarding.\n\nThe 19-inch 1U chassis (440 × 330 × 44 mm) comes with a rackmount kit, an internal 100–240 VAC supply and three fans. Plan device loads to stay within 180 W.",
+  "highlights_ar": [
+    "24 منفذ جيجابت كلها PoE+ (802.3at/af)",
+    "ميزانية PoE كلية 180 واط",
+    "4 منافذ SFP كومبو للألياف",
+    "إدارة ويب وCLI مع حتى 512 VLAN",
+    "راك 19 إنش 1U بمزود طاقة داخلي"
+  ],
+  "highlights_en": [
+    "24 Gigabit PoE+ ports (802.3at/af)",
+    "180 W total PoE budget",
+    "4 combo SFP slots",
+    "Web and CLI management, up to 512 VLANs",
+    "19-inch 1U rack chassis, internal PSU"
+  ],
+  "specs": {
+    "ports_total": 24,
+    "port_speed": "1g",
+    "poe_ports": 24,
+    "poe_budget_w": 180,
+    "sfp_ports": 4,
+    "management": "smart",
+    "form_factor": "rackmount"
+  },
+  "faq": [
+    {
+      "question_ar": "كم كاميرا يمكن تشغيلها؟",
+      "answer_ar": "كل المنافذ الـ 24 تدعم PoE+، لكن مجموع الاستهلاك يجب ألا يتجاوز 180 واط. احسب استهلاك كل كاميرا من مواصفاتها.",
+      "question_en": "How many cameras can it power?",
+      "answer_en": "All 24 ports are PoE+, but total draw must stay within 180 W. Add up each camera's rated power."
+    },
+    {
+      "question_ar": "ما معنى منافذ SFP كومبو؟",
+      "answer_ar": "هي منافذ مشتركة مع منافذ RJ45، تستخدم إما الألياف الضوئية أو الكيبل النحاسي على نفس الموقع.",
+      "question_en": "What are combo SFP slots?",
+      "answer_en": "They share a position with RJ45 ports; use either fibre or copper on that position."
+    },
+    {
+      "question_ar": "هل يركب في كبينة راك؟",
+      "answer_ar": "نعم، حجمه 19 إنش 1U ويأتي مع طقم التركيب.",
+      "question_en": "Does it fit a rack?",
+      "answer_en": "Yes. It is 19-inch 1U with a rackmount kit."
+    }
+  ],
+  "seo_title_ar": "سويتش 24 منفذ PoE+ ذكي TP-Link TL-SG2424P",
+  "seo_title_en": "TP-Link TL-SG2424P 24-Port Gigabit Smart PoE+ Switch",
+  "seo_description_ar": "سويتش TP-Link TL-SG2424P ذكي بـ 24 منفذ جيجابت PoE+ وميزانية 180 واط و4 منافذ SFP كومبو، إدارة ويب وVLAN، راك 1U لكاميرات المراقبة.",
+  "seo_description_en": "TP-Link TL-SG2424P smart switch: 24 Gigabit PoE+ ports, 180 W budget, 4 combo SFP slots, web/CLI management and VLANs, 1U rack for CCTV projects.",
+  "mpn": "TL-SG2424P",
+  "source_url": "https://www.tp-link.com/ae/business-networking/smart-switch/tl-sg2424p/",
+  "sources": [
+    "https://www.tp-link.com/ae/business-networking/smart-switch/tl-sg2424p/"
+  ],
+  "notes": "Specs from the official TP-Link UAE page. MISMATCH: store variant SKU is \"TL-SG1428PE\" (a different, Easy Smart model) while title/MPN/handle are TL-SG2424P; content written for TL-SG2424P. Confirm which unit is stocked. ports_total counts the 24 RJ45 ports; the 4 SFP slots are combo (shared). Rackmount kit is listed in the package contents."
+}

@@ -1,0 +1,61 @@
+{
+  "handle": "ususb-type-c-to-rj45-gigabit-ethernet-network-adapter-ue300cb-type-c-to-rj45-gigabit-ethernet-network-adapter-ue300c",
+  "title_ar": "محول USB Type-C إلى منفذ شبكة جيجابت RJ45 من TP-Link UE300C",
+  "title_en": "TP-Link UE300C USB Type-C to RJ45 Gigabit Ethernet Network Adapter",
+  "subtitle_ar": "إنترنت سلكي بسرعة جيجابت لأي لابتوب أو تابلت بمنفذ USB-C",
+  "subtitle_en": "Gigabit wired internet for any USB-C laptop or tablet",
+  "description_ar": "UE300C من TP-Link محول خفيف يوصل بمنفذ USB-C ويضيف منفذ شبكة RJ45 بسرعة 10/100/1000 ميجابت. صُمم للأجهزة الحديثة التي استغنت عن منفذ الشبكة، مثل اللابتوبات الرفيعة وأجهزة Mac والتابلت.\n\nمفيد في المكاتب والفنادق والبيوت عندما يكون الواي فاي ضعيفاً أو مزدحماً: كيبل واحد من الراوتر أو السويتش يعطي اتصالاً ثابتاً للاجتماعات المرئية والألعاب وتنزيل الملفات الكبيرة.\n\nيعتمد على شريحة Realtek RTL8153، ووزنه 20 غراماً فقط وأبعاده 71 × 26 × 16.2 ملم مع كيبل قابل للطي، وفيه مؤشر LED يوضح حالة الاتصال.\n\nيعمل بالتوصيل والتشغيل دون تعريف على Windows 10 وmacOS 10.9 وما بعده وChrome OS وLinux. أما Windows 7 و8 و8.1 وmacOS من 10.6 إلى 10.8 فتحتاج تنزيل التعريف من موقع TP-Link.\n\nكل ما تحتاجه معه كيبل شبكة إلى الراوتر أو السويتش، ويُفضل أن يكون منفذ الجهاز USB-C يدعم نقل البيانات بسرعة USB 3.0.",
+  "description_en": "The TP-Link UE300C plugs into USB-C and adds a 10/100/1000 Mbps RJ45 port. It is built for devices that dropped the network socket, such as thin laptops, Macs and tablets.\n\nIn offices, hotels and homes with weak or crowded Wi-Fi, one cable from the router or switch gives a steady link for video calls, gaming and large downloads.\n\nIt uses a Realtek RTL8153 chipset, weighs 20 g, measures 71 × 26 × 16.2 mm with a foldable cable, and has an LED for link status.\n\nIt is driver-free on Windows 10, macOS 10.9 and later, Chrome OS and Linux. Windows 7/8/8.1 and macOS 10.6–10.8 need the TP-Link driver.",
+  "highlights_ar": [
+    "منفذ شبكة جيجابت RJ45 10/100/1000 ميجابت",
+    "وصلة USB-C بمعيار USB 3.0",
+    "شريحة Realtek RTL8153",
+    "وزن 20 غراماً وكيبل قابل للطي",
+    "مؤشر LED لحالة الشبكة",
+    "توصيل وتشغيل على Windows 10 وmacOS وChrome OS وLinux"
+  ],
+  "highlights_en": [
+    "Gigabit RJ45, 10/100/1000 Mbps",
+    "USB 3.0 Type-C connector",
+    "Realtek RTL8153 chipset",
+    "20 g, foldable cable",
+    "LED status indicator",
+    "Plug and play on Windows 10, macOS, Chrome OS, Linux"
+  ],
+  "specs": {
+    "interface": "usb_c",
+    "max_speed_mbps": 1000,
+    "ethernet_speed": "1g",
+    "os_support": "Windows 10/8.1/8/7, macOS, Chrome OS, Linux (Ubuntu)"
+  },
+  "faq": [
+    {
+      "question_ar": "هل يعمل مع MacBook بمنفذ USB-C؟",
+      "answer_ar": "نعم، يعمل دون تعريف على macOS 10.9 وما بعده.",
+      "question_en": "Does it work with a USB-C MacBook?",
+      "answer_en": "Yes, driver-free on macOS 10.9 and later."
+    },
+    {
+      "question_ar": "ما الفرق بينه وبين UE302C؟",
+      "answer_ar": "UE300C بسرعة جيجابت (1000 ميجابت)، بينما UE302C بسرعة 2.5 جيجابت ويحتاج راوتر يدعمها.",
+      "question_en": "How does it differ from the UE302C?",
+      "answer_en": "The UE300C is Gigabit (1000 Mbps); the UE302C is 2.5 Gigabit and needs a 2.5G router to use it."
+    },
+    {
+      "question_ar": "هل يحتاج تعريف على Windows 11؟",
+      "answer_ar": "صفحة TP-Link تذكر Windows حتى الإصدار 10 فقط ولا تذكر Windows 11.",
+      "question_en": "Does it need a driver on Windows 11?",
+      "answer_en": "TP-Link lists Windows up to version 10 only and does not mention Windows 11."
+    }
+  ],
+  "seo_title_ar": "محول USB-C إلى شبكة جيجابت TP-Link UE300C",
+  "seo_title_en": "TP-Link UE300C USB-C to Gigabit Ethernet Adapter",
+  "seo_description_ar": "محول TP-Link UE300C يضيف منفذ شبكة جيجابت RJ45 للابتوب والتابلت عبر USB-C، شريحة RTL8153، وزن 20 غراماً، توصيل وتشغيل على macOS وWindows 10.",
+  "seo_description_en": "TP-Link UE300C adds a Gigabit RJ45 port to USB-C laptops and tablets: RTL8153 chipset, 20 g foldable design, LED, plug and play on Windows 10 and macOS.",
+  "mpn": "UE300C",
+  "source_url": "https://www.tp-link.com/ae/home-networking/computer-accessory/ue300c/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/computer-accessory/ue300c/"
+  ],
+  "notes": "Specs from the TP-Link /ae/ page. Input listed as \"1 USB 3.0 Port\" (Type-C connector). Windows 11 not mentioned on the page. Store handle is a garbled duplicate slug; mpn UE300C."
+}

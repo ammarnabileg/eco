@@ -1,0 +1,92 @@
+{
+  "handle": "smart-wire-free-security-camera-system-2-camera-system-tapo-c400s2",
+  "title_ar": "نظام كاميرات مراقبة لاسلكية بالبطارية 1080p بكاميرتين مع هب Tapo C400S2",
+  "title_en": "Tapo C400S2 1080p Wire-Free Battery Security Camera System, 2 Cameras + Hub",
+  "subtitle_ar": "كاميرتان بالبطارية بدون أسلاك مع هب H200 للتخزين المحلي وكشف ذكي للأشخاص والسيارات",
+  "subtitle_en": "Two battery cameras with no wires, an H200 hub for local storage and smart person and vehicle alerts",
+  "description_ar": "Tapo C400S2 نظام مراقبة متكامل من TP-Link يضم كاميرتين Tapo C400 تعملان بالبطارية وهب Tapo H200 يربطهما بالراوتر. لا تحتاج الكاميرات إلى كهرباء أو كيبل شبكة، لذلك يمكن تركيبها عند باب البيت أو الحوش أو مدخل المحل أو الشاليه في دقائق.\n\nتصور كل كاميرا بدقة Full HD 1080p بزاوية رؤية 114 درجة، ومع رؤية ليلية بالأشعة تحت الحمراء حتى 15 متراً. البطارية قابلة للشحن والفك بسعة 5200 mAh، وتقدّر TP-Link عمرها بحتى 180 يوماً في اختباراتها مع 10 إلى 20 حدثاً يومياً، ويمكن إضافة لوح شمسي Tapo A200 يباع منفصلاً.\n\nيميز الذكاء الاصطناعي الأشخاص والحيوانات الأليفة والسيارات ويرسل إشعاراً إلى الجوال عبر تطبيق Tapo، مع مناطق نشاط مخصصة وسرينة إنذار وصوت باتجاهين للتحدث مع المندوب. الكاميرا مقاومة للماء والغبار بمعيار IP65.\n\nيُحفظ التسجيل على كارت microSD يُركب في الهب (يُشترى منفصلاً) أو في خدمة Tapo Care السحابية باشتراك. يتصل الهب بالراوتر عبر واي فاي 2.4GHz أو منفذ إيثرنت، ويدعم إضافة حتى 4 كاميرات أو أجراس باب. يعمل مع Google Assistant وAmazon Alexa.",
+  "description_en": "Tapo C400S2 is a TP-Link camera system with two battery-powered Tapo C400 cameras and a Tapo H200 hub that links them to your router. The cameras need no power outlet or network cable, so they can go up at the front door, yard, shop entrance or chalet in minutes.\n\nEach camera records 1080p Full HD with a 114° view and 850 nm infrared night vision up to 15 m. The removable 5200 mAh rechargeable battery is rated by TP-Link for up to 180 days at 10 to 20 events per day, and an optional Tapo A200 solar panel (sold separately) can keep it topped up.\n\nAI detection recognises people, pets and vehicles and alerts you in the Tapo app, with activity zones, a siren and two-way audio. The cameras are IP65 rated.\n\nRecordings go to a microSD card in the hub (sold separately) or to Tapo Care cloud storage by subscription. The hub connects over 2.4 GHz Wi-Fi or Ethernet and supports up to 4 cameras or doorbells. Works with Google Assistant and Amazon Alexa.",
+  "highlights_ar": [
+    "كاميرتان Tapo C400 بالبطارية مع هب Tapo H200 في العلبة",
+    "دقة Full HD 1080p وزاوية رؤية 114°",
+    "رؤية ليلية بالأشعة تحت الحمراء حتى 15 متراً",
+    "بطارية 5200 mAh قابلة للفك حتى 180 يوماً حسب اختبارات TP-Link",
+    "كشف ذكي للأشخاص والحيوانات والسيارات مع سرينة وصوت باتجاهين",
+    "مقاومة للماء والغبار IP65 وتخزين على microSD في الهب أو سحابي"
+  ],
+  "highlights_en": [
+    "Two battery Tapo C400 cameras plus Tapo H200 hub included",
+    "1080p Full HD with 114° view",
+    "Infrared night vision up to 15 m",
+    "Removable 5200 mAh battery, up to 180 days per TP-Link testing",
+    "Person, pet and vehicle detection with siren and two-way audio",
+    "IP65 weatherproof; microSD in the hub or Tapo Care cloud"
+  ],
+  "specs": {
+    "video_resolution": "1920 × 1080",
+    "pan_tilt": false,
+    "dual_lens": false,
+    "placement": "both",
+    "power_source": [
+      "battery"
+    ],
+    "connectivity": [
+      "wifi_2_4",
+      "ethernet"
+    ],
+    "night_vision": [
+      "ir"
+    ],
+    "night_range_m": 15,
+    "smart_detection": [
+      "person",
+      "vehicle",
+      "pet"
+    ],
+    "two_way_audio": true,
+    "siren": true,
+    "storage_options": [
+      "microsd",
+      "hub",
+      "cloud"
+    ],
+    "protection": "IP65",
+    "battery": "5200 mAh"
+  },
+  "faq": [
+    {
+      "question_ar": "هل تحتاج الكاميرات إلى كهرباء أو كيبل؟",
+      "answer_ar": "لا، كل كاميرا تعمل ببطارية 5200 mAh قابلة للشحن والفك. الهب فقط يحتاج إلى محول كهرباء ويتصل بالراوتر.",
+      "question_en": "Do the cameras need power cables?",
+      "answer_en": "No. Each camera runs on a removable 5200 mAh rechargeable battery. Only the hub needs its power adapter and a link to your router."
+    },
+    {
+      "question_ar": "أين تُحفظ التسجيلات؟",
+      "answer_ar": "على كارت microSD يُركب في الهب ويُشترى منفصلاً، أو في خدمة Tapo Care السحابية باشتراك.",
+      "question_en": "Where are recordings stored?",
+      "answer_en": "On a microSD card in the hub (sold separately) or in Tapo Care cloud storage with a subscription."
+    },
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "حتى 15 متراً بالأشعة تحت الحمراء، والصورة الليلية أبيض وأسود.",
+      "question_en": "How far is night vision?",
+      "answer_en": "Up to 15 m with infrared, shown in black and white."
+    },
+    {
+      "question_ar": "هل يمكن إضافة كاميرات أخرى؟",
+      "answer_ar": "نعم، الهب يدعم حتى 4 كاميرات أو أجراس باب Tapo متوافقة، ويمكن شحن الكاميرا بلوح شمسي Tapo A200 يباع منفصلاً.",
+      "question_en": "Can I add more cameras?",
+      "answer_en": "Yes. The hub supports up to 4 compatible Tapo cameras or doorbells, and an optional Tapo A200 solar panel can charge each camera."
+    }
+  ],
+  "seo_title_ar": "نظام كاميرات Tapo C400S2 بالبطارية 1080p بكاميرتين",
+  "seo_title_en": "Tapo C400S2 Wire-Free 1080p 2-Camera System",
+  "seo_description_ar": "نظام Tapo C400S2 بكاميرتين لاسلكيتين بالبطارية وهب H200، دقة 1080p ورؤية ليلية 15 متراً وكشف للأشخاص والسيارات ومقاومة IP65.",
+  "seo_description_en": "Tapo C400S2 kit: two wire-free 1080p battery cameras with H200 hub, 15 m night vision, person/pet/vehicle alerts, IP65 and microSD or cloud storage.",
+  "mpn": "Tapo C400S2",
+  "source_url": "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c400s2/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c400s2/"
+  ],
+  "notes": "Official page is internally inconsistent on microSD: feature list says hub microSD up to 256 GB, spec table says hub slot up to 512 GB and also lists a 'MicroSD Card Slot on Camera (Up to 512 GB)'; max_microsd_gb omitted. resolution_mp omitted (page gives 1920x1080, no MP figure). Ethernet is on the hub only (1x 10/100 RJ45); cameras link to the hub. Siren 92 dB camera / 100 dB hub. Night vision is IR only (no colour mode listed). Placement 'both' per page ('inside or outside')."
+}

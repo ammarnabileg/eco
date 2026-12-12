@@ -1,0 +1,70 @@
+{
+  "handle": "5-port-gigabit-desktop-switch-with-4-port-poe-ls105gp",
+  "title_ar": "سويتش جيجابت 5 منافذ مع 4 منافذ PoE+ بقدرة 65 واط TP-Link LS105GP",
+  "title_en": "TP-Link LS105GP 5-Port Gigabit Desktop Switch with 4-Port PoE+ (65 W)",
+  "subtitle_ar": "شغّل حتى 4 كاميرات أو نقاط وصول بكيبل شبكة واحد يحمل الكهرباء والبيانات",
+  "subtitle_en": "Power up to four cameras or access points over the same cable that carries their data",
+  "description_ar": "سويتش TP-Link LS105GP من سلسلة LiteWave هو سويتش مكتبي صغير بخمسة منافذ جيجابت، أربعة منها (1 إلى 4) تدعم PoE+ بمعيار 802.3af/at بقدرة تصل إلى 30 واط للمنفذ وميزانية كلية 65 واط. المنفذ الخامس يُستخدم للربط مع الراوتر أو جهاز التسجيل.\n\nيناسب البيوت والمحلات والمكاتب الصغيرة في الكويت التي تريد تشغيل كاميرات مراقبة IP أو نقاط وصول واي فاي أو هواتف IP بدون محولات كهرباء منفصلة عند كل جهاز. لا يحتاج إلى أي إعداد: وصّل الكهرباء ثم الأجهزة ويعمل مباشرة.\n\nفيه زر Extend Mode للمنفذين 1 و2 يمد الكهرباء والبيانات حتى 250 متراً، مع ملاحظة أن سرعة المنفذ تنخفض في هذا الوضع إلى 10 ميجابت. وزر PoE Auto Recovery يعيد تشغيل الجهاز المتصل تلقائياً إذا توقف عن الاستجابة. يدعم أيضاً أولوية الترافيك 802.1p/DSCP وIGMP Snooping، وتصميمه بدون مروحة فيعمل بصمت، ويركب على المكتب أو الجدار.\n\nيأتي مع محول كهرباء خارجي 53.5 فولت. تأكد أن مجموع استهلاك الأجهزة لا يتجاوز 65 واط.",
+  "description_en": "The TP-Link LS105GP is a compact LiteWave desktop switch with five Gigabit ports. Ports 1 to 4 deliver 802.3af/at PoE+ at up to 30 W each, within a 65 W total budget; the fifth port links to your router or NVR.\n\nIt suits homes, shops and small offices that want to run IP cameras, Wi-Fi access points or IP phones without a separate power adapter at each device. There is nothing to configure: plug in power, connect devices and it works.\n\nAn Extend Mode button stretches power and data on ports 1 and 2 up to 250 m, with those ports dropping to 10 Mbps while in that mode. PoE Auto Recovery restarts a powered device that stops responding. It also handles 802.1p/DSCP QoS and IGMP snooping, is fanless and silent, and sits on a desk or mounts on a wall.\n\nPower comes from the included 53.5 V external adapter. Keep the total draw of connected devices within 65 W.",
+  "highlights_ar": [
+    "5 منافذ جيجابت، منها 4 منافذ PoE+ (802.3af/at)",
+    "حتى 30 واط للمنفذ وميزانية PoE كلية 65 واط",
+    "وضع Extend لمسافة حتى 250 متراً على المنفذين 1 و2",
+    "زر PoE Auto Recovery لإعادة تشغيل الأجهزة المعلقة",
+    "بدون مروحة، تركيب مكتبي أو على الجدار",
+    "توصيل وتشغيل بدون إعدادات"
+  ],
+  "highlights_en": [
+    "5 Gigabit ports, 4 with 802.3af/at PoE+",
+    "Up to 30 W per port, 65 W total PoE budget",
+    "Extend Mode up to 250 m on ports 1–2",
+    "PoE Auto Recovery button",
+    "Fanless, desktop or wall mount",
+    "Plug and play, no setup"
+  ],
+  "specs": {
+    "ports_total": 5,
+    "port_speed": "1g",
+    "poe_ports": 4,
+    "poe_budget_w": 65,
+    "sfp_ports": 0,
+    "management": "unmanaged",
+    "form_factor": "desktop"
+  },
+  "faq": [
+    {
+      "question_ar": "كم كاميرا يمكن تشغيلها عليه؟",
+      "answer_ar": "يشغّل حتى 4 أجهزة PoE على المنافذ 1 إلى 4، بشرط ألا يتجاوز مجموع استهلاكها 65 واط، وأقصى منفذ واحد 30 واط.",
+      "question_en": "How many cameras can it power?",
+      "answer_en": "Up to four PoE devices on ports 1–4, as long as their combined draw stays within 65 W and no port exceeds 30 W."
+    },
+    {
+      "question_ar": "هل يحتاج إلى برمجة أو إعداد؟",
+      "answer_ar": "لا، هو سويتش غير مُدار يعمل بنظام التوصيل والتشغيل مباشرة.",
+      "question_en": "Does it need configuration?",
+      "answer_en": "No. It is an unmanaged plug-and-play switch."
+    },
+    {
+      "question_ar": "ما فائدة زر Extend Mode؟",
+      "answer_ar": "يمد الكهرباء والبيانات على المنفذين 1 و2 حتى 250 متراً لكاميرا بعيدة، لكن سرعة المنفذ تصبح 10 ميجابت في هذا الوضع.",
+      "question_en": "What does Extend Mode do?",
+      "answer_en": "It extends power and data on ports 1–2 up to 250 m for a distant camera, but those ports run at 10 Mbps in that mode."
+    },
+    {
+      "question_ar": "هل يعمل مع كاميرات Hikvision أو Tapo؟",
+      "answer_ar": "يعمل مع أي جهاز متوافق مع معيار IEEE 802.3af أو 802.3at.",
+      "question_en": "Does it work with Hikvision or other cameras?",
+      "answer_en": "It works with any device compliant with IEEE 802.3af or 802.3at."
+    }
+  ],
+  "seo_title_ar": "سويتش 5 منافذ مع 4 PoE+ تي بي لينك LS105GP",
+  "seo_title_en": "TP-Link LS105GP 5-Port Gigabit Switch, 4-Port PoE+",
+  "seo_description_ar": "سويتش TP-Link LS105GP بخمسة منافذ جيجابت منها 4 PoE+ حتى 30 واط للمنفذ وميزانية 65 واط، وضع Extend حتى 250 م، بدون مروحة، لتشغيل كاميرات المراقبة.",
+  "seo_description_en": "TP-Link LS105GP 5-port Gigabit desktop switch with 4 PoE+ ports, 30 W per port, 65 W budget, 250 m Extend Mode and fanless design for IP cameras.",
+  "mpn": "LS105GP",
+  "source_url": "https://www.tp-link.com/ae/business-networking/soho-switch-unmanaged/ls105gp/",
+  "sources": [
+    "https://www.tp-link.com/ae/business-networking/soho-switch-unmanaged/ls105gp/"
+  ],
+  "notes": "Specs from the official TP-Link UAE product page. Housing material is not stated in the official specs, so housing is left out. Extend Mode drops ports 1–2 to 10 Mbps (official footnote). PoE budget per TP-Link is based on lab testing."
+}

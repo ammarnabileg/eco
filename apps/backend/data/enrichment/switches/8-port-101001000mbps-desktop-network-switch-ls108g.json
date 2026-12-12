@@ -1,0 +1,62 @@
+{
+  "handle": "8-port-101001000mbps-desktop-network-switch-ls108g",
+  "title_ar": "سويتش شبكة جيجابت 8 منافذ بهيكل معدني TP-Link LS108G",
+  "title_en": "TP-Link LS108G 8-Port Gigabit Desktop Switch, Steel Housing",
+  "subtitle_ar": "ثمانية منافذ جيجابت في هيكل معدني متين لتوسيع شبكة البيت أو المكتب فوراً",
+  "subtitle_en": "Eight Gigabit ports in a durable steel case to expand a home or office network instantly",
+  "description_ar": "TP-Link LS108G سويتش مكتبي غير مُدار بثمانية منافذ 10/100/1000 ميجابت، من سلسلة LiteWave. يناسب من يريد توصيل عدة أجهزة سلكية بالراوتر في البيت أو المكتب أو المحل، مثل الكمبيوتر وجهاز الألعاب والتلفزيون الذكي والطابعة وجهاز تسجيل الكاميرات.\n\nكل المنافذ تدعم Auto-MDI/MDIX فلا يهم نوع الكيبل المستخدم، والتشغيل فوري بدون أي إعداد. يدعم أولوية الترافيك 802.1p/DSCP QoS لإعطاء الصوت والفيديو الأولوية، والتحكم بالتدفق 802.3x لنقل مستقر للبيانات، مع Jumbo Frame حتى 16 كيلوبايت.\n\nهيكله من الصلب ويحمي المكونات الداخلية، وحجمه صغير (158 × 99.1 × 25 مم) ويمكن وضعه على المكتب أو تعليقه على الجدار. تقنية Green Ethernet تخفض استهلاك الكهرباء حسب حالة الاتصال وطول الكيبل، وأقصى استهلاك 3.7 واط فقط. يعمل بدون مروحة وبصمت تام.\n\nيعمل بمحول كهرباء خارجي 9 فولت مرفق في العلبة. هذا السويتش لا يوفر كهرباء PoE للكاميرات.",
+  "description_en": "The TP-Link LS108G is an unmanaged LiteWave desktop switch with eight 10/100/1000 Mbps ports. Use it to connect several wired devices to your router at home, in an office or a shop: PCs, game consoles, smart TVs, printers or an NVR.\n\nEvery port supports Auto-MDI/MDIX, so any cable type works, and there is nothing to set up. 802.1p/DSCP QoS prioritises voice and video, 802.3x flow control keeps transfers steady, and jumbo frames go up to 16 KB.\n\nThe steel housing protects the internals in a compact 158 × 99.1 × 25 mm body that sits on a desk or mounts on a wall. Green Ethernet trims power use by link status and cable length, with a maximum draw of only 3.7 W, and the fanless design runs silently.\n\nIt runs from the included 9 V external adapter. Note that it does not supply PoE power to cameras.",
+  "highlights_ar": [
+    "8 منافذ جيجابت 10/100/1000 ميجابت",
+    "هيكل من الصلب، تركيب مكتبي أو على الجدار",
+    "أولوية الترافيك 802.1p/DSCP QoS",
+    "Green Ethernet وأقصى استهلاك 3.7 واط",
+    "بدون مروحة وتوصيل وتشغيل فوري"
+  ],
+  "highlights_en": [
+    "8 × 10/100/1000 Mbps ports",
+    "Steel housing, desktop or wall mount",
+    "802.1p/DSCP QoS",
+    "Green Ethernet, 3.7 W max draw",
+    "Fanless, plug and play"
+  ],
+  "specs": {
+    "ports_total": 8,
+    "port_speed": "1g",
+    "poe_ports": 0,
+    "sfp_ports": 0,
+    "management": "unmanaged",
+    "form_factor": "desktop",
+    "housing": "metal"
+  },
+  "faq": [
+    {
+      "question_ar": "هل يشغّل كاميرات PoE؟",
+      "answer_ar": "لا، هذا السويتش لا يوفر كهرباء PoE. للكاميرات استخدم سويتش PoE أو محولات كهرباء منفصلة.",
+      "question_en": "Can it power PoE cameras?",
+      "answer_en": "No, it has no PoE output. Use a PoE switch or separate adapters for cameras."
+    },
+    {
+      "question_ar": "هل يحتاج إعداداً؟",
+      "answer_ar": "لا، يكفي توصيله بالكهرباء والراوتر ثم توصيل الأجهزة.",
+      "question_en": "Does it need setup?",
+      "answer_en": "No. Connect power, the router and your devices."
+    },
+    {
+      "question_ar": "هل يناسب الألعاب والبث؟",
+      "answer_ar": "نعم، كل المنافذ جيجابت ويدعم أولوية الترافيك QoS لتقليل التقطيع.",
+      "question_en": "Is it good for gaming and streaming?",
+      "answer_en": "Yes. All ports are Gigabit and QoS prioritises time-sensitive traffic."
+    }
+  ],
+  "seo_title_ar": "سويتش جيجابت 8 منافذ معدني TP-Link LS108G",
+  "seo_title_en": "TP-Link LS108G 8-Port Gigabit Desktop Switch",
+  "seo_description_ar": "سويتش TP-Link LS108G بثمانية منافذ جيجابت وهيكل من الصلب، يدعم QoS وGreen Ethernet، بدون مروحة وتوصيل وتشغيل فوري للبيت والمكتب.",
+  "seo_description_en": "TP-Link LS108G 8-port Gigabit unmanaged switch with steel housing, 802.1p/DSCP QoS, Green Ethernet, fanless and plug-and-play for home and office.",
+  "mpn": "LS108G",
+  "source_url": "https://www.tp-link.com/ae/business-networking/unmanaged-switch/ls108g/",
+  "sources": [
+    "https://www.tp-link.com/ae/business-networking/unmanaged-switch/ls108g/"
+  ],
+  "notes": "Specs from the official TP-Link UAE product page (steel housing, 9 VDC/0.6 A adapter, 3.7 W max). No PoE and no SFP per the interface spec."
+}

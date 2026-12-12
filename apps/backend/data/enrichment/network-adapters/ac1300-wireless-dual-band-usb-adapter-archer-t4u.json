@@ -1,0 +1,63 @@
+{
+  "handle": "ac1300-wireless-dual-band-usb-adapter-archer-t4u",
+  "title_ar": "وصلة واي فاي USB 3.0 بهوائيين عاليي الكسب AC1300 من TP-Link موديل Archer T4U",
+  "title_en": "TP-Link Archer T4U AC1300 High Gain Wireless Dual Band USB Adapter",
+  "subtitle_ar": "هوائيان خارجيان عاليا الكسب وزر WPS لاتصال ثنائي النطاق أقوى في الغرف البعيدة",
+  "subtitle_en": "Two external high-gain antennas and a WPS button for stronger dual-band Wi-Fi in far rooms",
+  "description_ar": "TP-Link Archer T4U وصلة واي فاي USB 3.0 مزودة بهوائيين خارجيين عاليي الكسب، صُممت لتحسين المدى وجودة الإشارة. مناسبة للكمبيوتر المكتبي في غرفة بعيدة عن الراوتر أو في طابق آخر من الفيلا، حيث لا تكفي الوصلات الصغيرة.\n\nتعمل وفق معيار 802.11ac بسرعة تصل إلى 867 ميجابت في الثانية على 5 جيجاهرتز و400 ميجابت على 2.4 جيجاهرتز، مع تقنية MU-MIMO لاتصال أكثر كفاءة مع الراوترات الداعمة. منفذ USB 3.0 أسرع حتى عشر مرات من USB 2.0، فلا يحد من سرعة الواي فاي.\n\nفيها زر WPS للاتصال بالراوتر وتفعيل التشفير بضغطة زر بدلاً من كتابة كلمة السر. تدعم تشفير WEP وWPA-PSK/WPA2-PSK. الأنظمة المدعومة Windows 11 و10 و8.1 و8 و7، وmacOS حتى 10.15. للحصول على أفضل نتيجة ضع الوصلة على سطح المكتب بدلاً من خلف الصندوق، ووجّه الهوائيين بشكل عمودي نحو جهة الراوتر.",
+  "description_en": "The TP-Link Archer T4U is a USB 3.0 Wi-Fi adapter with two external high-gain antennas designed for better range and signal quality. It suits a desktop in a room far from the router or on another floor of a villa, where small adapters fall short.\n\nIt uses 802.11ac with up to 867 Mbps on 5 GHz and 400 Mbps on 2.4 GHz, plus MU-MIMO for a more efficient link with supporting routers. USB 3.0, up to ten times faster than USB 2.0, keeps the port from capping speed.\n\nA WPS button connects to the router and sets up encryption at a press instead of typing a password. Security covers WEP and WPA-PSK/WPA2-PSK. Supported systems are Windows 11/10/8.1/8/7 and macOS 10.15 and earlier.",
+  "highlights_ar": [
+    "حتى 867 ميجابت على 5 جيجا و400 على 2.4 جيجا",
+    "هوائيان خارجيان عاليا الكسب",
+    "منفذ USB 3.0",
+    "تقنية MU-MIMO",
+    "زر WPS للاتصال السريع",
+    "Windows 11 حتى 7 وmacOS حتى 10.15"
+  ],
+  "highlights_en": [
+    "Up to 867 Mbps (5 GHz) + 400 Mbps (2.4 GHz)",
+    "Two external high-gain antennas",
+    "USB 3.0 interface",
+    "MU-MIMO",
+    "WPS button for quick pairing",
+    "Windows 11 to 7, macOS 10.15 and earlier"
+  ],
+  "specs": {
+    "interface": "usb3",
+    "wifi_standard": "wifi5",
+    "max_speed_mbps": 1267,
+    "bluetooth": "none",
+    "antenna": "high_gain",
+    "os_support": "Windows 11/10/8.1/8/7, macOS 10.15 and earlier"
+  },
+  "faq": [
+    {
+      "question_ar": "هل تحسن الاستقبال في الغرف البعيدة؟",
+      "answer_ar": "نعم، الهوائيان عاليا الكسب مصممان لتحسين المدى وجودة الإشارة مقارنة بالوصلات الصغيرة.",
+      "question_en": "Will it help in far rooms?",
+      "answer_en": "Yes. The two high-gain antennas are designed to improve range and signal quality over compact adapters."
+    },
+    {
+      "question_ar": "ما فائدة زر WPS؟",
+      "answer_ar": "يتيح الاتصال بالراوتر الداعم لـ WPS بضغطة زر بدون كتابة كلمة السر.",
+      "question_en": "What is the WPS button for?",
+      "answer_en": "It connects to a WPS-capable router at a press, without typing the password."
+    },
+    {
+      "question_ar": "هل تعمل على Windows 11؟",
+      "answer_ar": "نعم، Windows 11 ضمن الأنظمة المدعومة رسمياً.",
+      "question_en": "Does it work on Windows 11?",
+      "answer_en": "Yes, Windows 11 is officially supported."
+    }
+  ],
+  "seo_title_ar": "وصلة واي فاي USB عالية الكسب TP-Link Archer T4U",
+  "seo_title_en": "TP-Link Archer T4U AC1300 High Gain USB Wi-Fi Adapter",
+  "seo_description_ar": "TP-Link Archer T4U وصلة واي فاي USB 3.0 بهوائيين عاليي الكسب: 867 ميجابت على 5 جيجا و400 على 2.4 جيجا مع MU-MIMO وزر WPS ودعم Windows 11.",
+  "seo_description_en": "TP-Link Archer T4U USB 3.0 Wi-Fi adapter with two high-gain antennas: 867 Mbps on 5 GHz + 400 Mbps on 2.4 GHz, MU-MIMO, WPS button, Windows 11.",
+  "mpn": "Archer T4U",
+  "source_url": "https://www.tp-link.com/ae/home-networking/adapter/archer-t4u/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/adapter/archer-t4u/"
+  ],
+  "notes": "Official page title is \"AC1300 Wireless Dual Band USB Adapter\"; package contents call it \"AC1300 High Gain Wireless MU-MIMO USB Adapter\". max_speed_mbps = 867 + 400. Page does not distinguish hardware versions; specs are from the current /ae/ page."
+}

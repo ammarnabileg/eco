@@ -1,0 +1,64 @@
+{
+  "handle": "8-port-101001000mbps-desktop-switch-ls1008g",
+  "title_ar": "سويتش شبكة جيجابت 8 منافذ مكتبي TP-Link LS1008G",
+  "title_en": "TP-Link LS1008G 8-Port Gigabit Desktop Switch",
+  "subtitle_ar": "وسّع منافذ الراوتر إلى 8 منافذ جيجابت بتوصيل مباشر وبدون إعدادات",
+  "subtitle_en": "Turn one router port into eight gigabit ports, plug and play",
+  "description_ar": "LS1008G سويتش صغير من TP-Link بثمانية منافذ RJ45 بسرعة 10/100/1000 ميجابت، يحل مشكلة قلة المنافذ في الراوتر عندما تريد توصيل كمبيوتر وتلفزيون وجهاز ألعاب وريسيفر وطابعة بكيبل شبكة في البيت أو المكتب الصغير.\n\nلا يحتاج إلى أي إعداد: توصل كيبلاً من الراوتر إلى أي منفذ، ثم توصل أجهزتك في بقية المنافذ. كل المنافذ تدعم Auto-MDI/MDIX فلا يهم نوع الكيبل، وسعة التحويل 16 جيجابت/ث تكفي لتشغيل كل المنافذ بسرعتها الكاملة.\n\nالهيكل بلاستيكي خفيف بأبعاد 127 × 66.5 × 23 ملم، ويمكن وضعه على المكتب أو تعليقه على الجدار. بدون مروحة فهو صامت تماماً، وتقنية Green Ethernet تخفض استهلاك الطاقة، وأقصى استهلاك 3.9 واط فقط. يدعم التحكم بالتدفق 802.3x وإطارات Jumbo حتى 16KB.\n\nملاحظة: هذا السويتش لا يوفر طاقة PoE، فإذا كنت ستشغل كاميرات مراقبة IP أو نقاط وصول بكيبل الشبكة فاختر سويتش PoE. في العلبة: السويتش ومحول الكهرباء ودليل التركيب.",
+  "description_en": "LS1008G is a compact TP-Link switch with eight 10/100/1000 Mbps RJ45 ports. It solves the shortage of router ports when you want to wire a PC, TV, console, receiver and printer at home or in a small office.\n\nThere is nothing to set up: run a cable from the router to any port and plug your devices into the rest. All ports support Auto-MDI/MDIX, and 16 Gbps switching capacity lets every port run at full speed.\n\nThe light plastic case measures 127 × 66.5 × 23 mm and can sit on a desk or hang on a wall. It is fanless and silent, Green Ethernet trims power use, and maximum consumption is only 3.9 W. It supports 802.3x flow control and 16 KB jumbo frames.\n\nNote that it does not supply PoE power; for IP cameras or access points powered over the cable, choose a PoE switch. In the box: switch, power adapter and installation guide.",
+  "highlights_ar": [
+    "8 منافذ جيجابت 10/100/1000 ميجابت",
+    "توصيل مباشر بدون إعدادات",
+    "بدون مروحة وتشغيل صامت",
+    "استهلاك أقصى 3.9 واط مع Green Ethernet",
+    "هيكل بلاستيكي للمكتب أو التعليق على الجدار",
+    "سعة تحويل 16 جيجابت/ث"
+  ],
+  "highlights_en": [
+    "8 gigabit 10/100/1000 Mbps ports",
+    "Plug and play, no configuration",
+    "Fanless, silent operation",
+    "3.9 W max power with Green Ethernet",
+    "Plastic case for desk or wall mounting",
+    "16 Gbps switching capacity"
+  ],
+  "specs": {
+    "ports_total": 8,
+    "port_speed": "1g",
+    "poe_ports": 0,
+    "sfp_ports": 0,
+    "management": "unmanaged",
+    "form_factor": "desktop",
+    "housing": "plastic"
+  },
+  "faq": [
+    {
+      "question_ar": "هل يحتاج إلى برمجة؟",
+      "answer_ar": "لا، سويتش غير مُدار يعمل مباشرة بعد توصيله بالراوتر.",
+      "question_en": "Does it need configuration?",
+      "answer_en": "No. It is unmanaged and works as soon as it is connected to the router."
+    },
+    {
+      "question_ar": "هل يشغل كاميرات المراقبة بكيبل الشبكة؟",
+      "answer_ar": "لا، لا يدعم PoE. لتشغيل الكاميرات بالكيبل استخدم سويتش PoE مثل LS1210GP.",
+      "question_en": "Can it power IP cameras?",
+      "answer_en": "No, it has no PoE. Use a PoE switch such as LS1210GP to power cameras over the cable."
+    },
+    {
+      "question_ar": "هل يناسب خط فايبر سريع؟",
+      "answer_ar": "نعم، المنافذ جيجابت فتنقل سرعات الفايبر حتى 1 جيجابت/ث بين الراوتر والأجهزة.",
+      "question_en": "Is it fast enough for fibre?",
+      "answer_en": "Yes. Its gigabit ports carry fibre speeds up to 1 Gbps between the router and your devices."
+    }
+  ],
+  "seo_title_ar": "سويتش TP-Link LS1008G جيجابت 8 منافذ",
+  "seo_title_en": "TP-Link LS1008G 8-Port Gigabit Switch",
+  "seo_description_ar": "سويتش TP-Link LS1008G بثمانية منافذ جيجابت، توصيل مباشر بدون إعدادات، صامت بدون مروحة، هيكل بلاستيكي للمكتب أو الجدار واستهلاك 3.9 واط.",
+  "seo_description_en": "TP-Link LS1008G 8-port gigabit desktop switch: plug and play, fanless and silent, plastic case for desk or wall, 16 Gbps capacity and 3.9 W max draw.",
+  "mpn": "LS1008G",
+  "source_url": "https://www.tp-link.com/ae/business-networking/unmanaged-switch/ls1008g/",
+  "sources": [
+    "https://www.tp-link.com/ae/business-networking/unmanaged-switch/ls1008g/"
+  ],
+  "notes": "Store category has brand null; product is TP-Link (LiteWave LS series). No PoE (poe_ports 0), no SFP. Wall-mountable per page; form_factor set to desktop."
+}

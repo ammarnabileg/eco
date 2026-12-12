@@ -1,0 +1,73 @@
+{
+  "handle": "kaspersky-vpn-without-cd-5-devices",
+  "title_ar": "خدمة Kaspersky VPN Secure Connection لـ5 أجهزة",
+  "title_en": "Kaspersky VPN Secure Connection, 5 Devices",
+  "subtitle_ar": "VPN غير محدود بأكثر من 6000 سيرفر في 120+ موقع مع Kill Switch ودعم البث",
+  "subtitle_en": "Unlimited VPN with 6000+ servers in 120+ locations, kill switch and streaming support",
+  "description_ar": "Kaspersky VPN خدمة شبكة افتراضية خاصة تشفّر اتصالك بالإنترنت وتخفي عنوان IP الخاص بك، وهي مفيدة خصوصًا عند استخدام شبكات الواي فاي العامة في المقاهي والفنادق والمطارات. هذه نسخة بدون قرص (Without CD) لـ5 أجهزة حسب عنوان المنتج.\n\nتتصل الخدمة بأكثر من 6000 سيرفر في أكثر من 120 موقعًا وتختار الأسرع بضغطة واحدة، وتذكر Kaspersky سرعات سيرفرات تصل إلى 20 Gbps. وتضم ميزة Kill Switch التي تقطع الإنترنت إذا انقطع الـVPN حتى لا تتسرب بياناتك، مع منع تسرب البيانات وحماية عنوان IP.\n\nيمكنك تفعيل الـVPN لتطبيقات معينة وتعطيله لغيرها، أو ضبطه ليعمل تلقائيًا مع متصفحات أو خدمات محددة. وتدعم الخدمة البث والألعاب والتحميل، وتتوفر على الراوتر لحماية كل أجهزة شبكة البيت.\n\nيعمل على Windows وmacOS وAndroid وiOS، ويحتاج أن يدعم مزود الإنترنت بروتوكول WireGuard للحصول على اتصال مستقر.",
+  "description_en": "Kaspersky VPN encrypts your internet connection and hides your IP address, which matters most on public Wi-Fi in cafes, hotels and airports. This is the no-CD edition, for 5 devices according to the store title.\n\nIt connects through 6000+ servers in 120+ locations and picks the fastest with one click, and Kaspersky quotes server speeds of up to 20 Gbps. A kill switch cuts your internet if the VPN drops, so data does not leak, alongside IP and data leak protection.\n\nYou can enable the VPN for some apps and not others, or set it to switch on automatically for chosen browsers and services. It supports streaming, gaming and downloads, and can run on a router to cover every device on your home network.\n\nIt runs on Windows, macOS, Android and iOS, and your internet provider must support the WireGuard protocol for a stable connection.",
+  "highlights_ar": [
+    "VPN غير محدود ومشفّر",
+    "أكثر من 6000 سيرفر في 120+ موقع",
+    "Kill Switch لمنع تسرب البيانات",
+    "تقسيم الاستخدام حسب التطبيق",
+    "يدعم البث والألعاب والراوتر",
+    "Windows وmacOS وAndroid وiOS"
+  ],
+  "highlights_en": [
+    "Unlimited encrypted VPN",
+    "6000+ servers in 120+ locations",
+    "Kill switch leak prevention",
+    "Per-app split tunnelling",
+    "Streaming, gaming and router support",
+    "Windows, macOS, Android and iOS"
+  ],
+  "specs": {
+    "devices": 5,
+    "platforms": [
+      "windows",
+      "mac",
+      "android",
+      "ios"
+    ],
+    "features": [
+      "vpn"
+    ]
+  },
+  "faq": [
+    {
+      "question_ar": "هل الـVPN محدود بالبيانات؟",
+      "answer_ar": "لا، تصف Kaspersky الخدمة بأنها VPN غير محدود.",
+      "question_en": "Is there a data cap?",
+      "answer_en": "No. Kaspersky describes it as an unlimited VPN."
+    },
+    {
+      "question_ar": "هل يحمي على الواي فاي العام؟",
+      "answer_ar": "نعم، يحمي عنوان IP ويشفّر الاتصال حتى على شبكات الواي فاي غير الآمنة.",
+      "question_en": "Does it protect me on public Wi-Fi?",
+      "answer_en": "Yes. It secures your IP address and encrypts traffic even on unsecured hotspots."
+    },
+    {
+      "question_ar": "هل يعمل مع كل مزودي الإنترنت؟",
+      "answer_ar": "يشترط أن يدعم المزود بروتوكول WireGuard للحصول على اتصال مستقر.",
+      "question_en": "Does it work with any provider?",
+      "answer_en": "Your provider must support WireGuard for a stable connection."
+    },
+    {
+      "question_ar": "هل فيه برنامج مكافحة فيروسات؟",
+      "answer_ar": "لا، هذا المنتج VPN فقط. الحماية من الفيروسات موجودة في باقات Standard وPlus وPremium.",
+      "question_en": "Does it include antivirus?",
+      "answer_en": "No, this is VPN only. Antivirus comes with Standard, Plus and Premium."
+    }
+  ],
+  "seo_title_ar": "Kaspersky VPN لـ5 أجهزة - VPN غير محدود",
+  "seo_title_en": "Kaspersky VPN Secure Connection 5 Devices",
+  "seo_description_ar": "Kaspersky VPN لـ5 أجهزة: VPN غير محدود مع أكثر من 6000 سيرفر في 120+ موقع، Kill Switch وتقسيم حسب التطبيق لـWindows وMac وAndroid وiOS.",
+  "seo_description_en": "Kaspersky VPN for 5 devices: unlimited VPN, 6000+ servers in 120+ locations, kill switch and per-app control for Windows, macOS, Android and iOS.",
+  "mpn": "Kaspersky VPN Secure Connection",
+  "source_url": "https://me-en.kaspersky.com/vpn-secure-connection",
+  "sources": [
+    "https://me-en.kaspersky.com/vpn-secure-connection"
+  ],
+  "notes": "devices=5 from store title. NOTE: the official page FAQ says a Kaspersky VPN subscription protects up to 10 devices; the 5-device pack may be an older or regional SKU - confirm against the box. duration and delivery omitted. Requirements (official): Windows 11/10/8.1/8/7 SP1, macOS 14-27, Android 11-17, iOS 18/27; WireGuard support required."
+}

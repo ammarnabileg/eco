@@ -1,0 +1,94 @@
+{
+  "handle": "solar-powered-dual-lens-pantilt-security-camera-kit-tapo-c645d-kit",
+  "title_ar": "كاميرا مراقبة شمسية بعدستين ودوران 360° بدقة 2K مع لوح شمسي Tapo C645D KIT",
+  "title_en": "Tapo C645D KIT Solar Dual-Lens 2K Pan/Tilt Security Camera with Solar Panel",
+  "subtitle_ar": "عدسة ثابتة واسعة 165° وعدسة متحركة للتقريب تتابع الحركة تلقائياً، بالطاقة الشمسية",
+  "subtitle_en": "A fixed 165° wide lens plus a pan/tilt zoom lens that follows motion, powered by the sun",
+  "description_ar": "Tapo C645D KIT كاميرا خارجية من TP-Link بعدستين في جسم واحد، تأتي مع لوح شمسي Tapo A201. العدسة الأولى ثابتة وواسعة جداً بزاوية قطرية 165 درجة لتبقى منطقة كاملة تحت النظر، والثانية عدسة تقريب بفتحة 6 ملم تدور أفقياً بتغطية 360 درجة لتراقب منطقة أخرى أو تقرّب على التفاصيل. كلتا العدستين بدقة 2K 3MP.\n\nعند تفعيل التتبع المتزامن في تطبيق Tapo تلحق العدسة المتحركة أي حركة ترصدها العدسة الثابتة، ويمكنك الضغط على أي نقطة في الصورة الواسعة لتتجه إليها العدسة الثانية وتقرّب. الكشف عن الأشخاص والسيارات والحيوانات الأليفة بدون اشتراك.\n\nالطاقة من بطارية مدمجة 10000 mAh تقدّر TP-Link أنها تدوم حتى 4 أشهر، ويكفي ساعة شمس مباشرة لتشغيل يوم كامل حسب اختباراتها. ليلاً تختار بين صورة ملونة بست كشافات أو الأشعة تحت الحمراء حتى 10 أمتار، ومعها سرينة وصوت باتجاهين.\n\nتتصل بواي فاي ثنائي النطاق 2.4 و5GHz، وتحفظ على microSD حتى 512GB أو Tapo Care. مقاومة IP65 وتركب على الجدار أو السقف أو العمود، ومناسبة لواجهات الفلل والمزارع ومواقف السيارات.",
+  "description_en": "Tapo C645D KIT is a TP-Link outdoor camera with two lenses in one body, supplied with a Tapo A201 solar panel. One lens is fixed and ultra-wide at 165° diagonal to keep a whole area in view; the other is a 6 mm telephoto lens on a pan/tilt head with 360° horizontal coverage to watch a second area or zoom into detail. Both lenses are 2K 3MP.\n\nWith synchronized tracking on in the Tapo app, the pan/tilt lens follows motion spotted by the fixed lens, and you can tap any point in the wide view to send the zoom lens there. Person, vehicle and pet detection needs no subscription.\n\nA built-in 10,000 mAh battery is rated for up to 4 months per charge, and TP-Link says 1 hour of direct sun powers a full day. At night choose colour images with six spotlights or infrared up to 10 m, with a siren and two-way audio.\n\nIt uses dual-band 2.4/5 GHz Wi-Fi and records to microSD up to 512 GB or Tapo Care. IP65 rated for wall, ceiling or pole mounting.",
+  "highlights_ar": [
+    "عدستان 2K: ثابتة واسعة 165° ومتحركة بتغطية 360°",
+    "تتبع متزامن وضغطة للتقريب على أي نقطة",
+    "بطارية 10000 mAh مع لوح شمسي Tapo A201 في العلبة",
+    "رؤية ليلية ملونة بست كشافات أو أشعة تحت حمراء حتى 10 أمتار",
+    "كشف الأشخاص والسيارات والحيوانات بدون اشتراك",
+    "واي فاي 2.4/5GHz ومقاومة IP65"
+  ],
+  "highlights_en": [
+    "Two 2K lenses: fixed 165° wide plus 360° pan/tilt telephoto",
+    "Synchronized tracking and tap-to-zoom",
+    "10,000 mAh battery with Tapo A201 solar panel included",
+    "Colour night vision with six spotlights or IR up to 10 m",
+    "Person, vehicle and pet detection with no subscription",
+    "Dual-band 2.4/5 GHz Wi-Fi, IP65"
+  ],
+  "specs": {
+    "resolution_mp": 3,
+    "video_resolution": "2304 × 1296",
+    "pan_tilt": true,
+    "dual_lens": true,
+    "placement": "outdoor",
+    "power_source": [
+      "battery",
+      "solar"
+    ],
+    "connectivity": [
+      "wifi_dual"
+    ],
+    "night_vision": [
+      "ir",
+      "color"
+    ],
+    "night_range_m": 10,
+    "smart_detection": [
+      "person",
+      "vehicle",
+      "pet"
+    ],
+    "two_way_audio": true,
+    "siren": true,
+    "storage_options": [
+      "microsd",
+      "cloud"
+    ],
+    "max_microsd_gb": 512,
+    "protection": "IP65",
+    "battery": "10000 mAh"
+  },
+  "faq": [
+    {
+      "question_ar": "ما فائدة العدستين؟",
+      "answer_ar": "العدسة الثابتة تغطي منطقة واسعة بزاوية 165° باستمرار، والعدسة المتحركة تدور 360° وتقرّب على منطقة أخرى أو تتبع الحركة.",
+      "question_en": "Why two lenses?",
+      "answer_en": "The fixed lens watches a wide 165° area all the time, while the pan/tilt lens turns 360° to cover another spot or follow motion."
+    },
+    {
+      "question_ar": "هل تحتاج إلى كهرباء؟",
+      "answer_ar": "لا، تعمل ببطارية 10000 mAh يشحنها اللوح الشمسي المرفق، ويكفي نحو ساعة شمس مباشرة ليوم كامل حسب TP-Link.",
+      "question_en": "Does it need mains power?",
+      "answer_en": "No. The 10,000 mAh battery is charged by the included solar panel; TP-Link says about 1 hour of direct sun covers a full day."
+    },
+    {
+      "question_ar": "هل تدعم واي فاي 5GHz؟",
+      "answer_ar": "نعم، تتصل بشبكة 2.4GHz أو 5GHz.",
+      "question_en": "Does it support 5 GHz Wi-Fi?",
+      "answer_en": "Yes, it connects on 2.4 GHz or 5 GHz."
+    },
+    {
+      "question_ar": "هل تعمل مع NVR أو RTSP؟",
+      "answer_ar": "لا، الصفحة الرسمية تذكر عدم دعم RTSP وONVIF؛ التخزين على microSD أو Tapo Care.",
+      "question_en": "Does it work with an NVR or RTSP?",
+      "answer_en": "No. The official page states no RTSP or ONVIF; storage is microSD or Tapo Care."
+    }
+  ],
+  "seo_title_ar": "كاميرا Tapo C645D KIT شمسية بعدستين 2K ودوران 360°",
+  "seo_title_en": "Tapo C645D KIT Solar Dual-Lens Pan/Tilt Camera",
+  "seo_description_ar": "Tapo C645D KIT كاميرا شمسية بعدستين 2K: واسعة 165° ومتحركة 360° مع تتبع ذكي، بطارية 10000 mAh وواي فاي 5GHz ومقاومة IP65.",
+  "seo_description_en": "Tapo C645D KIT: solar dual-lens 2K camera with 165° wide lens and 360° pan/tilt zoom, smart tracking, 10,000 mAh battery, dual-band Wi-Fi, IP65.",
+  "mpn": "Tapo C645D KIT",
+  "source_url": "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c645d-kit/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c645d-kit/"
+  ],
+  "notes": "Spec table: no Ethernet, no RTSP, no ONVIF. Battery life 'up to 4 months' / 120-day footnote is TP-Link lab figure (300 s use/day). Night range 10 m is IR; colour range not stated. Solar panel A201 max 2.5 W."
+}

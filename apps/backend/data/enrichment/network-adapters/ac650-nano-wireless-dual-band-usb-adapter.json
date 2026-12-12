@@ -1,0 +1,69 @@
+{
+  "handle": "ac650-nano-wireless-dual-band-usb-adapter",
+  "title_ar": "وصلة واي فاي USB نانو ثنائية النطاق AC650 من Mercusys موديل MA20N",
+  "title_en": "Mercusys MA20N AC650 Nano Wireless Dual Band USB Adapter",
+  "subtitle_ar": "يضيف واي فاي 5 جيجا و2.4 جيجا للكمبيوتر بحجم أصغر من فلاشة، ويعمل على Windows 11 بدون أقراص تعريف",
+  "subtitle_en": "Adds dual-band Wi-Fi to a PC in a size smaller than a flash drive, with a built-in Windows driver",
+  "description_ar": "Mercusys MA20N وصلة واي فاي USB صغيرة جداً (نانو) تضيف اتصالاً لاسلكياً ثنائي النطاق لجهاز الكمبيوتر المكتبي أو اللابتوب الذي لا يحتوي على واي فاي، أو الذي تعطلت بطاقته الداخلية. أبعادها حوالي 15 × 7 × 19 مم، فيمكن تركها في منفذ اللابتوب دائماً دون أن تبرز أو تضيع.\n\nتصل سرعتها إلى 433 ميجابت في الثانية على نطاق 5 جيجاهرتز، المناسب لمشاهدة الفيديو بدقة عالية والألعاب، و200 ميجابت على نطاق 2.4 جيجاهرتز المناسب للتصفح والبريد والوصول لمسافة أبعد داخل البيت. تدعم معيار 802.11ac مع التوافق مع a/b/g/n، وتشفير WPA3 لحماية كلمة سر الشبكة، بشرط أن يدعمه الراوتر أيضاً.\n\nالتركيب سهل: تعريفها مدمج في Windows، فتوصلها بمنفذ USB 2.0 وتبدأ الاتصال خلال ثوانٍ بدون قرص CD. الأنظمة المدعومة رسمياً هي Windows 11 و10 بنسختي 32 و64 بت. هوائيها داخلي، لذلك هي حل عملي لمن يعمل قريباً من الراوتر أو في نفس الطابق، أما في الغرف البعيدة في الفلل فيُفضل اختيار وصلة بهوائي خارجي عالي الكسب.",
+  "description_en": "The Mercusys MA20N is a nano-sized USB Wi-Fi adapter that gives a desktop or laptop dual-band wireless when it has none, or when its internal card has failed. At about 15 × 7 × 19 mm it can stay in a laptop port permanently without sticking out.\n\nIt connects at up to 433 Mbps on 5 GHz, suited to HD streaming and gaming, and up to 200 Mbps on 2.4 GHz for browsing and longer reach. It supports 802.11ac with backward compatibility to a/b/g/n, plus WPA3 encryption when the router supports it too.\n\nSetup is plug and play: Windows already includes the driver, so there is no CD. Official support covers Windows 11 and 10 (32/64-bit). The antenna is internal, which makes it a good fit for rooms near the router; for distant rooms in a large villa, an adapter with an external high-gain antenna is the better choice.",
+  "highlights_ar": [
+    "واي فاي ثنائي النطاق: 433 ميجابت على 5 جيجا و200 ميجابت على 2.4 جيجا",
+    "حجم نانو حوالي 15 × 7 × 19 مم يبقى في منفذ اللابتوب",
+    "تعريف مدمج في Windows بدون قرص تعريف",
+    "تشفير WPA3 مع الراوترات التي تدعمه",
+    "منفذ USB 2.0 وهوائي داخلي",
+    "يدعم Windows 11 و10 (32/64 بت)"
+  ],
+  "highlights_en": [
+    "Dual-band: 433 Mbps on 5 GHz plus 200 Mbps on 2.4 GHz",
+    "Nano size, about 15 × 7 × 19 mm",
+    "Driver built into Windows, no CD needed",
+    "WPA3 encryption with compatible routers",
+    "USB 2.0 interface, internal antenna",
+    "Supports Windows 11/10 (32/64-bit)"
+  ],
+  "specs": {
+    "interface": "usb2",
+    "wifi_standard": "wifi5",
+    "max_speed_mbps": 633,
+    "bluetooth": "none",
+    "antenna": "internal",
+    "os_support": "Windows 11/10 (32/64-bit)"
+  },
+  "faq": [
+    {
+      "question_ar": "هل تعمل على جهاز Mac؟",
+      "answer_ar": "لا تذكر Mercusys دعم macOS؛ الأنظمة المدعومة رسمياً هي Windows 11 و10 بنسختي 32 و64 بت.",
+      "question_en": "Does it work on a Mac?",
+      "answer_en": "Mercusys does not list macOS. Official support is Windows 11 and 10, 32 and 64-bit."
+    },
+    {
+      "question_ar": "هل أحتاج قرص تعريف؟",
+      "answer_ar": "لا، التعريف مدمج في Windows، فقط وصّلها بمنفذ USB وستعمل خلال ثوانٍ.",
+      "question_en": "Do I need a driver CD?",
+      "answer_en": "No. The driver is built into Windows, so you plug it into a USB port and it works within seconds."
+    },
+    {
+      "question_ar": "ما السرعة القصوى؟",
+      "answer_ar": "حتى 433 ميجابت على 5 جيجاهرتز وحتى 200 ميجابت على 2.4 جيجاهرتز، والسرعة الفعلية تعتمد على الراوتر والمسافة.",
+      "question_en": "What is the top speed?",
+      "answer_en": "Up to 433 Mbps on 5 GHz and 200 Mbps on 2.4 GHz. Real throughput depends on the router and distance."
+    },
+    {
+      "question_ar": "هل تصلح لغرفة بعيدة عن الراوتر؟",
+      "answer_ar": "هوائيها داخلي صغير، فهي الأنسب للمسافات القصيرة والمتوسطة. للغرف البعيدة اختر وصلة بهوائي خارجي.",
+      "question_en": "Is it good for a room far from the router?",
+      "answer_en": "Its antenna is small and internal, so it suits short to medium range. For distant rooms choose an adapter with an external antenna."
+    }
+  ],
+  "seo_title_ar": "وصلة واي فاي USB نانو AC650 من Mercusys MA20N",
+  "seo_title_en": "Mercusys MA20N AC650 Nano Dual Band USB Wi-Fi Adapter",
+  "seo_description_ar": "وصلة Mercusys MA20N نانو تضيف واي فاي ثنائي النطاق للكمبيوتر: 433 ميجابت على 5 جيجا و200 على 2.4 جيجا، تعريف مدمج في Windows وتشفير WPA3.",
+  "seo_description_en": "Mercusys MA20N nano USB adapter adds dual-band Wi-Fi: 433 Mbps on 5 GHz + 200 Mbps on 2.4 GHz, built-in Windows driver, WPA3 support.",
+  "mpn": "MA20N",
+  "source_url": "https://www.mercusys.com/en/product/details/ma20n/",
+  "sources": [
+    "https://www.mercusys.com/en/product/details/ma20n/"
+  ],
+  "notes": "Store listing has no model number; matched to Mercusys MA20N v1 by its exact official name \"AC650 Nano Wireless Dual Band USB Adapter\". max_speed_mbps = 433 + 200 (sum of official per-band rates). Official dimensions 14.94 × 7.19 × 19.15 mm."
+}

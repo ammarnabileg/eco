@@ -1,0 +1,69 @@
+{
+  "handle": "be6500-wi-fi-7-bluetooth-54-pcie-adapter-archer-tbe400e",
+  "title_ar": "كرت واي فاي 7 PCIe مع بلوتوث 5.4 من TP-Link Archer TBE400E BE6500",
+  "title_en": "TP-Link Archer TBE400E BE6500 Wi-Fi 7 Bluetooth 5.4 PCIe Adapter",
+  "subtitle_ar": "كرت داخلي للكمبيوتر المكتبي يجمع واي فاي 7 ثلاثي النطاق وبلوتوث 5.4",
+  "subtitle_en": "Internal desktop card that adds tri-band Wi-Fi 7 and Bluetooth 5.4",
+  "description_ar": "Archer TBE400E من TP-Link كرت يُركّب داخل الكمبيوتر المكتبي في منفذ PCIe على اللوحة الأم، ويضيف إليه واي فاي 7 وبلوتوث 5.4 في قطعة واحدة. يعمل على نطاقات 6 و5 و2.4 جيجاهرتز بسرعات إشارة تصل إلى 2882 ميجابت على كل من 6 و5 جيجاهرتز و688 ميجابت على 2.4 جيجاهرتز.\n\nمناسب لأجهزة الألعاب وأجهزة العمل المكتبية في البيت التي لا يصلها كيبل شبكة، أو التي يريد صاحبها الاستفادة من راوتر واي فاي 7 جديد. يدعم MLO وOFDMA وMU-MIMO وتشفير WPA3 الشخصي والمؤسسي.\n\nيأتي مع هوائيين عاليي الأداء ثلاثيي النطاق يُثبتان من الخلف ويمكن توجيههما لأفضل استقبال، وكابل بلوتوث داخلي بطول 0.3 متر يوصل بمنفذ USB الداخلي في اللوحة الأم لتشغيل البلوتوث، إضافة إلى حامل منخفض للصناديق الصغيرة.\n\nالنظام المدعوم رسمياً Windows 11 بنسخة 64 بت فقط. التركيب يحتاج فتح صندوق الجهاز ومنفذ PCIe فارغ ومنفذ USB داخلي للبلوتوث، وتنبه TP-Link إلى أن البلوتوث قد يكون مقيداً في بعض الأنظمة ويحل ذلك تحديث التعريف غالباً.",
+  "description_en": "The TP-Link Archer TBE400E is a PCIe card for desktop PCs that adds Wi-Fi 7 and Bluetooth 5.4 in one slot. It runs on 6 GHz, 5 GHz and 2.4 GHz with signal rates up to 2882 Mbps on 6 GHz and on 5 GHz, and 688 Mbps on 2.4 GHz.\n\nIt suits gaming and home-office desktops that cannot reach a network cable, or owners of a new Wi-Fi 7 router. MLO, OFDMA, MU-MIMO and WPA3 Personal/Enterprise are supported.\n\nIn the box are two high-performance tri-band antennas, a low-profile bracket and a 0.3 m Bluetooth header cable that connects to a USB header on the motherboard.\n\nTP-Link lists Windows 11 64-bit as the only supported OS. You need a free PCIe slot and an internal USB header for Bluetooth. TP-Link notes Bluetooth may be restricted on some systems and a driver update usually helps.",
+  "highlights_ar": [
+    "واي فاي 7 ثلاثي النطاق 6/5/2.4 جيجاهرتز",
+    "حتى 2882 ميجابت على 6 جيجاهرتز و5 جيجاهرتز",
+    "بلوتوث 5.4 عبر كابل داخلي 0.3 متر",
+    "هوائيان خارجيان عاليا الأداء",
+    "MLO وOFDMA وMU-MIMO وWPA3",
+    "يدعم Windows 11 بنسخة 64 بت"
+  ],
+  "highlights_en": [
+    "Tri-band Wi-Fi 7: 6/5/2.4 GHz",
+    "Up to 2882 Mbps on 6 GHz and 5 GHz",
+    "Bluetooth 5.4 via 0.3 m header cable",
+    "Two high-performance external antennas",
+    "MLO, OFDMA, MU-MIMO, WPA3",
+    "Windows 11 64-bit"
+  ],
+  "specs": {
+    "interface": "pcie",
+    "wifi_standard": "wifi7",
+    "max_speed_mbps": 2882,
+    "bluetooth": "5.4",
+    "antenna": "external",
+    "os_support": "Windows 11 (64-bit)"
+  },
+  "faq": [
+    {
+      "question_ar": "هل يصلح للابتوب؟",
+      "answer_ar": "لا، هو كرت PCIe يُركّب داخل الكمبيوتر المكتبي. للابتوب اختر محولاً بمنفذ USB.",
+      "question_en": "Will it fit a laptop?",
+      "answer_en": "No. It is a PCIe card for desktops; laptops need a USB adapter."
+    },
+    {
+      "question_ar": "هل يعمل على Windows 10؟",
+      "answer_ar": "TP-Link تذكر Windows 11 بنسخة 64 بت فقط كنظام مدعوم.",
+      "question_en": "Does it work on Windows 10?",
+      "answer_en": "TP-Link lists Windows 11 64-bit only."
+    },
+    {
+      "question_ar": "كيف يعمل البلوتوث؟",
+      "answer_ar": "يوصل كابل البلوتوث المرفق بمنفذ USB داخلي على اللوحة الأم، ثم يتم تثبيت التعريف.",
+      "question_en": "How does the Bluetooth work?",
+      "answer_en": "Connect the included Bluetooth header cable to an internal USB header on the motherboard and install the driver."
+    },
+    {
+      "question_ar": "هل يناسب صناديق الكمبيوتر الصغيرة؟",
+      "answer_ar": "نعم، يأتي مع حامل منخفض (Low-Profile) ضمن العلبة.",
+      "question_en": "Does it fit small cases?",
+      "answer_en": "Yes, a low-profile bracket is included."
+    }
+  ],
+  "seo_title_ar": "كرت واي فاي 7 وبلوتوث 5.4 TP-Link Archer TBE400E",
+  "seo_title_en": "TP-Link Archer TBE400E Wi-Fi 7 BT 5.4 PCIe Adapter",
+  "seo_description_ar": "كرت PCIe من TP-Link يضيف واي فاي 7 ثلاثي النطاق حتى 2882 ميجابت وبلوتوث 5.4 للكمبيوتر المكتبي، مع هوائيين وحامل منخفض، لنظام Windows 11.",
+  "seo_description_en": "TP-Link Archer TBE400E PCIe card: tri-band Wi-Fi 7 up to 2882 Mbps, Bluetooth 5.4, two antennas, low-profile bracket, for Windows 11 64-bit desktops.",
+  "mpn": "Archer TBE400E",
+  "source_url": "https://www.tp-link.com/ca/products/details/archer-tbe400e.html",
+  "sources": [
+    "https://www.tp-link.com/ca/products/details/archer-tbe400e.html"
+  ],
+  "notes": "No /ae/, /en/ or /uk/ page found; specs taken from the TP-Link Canada product page. max_speed_mbps = 2882 (highest single-band rate); BE6500 is the combined three-band class. Antenna set to \"external\" (two detachable high-performance tri-band antennas); the page does not call them high-gain."
+}

@@ -1,0 +1,69 @@
+{
+  "handle": "ax3000-wi-fi-6-bluetooth-53-pcie-adapter",
+  "title_ar": "كرت واي فاي 6 وبلوتوث 5.3 PCIe بسرعة AX3000 من Mercusys موديل MA80XE",
+  "title_en": "Mercusys MA80XE AX3000 Wi-Fi 6 Bluetooth 5.3 PCIe Adapter",
+  "subtitle_ar": "كرت داخلي للكمبيوتر المكتبي يجمع واي فاي 6 حتى 2402 ميجابت على 5 جيجا مع بلوتوث 5.3",
+  "subtitle_en": "An internal desktop card combining Wi-Fi 6 up to 2402 Mbps on 5 GHz with Bluetooth 5.3",
+  "description_ar": "Mercusys MA80XE كرت شبكة لاسلكي يركب داخل الكمبيوتر المكتبي في منفذ PCIe، ويضيف إليه واي فاي 6 وبلوتوث 5.3 معاً. مناسب لأجهزة الألعاب وأجهزة العمل المكتبية في البيت أو المكتب التي لا تحتوي على واي فاي، أو لمن يريد الاستغناء عن تمديد كيبل شبكة إلى الغرفة.\n\nيعمل بسرعة تصل إلى 2402 ميجابت في الثانية على نطاق 5 جيجاهرتز و574 ميجابت على 2.4 جيجاهرتز، مع توافق مع معايير ac/a/b/g/n الأقدم. يأتي بهوائيين ثابتين متعددي الاتجاهات على الكرت نفسه. ويضيف بلوتوث 5.3 لتوصيل السماعات ويدات الألعاب ولوحات المفاتيح والماوس اللاسلكية، عبر كيبل Bluetooth Header المرفق الذي يوصل بمنفذ USB الداخلي في اللوحة الأم.\n\nيدعم تشفير WPA3، ويعمل على Windows 10 و11 بنسخة 64 بت فقط. تنبيه من الشركة: لا يتوافق مع حامل Low-Profile بسبب الهوائيات الثابتة، فتأكد أن صندوق جهازك بحجم كامل. تحتاج راوتر واي فاي 6 للاستفادة من السرعات الكاملة.",
+  "description_en": "The Mercusys MA80XE is a PCIe card that installs inside a desktop PC and adds Wi-Fi 6 and Bluetooth 5.3 at once. It suits gaming and work desktops at home or in the office that have no wireless, or users who would rather not run a network cable to the room.\n\nIt reaches up to 2402 Mbps on 5 GHz and 574 Mbps on 2.4 GHz and stays compatible with older ac/a/b/g/n routers. Two fixed omni-directional antennas sit on the card. Bluetooth 5.3 handles headphones, controllers, keyboards and mice, connected through the included Bluetooth header cable to an internal USB header on the motherboard.\n\nIt supports WPA3 and runs on Windows 10 and 11, 64-bit only. Mercusys notes it does not fit low-profile brackets because the antennas are fixed, so check your case is full height. A Wi-Fi 6 router is needed for full speed.",
+  "highlights_ar": [
+    "واي فاي 6 حتى 2402 ميجابت على 5 جيجا و574 على 2.4 جيجا",
+    "بلوتوث 5.3 للسماعات واليدات والملحقات",
+    "هوائيان ثابتان متعددا الاتجاهات",
+    "تركيب داخلي في منفذ PCIe مع كيبل بلوتوث للوحة الأم",
+    "تشفير WPA3",
+    "Windows 10 و11 بنسخة 64 بت"
+  ],
+  "highlights_en": [
+    "Wi-Fi 6 up to 2402 Mbps (5 GHz) + 574 Mbps (2.4 GHz)",
+    "Bluetooth 5.3 for headsets and controllers",
+    "Two fixed omni-directional antennas",
+    "PCIe card with Bluetooth header cable",
+    "WPA3 security",
+    "Windows 10/11 64-bit"
+  ],
+  "specs": {
+    "interface": "pcie",
+    "wifi_standard": "wifi6",
+    "max_speed_mbps": 2976,
+    "bluetooth": "5.3",
+    "antenna": "external",
+    "os_support": "Windows 11/10 (64-bit)"
+  },
+  "faq": [
+    {
+      "question_ar": "هل يركب في صندوق كمبيوتر صغير (Low-Profile)؟",
+      "answer_ar": "لا، تذكر Mercusys أن MA80XE لا يتوافق مع حامل Low-Profile بسبب الهوائيات الثابتة.",
+      "question_en": "Does it fit a low-profile case?",
+      "answer_en": "No. Mercusys states the MA80XE is not compatible with a low-profile bracket because of its fixed antennas."
+    },
+    {
+      "question_ar": "كيف يعمل البلوتوث؟",
+      "answer_ar": "يوصل كيبل Bluetooth Header المرفق من الكرت إلى منفذ USB داخلي في اللوحة الأم.",
+      "question_en": "How does the Bluetooth connect?",
+      "answer_en": "The included Bluetooth header cable runs from the card to an internal USB header on the motherboard."
+    },
+    {
+      "question_ar": "هل يعمل على Windows 32 بت أو Windows 7؟",
+      "answer_ar": "لا، الأنظمة المدعومة رسمياً Windows 10 و11 بنسخة 64 بت.",
+      "question_en": "Does it support 32-bit Windows or Windows 7?",
+      "answer_en": "No. Official support is Windows 10 and 11, 64-bit."
+    },
+    {
+      "question_ar": "هل يصلح للألعاب أونلاين؟",
+      "answer_ar": "نعم، مع راوتر واي فاي 6 يعطي حتى 2402 ميجابت على 5 جيجا مع زمن تأخير أقل وازدحام أقل.",
+      "question_en": "Is it good for online gaming?",
+      "answer_en": "Yes. With a Wi-Fi 6 router it offers up to 2402 Mbps on 5 GHz with lower latency and less congestion."
+    }
+  ],
+  "seo_title_ar": "كرت واي فاي 6 بلوتوث 5.3 PCIe من Mercusys MA80XE",
+  "seo_title_en": "Mercusys MA80XE AX3000 Wi-Fi 6 Bluetooth 5.3 PCIe Card",
+  "seo_description_ar": "كرت Mercusys MA80XE للكمبيوتر المكتبي: واي فاي 6 حتى 2402 ميجابت على 5 جيجا مع بلوتوث 5.3 وهوائيين وتشفير WPA3 لنظام Windows 10 و11.",
+  "seo_description_en": "Mercusys MA80XE PCIe card adds Wi-Fi 6 (2402 Mbps on 5 GHz + 574 Mbps on 2.4 GHz) and Bluetooth 5.3 to a desktop. WPA3, Windows 10/11 64-bit.",
+  "mpn": "MA80XE",
+  "source_url": "https://www.mercusys.com/en/product/details/ma80xe/",
+  "sources": [
+    "https://www.mercusys.com/en/product/details/ma80xe/"
+  ],
+  "notes": "Store listing has no model number; matched to Mercusys MA80XE (V1/V2; page shows V2) by its exact official name. max_speed_mbps = 2402 + 574. Antenna spec set to \"external\" (two fixed external omni antennas; not marketed as high-gain). Interface PCIe taken from product name; PCIe generation/lane not stated on the page. Not compatible with low-profile bracket per Mercusys."
+}

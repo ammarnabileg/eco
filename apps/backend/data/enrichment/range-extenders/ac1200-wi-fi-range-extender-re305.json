@@ -1,0 +1,67 @@
+{
+  "handle": "ac1200-wi-fi-range-extender-re305",
+  "title_ar": "مقوي واي فاي ثنائي النطاق AC1200 من TP-Link RE305",
+  "title_en": "TP-Link RE305 AC1200 Dual-Band Wi-Fi Range Extender",
+  "subtitle_ar": "867 ميجابت على 5 جيجاهرتز و300 ميجابت على 2.4 جيجاهرتز، مع منفذ شبكة",
+  "subtitle_en": "867 Mbps on 5 GHz plus 300 Mbps on 2.4 GHz, with an Ethernet port",
+  "description_ar": "TP-Link RE305 مقوي واي فاي ثنائي النطاق بسرعة مجمعة 1.2 جيجابت: 867 ميجابت على 5 جيجاهرتز و300 ميجابت على 2.4 جيجاهرتز. يتصل بالراوتر لاسلكياً ويوسع التغطية إلى الأماكن التي لا تصلها الإشارة في البيت أو المكتب.\n\nاستخدم نطاق 2.4 جيجاهرتز للتصفح والبريد، ونطاق 5 جيجاهرتز لمشاهدة الفيديو بجودة عالية والألعاب. الوضع المتزامن (Concurrent Mode) يقوي النطاقين معاً.\n\nفيه هوائيان خارجيان، ومنفذ شبكة 10/100 ميجابت، ووضع نقطة وصول يحوّل كيبل الإنترنت إلى واي فاي ثنائي النطاق. الضوء الذكي يتحول إلى الأزرق عند الاتصال الجيد وإلى الأحمر إذا كان بعيداً عن الراوتر.\n\nالإعداد بزر WPS أو من تطبيق Tether على أندرويد وiOS، مع خاصية التحكم بالوصول والتحكم بالإضاءة. يعمل مع أي راوتر، سواء كان الخط فايبر أو 4G أو 5G، ويناسب الشقق والبيوت المتوسطة.",
+  "description_en": "The TP-Link RE305 is a dual-band Wi-Fi extender with a combined 1.2 Gbps: 867 Mbps on 5 GHz and 300 Mbps on 2.4 GHz. It links to your router wirelessly and extends coverage to dead spots at home or in the office.\n\nUse 2.4 GHz for browsing and email and 5 GHz for HD streaming and gaming. Concurrent Mode boosts both bands at once.\n\nIt has two external antennas, a 10/100 Mbps Ethernet port, and Access Point mode to turn a wired connection into dual-band Wi-Fi. The intelligent light turns blue for a good connection and red when too far from the router.\n\nSet it up with WPS or the Tether app on Android and iOS, with access control and LED control. It works with any router on fibre, 4G or 5G, and suits flats and mid-size homes.",
+  "highlights_ar": [
+    "سرعة مجمعة 1.2 جيجابت على نطاقين",
+    "هوائيان خارجيان",
+    "منفذ شبكة 10/100 ووضع نقطة وصول",
+    "ضوء ذكي أزرق/أحمر لتحديد المكان",
+    "إعداد بزر WPS أو تطبيق Tether"
+  ],
+  "highlights_en": [
+    "Combined 1.2 Gbps dual band",
+    "Two external antennas",
+    "10/100 Ethernet port and AP mode",
+    "Blue/red signal light for placement",
+    "WPS or Tether app setup"
+  ],
+  "specs": {
+    "wifi_standard": "wifi5",
+    "speed_class": "AC1200",
+    "bands": "dual",
+    "max_speed_mbps": 1167,
+    "lan_ports": 1,
+    "mounting": "plug",
+    "gaming": false,
+    "poe_powered": false,
+    "usb_ports": {
+      "ar": "لا يوجد",
+      "en": "None"
+    }
+  },
+  "faq": [
+    {
+      "question_ar": "هل يعمل مع راوتر شركة الإنترنت عندي؟",
+      "answer_ar": "نعم، تذكر TP-Link أنه يعمل مع أي راوتر واي فاي أو نقطة وصول، وقد لا يتوافق مع راوترات بأنظمة معدلة أو قديمة جداً.",
+      "question_en": "Will it work with my ISP router?",
+      "answer_en": "Yes. TP-Link says it works with any Wi-Fi router or access point; routers on modified or very outdated firmware may not be compatible."
+    },
+    {
+      "question_ar": "هل يمكن توصيل جهاز بالكيبل؟",
+      "answer_ar": "نعم، عبر منفذ شبكة 10/100 ميجابت.",
+      "question_en": "Can I plug in a wired device?",
+      "answer_en": "Yes, via its 10/100 Mbps Ethernet port."
+    },
+    {
+      "question_ar": "هل يدعم الميش؟",
+      "answer_ar": "صفحة RE305 V1 الرسمية لا تذكر OneMesh أو EasyMesh، لذلك لا نعتمد عليه كجهاز ميش.",
+      "question_en": "Does it support mesh?",
+      "answer_en": "The official RE305 V1 page does not mention OneMesh or EasyMesh, so do not count on mesh."
+    }
+  ],
+  "seo_title_ar": "مقوي واي فاي AC1200 من TP-Link RE305",
+  "seo_title_en": "TP-Link RE305 AC1200 Dual-Band Range Extender",
+  "seo_description_ar": "مقوي واي فاي TP-Link RE305 بسرعة 1.2 جيجابت على نطاقين، هوائيان، منفذ شبكة، وضع نقطة وصول، ضوء ذكي وتطبيق Tether، يعمل مع أي راوتر.",
+  "seo_description_en": "TP-Link RE305 AC1200 dual-band extender: 867+300 Mbps, two antennas, Ethernet port, AP mode, smart signal light, Tether app setup.",
+  "mpn": "RE305",
+  "source_url": "https://www.tp-link.com/ae/home-networking/range-extender/re305/v1/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/range-extender/re305/v1/"
+  ],
+  "notes": "Specs from the TP-Link UAE RE305 V1 page; a V4 version also exists and may differ (e.g. mesh support). Mesh left empty because V1 page lists none. max_speed_mbps = 867 + 300. Coverage/device count not given."
+}

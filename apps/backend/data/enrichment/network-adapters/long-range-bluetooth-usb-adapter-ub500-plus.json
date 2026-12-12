@@ -1,0 +1,58 @@
+{
+  "handle": "long-range-bluetooth-usb-adapter-ub500-plus",
+  "title_ar": "محول بلوتوث 5.3 USB بعيد المدى مع هوائي من TP-Link UB500 Plus",
+  "title_en": "TP-Link UB500 Plus Long Range Bluetooth 5.3 USB Adapter",
+  "subtitle_ar": "بلوتوث 5.3 مع هوائي قابل للتدوير لاتصال أثبت من مسافة أبعد",
+  "subtitle_en": "Bluetooth 5.3 with an adjustable antenna for steadier links at a distance",
+  "description_ar": "UB500 Plus من TP-Link محول بلوتوث بمنفذ USB مزود بهوائي خارجي قابل للتدوير والتوجيه، موجّه لمن يجلس بعيداً عن الكمبيوتر أو يكون الجهاز تحت المكتب أو خلف الشاشة فيضعف الاتصال مع المحولات الصغيرة.\n\nيعتمد على البلوتوث 5.3 الذي يحافظ على سرعة الأجيال السابقة مع تحسين الموثوقية والأمان، فيناسب يد التحكم في الألعاب والسماعات ولوحات المفاتيح. يتصل بما يصل إلى 7 أجهزة في وقت واحد حسب TP-Link، ويمكن نقل الملفات والصور والموسيقى بين الجوال والكمبيوتر.\n\nالهوائي يدور ويميل حتى يوجهه المستخدم نحو الأجهزة للحصول على أفضل أداء في الغرفة. أبعاد المحول 81 × 42 × 16.8 ملم، والتركيب بالتوصيل والتشغيل في معظم الأجهزة.\n\nيدعم Windows 11 و10 و8.1 و7، ويحتاج Windows 7 إلى تنزيل التعريف من موقع TP-Link. مناسب لأجهزة الألعاب المكتبية في البيوت ولغرف الاجتماعات الصغيرة في المكاتب.",
+  "description_en": "The TP-Link UB500 Plus is a USB Bluetooth adapter with an external, adjustable antenna. It is for setups where the PC sits under a desk or behind a monitor and a nano adapter loses the link.\n\nIt uses Bluetooth 5.3, which keeps the speed of earlier versions with better reliability and security, a good fit for game controllers, headphones and keyboards. TP-Link says it connects up to 7 devices at once, and it can move files, photos and music between phone and PC.\n\nThe antenna rotates and tilts so you can point it toward your devices. The adapter measures 81 × 42 × 16.8 mm and installs with plug and play on most systems.\n\nSupported systems are Windows 11, 10, 8.1 and 7; Windows 7 needs the TP-Link driver. It suits gaming desktops at home and small meeting rooms.",
+  "highlights_ar": [
+    "بلوتوث 5.3 بموثوقية وأمان أفضل",
+    "هوائي خارجي قابل للتدوير والإمالة",
+    "حتى 7 أجهزة في وقت واحد",
+    "توصيل وتشغيل في معظم الأجهزة",
+    "يدعم Windows 11/10/8.1/7"
+  ],
+  "highlights_en": [
+    "Bluetooth 5.3, better reliability and security",
+    "External antenna that rotates and tilts",
+    "Up to 7 devices at once",
+    "Plug and play on most systems",
+    "Windows 11/10/8.1/7"
+  ],
+  "specs": {
+    "bluetooth": "5.3",
+    "antenna": "external",
+    "os_support": "Windows 11/10/8.1/7"
+  },
+  "faq": [
+    {
+      "question_ar": "ما الفرق بينه وبين UB500؟",
+      "answer_ar": "UB500 Plus يستخدم بلوتوث 5.3 مع هوائي خارجي قابل للتوجيه، بينما UB500 محول نانو صغير ببلوتوث 5.0.",
+      "question_en": "How is it different from the UB500?",
+      "answer_en": "The UB500 Plus has Bluetooth 5.3 and an adjustable external antenna; the UB500 is a nano Bluetooth 5.0 adapter."
+    },
+    {
+      "question_ar": "هل يناسب يد التحكم في الألعاب؟",
+      "answer_ar": "نعم، تذكر TP-Link يد التحكم والسماعات ولوحات المفاتيح ضمن الاستخدامات.",
+      "question_en": "Is it good for game controllers?",
+      "answer_en": "Yes, TP-Link names controllers, headphones and keyboards as uses."
+    },
+    {
+      "question_ar": "هل يعمل مع macOS؟",
+      "answer_ar": "لا، الأنظمة المدعومة رسمياً هي Windows 11 و10 و8.1 و7.",
+      "question_en": "Does it work with macOS?",
+      "answer_en": "TP-Link lists only Windows 11, 10, 8.1 and 7."
+    }
+  ],
+  "seo_title_ar": "محول بلوتوث 5.3 بعيد المدى TP-Link UB500 Plus",
+  "seo_title_en": "TP-Link UB500 Plus Long Range Bluetooth 5.3 Adapter",
+  "seo_description_ar": "محول بلوتوث 5.3 USB من TP-Link مع هوائي قابل للتوجيه لمدى واستقرار أفضل، يتصل حتى 7 أجهزة، يدعم Windows 11 و10 و8.1 و7.",
+  "seo_description_en": "TP-Link UB500 Plus USB Bluetooth 5.3 adapter with an adjustable antenna for better range, up to 7 devices, plug and play, Windows 11/10/8.1/7.",
+  "mpn": "UB500 Plus",
+  "source_url": "https://www.tp-link.com/en/home-networking/adapter/ub500-plus/",
+  "sources": [
+    "https://www.tp-link.com/en/home-networking/adapter/ub500-plus/"
+  ],
+  "notes": "No /ae/ page found; specs from the TP-Link /en/ page. USB version not stated, so \"interface\" is left out. TP-Link gives no range figure in metres; \"long range\" is the product name only."
+}

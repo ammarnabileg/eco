@@ -1,0 +1,73 @@
+{
+  "handle": "mini-smart-wi-fi-socket-mini-smart-wi-fi-socket-p100-unknown",
+  "title_ar": "مقبس ذكي صغير واي فاي Tapo P100 بحمل حتى 2300 واط",
+  "title_en": "Tapo P100 Mini Smart Wi-Fi Socket, 2300 W",
+  "subtitle_ar": "شغّل أي جهاز وأطفئه من الجوال أو بالصوت، مع جدولة ووضع الغياب ودون هب",
+  "subtitle_en": "Switch any appliance from your phone or by voice, with schedules and Away Mode, no hub",
+  "description_ar": "Tapo P100 مقبس ذكي صغير من TP-Link يحوّل أي جهاز عادي إلى جهاز ذكي. تركبه في فيش الجدار ثم توصل فيه المكيف الصغير أو السخان أو الأباجورة أو الغلاية، وبعدها تتحكم في التشغيل والإطفاء من تطبيق Tapo داخل البيت أو خارجه.\n\nمن التطبيق تضبط جدولًا يوميًا، ومؤقتًا تنازليًا، وإطفاءً تلقائيًا بعد مدة تحددها، ووضع الغياب الذي يشغل الجهاز ويطفئه بأوقات متفاوتة أثناء السفر. يعمل مع Amazon Alexa وGoogle Assistant وSamsung SmartThings، ويبقى التحكم متاحًا عبر الشبكة المحلية إذا انقطع الإنترنت.\n\nيتحمل المقبس حتى 2300 واط و10 أمبير، وأبعاده 51 × 72 × 40 مم فلا يغطي الفيش المجاور. الهيكل من مادة PC مقاومة للاشتعال وفق UL94 V-0. الإعداد الأول يتم عبر البلوتوث، ثم يعمل على واي فاي 2.4GHz فقط.\n\nهذا الموديل لا يقيس استهلاك الكهرباء؛ إن كنت تحتاج هذه الخاصية فابحث عن موديل يدعم قياس الطاقة.",
+  "description_en": "The Tapo P100 is a compact TP-Link smart socket that makes an ordinary appliance smart. Plug it into the wall, connect a heater, lamp, kettle or small appliance, and switch it on or off from the Tapo app at home or away.\n\nThe app gives you daily schedules, a countdown timer, auto-off after a set time, and Away Mode to switch things on and off at varied times while you travel. It works with Amazon Alexa, Google Assistant and Samsung SmartThings, and stays controllable over the local network if the internet drops.\n\nIt handles up to 2300 W and 10 A, and at 51 x 72 x 40 mm it leaves the next socket free. The housing is UL94 V-0 flame-retardant PC. First setup uses Bluetooth, then it runs on 2.4 GHz Wi-Fi only.\n\nThis model does not measure energy use.",
+  "highlights_ar": [
+    "تحكم من تطبيق Tapo من أي مكان بدون هب",
+    "جدولة ومؤقت وإطفاء تلقائي ووضع الغياب",
+    "يعمل مع Alexa وGoogle Assistant وSmartThings",
+    "حمل أقصى 2300 واط / 10 أمبير",
+    "حجم صغير 51 × 72 × 40 مم",
+    "هيكل مقاوم للاشتعال UL94 V-0"
+  ],
+  "highlights_en": [
+    "Tapo app control from anywhere, no hub",
+    "Schedules, timer, auto-off and Away Mode",
+    "Works with Alexa, Google Assistant and SmartThings",
+    "Max load 2300 W / 10 A",
+    "Compact 51 x 72 x 40 mm body",
+    "UL94 V-0 flame-retardant housing"
+  ],
+  "specs": {
+    "device_type": "plug",
+    "works_with": [
+      "alexa",
+      "google",
+      "smartthings"
+    ],
+    "connectivity": "wifi",
+    "requires_hub": false,
+    "energy_monitoring": false,
+    "max_load_w": 2300
+  },
+  "faq": [
+    {
+      "question_ar": "هل يتحمل سخان ماء أو مكيف؟",
+      "answer_ar": "يتحمل حتى 2300 واط و10 أمبير، لذا تحقق من قدرة جهازك قبل التوصيل.",
+      "question_en": "Can it run a water heater or AC?",
+      "answer_en": "It handles up to 2300 W and 10 A, so check your appliance rating before connecting it."
+    },
+    {
+      "question_ar": "هل يقيس استهلاك الكهرباء؟",
+      "answer_ar": "لا، المواصفات الرسمية لـ P100 لا تتضمن قياس الطاقة.",
+      "question_en": "Does it measure energy use?",
+      "answer_en": "No, the official P100 specifications include no energy monitoring."
+    },
+    {
+      "question_ar": "هل يعمل على واي فاي 5GHz؟",
+      "answer_ar": "لا، يعمل على 2.4GHz فقط، ويستخدم البلوتوث للإعداد فقط.",
+      "question_en": "Does it work on 5 GHz Wi-Fi?",
+      "answer_en": "No, it is 2.4 GHz only and uses Bluetooth for setup only."
+    },
+    {
+      "question_ar": "ماذا يحدث إذا انقطع الإنترنت؟",
+      "answer_ar": "يبقى التحكم من تطبيق Tapo متاحًا ما دمت متصلًا بنفس الشبكة المحلية.",
+      "question_en": "What if the internet goes down?",
+      "answer_en": "You can still control it in the Tapo app while on the same local network."
+    }
+  ],
+  "seo_title_ar": "مقبس ذكي Tapo P100 واي فاي صغير 2300 واط",
+  "seo_title_en": "Tapo P100 Mini Smart Wi-Fi Socket 2300 W",
+  "seo_description_ar": "مقبس ذكي Tapo P100 صغير، تحكم من الجوال وجدولة ومؤقت ووضع الغياب، يعمل مع Alexa وGoogle وSmartThings بدون هب، حتى 2300 واط. في الكويت.",
+  "seo_description_en": "Tapo P100 mini smart Wi-Fi socket: app control, schedules, timers and Away Mode. Works with Alexa, Google and SmartThings, no hub, 2300 W. In Kuwait.",
+  "mpn": "Tapo P100",
+  "source_url": "https://www.tp-link.com/ae/home-networking/smart-plug/tapo-p100/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/smart-plug/tapo-p100/"
+  ],
+  "notes": "Input has no MPN/SKU (handle ends in \"-unknown\"); title says \"Mini Smart Wi-Fi Socket P100\", matched to Tapo P100 on tp-link.com/ae (220-240 V, 2300 W / 10 A, 2.4 GHz + BT setup, Alexa/Google Assistant/SmartThings). Possible duplicate of the existing pilot product mini-smart-wi-fi-socket-tapo-p100 - check before publishing. Plug standard (UK type G vs EU) not stated; confirm stocked version."
+}

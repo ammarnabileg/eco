@@ -1,0 +1,61 @@
+{
+  "handle": "usb-30-3-port-hub-gigabit-ethernet-adapter-2-in-httpswwwtp-linkcominhome-networkingcomputer-accessoryue3301-usb-adapter-ue330",
+  "title_ar": "موزع USB 3.0 بثلاثة منافذ مع منفذ شبكة جيجابت 2 في 1 من TP-Link UE330",
+  "title_en": "TP-Link UE330 USB 3.0 3-Port Hub & Gigabit Ethernet Adapter 2-in-1",
+  "subtitle_ar": "ثلاثة منافذ USB 3.0 إضافية ومنفذ شبكة جيجابت في قطعة واحدة صغيرة",
+  "subtitle_en": "Three extra USB 3.0 ports plus Gigabit Ethernet in one small adapter",
+  "description_ar": "UE330 من TP-Link يجمع وظيفتين في قطعة واحدة: موزع (Hub) يضيف ثلاثة منافذ USB 3.0 بسرعة نقل حتى 5 جيجابت في الثانية، ومحول يضيف منفذ شبكة جيجابت بسرعة حتى 1000 ميجابت.\n\nيناسب اللابتوب الذي قلّت منافذه، أو جهاز Chromebook في المدرسة، أو مكتب في البيت يحتاج توصيل الماوس ولوحة المفاتيح والقرص الخارجي والطابعة إلى جانب كيبل الإنترنت من الراوتر. منافذ USB 3.0 أسرع بعشر مرات من USB 2.0 ومتوافقة معها ومع USB 1.1.\n\nيتصل بالجهاز عبر وصلة USB-A 3.0 واحدة، ويعتمد على شريحة Realtek RTL8153، وأبعاده 31 × 23 × 96 ملم فيسهل حمله مع اللابتوب.\n\nيعمل بالتوصيل والتشغيل على Windows وChrome OS وLinux وmacOS، مع ملاحظة أن TP-Link تذكر الحاجة لتثبيت التعريف يدوياً على Mac OS X من 10.5 إلى 10.8 و10.11. المنافذ مصممة للأجهزة الطرفية العادية، ويُفضل عدم الاعتماد عليها لشحن أجهزة تستهلك طاقة عالية.",
+  "description_en": "The TP-Link UE330 does two jobs: it is a hub that adds three USB 3.0 ports at up to 5 Gbps, and an adapter that adds a Gigabit Ethernet port at up to 1000 Mbps.\n\nIt suits laptops short on ports, school Chromebooks and home desks where a mouse, keyboard, external drive and printer share space with a network cable from the router. USB 3.0 is up to 10x faster than USB 2.0 and backward compatible with USB 2.0/1.1.\n\nIt plugs into one USB-A 3.0 port, uses a Realtek RTL8153 chipset and measures 31 × 23 × 96 mm.\n\nIt is plug and play on Windows, Chrome OS, Linux and macOS, though TP-Link says Mac OS X 10.5–10.8 and 10.11 need a manual driver install.",
+  "highlights_ar": [
+    "ثلاثة منافذ USB 3.0 حتى 5 جيجابت في الثانية",
+    "منفذ شبكة جيجابت حتى 1000 ميجابت",
+    "وصلة USB-A 3.0 واحدة للجهاز",
+    "شريحة Realtek RTL8153",
+    "حجم صغير 31 × 23 × 96 ملم",
+    "يدعم Windows وmacOS وChrome OS وLinux"
+  ],
+  "highlights_en": [
+    "Three USB 3.0 ports up to 5 Gbps",
+    "Gigabit Ethernet up to 1000 Mbps",
+    "Single USB-A 3.0 connector",
+    "Realtek RTL8153 chipset",
+    "Compact 31 × 23 × 96 mm",
+    "Windows, macOS, Chrome OS, Linux"
+  ],
+  "specs": {
+    "interface": "usb3",
+    "max_speed_mbps": 1000,
+    "ethernet_speed": "1g",
+    "os_support": "Windows XP/Vista/7/8/8.1/10, Mac OS X 10.5-10.11, Linux, Chrome OS"
+  },
+  "faq": [
+    {
+      "question_ar": "هل أقدر أوصل قرص صلب خارجي مع الإنترنت السلكي؟",
+      "answer_ar": "نعم، فيه ثلاثة منافذ USB 3.0 ومنفذ شبكة يعملون معاً عبر وصلة واحدة.",
+      "question_en": "Can I use an external drive and wired internet together?",
+      "answer_en": "Yes, the three USB 3.0 ports and the Ethernet port work at the same time over one connector."
+    },
+    {
+      "question_ar": "هل يناسب لابتوب بمنفذ USB-C فقط؟",
+      "answer_ar": "لا مباشرة، فوصلته من نوع USB-A 3.0.",
+      "question_en": "Does it suit a USB-C-only laptop?",
+      "answer_en": "Not directly; it has a USB-A 3.0 connector."
+    },
+    {
+      "question_ar": "هل يعمل على Windows 11؟",
+      "answer_ar": "صفحة TP-Link تذكر أنظمة Windows حتى Windows 10 فقط، ولا تذكر Windows 11.",
+      "question_en": "Does it work on Windows 11?",
+      "answer_en": "TP-Link lists Windows versions up to Windows 10 only and does not mention Windows 11."
+    }
+  ],
+  "seo_title_ar": "موزع USB 3.0 مع منفذ شبكة جيجابت TP-Link UE330",
+  "seo_title_en": "TP-Link UE330 USB 3.0 Hub + Gigabit Ethernet Adapter",
+  "seo_description_ar": "محول TP-Link UE330 يضيف ثلاثة منافذ USB 3.0 حتى 5 جيجابت ومنفذ شبكة جيجابت للابتوب عبر وصلة USB واحدة، شريحة RTL8153، حجم صغير.",
+  "seo_description_en": "TP-Link UE330 2-in-1 adapter: three USB 3.0 ports up to 5 Gbps plus Gigabit Ethernet over one USB-A connector, RTL8153 chipset, compact design.",
+  "mpn": "UE330",
+  "source_url": "https://www.tp-link.com/ae/home-networking/computer-accessory/ue330/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/computer-accessory/ue330/"
+  ],
+  "notes": "Specs from the TP-Link /ae/ page. Data issue on the official page: the spec table says \"4 USB-A 3.0 Ports\" output while the title and overview say 3-port hub; copy follows the 3-port description. OS list on the page stops at Windows 10. Store handle is a malformed URL slug; mpn UE330."
+}

@@ -1,0 +1,83 @@
+{
+  "handle": "vigi-4mp-outdoor-full-color-pan-tilt-network-camera",
+  "title_ar": "كاميرا مراقبة دوارة خارجية 4 ميجا رؤية ليلية ملونة VIGI C540",
+  "title_en": "VIGI C540 4MP Outdoor Full-Color Pan/Tilt Network Camera",
+  "subtitle_ar": "دوران 350° ورؤية ليلية ملونة حتى 30 متراً، تعمل بكيبل PoE",
+  "subtitle_en": "350° pan, colour night vision up to 30 m, PoE powered",
+  "description_ar": "VIGI C540 من TP-Link كاميرا شبكية خارجية دوارة بدقة 4 ميجابكسل (2560 × 1440). تدور أفقياً حتى 350 درجة وعمودياً حتى 120 درجة، فتغطي ما تغطيه عدة كاميرات ثابتة، ويمكن حفظ 300 نقطة وإنشاء 8 مسارات دورية لمراقبة البوابة والممر والموقف بالتناوب.\n\nفيها لمبتا ضوء أبيض ولمبتا أشعة تحت الحمراء بمدى 30 متراً، مع عدسة F1.6، لتبقى الصورة ملونة في الليل. تكشف الحركة والتسلل إلى منطقة محددة وعبور الخط وتغطية الكاميرا، مع كشف الأشخاص، وترسل تنبيهاً إلى الجوال. عند الإنذار تطلق صوت تحذير وتومض بالضوء الأبيض.\n\nميكروفون وسماعة مدمجان للتحدث مع الزائر أو تحذير المتسلل. تناسب البيوت والفلل والمحلات الصغيرة في الكويت.\n\nتعمل بكيبل شبكة PoE أو محول 12 فولت (المحول غير مذكور في محتويات العلبة)، وتسجل على بطاقة microSD حتى 256 جيجابايت أو على NVR من VIGI، وتدار من تطبيق VIGI. الهيكل مصنف IP66 ضد الماء والغبار، ويعمل من -30 إلى 60 درجة.",
+  "description_en": "The TP-Link VIGI C540 is a 4 MP (2560 × 1440) outdoor pan/tilt network camera. It pans up to 350° and tilts up to 120°, so it covers what would take several fixed cameras, and it stores 300 presets and 8 patrol routes to cycle between gate, driveway and parking.\n\nTwo white LEDs and two IR LEDs reach 30 m, and with an F1.6 lens the picture stays in colour at night. It detects motion, area intrusion, line crossing, camera tampering and people, and pushes alerts to your phone. On alarm it can sound a warning and flash its white light.\n\nA built-in mic and speaker let you talk to visitors or warn intruders. It suits homes, villas and small shops.\n\nPower it by PoE or a 12 V DC adapter (not listed in the box), record to microSD up to 256 GB or a VIGI NVR, and manage it in the VIGI app. IP66 rated, -30 °C to 60 °C.",
+  "highlights_ar": [
+    "دقة 4 ميجا (2560 × 1440)",
+    "دوران أفقي 350° وعمودي 120° و300 نقطة محفوظة",
+    "رؤية ليلية ملونة وأشعة IR حتى 30 متراً",
+    "كشف الأشخاص والتسلل وعبور الخط",
+    "ردع بالصوت والضوء وصوت في الاتجاهين",
+    "PoE أو 12 فولت، microSD حتى 256 جيجابايت، IP66"
+  ],
+  "highlights_en": [
+    "4 MP (2560 × 1440)",
+    "Pan 350°, tilt 120°, 300 presets",
+    "Colour night vision and IR up to 30 m",
+    "People, intrusion and line-crossing detection",
+    "Sound and light alarm, two-way audio",
+    "PoE or 12 V DC, microSD up to 256 GB, IP66"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "form_factor": "ptz",
+    "lens_type": "fixed",
+    "night_technologies": [
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "perimeter"
+    ],
+    "audio": "two_way",
+    "active_deterrence": true,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 256 GB",
+    "protection": "IP66",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "حتى 30 متراً، ملونة بالضوء الأبيض أو بالأشعة تحت الحمراء.",
+      "question_en": "What is the night range?",
+      "answer_en": "Up to 30 m, in colour with white light or with IR."
+    },
+    {
+      "question_ar": "هل تحتاج إلى محول كهرباء؟",
+      "answer_ar": "لا إذا وصلتها بسويتش أو NVR يدعم PoE، وتقبل أيضاً محول 12 فولت.",
+      "question_en": "Does it need a power adapter?",
+      "answer_en": "Not with a PoE switch or NVR. It also accepts 12 V DC."
+    },
+    {
+      "question_ar": "هل تعمل بدون جهاز تسجيل؟",
+      "answer_ar": "نعم، تسجل على بطاقة microSD حتى 256 جيجابايت وتُشاهد من تطبيق VIGI.",
+      "question_en": "Does it work without a recorder?",
+      "answer_en": "Yes. It records to microSD up to 256 GB and is viewed in the VIGI app."
+    },
+    {
+      "question_ar": "هل تميّز السيارات؟",
+      "answer_ar": "صفحة المواصفات تذكر كشف الأشخاص والحركة والتسلل وعبور الخط، ولا تذكر تمييز المركبات.",
+      "question_en": "Does it detect vehicles?",
+      "answer_en": "The spec sheet lists people, motion, intrusion and line-crossing detection, not vehicle classification."
+    }
+  ],
+  "seo_title_ar": "كاميرا دوارة خارجية 4 ميجا VIGI C540",
+  "seo_title_en": "VIGI C540 4MP Outdoor Full-Color Pan/Tilt Camera",
+  "seo_description_ar": "كاميرا VIGI C540 دوارة خارجية 4 ميجا، دوران 350°، رؤية ليلية ملونة 30 م، كشف الأشخاص، صوت في الاتجاهين، PoE وIP66.",
+  "seo_description_en": "VIGI C540 4MP outdoor pan/tilt camera: 350° pan, 30 m colour night vision, people detection, two-way audio, PoE or 12 V, IP66 rated.",
+  "mpn": "VIGI C540",
+  "source_url": "https://www.vigi.com/ae/business-networking/vigi-network-camera/vigi-c540/",
+  "sources": [
+    "https://www.vigi.com/ae/business-networking/vigi-network-camera/vigi-c540/"
+  ],
+  "notes": "Specs from the official VIGI UAE product page. The sheet lists fixed lens versions 2.8/4/6 mm and its LENS section shows 4 mm; the store listing does not say which lens, so focal_length and field_of_view are omitted. Marketing text mentions auto tracking but the spec table does not, so auto_tracking left out; human_vehicle not set (only People Detection). night_technologies \"ir\" only (IR + white LEDs). Sheet has two PoE class lines (class 0 and class 4). WDR is DWDR, no dB."
+}

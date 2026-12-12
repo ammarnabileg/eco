@@ -1,0 +1,98 @@
+{
+  "handle": "solar-powered-pantilt-security-camera-kit-tapo-c630-kit",
+  "title_ar": "كاميرا مراقبة شمسية 3K 5MP بدوران 360° مع لوح شمسي Tapo C630 KIT",
+  "title_en": "Tapo C630 KIT 3K 5MP Solar-Powered Pan/Tilt Security Camera Kit",
+  "subtitle_ar": "دقة 3K ورؤية ليلية ملونة حتى 16 متراً وتصوير مستمر 24/7 بدون كهرباء",
+  "subtitle_en": "3K detail, 16 m colour night vision and 24/7 capture with no mains power",
+  "description_ar": "Tapo C630 KIT هي كاميرا TP-Link الشمسية بدقة 3K 5MP (2880 × 1620)، أعلى من كاميرات 2K في نفس الفئة، لمن يريد تفاصيل أوضح للوجوه ولوحات السيارات في الحوش أو الكراج أو مدخل المزرعة. تأتي مع لوح شمسي Tapo A201 يشحن البطارية المدمجة.\n\nتدور 360 درجة أفقياً و130 درجة عمودياً مع تتبع آلي للأشخاص والسيارات والحيوانات الأليفة، والكشف الذكي مجاني. مدى الرؤية الليلية 16 متراً سواء بالأشعة تحت الحمراء أو بالصورة الملونة مع الكشافتين.\n\nميزة 24/7 Capture تلتقط صوراً على فترات تختارها (من ثانية إلى 60 ثانية) عندما لا توجد حركة، ثم تتحول للتسجيل العادي عند رصد حدث، فلا تفوتك لحظة مع الحفاظ على البطارية. هذه الميزة تعمل عند التخزين المحلي فقط.\n\nتقدّر TP-Link عمر البطارية بحتى 180 يوماً مع 300 ثانية استخدام يومياً، ويكفي نحو 45 دقيقة شمس مباشرة. التخزين على microSD حتى 512GB أو Tapo Care، والاتصال بواي فاي 2.4GHz. الكاميرا واللوح بمعيار IP65 وتركب على الجدار أو الإفريز أو العمود.",
+  "description_en": "Tapo C630 KIT is TP-Link's 3K 5MP (2880 × 1620) solar camera, a step above 2K models for clearer faces and number plates in a yard, garage or farm gate. A Tapo A201 solar panel in the box charges the built-in battery.\n\nIt pans 360° and tilts 130°, auto-tracking people, vehicles and pets, with free AI detection. Night vision reaches 16 m both in infrared and in colour with the two spotlights.\n\n24/7 Capture takes stills at an interval you choose (1 s to 60 s) when nothing is happening, then switches to normal recording on an event, so you miss less while saving battery. It works with local storage only.\n\nTP-Link rates the battery at up to 180 days with 300 s of use per day, with about 45 minutes of direct sun enough. Storage is microSD up to 512 GB or Tapo Care, over 2.4 GHz Wi-Fi. Camera and panel are IP65 for wall, eave or pole mounting.",
+  "highlights_ar": [
+    "دقة 3K 5MP بحجم 2880 × 1620",
+    "رؤية ليلية ملونة وبالأشعة تحت الحمراء حتى 16 متراً",
+    "دوران 360° مع تتبع الأشخاص والسيارات والحيوانات",
+    "تصوير مستمر 24/7 Capture مع التخزين المحلي",
+    "لوح شمسي Tapo A201 وبطارية حتى 180 يوماً حسب TP-Link",
+    "مقاومة IP65 وmicroSD حتى 512GB"
+  ],
+  "highlights_en": [
+    "3K 5MP 2880 × 1620 video",
+    "Colour and IR night vision up to 16 m",
+    "360° pan with person, vehicle and pet tracking",
+    "24/7 Capture with local storage",
+    "Tapo A201 solar panel, battery up to 180 days per TP-Link",
+    "IP65, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 5,
+    "video_resolution": "2880 × 1620",
+    "pan_tilt": true,
+    "dual_lens": false,
+    "placement": "outdoor",
+    "power_source": [
+      "battery",
+      "solar",
+      "plug"
+    ],
+    "connectivity": [
+      "wifi_2_4"
+    ],
+    "night_vision": [
+      "ir",
+      "color"
+    ],
+    "night_range_m": 16,
+    "smart_detection": [
+      "person",
+      "vehicle",
+      "pet"
+    ],
+    "two_way_audio": true,
+    "siren": true,
+    "storage_options": [
+      "microsd",
+      "cloud"
+    ],
+    "max_microsd_gb": 512,
+    "protection": "IP65",
+    "battery": {
+      "ar": "بطارية ليثيوم أيون مدمجة قابلة للشحن",
+      "en": "Built-in rechargeable Li-ion"
+    }
+  },
+  "faq": [
+    {
+      "question_ar": "ما الفرق بينها وبين C610؟",
+      "answer_ar": "C630 بدقة 3K 5MP بدل 2K، ورؤية ليلية حتى 16 متراً، وتكشف السيارات والحيوانات إضافة للأشخاص.",
+      "question_en": "How does it differ from C610?",
+      "answer_en": "C630 records 3K 5MP instead of 2K, sees up to 16 m at night and also detects vehicles and pets."
+    },
+    {
+      "question_ar": "ما هي 24/7 Capture؟",
+      "answer_ar": "التقاط صور على فترات من 1 إلى 60 ثانية عند عدم وجود حركة ثم تسجيل فيديو عند الحدث، وتعمل مع كارت microSD فقط.",
+      "question_en": "What is 24/7 Capture?",
+      "answer_en": "It takes stills every 1 to 60 s when idle and records video on an event; it requires local microSD storage."
+    },
+    {
+      "question_ar": "هل يمكن توصيلها بالكهرباء؟",
+      "answer_ar": "نعم، تقبل محول 5V DC (غير مرفق) إضافة إلى الشحن الشمسي.",
+      "question_en": "Can it run on mains power?",
+      "answer_en": "Yes, it accepts a 5 V DC adapter (not included) besides solar charging."
+    },
+    {
+      "question_ar": "هل تعمل بشبكة 5GHz؟",
+      "answer_ar": "لا، 2.4GHz فقط.",
+      "question_en": "5 GHz Wi-Fi?",
+      "answer_en": "No, 2.4 GHz only."
+    }
+  ],
+  "seo_title_ar": "كاميرا Tapo C630 KIT شمسية 3K بدوران 360°",
+  "seo_title_en": "Tapo C630 KIT 3K Solar Pan/Tilt Camera",
+  "seo_description_ar": "Tapo C630 KIT كاميرا شمسية بدقة 3K 5MP ودوران 360° وتتبع ذكي، رؤية ليلية ملونة 16 متراً وتصوير 24/7 ومقاومة IP65 ولوح A201.",
+  "seo_description_en": "Tapo C630 KIT: 3K 5MP solar pan/tilt camera with smart tracking, 16 m colour night vision, 24/7 Capture, Tapo A201 panel and IP65 rating.",
+  "mpn": "Tapo C630 KIT",
+  "source_url": "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c630-kit/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-c630-kit/"
+  ],
+  "notes": "Battery capacity not stated on official page. power_source includes 'plug' because the spec table lists a 5V DC power adapter (not included) as a power source. 180-day battery is a TP-Link lab figure (300 s use/day)."
+}

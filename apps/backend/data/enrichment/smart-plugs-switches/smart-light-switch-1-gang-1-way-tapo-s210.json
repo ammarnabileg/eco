@@ -1,0 +1,74 @@
+{
+  "handle": "smart-light-switch-1-gang-1-way-tapo-s210",
+  "title_ar": "مفتاح إنارة ذكي خط واحد بدون سلك نيوترال من Tapo S210",
+  "title_en": "Tapo S210 Smart Light Switch, 1-Gang 1-Way, No Neutral",
+  "subtitle_ar": "حوّل إنارة الغرفة إلى ذكية بدون نيوترال وبدون إعادة تمديد، يعمل مع هب Tapo",
+  "subtitle_en": "Make an existing light smart with no neutral wire and no rewiring, via a Tapo hub",
+  "description_ar": "Tapo S210 مفتاح إنارة ذكي بخط واحد (1-Gang) يحل مكان المفتاح الجداري العادي ويتحكم في إنارة واحدة. ميزته الأهم أنه لا يحتاج إلى سلك نيوترال، وهي مشكلة شائعة في كثير من البيوت والشقق القديمة حيث لا يصل النيوترال إلى علبة المفتاح، فلا تحتاج إلى إعادة تمديد أو تغيير اللمبات الحالية.\n\nيعمل المفتاح ببطاريتين AAA بعمر أكثر من سنة، ويمكن تغييرهما بنفسك دون أدوات. يتصل لاسلكيًا بتردد 868 ميغاهرتز عبر هب Tapo (يباع منفصلًا، مثل Tapo H100 أو H200)، ومن خلاله تتحكم في الإنارة من تطبيق Tapo من أي مكان، وتضبط جداول تشغيل، ووضع الغياب الذي يشغل الضوء ويطفئه في أوقات مختلفة ليبدو البيت مسكونًا، كما يدعم الأوامر الصوتية عبر Amazon Alexa وGoogle Assistant.\n\nالتصنيف 250 فولت و4 أمبير، والحمل الأقصى 600 واط لمبات LED أو CFL، و1000 واط للمبات المتوهجة والفلورسنت، و50 واط للمراوح. الأبعاد 87.1 × 86 × 41 مم. يُنصح بالتركيب عن طريق كهربائي.",
+  "description_en": "The Tapo S210 is a 1-gang smart light switch that replaces a standard wall switch for a single light circuit. Its key advantage is that it needs no neutral wire, which many older homes and flats lack at the switch box, so there is no rewiring and you keep your existing bulbs.\n\nIt runs on two AAA batteries with over a year of life, replaceable without tools. It talks over 868 MHz through a Tapo hub (sold separately, such as the H100 or H200). With the hub you get remote control in the Tapo app, schedules, Away Mode to make the home look occupied, and voice control with Amazon Alexa or Google Assistant.\n\nRated 250 V, 4 A. Max load is 600 W LED or CFL, 1000 W incandescent or fluorescent, and 50 W for fans. Dimensions are 87.1 x 86 x 41 mm. Installation by an electrician is recommended.",
+  "highlights_ar": [
+    "لا يحتاج سلك نيوترال ولا إعادة تمديد",
+    "خط واحد 1-Gang يتحكم في إنارة واحدة",
+    "يعمل ببطاريتين AAA تدوم أكثر من سنة",
+    "تحكم عن بعد وجدولة ووضع الغياب عبر هب Tapo",
+    "يعمل مع Alexa وGoogle Assistant",
+    "حمل حتى 600 واط LED و1000 واط متوهج"
+  ],
+  "highlights_en": [
+    "No neutral wire, no rewiring",
+    "1-gang for one lighting circuit",
+    "Two AAA batteries last over a year",
+    "Remote control, schedules and Away Mode via a Tapo hub",
+    "Works with Alexa and Google Assistant",
+    "Up to 600 W LED and 1000 W incandescent"
+  ],
+  "specs": {
+    "device_type": "light_switch",
+    "works_with": [
+      "alexa",
+      "google"
+    ],
+    "connectivity": "sub_ghz",
+    "requires_hub": true,
+    "battery": {
+      "ar": "بطاريتان AAA",
+      "en": "2 × AAA"
+    }
+  },
+  "faq": [
+    {
+      "question_ar": "هل يحتاج هب؟",
+      "answer_ar": "نعم، المواصفات الرسمية تشترط هب Tapo، وهو يباع منفصلًا.",
+      "question_en": "Does it need a hub?",
+      "answer_en": "Yes. The official specs list a Tapo hub as required; it is sold separately."
+    },
+    {
+      "question_ar": "بيتي ما فيه نيوترال في علبة المفتاح، هل يعمل؟",
+      "answer_ar": "نعم، S210 مصمم ليعمل بدون سلك نيوترال.",
+      "question_en": "My switch box has no neutral. Will it work?",
+      "answer_en": "Yes, the S210 is designed to work without a neutral wire."
+    },
+    {
+      "question_ar": "ما أقصى حمل للإنارة؟",
+      "answer_ar": "600 واط لمبات LED أو CFL، و1000 واط متوهج أو فلورسنت، و50 واط للمروحة.",
+      "question_en": "What is the maximum load?",
+      "answer_en": "600 W LED or CFL, 1000 W incandescent or fluorescent, and 50 W for a fan."
+    },
+    {
+      "question_ar": "كم تدوم البطارية؟",
+      "answer_ar": "أكثر من سنة حسب TP-Link، بعدها تستبدل بطاريتي AAA بنفسك دون أدوات.",
+      "question_en": "How long do the batteries last?",
+      "answer_en": "Over a year according to TP-Link; then swap the two AAA cells yourself without tools."
+    }
+  ],
+  "seo_title_ar": "مفتاح إنارة ذكي Tapo S210 خط واحد بدون نيوترال",
+  "seo_title_en": "Tapo S210 Smart Light Switch 1-Gang No Neutral",
+  "seo_description_ar": "مفتاح إنارة ذكي Tapo S210 خط واحد لا يحتاج نيوترال، يعمل ببطاريات AAA عبر هب Tapo، جدولة ووضع الغياب ويعمل مع Alexa وGoogle. في الكويت.",
+  "seo_description_en": "Tapo S210 1-gang smart light switch with no neutral wire needed. Battery powered, works via a Tapo hub with schedules, Alexa and Google. In Kuwait.",
+  "mpn": "Tapo S210",
+  "source_url": "https://www.tp-link.com/ae/home-networking/smart-switch/tapo-s210/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/smart-switch/tapo-s210/"
+  ],
+  "notes": "Specs from tp-link.com/ae Tapo S210 page (hub required, 868 MHz, 250 V 4 A, max load 600 W LED/CFL, 1000 W INC/FTL, 50 W fan; 2x AAA). max_load_w omitted because the max load depends on load type (600 W LED vs 1000 W incandescent), not one number. Back-box/faceplate standard (UK 86 mm) not stated; confirm fits local boxes. Works-with taken from the feature list (Alexa, Google Assistant); no compatibility table on page."
+}

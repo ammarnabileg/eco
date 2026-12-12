@@ -1,0 +1,65 @@
+{
+  "handle": "smart-contact-sensor-tapo-t110",
+  "title_ar": "حساس باب وشباك ذكي Tapo T110 مع تنبيهات فورية",
+  "title_en": "Tapo T110 Smart Contact Sensor for Doors and Windows",
+  "subtitle_ar": "اعرف إذا انفتح الباب أو الشباك فورًا على جوالك، مع بطارية تدوم سنتين",
+  "subtitle_en": "Know instantly on your phone when a door or window opens, with a 2-year battery",
+  "description_ar": "Tapo T110 حساس صغير يثبت على الباب أو الشباك ويخبرك بحالته في أي وقت: مفتوح أم مغلق. يفيدك عند الخروج من البيت لتتأكد أن كل الأبواب والشبابيك مقفلة، ويرسل تنبيهًا فوريًا إلى جوالك إذا انفتح أحدها بشكل غير متوقع.\n\nعند ربطه مع هب Tapo يمكن للهب إطلاق صفارة إنذار، ويمكنك إنشاء إجراءات ذكية مثل تشغيل إضاءة المدخل تلقائيًا عند فتح الباب، أو توجيه كاميرا Tapo المتحركة نحو الشباك وإطلاق إنذار (يدعم كاميرات Pan/Tilt فقط). ولا يقتصر استخدامه على الأبواب؛ ركّبه على الخزائن والأدراج لحماية المقتنيات، أو على باب الثلاجة لتعرف إذا بقي مفتوحًا، أو على باب الحوش لمتابعة خروج الحيوانات الأليفة.\n\nيعمل ببطارية CR2032 تدوم حتى سنتين مع تنبيه عند ضعفها، ويثبت بلاصق 3M المرفق. يتصل بتردد 868/922 ميغاهرتز عبر هب Tapo الذي يباع منفصلًا، ويدعم Amazon Alexa وGoogle Assistant. الأبعاد 61.4 × 37.5 × 12.3 مم.",
+  "description_en": "The Tapo T110 is a small sensor for a door or window that tells you at any time whether it is open or closed. Check everything is shut after you leave home, and get an instant phone alert if one opens unexpectedly.\n\nWith a Tapo hub, the hub can sound a siren, and you can build Smart Actions such as turning on the entrance light when the door opens, or turning a Tapo pan/tilt camera toward the window and sounding an alarm (pan/tilt models only). It is not just for doors: fit it to cabinets and drawers to protect valuables, to the fridge door to know if it is left open, or to a yard gate to keep track of pets.\n\nA CR2032 battery lasts up to two years with a low-battery alert, and the included 3M adhesive makes mounting easy. It connects over 868/922 MHz through a Tapo hub, sold separately, and supports Amazon Alexa and Google Assistant. Size: 61.4 x 37.5 x 12.3 mm.",
+  "highlights_ar": [
+    "تنبيه فوري عند فتح الباب أو الشباك",
+    "تشغيل الإضاءة أو الكاميرا تلقائيًا بإجراءات ذكية",
+    "صفارة إنذار عبر هب Tapo",
+    "بطارية CR2032 تدوم سنتين مع تنبيه ضعف البطارية",
+    "تركيب سهل بلاصق 3M",
+    "يعمل مع Alexa وGoogle Assistant"
+  ],
+  "highlights_en": [
+    "Instant alert when a door or window opens",
+    "Triggers lights or cameras via Smart Actions",
+    "Siren through the Tapo hub",
+    "2-year CR2032 battery with low-battery alert",
+    "Easy 3M adhesive mounting",
+    "Works with Alexa and Google Assistant"
+  ],
+  "specs": {
+    "device_type": "contact_sensor",
+    "works_with": [
+      "alexa",
+      "google"
+    ],
+    "connectivity": "sub_ghz",
+    "requires_hub": true,
+    "battery": "CR2032"
+  },
+  "faq": [
+    {
+      "question_ar": "هل يحتاج هب؟",
+      "answer_ar": "نعم، يتطلب هب Tapo مثل H100 أو H200 يباع منفصلًا، ويعمل فقط على نطاق Sub-1G المتوافق.",
+      "question_en": "Does it need a hub?",
+      "answer_en": "Yes, it needs a Tapo hub such as the H100 or H200, sold separately, on a matching Sub-1G band."
+    },
+    {
+      "question_ar": "هل يطلق صوت إنذار؟",
+      "answer_ar": "الحساس نفسه بدون صفارة، لكن هب Tapo يمكنه إطلاق صفارة عند فتح الباب.",
+      "question_en": "Does it sound an alarm?",
+      "answer_en": "The sensor has no siren itself, but the Tapo hub can sound one when the door opens."
+    },
+    {
+      "question_ar": "كم تدوم البطارية؟",
+      "answer_ar": "حتى سنتين ببطارية CR2032، ويصلك تنبيه عند ضعفها.",
+      "question_en": "How long does the battery last?",
+      "answer_en": "Up to two years on a CR2032, with a low-battery notification."
+    }
+  ],
+  "seo_title_ar": "حساس باب وشباك ذكي Tapo T110",
+  "seo_title_en": "Tapo T110 Smart Door and Window Contact Sensor",
+  "seo_description_ar": "حساس باب وشباك ذكي Tapo T110 يرسل تنبيهًا فوريًا عند الفتح، يشغل الإضاءة والكاميرا تلقائيًا، بطارية سنتين ويعمل عبر هب Tapo. في الكويت.",
+  "seo_description_en": "Tapo T110 smart contact sensor: instant alerts when doors or windows open, Smart Actions for lights and cameras, 2-year battery, needs a Tapo hub. Kuwait.",
+  "mpn": "Tapo T110",
+  "source_url": "https://www.tp-link.com/ae/smart-home/smart-sensor/tapo-t110/",
+  "sources": [
+    "https://www.tp-link.com/ae/smart-home/smart-sensor/tapo-t110/"
+  ],
+  "notes": "Specs from tp-link.com/ae Tapo T110 page (V1.20 shown; hub required, 868/922 MHz Sub-1G, CR2032, 61.4x37.5x12.3 mm, Alexa/Google Assistant). Page warns the device works only in a specific Sub-1G band per region; ensure the hub is the same regional band. H100/H200 named as example hubs from their own tp-link.com/ae pages."
+}

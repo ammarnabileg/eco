@@ -1,0 +1,65 @@
+{
+  "handle": "10-port-gigabit-desktop-switch-with-8-port-poe-tl-sg1210mp",
+  "title_ar": "سويتش PoE+ جيجابت 10 منافذ منها 8 منافذ PoE بقدرة 123 واط TP-Link TL-SG1210MP",
+  "title_en": "TP-Link TL-SG1210MP 10-Port Gigabit Desktop Switch with 8-Port PoE+, 123 W",
+  "subtitle_ar": "طاقة PoE أكبر 123 واط لتشغيل 8 كاميرات أو نقاط وصول مع منافذ أولوية وعزل",
+  "subtitle_en": "A larger 123 W PoE budget for eight cameras or access points, with priority and isolation modes",
+  "description_ar": "TL-SG1210MP سويتش PoE+ مكتبي من TP-Link لمن يحتاج طاقة أكبر من السويتشات الصغيرة. يضم 9 منافذ RJ45 جيجابت ومنفذ Combo جيجابت يعمل كمنفذ SFP أو RJ45، والمنافذ 1 إلى 8 تعطي PoE+ بإجمالي 123 واط وحتى 30 واط لكل منفذ.\n\nهذه القدرة تكفي لثماني كاميرات مراقبة IP حتى لو كانت بعضها كاميرات ملونة ليلية أو كاميرات PTZ صغيرة، أو لنقاط وصول واي فاي في مكتب أو محل. يتوافق مع أي جهاز يدعم معيار 802.3af/at.\n\nفيه ثلاثة أوضاع بأزرار: Extend يمد الطاقة والبيانات على المنافذ 1-4 حتى 250 متراً، وPriority يعطي المنفذين 1-2 أولوية للكاميرات المهمة، وIsolation يفصل حركة الأجهزة عن بعضها. كما تعيد PoE Auto Recovery تشغيل الجهاز المتوقف تلقائياً.\n\nالسويتش غير مُدار يعمل مباشرة، بهيكل معدني وبدون مروحة، وفيه قفل أمان فيزيائي. سعة التحويل 20 جيجابت/ث. يوصل بالـNVR أو الراوتر عبر أحد المنافذ أو عبر منفذ SFP بفايبر.",
+  "description_en": "TL-SG1210MP is a TP-Link desktop PoE+ switch for setups that need more power than entry models. It has 9 gigabit RJ45 ports plus one gigabit combo SFP/RJ45 port, and ports 1 to 8 supply PoE+ with a 123 W total budget and up to 30 W per port.\n\nThat is enough for eight IP cameras, even with some colour night vision or small PTZ models, or for Wi-Fi access points in an office or shop. It works with any 802.3af/at device.\n\nThree switch-selected modes help: Extend runs power and data up to 250 m on ports 1-4, Priority favours ports 1-2 for key cameras, and Isolation separates client traffic. PoE Auto Recovery reboots an unresponsive device.\n\nIt is unmanaged and plug and play, in a fanless metal case with a security lock slot, and offers 20 Gbps switching capacity. Link it to your NVR or router through any port or by fibre via the SFP.",
+  "highlights_ar": [
+    "8 منافذ PoE+ بإجمالي 123 واط",
+    "حتى 30 واط لكل منفذ PoE",
+    "9 منافذ جيجابت ومنفذ Combo SFP/RJ45",
+    "أوضاع Extend حتى 250 متراً وPriority وIsolation",
+    "PoE Auto Recovery لإعادة تشغيل الكاميرات",
+    "هيكل معدني بدون مروحة"
+  ],
+  "highlights_en": [
+    "8 PoE+ ports, 123 W total",
+    "Up to 30 W per PoE port",
+    "9 gigabit RJ45 plus 1 combo SFP/RJ45",
+    "Extend (250 m), Priority and Isolation modes",
+    "PoE Auto Recovery",
+    "Fanless metal case"
+  ],
+  "specs": {
+    "ports_total": 10,
+    "port_speed": "1g",
+    "poe_ports": 8,
+    "poe_budget_w": 123,
+    "sfp_ports": 1,
+    "management": "unmanaged",
+    "form_factor": "desktop",
+    "housing": "metal"
+  },
+  "faq": [
+    {
+      "question_ar": "ما الفرق بينه وبين LS1210GP؟",
+      "answer_ar": "كلاهما 8 منافذ PoE+، لكن TL-SG1210MP يعطي 123 واط مقابل 61 واط، وفيه وضع Priority ومنفذ Combo.",
+      "question_en": "How does it differ from LS1210GP?",
+      "answer_en": "Both have 8 PoE+ ports, but TL-SG1210MP offers 123 W versus 61 W, plus Priority Mode and a combo port."
+    },
+    {
+      "question_ar": "هل يحتاج إلى برمجة؟",
+      "answer_ar": "لا، سويتش غير مُدار والأوضاع تُفعّل بأزرار.",
+      "question_en": "Does it need configuration?",
+      "answer_en": "No. It is unmanaged; modes are set with switches."
+    },
+    {
+      "question_ar": "ما أقصى مسافة؟",
+      "answer_ar": "100 متر عادة وحتى 250 متراً على المنافذ 1-4 في وضع Extend.",
+      "question_en": "Maximum distance?",
+      "answer_en": "100 m normally, up to 250 m on ports 1-4 in Extend Mode."
+    }
+  ],
+  "seo_title_ar": "سويتش TP-Link TL-SG1210MP بـ8 منافذ PoE+ و123 واط",
+  "seo_title_en": "TP-Link TL-SG1210MP 8-Port PoE+ Switch 123 W",
+  "seo_description_ar": "سويتش TP-Link TL-SG1210MP بعشرة منافذ جيجابت منها 8 PoE+ بقدرة 123 واط، منفذ Combo SFP ووضع Extend حتى 250 متراً لكاميرات المراقبة.",
+  "seo_description_en": "TP-Link TL-SG1210MP: 10-port gigabit switch with 8 PoE+ ports, 123 W budget, combo SFP, Extend Mode to 250 m and Priority Mode for cameras.",
+  "mpn": "TL-SG1210MP",
+  "source_url": "https://www.tp-link.com/en/business-networking/unmanaged-switch/tl-sg1210mp/",
+  "sources": [
+    "https://www.tp-link.com/en/business-networking/unmanaged-switch/tl-sg1210mp/"
+  ],
+  "notes": "No /ae/ page found; used tp-link.com/en/. ports_total 10 = 9 RJ45 + 1 combo SFP/RJ45; sfp_ports 1 (combo). Store category brand null; product is TP-Link."
+}

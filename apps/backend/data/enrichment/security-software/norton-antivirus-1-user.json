@@ -1,0 +1,52 @@
+{
+  "handle": "norton-antivirus-1-user",
+  "title_ar": "برنامج مكافحة الفيروسات Norton AntiVirus لمستخدم واحد",
+  "title_en": "Norton AntiVirus, 1 User",
+  "subtitle_ar": "حماية Norton من الفيروسات والبرامج الضارة لجهاز واحد؛ يُرجى التأكد من الإصدار قبل الشراء",
+  "subtitle_en": "Norton antivirus protection for one device; please confirm the edition before buying",
+  "description_ar": "Norton AntiVirus برنامج حماية من Gen Digital (الشركة المالكة لـNorton) لمستخدم واحد، يهدف إلى حماية الكمبيوتر من الفيروسات والبرامج الضارة.\n\nعنوان المنتج لدينا لا يحدد الإصدار بدقة. الإصدار الحالي على موقع Norton الرسمي هو Norton AntiVirus Plus، ويغطي جهازًا واحدًا (PC أو Mac أو تابلت أو جوال) ويشمل حسب Norton حماية من الفيروسات والبرامج الضارة وبرامج الفدية والاختراق، وحماية من الاحتيال، ومدير كلمات المرور، ونسخًا احتياطيًا سحابيًا بسعة 2 GB لأجهزة Windows. أما إصدار Norton AntiVirus القديم دون \"Plus\" فلم يعد معروضًا على الموقع الرسمي.\n\nلذلك لم ندرج مواصفات تقنية حتى نتأكد من الإصدار الفعلي المطبوع على العلبة أو البطاقة. إذا كان الإصدار هو AntiVirus Plus فهو مناسب لمن يحتاج حماية أساسية لجهاز واحد في البيت أو العمل.\n\nتحتاج اتصالًا بالإنترنت وحساب Norton لتفعيل الاشتراك.",
+  "description_en": "Norton AntiVirus is a single-user protection product from Gen Digital, Norton's owner, aimed at keeping a computer free of viruses and malware.\n\nOur product title does not name the exact edition. The current edition on Norton's official site is Norton AntiVirus Plus, which covers one PC, Mac, tablet or phone and, according to Norton, includes antivirus, malware, ransomware and hacking protection, scam protection, a password manager and 2 GB of cloud backup for Windows. The older Norton AntiVirus without \"Plus\" is no longer listed on the official site.\n\nWe have therefore not listed technical specs until the edition printed on the box or card is confirmed. If it is AntiVirus Plus, it suits anyone who needs core protection for one device at home or at work.\n\nYou need an internet connection and a Norton account to activate.",
+  "highlights_ar": [
+    "ترخيص لمستخدم واحد",
+    "حماية Norton من الفيروسات والبرامج الضارة",
+    "الإصدار الحالي الرسمي هو Norton AntiVirus Plus",
+    "تأكد من الإصدار المطبوع قبل الشراء"
+  ],
+  "highlights_en": [
+    "Licence for one user",
+    "Norton virus and malware protection",
+    "Current official edition is Norton AntiVirus Plus",
+    "Confirm the printed edition before buying"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "ما الفرق بين Norton AntiVirus وAntiVirus Plus؟",
+      "answer_ar": "الإصدار المعروض حاليًا على موقع Norton هو AntiVirus Plus، ويضيف مدير كلمات المرور ونسخًا احتياطيًا سحابيًا 2 GB.",
+      "question_en": "What is the difference between AntiVirus and AntiVirus Plus?",
+      "answer_en": "Norton currently lists AntiVirus Plus, which adds a password manager and 2 GB of cloud backup."
+    },
+    {
+      "question_ar": "على كم جهاز يعمل؟",
+      "answer_ar": "الترخيص لمستخدم واحد، وAntiVirus Plus الحالي يغطي جهازًا واحدًا.",
+      "question_en": "How many devices does it cover?",
+      "answer_en": "It is a one-user licence; the current AntiVirus Plus covers one device."
+    },
+    {
+      "question_ar": "هل يشمل VPN؟",
+      "answer_ar": "لا، خدمة VPN من Norton متوفرة في باقات Norton 360 وليست في AntiVirus Plus.",
+      "question_en": "Does it include a VPN?",
+      "answer_en": "No. Norton's VPN comes with Norton 360 plans, not AntiVirus Plus."
+    }
+  ],
+  "seo_title_ar": "Norton AntiVirus لمستخدم واحد",
+  "seo_title_en": "Norton AntiVirus 1 User Licence",
+  "seo_description_ar": "Norton AntiVirus لمستخدم واحد: حماية من الفيروسات والبرامج الضارة. الإصدار الرسمي الحالي هو AntiVirus Plus؛ تأكد من الإصدار المطبوع قبل الشراء.",
+  "seo_description_en": "Norton AntiVirus for 1 user: virus and malware protection. The current official edition is AntiVirus Plus; confirm the printed edition before buying.",
+  "mpn": "Norton AntiVirus",
+  "source_url": "https://us.norton.com/products/norton-360-antivirus-plus",
+  "sources": [
+    "https://us.norton.com/products/norton-360-antivirus-plus"
+  ],
+  "notes": "MODEL MISMATCH / possibly discontinued: store title \"Norton Antivirus 1 User\" does not match a current Norton product; norton.com lists Norton AntiVirus Plus (URL /products/norton-antivirus-plus redirects to /norton-360-antivirus-plus). Exact edition unconfirmed, so specs={}. Middle East Norton site (me.norton.com) did not respond. If the box is AntiVirus Plus: devices=1, platforms windows/mac/android/ios, features antivirus+password_manager can be set."
+}

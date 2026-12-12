@@ -1,0 +1,70 @@
+{
+  "handle": "8-port-10g-desktoprackmount-switch-tl-sx1008",
+  "title_ar": "سويتش 10 جيجابت 8 منافذ مكتبي/راك TP-Link TL-SX1008",
+  "title_en": "TP-Link TL-SX1008 8-Port 10G Desktop/Rackmount Switch",
+  "subtitle_ar": "ثمانية منافذ 10 جيجابت وسعة 160 جيجابت لأجهزة NAS والسيرفرات ومحطات العمل",
+  "subtitle_en": "Eight 10 Gbps ports and 160 Gbps capacity for NAS, servers and workstations",
+  "description_ar": "TP-Link TL-SX1008 سويتش غير مُدار بثمانية منافذ RJ45 بسرعة 10 جيجابت، بسعة تبديل 160 جيجابت. كل منفذ يتفاوض تلقائياً على خمس سرعات: 100 ميجابت و1 و2.5 و5 و10 جيجابت، فيعمل مع الأجهزة القديمة والجديدة معاً.\n\nمصمم للشركات والمكاتب ومحطات المونتاج والاستوديوهات وهواة الشبكات في الكويت الذين يملكون أجهزة NAS أو سيرفرات أو بطاقات شبكة 10G، أو نقاط وصول WiFi 6 بمنافذ متعددة الجيجابت. ينقل ملفات الفيديو الكبيرة والنسخ الاحتياطية بسرعة أعلى بكثير من السويتش الجيجابت العادي.\n\nهيكله معدني متين مع مروحة واحدة تتغير سرعتها تلقائياً، ويعمل في درجات حرارة من 0 إلى 50 مئوية. يمكن وضعه على المكتب أو تركيبه في كبينة راك بالأذرع المرفقة. مزود الطاقة داخلي (100–240 فولت)، وأقصى استهلاك 31.2 واط. يدعم 802.1p/DSCP QoS والتحكم بالتدفق 802.3x.\n\nللحصول على 10 جيجابت فعلياً تحتاج كيبل Cat6a أو أعلى وأجهزة تدعم هذه السرعة.",
+  "description_en": "The TP-Link TL-SX1008 is an unmanaged switch with eight 10 Gbps RJ45 ports and 160 Gbps of switching capacity. Each port auto-negotiates five speeds (100 Mbps, 1, 2.5, 5 and 10 Gbps), so old and new devices work side by side.\n\nIt is built for businesses, editing suites, studios and home labs with 10G NAS units, servers, 10G network cards or multi-gig WiFi 6 access points. Large video files and backups move far faster than on a standard Gigabit switch.\n\nA durable metal case with one smart-speed fan allows 0–50 °C operation. Use it on a desk or in a rack with the included kit. The power supply is internal (100–240 VAC) and maximum draw is 31.2 W. It supports 802.1p/DSCP QoS and 802.3x flow control.\n\nTo see 10 Gbps in practice you need Cat6a or better cabling and 10G-capable devices.",
+  "highlights_ar": [
+    "8 منافذ RJ45 بسرعة 10 جيجابت",
+    "سعة تبديل 160 جيجابت",
+    "تفاوض تلقائي على 5 سرعات من 100 ميجابت إلى 10 جيجابت",
+    "هيكل معدني، مكتبي أو راك مع طقم التركيب",
+    "مزود طاقة داخلي ومروحة ذكية",
+    "توصيل وتشغيل بدون إعداد"
+  ],
+  "highlights_en": [
+    "8 × 10 Gbps RJ45 ports",
+    "160 Gbps switching capacity",
+    "5-speed auto-negotiation, 100 Mbps to 10 Gbps",
+    "Metal case, desktop or rack (kit included)",
+    "Internal power supply, smart fan",
+    "Plug and play"
+  ],
+  "specs": {
+    "ports_total": 8,
+    "port_speed": "10g",
+    "poe_ports": 0,
+    "sfp_ports": 0,
+    "management": "unmanaged",
+    "form_factor": "desktop_rackmount",
+    "housing": "metal"
+  },
+  "faq": [
+    {
+      "question_ar": "هل يعمل مع أجهزة الجيجابت العادية؟",
+      "answer_ar": "نعم، كل منفذ يتفاوض تلقائياً على 100 ميجابت أو 1 أو 2.5 أو 5 أو 10 جيجابت.",
+      "question_en": "Does it work with normal Gigabit devices?",
+      "answer_en": "Yes. Each port auto-negotiates 100 Mbps, 1, 2.5, 5 or 10 Gbps."
+    },
+    {
+      "question_ar": "هل هو صامت؟",
+      "answer_ar": "فيه مروحة واحدة بسرعة متغيرة تلقائياً، فهو ليس بدون مروحة.",
+      "question_en": "Is it silent?",
+      "answer_en": "It has one fan with automatic speed control, so it is not fanless."
+    },
+    {
+      "question_ar": "هل يركب في الراك؟",
+      "answer_ar": "نعم، طقم التركيب في الراك مرفق في العلبة.",
+      "question_en": "Can it be rack-mounted?",
+      "answer_en": "Yes, a rackmount kit is in the box."
+    },
+    {
+      "question_ar": "أي كيبل أحتاج؟",
+      "answer_ar": "لسرعة 10 جيجابت يُنصح بكيبل Cat6a أو أعلى.",
+      "question_en": "Which cable do I need?",
+      "answer_en": "For 10 Gbps, use Cat6a or better."
+    }
+  ],
+  "seo_title_ar": "سويتش 10 جيجابت 8 منافذ TP-Link TL-SX1008",
+  "seo_title_en": "TP-Link TL-SX1008 8-Port 10G Desktop/Rackmount Switch",
+  "seo_description_ar": "سويتش TP-Link TL-SX1008 بثمانية منافذ 10 جيجابت وسعة 160 جيجابت، 5 سرعات تلقائية، هيكل معدني مكتبي أو راك، مثالي لأجهزة NAS والسيرفرات.",
+  "seo_description_en": "TP-Link TL-SX1008 8-port 10G unmanaged switch: 160 Gbps capacity, 5-speed auto-negotiation, metal desktop/rackmount case, ideal for NAS and servers.",
+  "mpn": "TL-SX1008",
+  "source_url": "https://www.tp-link.com/en/business-networking/unmanaged-switch/tl-sx1008/",
+  "sources": [
+    "https://www.tp-link.com/en/business-networking/unmanaged-switch/tl-sx1008/"
+  ],
+  "notes": "No /ae/ page found; specs from the official TP-Link /en/ product page. Cat6a advice is general guidance, not from the spec table."
+}

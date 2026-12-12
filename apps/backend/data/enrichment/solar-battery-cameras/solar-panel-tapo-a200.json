@@ -1,0 +1,68 @@
+{
+  "handle": "solar-panel-tapo-a200",
+  "title_ar": "لوح طاقة شمسية 4.5 واط لكاميرات Tapo بالبطارية Tapo A200",
+  "title_en": "Tapo A200 4.5 W Solar Panel for Tapo Battery Cameras",
+  "subtitle_ar": "شحن مستمر بالطاقة الشمسية لكاميرات Tapo C400 وC420 وC425 بدون إعادة شحن يدوي",
+  "subtitle_en": "Continuous solar charging for Tapo C400, C420 and C425 battery cameras",
+  "description_ar": "Tapo A200 لوح طاقة شمسية من TP-Link صُمم لشحن كاميرات Tapo التي تعمل بالبطارية باستمرار، حتى لا تضطر إلى فك الكاميرا وشحنها كل فترة. وهو مناسب لكاميرات السطح والحوش والمزارع والشاليهات حيث تتوفر الشمس طوال السنة تقريباً.\n\nاللوح مصنوع من خلايا سيليكون أحادية البلورة ويعطي قدرة شحن قصوى 4.5 واط بجهد حتى 5.2 فولت عبر منفذ Micro USB. يأتي بكيبل شحن طوله 4 أمتار وحامل قابل للتعديل لتوجيه اللوح نحو الشمس، ويُثبت على الجدار. كل لوح يُوصل بكاميرا واحدة فقط.\n\nحسب TP-Link يتوافق مع Tapo C400 وTapo C420 الإصدار 1.0/1.20 وTapo C425 الإصدار 1.0/1.20، لذلك تأكد من إصدار كاميرتك قبل الشراء. اللوح مقاوم للماء والغبار بمعيار IP65، ونطاق تشغيله من -20 إلى 45 درجة مئوية، بينما يتم شحن البطارية بين 0 و45 درجة مئوية، وقد تتوقف عملية الشحن في أشد ساعات الصيف حرارة.\n\nفي العلبة: اللوح، حامل قابل للتعديل، كيبل شحن 4 أمتار، براغي وفيشر، قالب تثبيت، حشوة مانعة للماء ودليل التشغيل.",
+  "description_en": "Tapo A200 is a TP-Link solar panel that keeps Tapo battery cameras charged, so you no longer need to take the camera down to recharge it. It suits rooftop, yard, farm and chalet cameras that see plenty of sun.\n\nMonocrystalline silicon cells deliver up to 4.5 W of charging power at up to 5.2 V through a Micro USB output. A 4 m charging cable and an adjustable bracket let you aim the panel at the sun, and it mounts on a wall. One panel connects to one camera.\n\nTP-Link lists compatibility with Tapo C400, Tapo C420 v1.0/1.20 and Tapo C425 v1.0/1.20, so check your camera's version first. The panel is IP65 rated and operates from -20 to 45 °C; battery charging works between 0 and 45 °C, so charging may pause in the hottest summer hours.\n\nIn the box: panel, adjustable bracket, 4 m charging cable, screws and anchors, mounting template, waterproof gasket and quick start guide.",
+  "highlights_ar": [
+    "قدرة شحن حتى 4.5 واط بخلايا أحادية البلورة",
+    "متوافق مع Tapo C400 وC420 وC425 (إصدارات محددة)",
+    "كيبل شحن 4 أمتار ومنفذ Micro USB",
+    "حامل قابل للتعديل لأفضل زاوية للشمس",
+    "مقاوم للماء والغبار IP65",
+    "لوح واحد لكل كاميرا"
+  ],
+  "highlights_en": [
+    "Up to 4.5 W charging, monocrystalline cells",
+    "Works with Tapo C400, C420 and C425 (specific versions)",
+    "4 m charging cable, Micro USB output",
+    "Adjustable bracket to find the best sun angle",
+    "IP65 weatherproof",
+    "One panel per camera"
+  ],
+  "specs": {
+    "placement": "outdoor",
+    "power_source": [
+      "solar"
+    ],
+    "protection": "IP65"
+  },
+  "faq": [
+    {
+      "question_ar": "هل يتوافق مع كاميرتي؟",
+      "answer_ar": "حسب TP-Link يعمل مع Tapo C400 وC420 الإصدار 1.0/1.20 وC425 الإصدار 1.0/1.20. الكاميرات ذات منفذ Type-C مثل C410 وC610 تستخدم لوح A201.",
+      "question_en": "Is it compatible with my camera?",
+      "answer_en": "TP-Link lists Tapo C400, C420 v1.0/1.20 and C425 v1.0/1.20. Type-C cameras such as C410 and C610 use the A201 panel instead."
+    },
+    {
+      "question_ar": "هل يمكن توصيله بكاميرتين؟",
+      "answer_ar": "لا، كل لوح يُوصل بكاميرا واحدة فقط.",
+      "question_en": "Can one panel charge two cameras?",
+      "answer_en": "No, one panel connects to one camera only."
+    },
+    {
+      "question_ar": "ما طول الكيبل؟",
+      "answer_ar": "كيبل الشحن طوله 4 أمتار ويأتي في العلبة.",
+      "question_en": "How long is the cable?",
+      "answer_en": "The included charging cable is 4 m long."
+    },
+    {
+      "question_ar": "هل يتحمل حرارة الصيف؟",
+      "answer_ar": "نطاق التشغيل حتى 45 درجة مئوية، والشحن يتم بين 0 و45 درجة مئوية، لذلك قد يتوقف الشحن مؤقتاً في أشد الساعات حرارة.",
+      "question_en": "Can it handle summer heat?",
+      "answer_en": "It operates up to 45 °C and charges between 0 and 45 °C, so charging may pause during the hottest hours."
+    }
+  ],
+  "seo_title_ar": "لوح شمسي Tapo A200 لكاميرات Tapo بالبطارية",
+  "seo_title_en": "Tapo A200 Solar Panel for Tapo Battery Cameras",
+  "seo_description_ar": "لوح Tapo A200 الشمسي بقدرة 4.5 واط لشحن كاميرات Tapo C400 وC420 وC425 باستمرار، كيبل 4 أمتار وحامل قابل للتعديل ومقاومة IP65.",
+  "seo_description_en": "Tapo A200 solar panel: up to 4.5 W to keep Tapo C400, C420 and C425 cameras charged, with 4 m cable, adjustable bracket and IP65 rating.",
+  "mpn": "Tapo A200",
+  "source_url": "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-a200/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/cloud-camera/tapo-a200/"
+  ],
+  "notes": "Accessory in a camera category: most camera spec keys do not apply and were left out. Compatibility only as listed by TP-Link (C400, C420 v1.0/1.20, C425 v1.0/1.20); C425 V2 page references Tapo A202 instead. Operating temperature footnote: charging 0-45 °C."
+}

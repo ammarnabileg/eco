@@ -1,0 +1,75 @@
+{
+  "handle": "kaspersky-plus-1-device",
+  "title_ar": "برنامج حماية Kaspersky Plus لـجهاز واحد مع VPN غير محدود ومدير كلمات المرور",
+  "title_en": "Kaspersky Plus Internet Security, 1 Device",
+  "subtitle_ar": "حماية من الفيروسات والتصيد مع جدار حماية، وVPN غير محدود، وأدوات لتسريع الجهاز وفحص صحة القرص",
+  "subtitle_en": "Antivirus, anti-phishing and firewall, plus unlimited VPN, password manager and performance tools",
+  "description_ar": "Kaspersky Plus هي الباقة المتوسطة من Kaspersky للمستخدمين المنزليين، وتسميها الشركة Internet Security. هذا الترخيص يغطي جهاز واحد، مناسب لمن يريد حماية كمبيوتره الشخصي أو جواله فقط.\n\nتحمي الباقة من الفيروسات والبرامج الضارة وبرامج الفدية، وتضم مكافحة الاختراق مع جدار حماية ثنائي الاتجاه والحماية من التعدين الخفي للعملات الرقمية، إضافة إلى الحماية من التصيد والاحتيال بالذكاء الاصطناعي وحماية المدفوعات وتطبيقات البنوك. وإذا كان الجهاز مصابًا مسبقًا فهي تفحصه وتزيل التهديدات الموجودة.\n\nما يميز Plus عن Standard: خدمة VPN غير محدودة وسريعة، ومدير كلمات المرور، وفحص تسرب البيانات، ومراقبة صحة القرص الصلب. وتشمل كذلك تنظيف مساحة الجهاز وتحسين الأداء ووضع عدم الإزعاج أثناء الألعاب والأفلام.\n\nللتفعيل تحتاج اتصالًا بالإنترنت وحساب My Kaspersky. الأنظمة المدعومة حسب Kaspersky: Windows 11/10/8.1/8/7 SP1، وmacOS 14 إلى 27، وAndroid 11 إلى 17، وiOS 27، والبرنامج متوفر بالعربية والإنجليزية. خدمة VPN تحتاج أن يدعم مزود الإنترنت بروتوكول WireGuard.",
+  "description_en": "Kaspersky Plus is the middle home plan from Kaspersky, sold as Internet Security. This licence covers 1 device. A good fit if you only need to protect your own laptop or phone.\n\nIt protects against viruses, malware and ransomware, adds anti-hacking tools with a two-way firewall and cryptojacking protection, and blocks phishing and scams with AI-powered scam protection and online payment protection. If a PC is already infected, it can find and remove existing threats.\n\nWhat Plus adds over Standard: an unlimited, fast VPN, a password manager, a data leak checker and hard drive health monitoring, alongside device cleanup, performance optimisation and a do-not-disturb mode for games and films.\n\nActivation needs an internet connection and a My Kaspersky account. Kaspersky lists Windows 11/10/8.1/8/7 SP1, macOS 14 to 27, Android 11 to 17 and iOS 27, in English and Arabic. The VPN needs WireGuard support from your internet provider.",
+  "highlights_ar": [
+    "ترخيص لـجهاز واحد: Windows أو macOS أو Android أو iOS",
+    "حماية من الفيروسات وبرامج الفدية والتصيد",
+    "جدار حماية ثنائي الاتجاه وحماية المدفوعات",
+    "VPN غير محدود ومدير كلمات المرور",
+    "فحص تسرب البيانات ومراقبة صحة القرص الصلب",
+    "واجهة بالعربية والإنجليزية"
+  ],
+  "highlights_en": [
+    "Licence for 1 device: Windows, macOS, Android or iOS",
+    "Antivirus, anti-ransomware and anti-phishing",
+    "Two-way firewall and online payment protection",
+    "Unlimited VPN and password manager",
+    "Data leak checker and hard drive health monitor",
+    "English and Arabic interface"
+  ],
+  "specs": {
+    "devices": 1,
+    "platforms": [
+      "windows",
+      "mac",
+      "android",
+      "ios"
+    ],
+    "features": [
+      "antivirus",
+      "vpn",
+      "password_manager"
+    ]
+  },
+  "faq": [
+    {
+      "question_ar": "ما الفرق بين Kaspersky Plus وKaspersky Standard؟",
+      "answer_ar": "تضيف Plus خدمة VPN غير محدودة ومدير كلمات المرور وفحص تسرب البيانات ومراقبة صحة القرص الصلب، وهذه غير موجودة في Standard.",
+      "question_en": "How is Plus different from Standard?",
+      "answer_en": "Plus adds an unlimited VPN, a password manager, a data leak checker and hard drive health monitoring, which Standard does not include."
+    },
+    {
+      "question_ar": "هل تشمل الباقة رقابة أبوية؟",
+      "answer_ar": "لا، تطبيق Kaspersky Safe Kids مجانًا لسنة يأتي فقط مع باقة Premium حسب جدول المقارنة الرسمي.",
+      "question_en": "Does it include parental controls?",
+      "answer_en": "No. According to Kaspersky's comparison table, Kaspersky Safe Kids free for one year comes only with Premium."
+    },
+    {
+      "question_ar": "كم جهازًا يغطي هذا الترخيص؟",
+      "answer_ar": "يغطي جهاز واحد، ويمكنك الخلط بين الكمبيوتر والجوال والتابلت.",
+      "question_en": "How many devices are covered?",
+      "answer_en": "It covers 1 device, which can be any mix of computers, phones and tablets."
+    },
+    {
+      "question_ar": "هل يعمل الـVPN مع كل مزودي الإنترنت؟",
+      "answer_ar": "تشترط Kaspersky أن يدعم مزود الإنترنت بروتوكول WireGuard للحصول على اتصال VPN مستقر.",
+      "question_en": "Does the VPN work with any internet provider?",
+      "answer_en": "Kaspersky says your provider must support the WireGuard protocol for a stable VPN connection."
+    }
+  ],
+  "seo_title_ar": "Kaspersky Plus لـجهاز واحد مع VPN غير محدود",
+  "seo_title_en": "Kaspersky Plus Internet Security 1 Device",
+  "seo_description_ar": "Kaspersky Plus لـجهاز واحد: حماية من الفيروسات والتصيد، جدار حماية، VPN غير محدود ومدير كلمات المرور لأجهزة Windows وMac وAndroid وiOS.",
+  "seo_description_en": "Kaspersky Plus for 1 device: antivirus, anti-phishing, firewall, unlimited VPN and password manager for Windows, macOS, Android and iOS.",
+  "mpn": "Kaspersky Plus",
+  "source_url": "https://me-en.kaspersky.com/plus",
+  "sources": [
+    "https://me-en.kaspersky.com/plus"
+  ],
+  "notes": "Input mpn null; used product name. devices=1 from store title. duration_months and delivery omitted: not stated in title/input. Features from the official comparison table: Plus includes VPN, password manager, data leak checker, HDD health monitor; it excludes identity protection wallet, remote IT support and Safe Kids, so identity/parental not set. System requirements as listed on me-en.kaspersky.com/plus (Dec 2026)."
+}

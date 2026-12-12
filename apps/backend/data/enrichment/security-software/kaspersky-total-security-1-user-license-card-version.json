@@ -1,0 +1,53 @@
+{
+  "handle": "kaspersky-total-security-1-user-license-card-version",
+  "title_ar": "Kaspersky Total Security لمستخدم واحد - بطاقة ترخيص",
+  "title_en": "Kaspersky Total Security, 1 User, Licence Card",
+  "subtitle_ar": "بطاقة ترخيص لباقة Kaspersky Total Security السابقة، والتي حلت محلها Kaspersky Premium",
+  "subtitle_en": "Licence card for the former Kaspersky Total Security plan, now replaced by Kaspersky Premium",
+  "description_ar": "Kaspersky Total Security كانت الباقة الأعلى في مجموعة Kaspersky المنزلية، وهذا المنتج بطاقة ترخيص لمستخدم واحد تحتوي رمز التفعيل.\n\nأوقفت Kaspersky بيع Total Security كمنتج مستقل، وصفحتها الرسمية تحولك الآن إلى Kaspersky Premium، التي تصفها الشركة بأنها \"Total Security\" ضمن خطتها الجديدة. لذلك لا يوجد مصدر رسمي حالي يعرض مواصفات هذا الإصدار بالتحديد، ولم ندرج مواصفات تقنية حتى لا نذكر معلومة غير مؤكدة.\n\nقبل الشراء ننصح بالتأكد من الإصدار المكتوب على البطاقة ومن إمكانية تفعيله، أو التواصل معنا لمعرفة إن كانت Kaspersky Premium بديلًا أنسب لك. تحتاج عمومًا منتجات Kaspersky المنزلية الحالية اتصالًا بالإنترنت وحساب My Kaspersky للتفعيل.\n\nإذا كنت تبحث عن حماية كاملة تشمل VPN ومدير كلمات المرور وحماية الهوية، فراجع باقات Kaspersky Premium المتوفرة لدينا.",
+  "description_en": "Kaspersky Total Security was the top plan in Kaspersky's former home line-up. This product is a licence card for one user, carrying an activation code.\n\nKaspersky no longer sells Total Security as a separate product: its official page now redirects to Kaspersky Premium, which Kaspersky labels \"Total Security\" in its new plans. There is no current official page for this exact edition, so we have not listed technical specs rather than state anything unconfirmed.\n\nBefore buying, check the version printed on the card and that it can still be activated, or ask us whether Kaspersky Premium is a better fit. Current Kaspersky home products need an internet connection and a My Kaspersky account to activate.\n\nIf you want full protection with a VPN, password manager and identity protection, see the Kaspersky Premium licences we stock.",
+  "highlights_ar": [
+    "بطاقة ترخيص لمستخدم واحد",
+    "باقة Kaspersky السابقة الأعلى",
+    "حلت محلها Kaspersky Premium رسميًا",
+    "تأكد من الإصدار المطبوع قبل الشراء"
+  ],
+  "highlights_en": [
+    "Licence card for one user",
+    "Kaspersky's former top-tier plan",
+    "Officially replaced by Kaspersky Premium",
+    "Check the printed version before buying"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "هل ما زالت Kaspersky تبيع Total Security؟",
+      "answer_ar": "لا، صفحة Total Security الرسمية تحول الآن إلى Kaspersky Premium.",
+      "question_en": "Does Kaspersky still sell Total Security?",
+      "answer_en": "No. The official Total Security page now redirects to Kaspersky Premium."
+    },
+    {
+      "question_ar": "ما البديل الحالي؟",
+      "answer_ar": "Kaspersky Premium، وتشمل حماية من الفيروسات وVPN غير محدود ومدير كلمات المرور وحماية الهوية.",
+      "question_en": "What is the current replacement?",
+      "answer_en": "Kaspersky Premium, which includes antivirus, an unlimited VPN, a password manager and identity protection."
+    },
+    {
+      "question_ar": "ماذا أحتاج للتفعيل؟",
+      "answer_ar": "رمز التفعيل الموجود على البطاقة واتصال بالإنترنت، ويُفضل التأكد من صلاحية الإصدار قبل الشراء.",
+      "question_en": "What do I need to activate it?",
+      "answer_en": "The code on the card and an internet connection; confirm the version is still activatable before buying."
+    }
+  ],
+  "seo_title_ar": "Kaspersky Total Security لمستخدم واحد - بطاقة",
+  "seo_title_en": "Kaspersky Total Security 1 User Licence Card",
+  "seo_description_ar": "بطاقة ترخيص Kaspersky Total Security لمستخدم واحد. الباقة متوقفة رسميًا وحلت محلها Kaspersky Premium؛ تأكد من الإصدار قبل الشراء.",
+  "seo_description_en": "Kaspersky Total Security licence card for 1 user. The plan is discontinued and replaced by Kaspersky Premium; check the version before buying.",
+  "mpn": "Kaspersky Total Security",
+  "source_url": "https://me-en.kaspersky.com/premium",
+  "sources": [
+    "https://me-en.kaspersky.com/total-security",
+    "https://me-en.kaspersky.com/premium"
+  ],
+  "notes": "DISCONTINUED: https://me-en.kaspersky.com/total-security redirects to /premium. No official spec page for this exact edition could be read, so specs={} (devices=1 and delivery=card could be inferred from the title but were left out per the no-official-source rule). Recommend checking stock/activation validity or replacing the listing with Kaspersky Premium."
+}

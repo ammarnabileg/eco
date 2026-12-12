@@ -1,0 +1,66 @@
+{
+  "handle": "ac600-nano-wi-fi-bluetooth-42-usb-adapter-archer-t2ub-nano",
+  "title_ar": "وصلة واي فاي وبلوتوث 4.2 USB نانو AC600 من TP-Link موديل Archer T2UB Nano",
+  "title_en": "TP-Link Archer T2UB Nano AC600 Nano Wi-Fi Bluetooth 4.2 USB Adapter",
+  "subtitle_ar": "واي فاي ثنائي النطاق وبلوتوث 4.2 في وصلة واحدة صغيرة تبقى في منفذ اللابتوب",
+  "subtitle_en": "Dual-band Wi-Fi and Bluetooth 4.2 in one tiny dongle that stays in your laptop",
+  "description_ar": "TP-Link Archer T2UB Nano تجمع شيئين في وصلة USB واحدة صغيرة: واي فاي ثنائي النطاق وبلوتوث 4.2. هي حل مناسب للكمبيوتر المكتبي الذي لا يحتوي على أي منهما، أو اللابتوب القديم الذي تعطلت فيه بطاقة الواي فاي، فتوفر منفذ USB ثانياً كنت ستحتاجه لوصلة بلوتوث منفصلة.\n\nسرعة الواي فاي تصل إلى 433 ميجابت في الثانية على 5 جيجاهرتز و200 ميجابت على 2.4 جيجاهرتز وفق معيار 802.11ac، وتكفي للتصفح ومشاهدة الفيديو والاجتماعات أونلاين. أما البلوتوث 4.2 فيتيح توصيل السماعات والماوس ولوحات المفاتيح وغيرها من الملحقات اللاسلكية.\n\nحجمها حوالي 16 × 7 × 19 مم، فلا تبرز من الجهاز ويمكن تركها موصولة دائماً. تدعم تشفير WPA/WPA2/WPA3. الأنظمة المدعومة: Windows 11 و10 و8.1 و8 و7 للواي فاي، وWindows 11 و10 و8.1 و7 للبلوتوث. واجهتها USB 2.0 وهوائيها مدمج، فهي الأنسب للاستخدام على مسافة قريبة أو متوسطة من الراوتر.",
+  "description_en": "The TP-Link Archer T2UB Nano puts two things in one small USB dongle: dual-band Wi-Fi and Bluetooth 4.2. It suits a desktop that has neither, or an older laptop with failed Wi-Fi, and saves the second USB port a separate Bluetooth dongle would take.\n\nWi-Fi runs at up to 433 Mbps on 5 GHz and 200 Mbps on 2.4 GHz using 802.11ac, enough for browsing, video and online meetings. Bluetooth 4.2 connects headphones, mice, keyboards and other wireless accessories.\n\nAt about 16 × 7 × 19 mm it barely sticks out and can stay plugged in. It supports WPA/WPA2/WPA3. Supported systems: Windows 11/10/8.1/8/7 for Wi-Fi and Windows 11/10/8.1/7 for Bluetooth. It uses USB 2.0 and a built-in antenna, so it works best at short to medium range from the router.",
+  "highlights_ar": [
+    "واي فاي AC600: حتى 433 ميجابت على 5 جيجا و200 على 2.4 جيجا",
+    "بلوتوث 4.2 في نفس الوصلة",
+    "حجم نانو حوالي 16 × 7 × 19 مم",
+    "تشفير WPA/WPA2/WPA3",
+    "منفذ USB 2.0",
+    "Windows 11 و10 و8.1 و7"
+  ],
+  "highlights_en": [
+    "AC600 Wi-Fi: 433 Mbps (5 GHz) + 200 Mbps (2.4 GHz)",
+    "Bluetooth 4.2 in the same dongle",
+    "Nano size, about 16 × 7 × 19 mm",
+    "WPA/WPA2/WPA3 security",
+    "USB 2.0 interface",
+    "Windows 11/10/8.1/7"
+  ],
+  "specs": {
+    "interface": "usb2",
+    "wifi_standard": "wifi5",
+    "max_speed_mbps": 633,
+    "bluetooth": "4.2",
+    "antenna": "internal",
+    "os_support": {
+      "ar": "واي فاي: Windows 11/10/8.1/8/7، بلوتوث: Windows 11/10/8.1/7",
+      "en": "Wi-Fi: Windows 11/10/8.1/8/7; Bluetooth: Windows 11/10/8.1/7"
+    }
+  },
+  "faq": [
+    {
+      "question_ar": "هل يعمل الواي فاي والبلوتوث معاً؟",
+      "answer_ar": "نعم، الوصلة تجمع الواي فاي ثنائي النطاق والبلوتوث 4.2 في منفذ USB واحد.",
+      "question_en": "Do Wi-Fi and Bluetooth work together?",
+      "answer_en": "Yes. The dongle combines dual-band Wi-Fi and Bluetooth 4.2 on one USB port."
+    },
+    {
+      "question_ar": "هل تدعم Mac؟",
+      "answer_ar": "المواصفات الرسمية تذكر أنظمة Windows فقط.",
+      "question_en": "Does it support Mac?",
+      "answer_en": "The official specifications list Windows only."
+    },
+    {
+      "question_ar": "ما السرعة القصوى؟",
+      "answer_ar": "حتى 433 ميجابت على 5 جيجاهرتز و200 ميجابت على 2.4 جيجاهرتز.",
+      "question_en": "What is the maximum speed?",
+      "answer_en": "Up to 433 Mbps on 5 GHz and 200 Mbps on 2.4 GHz."
+    }
+  ],
+  "seo_title_ar": "وصلة واي فاي وبلوتوث نانو TP-Link Archer T2UB Nano",
+  "seo_title_en": "TP-Link Archer T2UB Nano AC600 Wi-Fi + Bluetooth 4.2",
+  "seo_description_ar": "TP-Link Archer T2UB Nano وصلة USB نانو تجمع واي فاي AC600 ثنائي النطاق وبلوتوث 4.2: 433 ميجابت على 5 جيجا، تشفير WPA3، ودعم Windows 11.",
+  "seo_description_en": "TP-Link Archer T2UB Nano: nano USB adapter with AC600 dual-band Wi-Fi (433 Mbps on 5 GHz) and Bluetooth 4.2, WPA3 support, Windows 11/10.",
+  "mpn": "Archer T2UB Nano",
+  "source_url": "https://www.tp-link.com/ae/home-networking/adapter/archer-t2ub-nano/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/adapter/archer-t2ub-nano/"
+  ],
+  "notes": "max_speed_mbps = 433 + 200. Antenna officially \"Omni Directional\" with no external antenna; mapped to \"internal\". No macOS support listed."
+}

@@ -1,0 +1,69 @@
+{
+  "handle": "ax1800-dual-antennas-high-gain-wireless-usb-adapter-archer-tx20u-plus",
+  "title_ar": "وصلة واي فاي 6 USB بهوائيين عاليي الكسب AX1800 من TP-Link موديل Archer TX20U Plus",
+  "title_en": "TP-Link Archer TX20U Plus AX1800 Dual Antennas High Gain Wi-Fi 6 USB Adapter",
+  "subtitle_ar": "واي فاي 6 حتى 1201 ميجابت على 5 جيجا مع قاعدة مكتبية وكيبل USB 3.0 بطول متر",
+  "subtitle_en": "Wi-Fi 6 up to 1201 Mbps on 5 GHz with a desk stand design and a 1 m USB 3.0 cable",
+  "description_ar": "TP-Link Archer TX20U Plus وصلة واي فاي 6 توضع على المكتب وتتصل بالكمبيوتر عبر كيبل USB 3.0 بطول متر واحد، ولها هوائيان عاليا الكسب ثنائيا النطاق. وضعها فوق المكتب بدلاً من خلف الصندوق يمنحها استقبالاً أفضل، وهي مناسبة لأجهزة الألعاب والعمل في الغرف البعيدة عن الراوتر في الفلل والشقق.\n\nتصل سرعتها إلى 1201 ميجابت في الثانية على 5 جيجاهرتز و574 ميجابت على 2.4 جيجاهرتز وفق معيار 802.11ax. مع راوتر واي فاي 6 تعمل تقنيتا MU-MIMO وOFDMA على الحفاظ على السرعة وتقليل التأخير حتى عندما تكون الشبكة مزدحمة بأجهزة أخرى، وهذا يفيد في الألعاب ومكالمات الفيديو.\n\nتدعم تشفير WPA3 لحماية البيانات، ومنفذ USB 3.0 أسرع حتى عشر مرات من USB 2.0. الأنظمة المدعومة Windows 10 و11. في العلبة الوصلة ودليل التركيب وكيبل USB 3.0 بطول متر. للحصول على سرعات واي فاي 6 تحتاج راوتر أو نظام ميش يدعمها.",
+  "description_en": "The TP-Link Archer TX20U Plus is a desktop Wi-Fi 6 adapter that sits on your desk and connects over a 1 m USB 3.0 cable, with two high-gain dual-band antennas. Placing it on the desk instead of behind the case improves reception, which helps gaming and work PCs in rooms far from the router.\n\nIt reaches up to 1201 Mbps on 5 GHz and 574 Mbps on 2.4 GHz using 802.11ax. With a Wi-Fi 6 router, MU-MIMO and OFDMA keep speeds up and latency down even on a busy network, useful for gaming and video calls.\n\nIt supports WPA3, and USB 3.0 is up to ten times faster than USB 2.0. Supported systems are Windows 10 and 11. The box includes the adapter, a quick installation guide and a 1 m USB 3.0 cable. Wi-Fi 6 speeds require a Wi-Fi 6 router or mesh system.",
+  "highlights_ar": [
+    "واي فاي 6: حتى 1201 ميجابت على 5 جيجا و574 على 2.4 جيجا",
+    "هوائيان عاليا الكسب ثنائيا النطاق",
+    "كيبل USB 3.0 بطول متر لوضعها على المكتب",
+    "MU-MIMO وOFDMA لتأخير أقل",
+    "تشفير WPA3",
+    "Windows 10 و11"
+  ],
+  "highlights_en": [
+    "Wi-Fi 6: up to 1201 Mbps (5 GHz) + 574 Mbps (2.4 GHz)",
+    "Two high-gain dual-band antennas",
+    "1 m USB 3.0 cable for desk placement",
+    "MU-MIMO and OFDMA for lower latency",
+    "WPA3 security",
+    "Windows 10/11"
+  ],
+  "specs": {
+    "interface": "usb3",
+    "wifi_standard": "wifi6",
+    "max_speed_mbps": 1775,
+    "bluetooth": "none",
+    "antenna": "high_gain",
+    "os_support": "Windows 11/10"
+  },
+  "faq": [
+    {
+      "question_ar": "لماذا تأتي بكيبل؟",
+      "answer_ar": "الكيبل بطول متر يسمح بوضع الوصلة فوق المكتب بعيداً عن صندوق الكمبيوتر لاستقبال أفضل.",
+      "question_en": "Why does it come with a cable?",
+      "answer_en": "The 1 m cable lets you place the adapter on the desk, away from the PC case, for better reception."
+    },
+    {
+      "question_ar": "هل تعمل مع راوتر غير واي فاي 6؟",
+      "answer_ar": "نعم، تدعم معايير a/b/g/n/ac الأقدم، لكن سرعات واي فاي 6 تتطلب راوتر يدعمه.",
+      "question_en": "Will it work with a non-Wi-Fi 6 router?",
+      "answer_en": "Yes, it supports older a/b/g/n/ac standards, but Wi-Fi 6 speeds need a Wi-Fi 6 router."
+    },
+    {
+      "question_ar": "هل تعمل على Mac أو Linux؟",
+      "answer_ar": "الصفحة الرسمية تذكر Windows 10 و11 فقط.",
+      "question_en": "Does it work on Mac or Linux?",
+      "answer_en": "The official page lists Windows 10 and 11 only."
+    },
+    {
+      "question_ar": "هل فيها بلوتوث؟",
+      "answer_ar": "لا، هي وصلة واي فاي فقط.",
+      "question_en": "Does it have Bluetooth?",
+      "answer_en": "No, it is Wi-Fi only."
+    }
+  ],
+  "seo_title_ar": "وصلة واي فاي 6 USB عالية الكسب TP-Link TX20U Plus",
+  "seo_title_en": "TP-Link Archer TX20U Plus AX1800 High Gain Wi-Fi 6 USB",
+  "seo_description_ar": "TP-Link Archer TX20U Plus وصلة واي فاي 6 بهوائيين عاليي الكسب وكيبل USB 3.0: 1201 ميجابت على 5 جيجا و574 على 2.4 جيجا مع MU-MIMO وWPA3.",
+  "seo_description_en": "TP-Link Archer TX20U Plus Wi-Fi 6 USB adapter with two high-gain antennas and USB 3.0 cable: 1201 Mbps on 5 GHz + 574 Mbps on 2.4 GHz, WPA3.",
+  "mpn": "Archer TX20U Plus",
+  "source_url": "https://www.tp-link.com/ae/home-networking/adapter/archer-tx20u-plus/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/adapter/archer-tx20u-plus/"
+  ],
+  "notes": "Interface \"USB 3.0\" from the official feature list (\"SuperSpeed USB 3.0\"); spec table omits an interface row. max_speed_mbps = 1201 + 574 (marketed AX1800)."
+}

@@ -1,0 +1,67 @@
+{
+  "handle": "300mbps-wi-fi-range-extender-tl-wa855re",
+  "title_ar": "مقوي واي فاي 300 ميجابت بهوائيين TP-Link TL-WA855RE",
+  "title_en": "TP-Link TL-WA855RE 300Mbps Wi-Fi Range Extender",
+  "subtitle_ar": "مقوي صغير على 2.4 جيجاهرتز مع منفذ شبكة ووضع نقطة وصول",
+  "subtitle_en": "Compact 2.4 GHz extender with an Ethernet port and AP mode",
+  "description_ar": "TP-Link TL-WA855RE مقوي واي فاي صغير الحجم (52 × 34 × 65 مم) يعمل على نطاق 2.4 جيجاهرتز بسرعة تصل إلى 300 ميجابت. يُركب في فيش الكهرباء ويقوي إشارة الراوتر في الغرف التي تضعف فيها، مثل غرف النوم البعيدة أو الملحق.\n\nفيه هوائيان خارجيان بتقنية MIMO، ومنفذ شبكة 10/100 ميجابت لتوصيل جهاز بالكيبل مثل رسيفر أو تلفزيون قديم، كما يمكن تحويله إلى نقطة وصول (AP) إذا وصلته بكيبل من الراوتر.\n\nالإعداد بضغطة زر RE على المقوي بعد الضغط على WPS في الراوتر، والضوء الذكي يبين إن كان المكان مناسباً. يدعم جدول تشغيل لتوفير الكهرباء، ويمكن إدارته من تطبيق Tether.\n\nاستهلاكه حوالي 3 واط فقط. يناسب الاستخدام اليومي الخفيف مثل التصفح وتطبيقات التواصل. ملاحظة: موقع TP-Link يصنف هذا الموديل كمنتج منتهي الإنتاج (End of Life)، لذلك قد تتوقف تحديثاته.",
+  "description_en": "The TP-Link TL-WA855RE is a compact (52 × 34 × 65 mm) Wi-Fi extender for the 2.4 GHz band at up to 300 Mbps. It plugs into a wall socket and boosts your router's signal in weak rooms such as far bedrooms or an annex.\n\nTwo external MIMO antennas improve reach, and a 10/100 Mbps Ethernet port connects a wired device such as a receiver or older TV. It can also work as an access point from a router cable.\n\nPress WPS on the router, then the RE button on the extender; the intelligent LED shows whether the spot is good. It supports a power schedule and the Tether app.\n\nIt draws about 3 W. It suits light everyday use such as browsing and messaging. Note: TP-Link lists this model as End of Life, so firmware updates may have stopped.",
+  "highlights_ar": [
+    "واي فاي 2.4 جيجاهرتز حتى 300 ميجابت",
+    "هوائيان خارجيان بتقنية MIMO",
+    "منفذ شبكة 10/100 ووضع نقطة وصول",
+    "إعداد بزر RE وضوء ذكي لتحديد المكان",
+    "استهلاك حوالي 3 واط وجدول تشغيل"
+  ],
+  "highlights_en": [
+    "2.4 GHz Wi-Fi up to 300 Mbps",
+    "Two external MIMO antennas",
+    "10/100 Ethernet port and AP mode",
+    "RE button setup with intelligent LED",
+    "About 3 W, power schedule"
+  ],
+  "specs": {
+    "wifi_standard": "wifi4",
+    "speed_class": "N300",
+    "bands": "single",
+    "max_speed_mbps": 300,
+    "lan_ports": 1,
+    "mounting": "plug",
+    "gaming": false,
+    "poe_powered": false,
+    "usb_ports": {
+      "ar": "لا يوجد",
+      "en": "None"
+    }
+  },
+  "faq": [
+    {
+      "question_ar": "هل يعمل مع راوتر شركة الإنترنت عندي؟",
+      "answer_ar": "نعم، تذكر TP-Link أنه يعمل مع أي راوتر واي فاي أو نقطة وصول، وقد لا يتوافق مع راوترات بأنظمة معدلة أو قديمة جداً.",
+      "question_en": "Will it work with my ISP router?",
+      "answer_en": "Yes. TP-Link says it works with any Wi-Fi router or access point; routers on modified or very outdated firmware may not be compatible."
+    },
+    {
+      "question_ar": "هل يدعم 5 جيجاهرتز؟",
+      "answer_ar": "لا، يعمل على 2.4 جيجاهرتز فقط.",
+      "question_en": "Does it support 5 GHz?",
+      "answer_en": "No, 2.4 GHz only."
+    },
+    {
+      "question_ar": "هل ما زال المنتج يُنتج؟",
+      "answer_ar": "موقع TP-Link يضعه في قائمة المنتجات المنتهية (End of Life).",
+      "question_en": "Is it still in production?",
+      "answer_en": "TP-Link lists it as End of Life."
+    }
+  ],
+  "seo_title_ar": "مقوي واي فاي 300 ميجابت TP-Link TL-WA855RE",
+  "seo_title_en": "TP-Link TL-WA855RE 300Mbps Wi-Fi Range Extender",
+  "seo_description_ar": "مقوي واي فاي TP-Link TL-WA855RE بسرعة 300 ميجابت على 2.4 جيجاهرتز، هوائيان، منفذ شبكة، وضع نقطة وصول، إعداد سهل وتطبيق Tether.",
+  "seo_description_en": "TP-Link TL-WA855RE 300 Mbps 2.4 GHz Wi-Fi extender: two antennas, Ethernet port, AP mode, one-button setup and Tether app control.",
+  "mpn": "TL-WA855RE",
+  "source_url": "https://www.tp-link.com/uk/home-networking/range-extender/tl-wa855re/",
+  "sources": [
+    "https://www.tp-link.com/uk/home-networking/range-extender/tl-wa855re/"
+  ],
+  "notes": "No /ae/ or /en/ page; specs from the TP-Link UK page, which marks the model End of Life. Discontinued: confirm stock. Coverage/device count not given."
+}

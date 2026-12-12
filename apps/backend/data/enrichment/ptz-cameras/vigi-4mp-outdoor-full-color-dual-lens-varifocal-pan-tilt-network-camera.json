@@ -1,0 +1,86 @@
+{
+  "handle": "vigi-4mp-outdoor-full-color-dual-lens-varifocal-pan-tilt-network-camera",
+  "title_ar": "كاميرا مراقبة دوارة خارجية 4 ميجا ملونة ليلاً بعدستين وزووم 3× VIGI C540V",
+  "title_en": "VIGI C540V 4MP Outdoor Full-Color Dual-Lens Pan/Tilt Camera with 3× Zoom",
+  "subtitle_ar": "عدستان 4 و8 مم بزووم فوري 3×، تتبع تلقائي، وصوت في الاتجاهين",
+  "subtitle_en": "Two lenses with instant 3× zoom, auto tracking and two-way audio",
+  "description_ar": "كاميرا VIGI C540V من TP-Link هي كاميرا شبكية خارجية دوارة (Pan/Tilt) بدقة 4 ميجابكسل (2560 × 1440) وبعدستين، واحدة واسعة وأخرى بعيدة، تعطي زووماً مختلطاً 3× ضمن مدى 4 إلى 12 مم. التبديل بين العدستين فوري وبدون صوت محرك، لذلك تقرّب على لوحة سيارة أو شخص بعيد دون انتظار.\n\nتدور أفقياً من 0 إلى 332 درجة وعمودياً حتى 120 درجة، مع 300 نقطة محفوظة و8 مسارات دورية، وتتبع الأشخاص والمركبات تلقائياً. تناسب ساحات الفلل والمستودعات ومواقف المحلات في الكويت.\n\nفي الليل تبقى الصورة ملونة بفضل عدسة F1.6 وثلاث لمبات ضوء أبيض بمدى 30 متراً، مع لمبة أشعة تحت الحمراء. تميّز الإنسان والمركبة وتكشف التسلل وعبور الخط والأغراض المتروكة أو المأخوذة، وتردع المتسلل بصوت تحذير وضوء وامض. فيها ميكروفون وسماعة للمحادثة.\n\nتعمل بكيبل PoE (802.3at) أو محول 12 فولت، وتسجل على microSD حتى 256 جيجابايت أو على NVR من VIGI، وتدار من تطبيق VIGI. الهيكل مصنف IP66.",
+  "description_en": "The TP-Link VIGI C540V is an outdoor pan/tilt network camera with 4 MP (2560 × 1440) resolution and two lenses, wide and tele, giving 3× mixed zoom across a 4–12 mm range. Switching between lenses is instant and silent, so you can close in on a distant plate or person without lag.\n\nIt pans 0–332° and tilts up to 120°, stores 300 presets and 8 patrol routes, and auto-tracks people and vehicles. It suits villa yards, warehouses and shop car parks.\n\nAt night the F1.6 lens and three white LEDs keep the picture in colour up to 30 m, with an IR LED as well. Human and vehicle classification drives intrusion, line-crossing, region entering/exiting and abandoned or removed object alerts, and active defense warns with sound and flashing light. A built-in mic and speaker allow two-way talk.\n\nPower it by PoE (802.3at) or 12 V DC, record to microSD up to 256 GB or a VIGI NVR, and manage it in the VIGI app. IP66 rated.",
+  "highlights_ar": [
+    "دقة 4 ميجا بعدستين وزووم مختلط 3× (4–12 مم)",
+    "دوران أفقي 332° وعمودي 120° مع 300 نقطة محفوظة",
+    "تتبع تلقائي وتمييز الإنسان والمركبة",
+    "رؤية ليلية ملونة حتى 30 متراً",
+    "ردع نشط بالصوت والضوء وصوت في الاتجاهين",
+    "PoE أو 12 فولت، microSD حتى 256 جيجابايت، IP66"
+  ],
+  "highlights_en": [
+    "4 MP dual-lens, 3× mixed zoom (4–12 mm)",
+    "Pan 332°, tilt 120°, 300 presets",
+    "Auto tracking with human/vehicle classification",
+    "Full-colour night vision up to 30 m",
+    "Active defense and two-way audio",
+    "PoE or 12 V DC, microSD up to 256 GB, IP66"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "form_factor": "ptz",
+    "focal_length": "4–12 mm (dual lens, mixed zoom)",
+    "field_of_view": "84°",
+    "night_technologies": [
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "auto_tracking"
+    ],
+    "audio": "two_way",
+    "active_deterrence": true,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 256 GB",
+    "protection": "IP66",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل الزووم بصري؟",
+      "answer_ar": "هو زووم مختلط 3× عبر عدستين (4 و8 مم ضمن مدى 4–12 مم) مع تبديل فوري، وليس عدسة زووم بمحرك.",
+      "question_en": "Is the zoom optical?",
+      "answer_en": "It is 3× mixed zoom using two lenses (4–12 mm range) with instant switching, not a motorised zoom lens."
+    },
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "حتى 30 متراً بالضوء الأبيض للصورة الملونة أو بالأشعة تحت الحمراء.",
+      "question_en": "What is the night range?",
+      "answer_en": "Up to 30 m with white light for colour, or with IR."
+    },
+    {
+      "question_ar": "هل تعمل بدون NVR؟",
+      "answer_ar": "نعم، تسجل على بطاقة microSD حتى 256 جيجابايت وتُدار من تطبيق VIGI، ويمكن ربطها بـ NVR من VIGI للتسجيل الأطول.",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Yes. It records to microSD up to 256 GB and works with the VIGI app; add a VIGI NVR for longer recording."
+    },
+    {
+      "question_ar": "هل تتبع الأشخاص تلقائياً؟",
+      "answer_ar": "نعم، تتبع الأشخاص أو المركبات المتحركة تلقائياً بالدوران.",
+      "question_en": "Does it track people automatically?",
+      "answer_en": "Yes. It automatically follows moving people or vehicles by panning and tilting."
+    }
+  ],
+  "seo_title_ar": "كاميرا دوارة 4 ميجا بعدستين VIGI C540V",
+  "seo_title_en": "VIGI C540V 4MP Dual-Lens Pan/Tilt Camera, 3× Zoom",
+  "seo_description_ar": "كاميرا VIGI C540V خارجية دوارة 4 ميجا بعدستين وزووم 3×، تتبع تلقائي، رؤية ليلية ملونة 30 م، صوت في الاتجاهين، PoE وIP66.",
+  "seo_description_en": "VIGI C540V 4MP outdoor pan/tilt camera: dual lens 3× zoom, auto tracking, 30 m colour night vision, two-way audio, PoE, IP66 rated.",
+  "mpn": "VIGI C540V",
+  "source_url": "https://www.vigi.com/ae/business-networking/vigi-network-camera/vigi-c540v/",
+  "sources": [
+    "https://www.vigi.com/ae/business-networking/vigi-network-camera/vigi-c540v/"
+  ],
+  "notes": "Specs from the official VIGI (TP-Link) UAE product page and its specifications table. lens_type omitted: dual fixed lenses with mixed zoom match none of the options. optical_zoom omitted: the sheet says 3x Mixed Zoom, not optical. FOV 84° is the horizontal value given (wide lens). night_technologies only \"ir\": the camera has IR and white LEDs, but colorvu/smart_hybrid are Hikvision terms. WDR is DWDR with no dB figure. No IK rating, so vandal_proof omitted."
+}

@@ -1,0 +1,50 @@
+{
+  "handle": "8-mp-panoramic-colorvu-fixed-turret-network-camera-ds-2cd2387g2p-lsusl4mmco-stdblack",
+  "title_ar": "كاميرا مراقبة بانورامية تورت 8 ميجا ColorVu أسود Hikvision DS-2CD2387G2P-LSU/SL",
+  "title_en": "Hikvision DS-2CD2387G2P-LSU/SL 8 MP Panoramic ColorVu Turret Camera (4 mm, Black)",
+  "subtitle_ar": "كاميرا بانورامية ملونة ليلاً من سلسلة Pro، النسخة السوداء بعدسة 4 مم",
+  "subtitle_en": "Pro Series panoramic ColorVu turret, black version with 4 mm lens",
+  "description_ar": "كاميرا Hikvision DS-2CD2387G2P-LSU/SL هي كاميرا تورت شبكية (IP) بانورامية من سلسلة Pro بتقنية ColorVu، وهذه النسخة باللون الأسود بعدسة 4 مم. الكاميرات البانورامية تجمع مشهداً عريضاً في صورة واحدة، فتغطي واجهة محل أو ساحة فيلا أو موقفاً بكاميرا واحدة بدلاً من عدة كاميرات.\n\nتقنية ColorVu من Hikvision مصممة لإعطاء صورة ملونة في الليل بالاعتماد على عدسة بفتحة واسعة وإضاءة مساندة. الحروف LSU/SL في اسم الموديل تشير في تسمية Hikvision إلى نسخة فيها ميكروفون مدمج وضوء وامض للردع.\n\nلم نتمكن من قراءة النشرة الفنية الرسمية لهذا الموديل من موقع Hikvision وقت إعداد الصفحة، لذلك لم ننشر أرقاماً تفصيلية مثل الدقة بالبكسل وزاوية الرؤية ومدى الإضاءة ونوع التغذية. نضيفها بعد التحقق منها من المصدر الرسمي.\n\nلمعرفة المواصفات الكاملة أو التأكد من توافق الكاميرا مع جهاز التسجيل لديك، تواصل معنا قبل الطلب وسنرسل لك النشرة الرسمية.",
+  "description_en": "The Hikvision DS-2CD2387G2P-LSU/SL is a Pro Series panoramic ColorVu turret network camera; this is the black version with a 4 mm lens. Panoramic cameras merge a wide scene into one image, so a single unit can watch a shop frontage, a villa yard or a car park instead of several cameras.\n\nHikvision ColorVu is designed to keep the picture in colour at night using a wide-aperture lens and supplemental light. In Hikvision naming, \"LSU/SL\" indicates a built-in microphone and a strobe light for deterrence.\n\nWe could not read the official datasheet for this model from Hikvision at the time of writing, so detailed figures such as pixel resolution, field of view, light range and power options are not published here. They will be added once verified from the official source.\n\nFor full specifications, or to check compatibility with your recorder, contact us before ordering and we will send you the official datasheet.",
+  "highlights_ar": [
+    "كاميرا بانورامية من سلسلة Pro",
+    "تقنية ColorVu للصورة الملونة ليلاً",
+    "نسخة سوداء بعدسة 4 مم",
+    "موديل LSU/SL بميكروفون وضوء ردع حسب تسمية Hikvision"
+  ],
+  "highlights_en": [
+    "Pro Series panoramic turret",
+    "ColorVu for colour at night",
+    "Black version, 4 mm lens",
+    "LSU/SL model with microphone and deterrence light per Hikvision naming"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "ما المواصفات التفصيلية لهذه الكاميرا؟",
+      "answer_ar": "لم نتحقق بعد من النشرة الرسمية لهذا الموديل، لذا تواصل معنا وسنرسل لك النشرة الفنية من Hikvision.",
+      "question_en": "What are the detailed specs?",
+      "answer_en": "We have not yet verified the official datasheet for this model; contact us and we will send you Hikvision's datasheet."
+    },
+    {
+      "question_ar": "هل الصورة ملونة في الليل؟",
+      "answer_ar": "الكاميرا من فئة ColorVu المصممة للصورة الملونة ليلاً بإضاءة مساندة.",
+      "question_en": "Is the picture in colour at night?",
+      "answer_en": "It is a ColorVu camera, designed for colour at night with supplemental light."
+    },
+    {
+      "question_ar": "هل تعمل مع جهاز NVR من Hikvision؟",
+      "answer_ar": "هي كاميرا شبكية من Hikvision؛ تأكد معنا من أن جهازك يدعم دقة 8 ميجا قبل الطلب.",
+      "question_en": "Does it work with a Hikvision NVR?",
+      "answer_en": "It is a Hikvision network camera; check with us that your NVR supports 8 MP before ordering."
+    }
+  ],
+  "seo_title_ar": "كاميرا بانورامية Hikvision DS-2CD2387G2P-LSU/SL",
+  "seo_title_en": "Hikvision DS-2CD2387G2P-LSU/SL Panoramic ColorVu Camera",
+  "seo_description_ar": "كاميرا تورت بانورامية من Hikvision بتقنية ColorVu للصورة الملونة ليلاً، سلسلة Pro، نسخة سوداء بعدسة 4 مم. تواصل معنا للمواصفات الكاملة.",
+  "seo_description_en": "Hikvision DS-2CD2387G2P-LSU/SL Pro Series panoramic ColorVu turret camera, black, 4 mm lens. Contact us for the full official specifications.",
+  "mpn": "DS-2CD2387G2P-LSU/SL",
+  "source_url": "",
+  "sources": [],
+  "notes": "specs left empty: no official datasheet could be read. Search found official copies only on us-legacy.hikvision.com (host blocked in this session) and hikvision.com/content/dam/.../fr/DS-2CD2387G2P-LSU_SLC_Datasheet_V5.7.1_20230317.pdf (WebFetch returned empty); hikvision.com product pages render empty; no assets.hikvision.com copy found. Search snippets gave conflicting resolutions (5120x1440 vs 3840x2160), so nothing was used. Copy avoids all numbers except the 4 mm lens and 8 MP from the store title. Model may be older/superseded by the G3 panoramic line; verify availability."
+}

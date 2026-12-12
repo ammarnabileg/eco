@@ -1,0 +1,73 @@
+{
+  "handle": "smart-wi-fi-spotlight-multicolor-tapo-l630",
+  "title_ar": "لمبة سبوت لايت ذكية ملونة GU10 واي فاي 350 لومن من Tapo L630",
+  "title_en": "Tapo L630 Smart Wi-Fi Spotlight, Multicolour GU10, 350 lm",
+  "subtitle_ar": "قاعدة GU10 و16 مليون لون وأبيض من 2200 إلى 6500 كلفن، بدون هب",
+  "subtitle_en": "GU10 base, 16 million colours and 2,200-6,500 K white, no hub required",
+  "description_ar": "Tapo L630 لمبة سبوت لايت ذكية بقاعدة GU10 من TP-Link، تركب مكان لمبات السبوت العادية في الأسقف والإنارة المخفية دون تغيير الإطار. مناسبة للصالات والممرات والمطابخ، ولإبراز اللوحات والرفوف في المحلات والمعارض.\n\nتعطي اللمبة 350 لومن (ما يعادل لمبة 50 واط تقليدية) باستهلاك 3.7 واط فقط، وزاوية إضاءة 40 درجة. يمكنك اختيار أي لون من 16 مليون لون، أو ضبط درجة الأبيض من الدافئ 2200 كلفن إلى البارد 6500 كلفن، مع تعتيم من 1% إلى 100% عبر التطبيق أو الصوت.\n\nتتصل كل لمبة بالواي فاي 2.4GHz مباشرة دون هب، وتُدار من تطبيق Tapo: جدولة ومؤقتات، وأوضاع الشروق والغروب حسب توقيتك، وتجميع عدة لمبات في الغرفة للتحكم بها معًا بضغطة واحدة. يعرض التطبيق أيضًا استهلاك الطاقة. وتدعم التحكم الصوتي عبر Amazon Alexa وGoogle Assistant.\n\nملاحظة: التعتيم يتم من التطبيق أو الأوامر الصوتية فقط، وليس عبر مفتاح ديمر جداري. عمر التشغيل حسب الشركة 15,000 ساعة.",
+  "description_en": "The Tapo L630 is a TP-Link smart spotlight with a GU10 base that drops into existing ceiling and recessed spotlight fittings. It suits living rooms, corridors and kitchens, and highlighting shelves or artwork in shops and showrooms.\n\nIt delivers 350 lumens (50 W equivalent) from just 3.7 W, with a 40° beam. Choose any of 16 million colours or tune white from warm 2,200 K to cool 6,500 K, and dim from 1% to 100% by app or voice.\n\nEach bulb connects to 2.4 GHz Wi-Fi directly with no hub and runs from the Tapo app: schedules, timers, sunrise and sunset modes, and grouping so all the spotlights in a room respond together. The app also shows energy use. Voice control works with Amazon Alexa and Google Assistant.\n\nDimming is via app and voice only, not a wall dimmer. Rated lifetime is 15,000 hours.",
+  "highlights_ar": [
+    "قاعدة GU10 تركب في إطارات السبوت الحالية",
+    "350 لومن باستهلاك 3.7 واط فقط",
+    "16 مليون لون وأبيض 2200 إلى 6500 كلفن",
+    "تعتيم 1% إلى 100% وتجميع عدة لمبات",
+    "واي فاي مباشر بدون هب مع عرض استهلاك الطاقة",
+    "يعمل مع Alexa وGoogle Assistant"
+  ],
+  "highlights_en": [
+    "GU10 base fits existing spotlight fittings",
+    "350 lm from only 3.7 W",
+    "16 million colours and 2,200-6,500 K white",
+    "1-100% dimming and group control",
+    "Direct Wi-Fi, no hub, with energy usage in the app",
+    "Works with Alexa and Google Assistant"
+  ],
+  "specs": {
+    "device_type": "spotlight",
+    "works_with": [
+      "alexa",
+      "google"
+    ],
+    "connectivity": "wifi",
+    "requires_hub": false,
+    "energy_monitoring": true,
+    "light_color": "multicolor",
+    "brightness_lm": 350
+  },
+  "faq": [
+    {
+      "question_ar": "هل تركب في سبوتات السقف عندي؟",
+      "answer_ar": "نعم إذا كان الإطار بقاعدة GU10 وجهد 220-240 فولت، فهي تحل مكان اللمبة الحالية مباشرة.",
+      "question_en": "Will it fit my ceiling spotlights?",
+      "answer_en": "Yes, if the fitting is GU10 at 220-240 V it replaces the existing lamp directly."
+    },
+    {
+      "question_ar": "هل تعمل مع مفتاح ديمر؟",
+      "answer_ar": "لا، التعتيم يتم من تطبيق Tapo أو بالأوامر الصوتية فقط حسب المواصفات الرسمية.",
+      "question_en": "Does it work with a wall dimmer?",
+      "answer_en": "No. Per the official specs, dimming is via the Tapo app or voice only."
+    },
+    {
+      "question_ar": "كم لمبة أحتاج هب لها؟",
+      "answer_ar": "لا تحتاج أي هب، كل لمبة تتصل بالواي فاي مباشرة ويمكن تجميعها في التطبيق.",
+      "question_en": "How many bulbs need a hub?",
+      "answer_en": "None. Each bulb connects to Wi-Fi on its own and can be grouped in the app."
+    },
+    {
+      "question_ar": "ما مدى سطوعها؟",
+      "answer_ar": "350 لومن، ما يعادل لمبة تقليدية 50 واط، بزاوية إضاءة 40 درجة.",
+      "question_en": "How bright is it?",
+      "answer_en": "350 lumens, equivalent to a 50 W conventional bulb, with a 40° beam."
+    }
+  ],
+  "seo_title_ar": "لمبة سبوت ذكية Tapo L630 GU10 ملونة",
+  "seo_title_en": "Tapo L630 Smart Wi-Fi GU10 Spotlight Multicolour",
+  "seo_description_ar": "لمبة سبوت لايت ذكية Tapo L630 بقاعدة GU10، 350 لومن و16 مليون لون وأبيض 2200-6500K، واي فاي بدون هب، تعمل مع Alexa وGoogle. في الكويت.",
+  "seo_description_en": "Tapo L630 smart GU10 spotlight: 350 lm, 16 million colours, 2,200-6,500 K tunable white, Wi-Fi with no hub, works with Alexa and Google. In Kuwait.",
+  "mpn": "Tapo L630",
+  "source_url": "https://www.tp-link.com/ae/home-networking/smart-bulb/tapo-l630/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/smart-bulb/tapo-l630/"
+  ],
+  "notes": "Specs from tp-link.com/ae Tapo L630 page (GU10, 350 lm, 3.7 W, 2200-6500 K, 40 deg beam, CRI >=80, 15,000 h, energy class E, 2.4 GHz). energy_monitoring=true because the page lists \"Energy Monitoring on Tapo App\". light_color set to multicolor (it is also tunable white). Pack size (single vs multi-pack) not stated in input; assumed single bulb."
+}
