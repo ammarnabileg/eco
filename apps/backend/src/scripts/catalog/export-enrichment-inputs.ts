@@ -92,7 +92,7 @@ export default async function exportEnrichmentInputs({ container, args }: ExecAr
       old_url: (p.metadata as Record<string, unknown> | null)?.old_url ?? null,
       spec_fields: await productAttributes(container, p.id),
     }
-    writeFileSync(join(out, `${p.handle.slice(0, 80)}.input.json`), JSON.stringify(input, null, 1))
+    writeFileSync(join(out, `${p.handle}.input.json`), JSON.stringify(input, null, 1))
     written++
   }
   logger.info(`Enrichment: wrote ${written} input file(s) to ${out}`)
