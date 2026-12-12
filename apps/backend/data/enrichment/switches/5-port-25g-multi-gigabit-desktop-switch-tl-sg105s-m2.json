@@ -1,0 +1,64 @@
+{
+  "handle": "5-port-25g-multi-gigabit-desktop-switch-tl-sg105s-m2",
+  "title_ar": "سويتش شبكة 2.5 جيجابت 5 منافذ مكتبي TP-Link TL-SG105S-M2",
+  "title_en": "TP-Link TL-SG105S-M2 5-Port 2.5G Multi-Gigabit Desktop Switch",
+  "subtitle_ar": "ترقية إلى 2.5 جيجابت على نفس كيبلات Cat5e الموجودة، لراوترات الفايبر والواي فاي الحديثة",
+  "subtitle_en": "Upgrade to 2.5 Gbps over your existing Cat5e cables, for modern fibre and Wi-Fi routers",
+  "description_ar": "TL-SG105S-M2 سويتش صغير من TP-Link بخمسة منافذ RJ45 بسرعة 2.5 جيجابت، وهو أسهل طريقة لتجاوز حد الجيجابت في البيت أو المكتب الصغير. كثير من الراوترات الحديثة وأجهزة الفايبر ونقاط الوصول واي فاي 6 و7 وبطاقات الكمبيوتر صارت تأتي بمنافذ 2.5G، وهذا السويتش يربطها ببعض بسرعتها الكاملة.\n\nكل منفذ يتفاوض تلقائياً على 100 ميجابت أو 1 جيجابت أو 2.5 جيجابت، فالأجهزة القديمة تعمل معه بدون مشكلة. وتقول TP-Link إن كيبلات Cat5e أو أفضل لا تحتاج إلى تغيير، فيمكنك الترقية بدون إعادة تمديد.\n\nسعة التحويل 25 جيجابت/ث، ويدعم QoS بأولوية 802.1p/DSCP وIGMP Snooping لتحسين بث الفيديو وIPTV، والتحكم بالتدفق 802.3x.\n\nحجمه صغير 99.8 × 98 × 25 ملم بهيكل معدني، وبدون مروحة فيعمل بصمت، ويوضع على المكتب أو يعلق على الجدار. يعمل بمحول خارجي 9 فولت وأقصى استهلاك 5.81 واط. لا يحتاج إلى إعداد، ولا يوفر PoE.",
+  "description_en": "TL-SG105S-M2 is a compact TP-Link switch with five 2.5 Gbps RJ45 ports, the easiest way past the gigabit limit at home or in a small office. Many new routers, fibre ONTs, Wi-Fi 6 and 7 access points and PC network cards now have 2.5G ports, and this switch links them at full speed.\n\nEach port auto-negotiates 100 Mbps, 1 Gbps or 2.5 Gbps, so older devices still work. TP-Link notes that Cat5e or better cables do not need replacing, so you can upgrade without rewiring.\n\nSwitching capacity is 25 Gbps, with 802.1p/DSCP QoS, IGMP Snooping for video and IPTV, and 802.3x flow control.\n\nThe small 99.8 × 98 × 25 mm metal case is fanless and silent, for desk or wall mounting. It runs from a 9 V external adapter and draws 5.81 W at most. No setup is needed, and it does not supply PoE.",
+  "highlights_ar": [
+    "5 منافذ RJ45 بسرعة 2.5 جيجابت",
+    "تفاوض تلقائي 100M/1G/2.5G",
+    "يعمل على كيبلات Cat5e الموجودة",
+    "QoS وIGMP Snooping",
+    "هيكل معدني صغير بدون مروحة",
+    "مكتبي أو على الجدار، توصيل مباشر"
+  ],
+  "highlights_en": [
+    "Five 2.5 Gbps RJ45 ports",
+    "Auto-negotiates 100M/1G/2.5G",
+    "Works over existing Cat5e cabling",
+    "QoS and IGMP Snooping",
+    "Compact fanless metal case",
+    "Desk or wall mount, plug and play"
+  ],
+  "specs": {
+    "ports_total": 5,
+    "port_speed": "2_5g",
+    "poe_ports": 0,
+    "sfp_ports": 0,
+    "management": "unmanaged",
+    "form_factor": "desktop",
+    "housing": "metal"
+  },
+  "faq": [
+    {
+      "question_ar": "هل أحتاج إلى تغيير الكيبلات؟",
+      "answer_ar": "حسب TP-Link كيبلات Cat5e أو أفضل تكفي لسرعة 2.5 جيجابت.",
+      "question_en": "Do I need new cables?",
+      "answer_en": "Per TP-Link, Cat5e or better cables are fine for 2.5 Gbps."
+    },
+    {
+      "question_ar": "هل يفيدني إذا كان خط الفايبر 1 جيجا؟",
+      "answer_ar": "يفيد إذا كان عندك أجهزة بمنافذ 2.5G تتبادل البيانات بينها مثل NAS وكمبيوتر، أما سرعة الإنترنت فتبقى حسب باقتك.",
+      "question_en": "Is it useful with a 1 Gbps fibre plan?",
+      "answer_en": "It helps when 2.5G devices such as a NAS and PC talk to each other; internet speed stays at your plan's limit."
+    },
+    {
+      "question_ar": "هل يدعم PoE؟",
+      "answer_ar": "لا.",
+      "question_en": "Does it support PoE?",
+      "answer_en": "No."
+    }
+  ],
+  "seo_title_ar": "سويتش TP-Link TL-SG105S-M2 بخمسة منافذ 2.5 جيجابت",
+  "seo_title_en": "TP-Link TL-SG105S-M2 5-Port 2.5G Switch",
+  "seo_description_ar": "سويتش TP-Link TL-SG105S-M2 بخمسة منافذ 2.5 جيجابت يعمل على كيبلات Cat5e، هيكل معدني صامت بدون مروحة مع QoS وIGMP Snooping.",
+  "seo_description_en": "TP-Link TL-SG105S-M2 5-port 2.5G multi-gigabit desktop switch: works over Cat5e, 25 Gbps capacity, QoS, IGMP Snooping, fanless metal case.",
+  "mpn": "TL-SG105S-M2",
+  "source_url": "https://www.tp-link.com/en/business-networking/unmanaged-switch/tl-sg105s-m2/",
+  "sources": [
+    "https://www.tp-link.com/en/business-networking/unmanaged-switch/tl-sg105s-m2/"
+  ],
+  "notes": "No /ae/ page found; used tp-link.com/en/. Brand null in store input; product is TP-Link."
+}

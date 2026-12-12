@@ -1,0 +1,54 @@
+{
+  "handle": "6-mp-panoramic-colorvu-fixed-bullet-network-camera-ds-2cd2t67g2p-lsusl28mmc",
+  "title_ar": "كاميرا مراقبة بولت بانوراما 6 ميجا ColorVu عدسة 2.8 مم Hikvision DS-2CD2T67G2P-LSU/SL",
+  "title_en": "Hikvision DS-2CD2T67G2P-LSU/SL 6 MP Panoramic ColorVu Bullet Camera (2.8 mm)",
+  "subtitle_ar": "كاميرا بانورامية 6 ميجا بتقنية ColorVu للصورة الملونة ليلاً، من سلسلة Pro",
+  "subtitle_en": "6 MP panoramic camera with ColorVu colour night imaging, Pro Series",
+  "description_ar": "Hikvision DS-2CD2T67G2P-LSU/SL كاميرا شبكية (IP) بانورامية من سلسلة Pro بشكل بولت، بدقة 6 ميجابكسل حسب اسم الموديل وعدسة ثابتة 2.8 مم. الكاميرا البانورامية تغطي مشهداً عريضاً بكاميرا واحدة وكيبل واحد بدل تركيب عدة كاميرات عادية، وهذا يناسب الأحواش ومداخل البيوت ومواقف المحلات.\n\nتعتمد على تقنية ColorVu من Hikvision التي صُممت لإعطاء صورة ملونة في الليل بدل الأبيض والأسود، بفضل عدسة بفتحة كبيرة وإضاءة بيضاء مدمجة. الحرف S في اسم الموديل يشير إلى الفلاش والإنذار الصوتي لردع المتسللين، والحرف U إلى المايكروفون المدمج، و/SL إلى نسخة الضوء الأبيض.\n\nلم نتمكن من قراءة النشرة الفنية الرسمية لهذا الموديل بالتحديد من موقع Hikvision، لذلك لا نذكر هنا أرقاماً مثل مدى الإضاءة أو زاوية الرؤية أو قوة WDR أو نوع الطاقة. نرجو التواصل معنا لتأكيد المواصفات والتوفر قبل الشراء.\n\nمثل باقي كاميرات Hikvision الشبكية، تحتاج إلى جهاز NVR يدعم دقتها مع قرص صلب أو بطاقة ذاكرة للتسجيل، وتُشاهد عبر تطبيق Hik-Connect على الجوال.",
+  "description_en": "The Hikvision DS-2CD2T67G2P-LSU/SL is a Pro Series panoramic bullet network camera with 6 MP resolution (per the model name) and a fixed 2.8 mm lens. A panoramic camera covers a wide scene with one unit and one cable instead of several standard cameras, which suits yards, home entrances and shop car parks.\n\nIt uses Hikvision ColorVu, designed to give a colour picture at night rather than black and white, through a large-aperture lens and built-in white light. In the model code, S means strobe and audio alarm, U a built-in microphone, and /SL the white-light version.\n\nWe could not read the official datasheet for this exact model from Hikvision, so we do not quote figures such as light range, field of view, WDR or power here. Please contact us to confirm specifications and availability before buying.\n\nLike other Hikvision IP cameras, it needs an NVR that supports its resolution with a hard drive, or a memory card, for recording, and works with the Hik-Connect app.",
+  "highlights_ar": [
+    "كاميرا بانورامية بدقة 6 ميجابكسل",
+    "عدسة ثابتة 2.8 مم",
+    "تقنية ColorVu للصورة الملونة ليلاً",
+    "نسخة /SL بضوء أبيض وفلاش وإنذار صوتي",
+    "من سلسلة Hikvision Pro"
+  ],
+  "highlights_en": [
+    "6 MP panoramic camera",
+    "Fixed 2.8 mm lens",
+    "ColorVu colour night imaging",
+    "/SL white-light version with strobe and audio alarm",
+    "Hikvision Pro Series"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "لماذا لا توجد مواصفات تفصيلية؟",
+      "answer_ar": "لم نتمكن من الوصول إلى النشرة الرسمية لهذا الموديل من Hikvision، ولا ننشر أرقاماً غير مؤكدة. تواصل معنا لتأكيدها.",
+      "question_en": "Why are detailed specs missing?",
+      "answer_en": "We could not access Hikvision's official datasheet for this model and do not publish unverified figures. Contact us to confirm."
+    },
+    {
+      "question_ar": "هل الصورة ملونة في الليل؟",
+      "answer_ar": "هذا هو هدف تقنية ColorVu التي تحملها الكاميرا، مع إضاءة بيضاء مدمجة في نسخة /SL.",
+      "question_en": "Is the picture in colour at night?",
+      "answer_en": "That is what ColorVu is for, with built-in white light on the /SL version."
+    },
+    {
+      "question_ar": "ماذا أحتاج معها؟",
+      "answer_ar": "جهاز NVR يدعم دقتها مع قرص صلب أو بطاقة ذاكرة، وكيبل شبكة، وتطبيق Hik-Connect للمشاهدة.",
+      "question_en": "What else do I need?",
+      "answer_en": "An NVR that supports its resolution with a hard drive or a memory card, a network cable, and the Hik-Connect app."
+    }
+  ],
+  "seo_title_ar": "كاميرا بانوراما 6 ميجا Hikvision DS-2CD2T67G2P",
+  "seo_title_en": "Hikvision DS-2CD2T67G2P-LSU/SL 6MP Panoramic ColorVu",
+  "seo_description_ar": "كاميرا مراقبة بانوراما 6 ميجا من Hikvision بتقنية ColorVu للصورة الملونة ليلاً وعدسة 2.8 مم، من سلسلة Pro، مع فلاش وإنذار في نسخة /SL.",
+  "seo_description_en": "Hikvision DS-2CD2T67G2P-LSU/SL 6MP panoramic ColorVu bullet camera with 2.8 mm lens, Pro Series. Contact us to confirm full specifications.",
+  "mpn": "DS-2CD2T67G2P-LSU/SL",
+  "source_url": "",
+  "sources": [
+    "https://www.hikvision.com/us-en/products/network-products/network-cameras/colorvu-series/ds-2cd2t67g2p-lsu-sl/"
+  ],
+  "notes": "specs left empty: no official datasheet for DS-2CD2T67G2P-LSU/SL found on assets.hikvision.com; hikvision.com/us-en and /fr product pages exist but render empty via WebFetch. Older G2P generation; may be superseded by G3 panoramic models. Copy uses only facts in the store title and the Hikvision model-code meaning (S strobe/alarm, U mic, /SL white light); no figures quoted. Resellers (use-ip, videor, senetic) found but not used per rules."
+}

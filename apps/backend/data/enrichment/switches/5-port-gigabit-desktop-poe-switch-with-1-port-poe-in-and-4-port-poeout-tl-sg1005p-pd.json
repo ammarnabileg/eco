@@ -1,0 +1,65 @@
+{
+  "handle": "5-port-gigabit-desktop-poe-switch-with-1-port-poe-in-and-4-port-poeout-tl-sg1005p-pd",
+  "title_ar": "سويتش PoE جيجابت 5 منافذ يعمل بطاقة PoE++ ويغذي 4 منافذ PoE+ TP-Link TL-SG1005P-PD",
+  "title_en": "TP-Link TL-SG1005P-PD 5-Port Gigabit PoE+ Switch, 1 PoE++ In and 4 PoE+ Out",
+  "subtitle_ar": "يأخذ الطاقة من الكيبل نفسه ويشغل 4 كاميرات أو أجهزة PoE في مكان بلا كهرباء",
+  "subtitle_en": "Takes power from the network cable and powers four PoE devices where there is no outlet",
+  "description_ar": "TL-SG1005P-PD سويتش مميز من TP-Link لا يحتاج إلى فيش كهرباء أبداً: يأخذ طاقته من منفذ PoE In (المنفذ 5) عبر كيبل الشبكة القادم من سويتش PoE أو حاقن PoE، ثم يوزع الطاقة والبيانات على 4 منافذ PoE+. فكرة مناسبة لتركيب عدة كاميرات في سور الفيلا أو مواقف السيارات أو ممر بعيد عن غرفة الشبكة بكيبل واحد فقط.\n\nكمية الطاقة المتاحة للمنافذ الأربعة تعتمد على ما يصله: 66 واط عند التغذية بمعيار 802.3bt Type 4 (90 واط)، و47 واط مع bt Type 3 (60 واط)، و21 واط مع 802.3at (30 واط)، و9 واط فقط مع 802.3af. لذلك لتشغيل 4 كاميرات يفضل تغذيته بمصدر PoE++.\n\nكل المنافذ جيجابت، ووضع Extend على المنفذين 1-2 يمد الطاقة والبيانات حتى 250 متراً، وPoE Auto Recovery يعيد تشغيل الجهاز المتوقف. يدعم QoS وIGMP Snooping.\n\nهيكل معدني بدون مروحة، ونطاق تشغيله الواسع من -30 إلى 70 درجة مئوية مناسب لأماكن حارة مثل غرف السطح وصناديق التوزيع في الكويت. العلبة تحتوي السويتش ودليل التركيب فقط.",
+  "description_en": "TL-SG1005P-PD is a TP-Link switch that never needs a power socket: it draws power through its PoE In port (port 5) from an upstream PoE switch or injector, then passes power and data to four PoE+ ports. It is a neat way to add several cameras along a villa wall, car park or corridor far from the network room using a single cable.\n\nThe budget for the four ports depends on the input: 66 W from 802.3bt Type 4 (90 W), 47 W from bt Type 3 (60 W), 21 W from 802.3at (30 W) and only 9 W from 802.3af. To run four cameras, feed it from a PoE++ source.\n\nAll ports are gigabit; Extend Mode on ports 1-2 reaches 250 m, and PoE Auto Recovery reboots stalled devices. QoS and IGMP Snooping are supported.\n\nThe fanless metal case has a wide -30 to 70 °C operating range, useful in hot roof rooms and enclosures. The box holds the switch and installation guide only.",
+  "highlights_ar": [
+    "يعمل بالطاقة من منفذ PoE In بدون محول كهرباء",
+    "4 منافذ PoE+ بطاقة حتى 66 واط مع تغذية PoE++",
+    "5 منافذ جيجابت",
+    "وضع Extend حتى 250 متراً على المنفذين 1-2",
+    "PoE Auto Recovery وQoS",
+    "هيكل معدني ونطاق حرارة من -30 إلى 70 درجة"
+  ],
+  "highlights_en": [
+    "Powered via PoE In, no adapter needed",
+    "4 PoE+ out ports, up to 66 W with PoE++ input",
+    "5 gigabit ports",
+    "Extend Mode up to 250 m on ports 1-2",
+    "PoE Auto Recovery and QoS",
+    "Metal case rated -30 to 70 °C"
+  ],
+  "specs": {
+    "ports_total": 5,
+    "port_speed": "1g",
+    "poe_ports": 4,
+    "poe_budget_w": 66,
+    "sfp_ports": 0,
+    "management": "unmanaged",
+    "form_factor": "desktop",
+    "housing": "metal"
+  },
+  "faq": [
+    {
+      "question_ar": "كيف يتم تشغيله؟",
+      "answer_ar": "فقط عبر كيبل شبكة من سويتش أو حاقن PoE إلى المنفذ 5، ولا يوجد محول كهرباء.",
+      "question_en": "How is it powered?",
+      "answer_en": "Only through a network cable from a PoE switch or injector into port 5; there is no power adapter."
+    },
+    {
+      "question_ar": "كم كاميرا يشغل؟",
+      "answer_ar": "حتى 4 كاميرات، والطاقة المتاحة 66 واط مع تغذية bt Type 4، و21 واط فقط مع تغذية 802.3at.",
+      "question_en": "How many cameras can it run?",
+      "answer_en": "Up to 4. Available power is 66 W with bt Type 4 input but only 21 W with 802.3at input."
+    },
+    {
+      "question_ar": "هل يتحمل الحرارة؟",
+      "answer_ar": "نطاق التشغيل الرسمي من -30 إلى 70 درجة مئوية.",
+      "question_en": "Can it handle heat?",
+      "answer_en": "Its official operating range is -30 to 70 °C."
+    }
+  ],
+  "seo_title_ar": "سويتش TP-Link TL-SG1005P-PD يعمل بـPoE ويغذي 4 منافذ",
+  "seo_title_en": "TP-Link TL-SG1005P-PD PoE-Powered 4-Port PoE+ Switch",
+  "seo_description_ar": "سويتش TP-Link TL-SG1005P-PD يعمل بطاقة PoE++ من الكيبل ويغذي 4 منافذ PoE+ حتى 66 واط، جيجابت ووضع 250 متراً بدون محول كهرباء.",
+  "seo_description_en": "TP-Link TL-SG1005P-PD: PoE++ powered gigabit switch with 4 PoE+ out ports, up to 66 W budget, 250 m Extend Mode and no power adapter needed.",
+  "mpn": "TL-SG1005P-PD",
+  "source_url": "https://www.tp-link.com/en/business-networking/unmanaged-switch/tl-sg1005p-pd/",
+  "sources": [
+    "https://www.tp-link.com/en/business-networking/unmanaged-switch/tl-sg1005p-pd/"
+  ],
+  "notes": "No /ae/ page found; used tp-link.com/en/. poe_budget_w 66 is the maximum (with 802.3bt Type 4 90 W input); lower with weaker input. ports_total 5 includes the PoE In port. form_factor desktop per title (mounting not otherwise stated). Brand null in store input; product is TP-Link."
+}

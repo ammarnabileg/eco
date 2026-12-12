@@ -78,5 +78,5 @@
   "sources": [
     "https://assets.hikvision.com/prd/public/all/doc/sm000059131/DS-2CD2366G2P-ISU_SL-C_Datasheet_20240731.pdf"
   ],
-  "notes": "Specs from the official DS-2CD2366G2P-ISU/SL datasheet dated 2024-07-31. IR 30 m (bullet sibling is 40 m). Anti-corrosion \"no specific protection\". No IK rating; vandal_proof left out. Input series field was null for a sibling; this one says Pro Series."
+  "notes": "Specs from the official DS-2CD2366G2P-ISU/SL datasheet dated 2024-07-31. IR 30 m (bullet sibling is 40 m). Anti-corrosion \"no specific protection\". No IK rating; vandal_proof left out."
 }
