@@ -1,0 +1,66 @@
+{
+  "handle": "tapo-smart-iot-hub-with-chime",
+  "title_ar": "هب ذكي Tapo H100 مع جرس ونغمات لربط حتى 64 جهاز",
+  "title_en": "Tapo H100 Smart IoT Hub with Chime",
+  "subtitle_ar": "قلب منزل Tapo الذكي: يربط الحساسات والأزرار والمفاتيح، مع صفارة 90 ديسيبل و19 نغمة",
+  "subtitle_en": "The heart of a Tapo smart home: links sensors, buttons and switches, with a 90 dB siren and 19 tones",
+  "description_ar": "Tapo H100 هو الهب الذي تحتاجه لتشغيل حساسات Tapo وأزرارها ومفاتيحها التي تعمل بالبطارية، مثل حساس الباب T110 وحساس الحركة T100 وحساس التسريب T300 ومفتاح الإنارة S210. يركب مباشرة في فيش الكهرباء ويتصل بالراوتر عبر واي فاي 2.4GHz.\n\nيتواصل الهب مع الأجهزة بتردد منخفض 868/922 ميغاهرتز أقل ازدحامًا من الواي فاي، فيصل إلى زوايا البيت بشكل أفضل، ويطيل عمر بطاريات الحساسات حتى 10 أضعاف مقارنة بالأجهزة التي تعمل بالواي فاي حسب TP-Link. ويمكن ربط حتى 64 جهازًا بهب واحد.\n\nفيه صفارة تصل إلى 90 ديسيبل تنطلق عند فتح باب أو رصد حركة أو تسرب ماء، و19 نغمة مع 4 مستويات صوت. ومع زر Tapo الذكي يتحول إلى جرس باب، وتكتم الإشعارات بضغطة زر على الهب. والإجراءات الذكية تعمل محليًا حتى لو انقطع الإنترنت.\n\nالأبعاد 72 × 62.5 × 51 مم، والهيكل من مادة مقاومة للاشتعال UL94-V0، ويعمل على كهرباء 100-240 فولت. الحساسات والأزرار تباع منفصلة.",
+  "description_en": "The Tapo H100 is the hub that runs Tapo's battery-powered sensors, buttons and switches, such as the T110 contact sensor, T100 motion sensor, T300 leak sensor and S210 light switch. It plugs straight into a wall socket and joins your router over 2.4 GHz Wi-Fi.\n\nIt talks to devices on a less crowded 868/922 MHz band, reaching further around the home and, per TP-Link, making sensor batteries last up to 10 times longer than Wi-Fi devices. One hub links up to 64 devices.\n\nA siren of up to 90 dB sounds when a door opens, motion is detected or water leaks, with 19 ringtones and 4 volume levels. Paired with a Tapo Smart Button it becomes a doorbell, and a button on the hub mutes notifications. Smart Actions run locally even if the internet goes down.\n\nIt measures 72 x 62.5 x 51 mm, uses UL94-V0 flame-retardant material and runs on 100-240 V. Sensors and buttons are sold separately.",
+  "highlights_ar": [
+    "يربط حتى 64 جهاز Tapo",
+    "تردد منخفض 868/922 ميغاهرتز لمدى أفضل وبطارية أطول",
+    "صفارة حتى 90 ديسيبل للإنذار",
+    "19 نغمة وجرس باب مع زر Tapo",
+    "إجراءات ذكية محلية بدون إنترنت",
+    "يركب في الفيش مباشرة ويتصل بواي فاي 2.4GHz"
+  ],
+  "highlights_en": [
+    "Links up to 64 Tapo devices",
+    "868/922 MHz band for range and battery life",
+    "Siren up to 90 dB",
+    "19 ringtones; doorbell with a Tapo button",
+    "Local Smart Actions without internet",
+    "Plugs into the wall, joins 2.4 GHz Wi-Fi"
+  ],
+  "specs": {
+    "device_type": "hub",
+    "connectivity": "wifi",
+    "requires_hub": false
+  },
+  "faq": [
+    {
+      "question_ar": "هل أحتاج هب واحد لكل البيت؟",
+      "answer_ar": "غالبًا يكفي هب واحد يربط حتى 64 جهازًا، وقد يختلف العدد حسب نوع الأجهزة.",
+      "question_en": "Do I need one hub for the whole home?",
+      "answer_en": "Usually one is enough for up to 64 devices, though the limit can vary by device type."
+    },
+    {
+      "question_ar": "هل يعمل مع واي فاي 5GHz؟",
+      "answer_ar": "لا، يتصل بالراوتر عبر 2.4GHz.",
+      "question_en": "Does it work on 5 GHz Wi-Fi?",
+      "answer_en": "No, it connects to the router over 2.4 GHz."
+    },
+    {
+      "question_ar": "هل يعمل كجرس باب؟",
+      "answer_ar": "نعم، عند ربطه مع زر Tapo الذكي S200B (يباع منفصلًا).",
+      "question_en": "Can it work as a doorbell?",
+      "answer_en": "Yes, when paired with the Tapo S200B Smart Button, sold separately."
+    },
+    {
+      "question_ar": "هل تعمل الأتمتة بدون إنترنت؟",
+      "answer_ar": "نعم، الإجراءات الذكية تعمل محليًا عبر الهب عند انقطاع الإنترنت.",
+      "question_en": "Does automation work without internet?",
+      "answer_en": "Yes, Smart Actions run locally on the hub when the internet is down."
+    }
+  ],
+  "seo_title_ar": "هب ذكي Tapo H100 مع جرس لحساسات Tapo",
+  "seo_title_en": "Tapo H100 Smart IoT Hub with Chime",
+  "seo_description_ar": "هب Tapo H100 يربط حتى 64 حساسًا وزرًا ومفتاحًا، صفارة 90 ديسيبل و19 نغمة، جرس باب وإجراءات ذكية محلية بدون إنترنت. متوفر في الكويت.",
+  "seo_description_en": "Tapo H100 smart IoT hub with chime: links up to 64 Tapo sensors, buttons and switches, 90 dB siren, 19 ringtones and local Smart Actions. In Kuwait.",
+  "mpn": "Tapo H100",
+  "source_url": "https://www.tp-link.com/ae/home-networking/smart-hub/tapo-h100/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/smart-hub/tapo-h100/"
+  ],
+  "notes": "Input has no MPN/SKU. Title \"Tapo Smart IoT Hub with Chime\" matched to Tapo H100 (official name \"Tapo Smart Hub with Chime\" on tp-link.com/ae). Not the H200 (\"Tapo Smart Hub\", with camera support and microSD). Confirm the stocked unit is H100. Specs: 868/922 MHz, 2.4 GHz Wi-Fi, 64 devices, 90 dB, 19 ringtones, 72x62.5x51 mm, 100-240 V. Plug type not stated. No third-party platforms listed on page, so works_with omitted."
+}

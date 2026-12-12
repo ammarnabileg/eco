@@ -1,0 +1,61 @@
+{
+  "handle": "smart-motion-sensor-tapo-t100",
+  "title_ar": "حساس حركة ذكي Tapo T100 بمدى 7 متر وزاوية 120 درجة",
+  "title_en": "Tapo T100 Smart Motion Sensor, 7 m Range, 120°",
+  "subtitle_ar": "يشغل الإضاءة تلقائيًا عند مرورك ويرسل تنبيهًا عند الحركة وأنت خارج البيت",
+  "subtitle_en": "Turns lights on as you walk by and alerts you to motion while you are away",
+  "description_ar": "Tapo T100 حساس حركة صغير يعمل بالبطارية، يرصد الحركة حتى مسافة 7 أمتار وبزاوية 120 درجة. أشهر استخدام له إضاءة الممر أو الدرج أو غرفة النوم تلقائيًا عند المرور ليلًا، دون البحث عن المفتاح في الظلام.\n\nعبر الإجراءات الذكية في تطبيق Tapo يمكن للحساس تشغيل عدة أجهزة معًا، مثل اللمبات والمقابس الذكية عند دخولك الغرفة. وعندما تكون خارج البيت يرسل تنبيهًا إلى جوالك فور رصد حركة، ويمكن لهب Tapo إطلاق صفارة إنذار لردع المتسللين.\n\nيمكنك ضبط الحساسية على ثلاثة مستويات تقابل 3 و5 و7 أمتار، وتدوير رأس الحساس لتوجيه منطقة الرصد بعيدًا عن الحيوانات الأليفة لتقليل الإنذارات الخاطئة. التركيب سهل بلاصق 3M على الرف أو الجدار أو السقف، أو بالقاعدة المغناطيسية.\n\nيعمل ببطارية CR2450 تدوم حتى سنتين حسب اختبارات TP-Link (50 تفعيل يوميًا). يتصل بتردد 868/922 ميغاهرتز ويتطلب هب Tapo يباع منفصلًا. الأبعاد 42.3 × 42.3 × 34 مم.",
+  "description_en": "The Tapo T100 is a small battery-powered motion sensor that detects movement up to 7 metres away across a 120° view. Its most popular use is lighting a hallway, staircase or bedroom automatically at night, so you never hunt for the switch in the dark.\n\nWith Smart Actions in the Tapo app, it can switch several devices together, such as smart bulbs and plugs, when you enter a room. While you are out, it sends a phone alert as soon as it sees motion, and a Tapo hub can sound a siren to deter intruders.\n\nSensitivity has three levels matching 3, 5 and 7 m, and the head rotates so you can aim the detection zone away from pets to cut false triggers. Mount it on a shelf, wall or ceiling with 3M adhesive or the magnetic mount.\n\nA CR2450 battery lasts up to two years in TP-Link testing (50 triggers a day). It uses 868/922 MHz and needs a Tapo hub, sold separately. Size: 42.3 x 42.3 x 34 mm.",
+  "highlights_ar": [
+    "رصد حتى 7 متر بزاوية 120 درجة",
+    "إضاءة تلقائية عند الحركة بإجراءات ذكية",
+    "تنبيه فوري وصفارة عبر الهب أثناء غيابك",
+    "3 مستويات حساسية ورأس قابل للتدوير",
+    "تركيب بلاصق 3M أو قاعدة مغناطيسية",
+    "بطارية CR2450 تدوم حتى سنتين"
+  ],
+  "highlights_en": [
+    "Detects up to 7 m across 120°",
+    "Motion-activated lighting via Smart Actions",
+    "Instant alerts and hub siren while away",
+    "3 sensitivity levels and rotating head",
+    "3M adhesive or magnetic mount",
+    "CR2450 battery lasts up to two years"
+  ],
+  "specs": {
+    "device_type": "motion_sensor",
+    "connectivity": "sub_ghz",
+    "requires_hub": true,
+    "battery": "CR2450"
+  },
+  "faq": [
+    {
+      "question_ar": "هل يشغل الإضاءة العادية؟",
+      "answer_ar": "يشغل لمبات ومقابس Tapo الذكية عبر الإجراءات الذكية، وليس الإنارة العادية مباشرة.",
+      "question_en": "Will it switch my regular lights?",
+      "answer_en": "It switches Tapo smart bulbs and plugs through Smart Actions, not ordinary lights directly."
+    },
+    {
+      "question_ar": "هل تسبب القطط إنذارات خاطئة؟",
+      "answer_ar": "يمكن تقليلها بتخفيض الحساسية وتدوير الحساس لإبعاد منطقة الرصد عن مكان الحيوانات.",
+      "question_en": "Will my cats set it off?",
+      "answer_en": "You can reduce false triggers by lowering sensitivity and angling the sensor away from pet areas."
+    },
+    {
+      "question_ar": "هل يحتاج هب؟",
+      "answer_ar": "نعم، يتطلب هب Tapo يباع منفصلًا.",
+      "question_en": "Does it need a hub?",
+      "answer_en": "Yes, it requires a Tapo hub, sold separately."
+    }
+  ],
+  "seo_title_ar": "حساس حركة ذكي Tapo T100 مدى 7 متر",
+  "seo_title_en": "Tapo T100 Smart Motion Sensor 7 m 120 degrees",
+  "seo_description_ar": "حساس حركة ذكي Tapo T100 يرصد حتى 7 متر بزاوية 120°، يشغل الإضاءة تلقائيًا ويرسل تنبيهات، بطارية حتى سنتين ويعمل عبر هب Tapo. في الكويت.",
+  "seo_description_en": "Tapo T100 smart motion sensor: 7 m range, 120° view, motion-activated lighting and instant alerts, battery up to two years, needs a Tapo hub. In Kuwait.",
+  "mpn": "Tapo T100",
+  "source_url": "https://www.tp-link.com/ae/smart-home/smart-sensor/tapo-t100/",
+  "sources": [
+    "https://www.tp-link.com/ae/smart-home/smart-sensor/tapo-t100/"
+  ],
+  "notes": "Specs from tp-link.com/ae Tapo T100 page (hub required, 868/922 MHz, 120 deg, max 7 m, CR2450, 42.3x42.3x34 mm). Page bullets say \"over one year\" while body says 2-year battery life (50 triggers/day); copy uses \"up to two years\" with the test condition. No third-party platforms listed, so works_with omitted."
+}

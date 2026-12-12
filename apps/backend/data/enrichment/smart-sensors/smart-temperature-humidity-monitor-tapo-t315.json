@@ -1,0 +1,68 @@
+{
+  "handle": "smart-temperature-humidity-monitor-tapo-t315",
+  "title_ar": "جهاز مراقبة حرارة ورطوبة ذكي بشاشة E-ink من Tapo T315",
+  "title_en": "Tapo T315 Smart Temperature & Humidity Monitor, 2.7\" E-ink",
+  "subtitle_ar": "شاشة 2.7 إنش تعرض الحرارة والرطوبة ومستوى الراحة، مع تنبيهات وأتمتة عبر هب Tapo",
+  "subtitle_en": "2.7\" screen shows temperature, humidity and comfort, with alerts and automation via a Tapo hub",
+  "description_ar": "Tapo T315 جهاز لقياس الحرارة والرطوبة في الغرفة بشاشة E-ink مقاس 2.7 إنش، تقرأ منها القيم بنظرة سريعة دون فتح الجوال. تعرض الشاشة أيضًا مستوى الراحة بوجه تعبيري، وحالة البطارية والإشارة. مناسب لغرف النوم والأطفال، وغرف التخزين، والمستودعات الصغيرة، وأماكن حفظ الأدوية والعطور.\n\nالحساس دقيق بهامش ±0.3 درجة مئوية و±3% رطوبة نسبية، ويحدث القراءة كل ثانيتين. نطاق القياس من -20 إلى 60 درجة، بينما تعرض الشاشة من 0 إلى 50 درجة. عند ربطه مع هب Tapo تحصل على متابعة عن بعد من التطبيق، وتنبيهات عند خروج القيم عن النطاق الذي تحدده، وتسجيل البيانات مع رسوم بيانية وتصديرها.\n\nويمكنه تشغيل أجهزة أخرى تلقائيًا عبر مقابس Tapo الذكية، مثل المروحة أو جهاز ترطيب الهواء أو مزيل الرطوبة، لتحافظ على جو مريح وتوفر الكهرباء. يعمل ببطاريتين AAA مرفقتين، ويوضع على الطاولة أو يثبت على الجدار بلاصق 3M. الأبعاد 62 × 62 × 24.5 مم، ويتطلب هب Tapo يباع منفصلًا.",
+  "description_en": "The Tapo T315 measures room temperature and humidity and shows them on a 2.7\" E-ink display you can read at a glance. The screen also shows a comfort face, battery and signal status. It suits bedrooms, nurseries, storerooms, small warehouses and places where you keep medicine or perfume.\n\nAccuracy is ±0.3°C and ±3% RH, refreshing every 2 seconds. It measures -20 to 60°C, while the display shows 0 to 50°C. Paired with a Tapo hub you get remote monitoring in the app, alerts when readings leave your set range, and data logging with graphs and export.\n\nIt can also switch other devices automatically through Tapo smart plugs, such as a fan, humidifier or dehumidifier, keeping rooms comfortable and saving energy. It runs on two included AAA batteries and stands on a desk or mounts with 3M adhesive. Size: 62 x 62 x 24.5 mm. Requires a Tapo hub, sold separately.",
+  "highlights_ar": [
+    "شاشة E-ink مقاس 2.7 إنش مع وجه مستوى الراحة",
+    "دقة ±0.3 درجة و±3% رطوبة",
+    "تحديث القراءة كل ثانيتين",
+    "تنبيهات وتسجيل بيانات وتصديرها عبر الهب",
+    "تشغيل المروحة أو المرطب تلقائيًا عبر مقابس Tapo",
+    "يعمل ببطاريتين AAA ويعمل مع Alexa وGoogle"
+  ],
+  "highlights_en": [
+    "2.7\" E-ink display with comfort face",
+    "±0.3°C and ±3% RH accuracy",
+    "Refreshes every 2 seconds",
+    "Alerts, data logging and export via the hub",
+    "Automates fans or humidifiers through Tapo plugs",
+    "Two AAA batteries; works with Alexa and Google"
+  ],
+  "specs": {
+    "device_type": "temp_humidity",
+    "works_with": [
+      "alexa",
+      "google"
+    ],
+    "connectivity": "sub_ghz",
+    "requires_hub": true,
+    "battery": {
+      "ar": "بطاريتان AAA",
+      "en": "2 × AAA"
+    }
+  },
+  "faq": [
+    {
+      "question_ar": "هل يعمل بدون هب؟",
+      "answer_ar": "الشاشة تعرض القراءات محليًا، لكن المتابعة عن بعد والتنبيهات والأتمتة وتصدير البيانات تحتاج هب Tapo.",
+      "question_en": "Does it work without a hub?",
+      "answer_en": "The screen shows readings locally, but remote monitoring, alerts, automation and data export need a Tapo hub."
+    },
+    {
+      "question_ar": "ما الفرق بينه وبين T310؟",
+      "answer_ar": "T315 فيه شاشة E-ink ويعمل ببطاريتي AAA، بينما T310 أصغر بدون شاشة ويعمل ببطارية CR2450.",
+      "question_en": "How does it differ from the T310?",
+      "answer_en": "The T315 has an E-ink screen and runs on two AAA cells; the T310 is smaller, has no screen and uses a CR2450."
+    },
+    {
+      "question_ar": "ما مدى دقته؟",
+      "answer_ar": "±0.3 درجة مئوية و±3% رطوبة نسبية.",
+      "question_en": "How accurate is it?",
+      "answer_en": "±0.3°C and ±3% relative humidity."
+    }
+  ],
+  "seo_title_ar": "جهاز حرارة ورطوبة ذكي Tapo T315 بشاشة",
+  "seo_title_en": "Tapo T315 Smart Temperature & Humidity Monitor",
+  "seo_description_ar": "Tapo T315 جهاز مراقبة الحرارة والرطوبة بشاشة E-ink 2.7 إنش، دقة ±0.3°C، تنبيهات وأتمتة الأجهزة عبر هب Tapo، يعمل مع Alexa. في الكويت.",
+  "seo_description_en": "Tapo T315 smart temperature and humidity monitor with 2.7\" E-ink display, ±0.3°C accuracy, alerts and device automation via a Tapo hub. In Kuwait.",
+  "mpn": "Tapo T315",
+  "source_url": "https://www.tp-link.com/ae/smart-home/smart-sensor/tapo-t315/",
+  "sources": [
+    "https://www.tp-link.com/ae/smart-home/smart-sensor/tapo-t315/"
+  ],
+  "notes": "Specs from tp-link.com/ae Tapo T315 page (hub required, 868/922 MHz, ±0.3°C/±3% RH, 2 s refresh, -20~60°C operating, display 0~50°C, 2x AAA, 62x62x24.5 mm, Alexa/Google Assistant). Local display without a hub is implied by the page (hub required \"to support smart features, like remote monitoring...\"), not stated outright."
+}

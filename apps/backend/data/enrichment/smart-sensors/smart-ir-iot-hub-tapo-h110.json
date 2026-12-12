@@ -1,0 +1,73 @@
+{
+  "handle": "smart-ir-iot-hub-tapo-h110",
+  "title_ar": "ريموت ذكي للمكيف والتلفزيون وهب IoT من Tapo H110 مع Matter",
+  "title_en": "Tapo H110 Smart IR & IoT Hub, Universal Remote with Matter",
+  "subtitle_ar": "شغّل المكيف والتلفزيون من الجوال أو بالصوت، ويربط حساسات Tapo بمنظومة Matter",
+  "subtitle_en": "Run your AC and TV from your phone or by voice, and bring Tapo sensors into Matter",
+  "description_ar": "Tapo H110 جهاز صغير يجمع ريموت الأشعة تحت الحمراء (IR) لكل أجهزتك في مكان واحد، ويعمل أيضًا كهب لحساسات Tapo. مفيد جدًا في الكويت للتحكم في المكيف: تطفئه من الدوام إذا نسيته شغالًا، أو تشغله وأنت في الطريق للبيت حتى تصل والغرفة باردة.\n\nيدعم أكثر من 8000 علامة تجارية وعدة أنواع من الأجهزة مثل المكيفات والتلفزيونات والمراوح والإضاءة والبروجكتور والريسيفر، وقاعدة التوافق تتحدث كل 3 أشهر. الربط سهل: تضغط أي زر في الريموت الأصلي وتجري اختبارًا سريعًا في التطبيق. بعدها تتحكم من تطبيق Tapo من أي مكان، وتضبط جداول يومية، وتفعّل التحكم حسب الموقع عبر GPS، وتستخدم الأوامر الصوتية مع Siri وAlexa وGoogle Assistant.\n\nالجهاز معتمد Matter ويربط حساسات Tapo مثل حساس الحرارة والحركة ليصنع إجراءات ذكية، مثل تشغيل المكيف تلقائيًا عند تجاوز الحرارة 28 درجة. فيه صفارة 93 ديسيبل، ويستمر في التحكم داخل الشبكة المحلية عند انقطاع الإنترنت. يتصل بالواي فاي 2.4GHz، ويعمل بمنفذ USB-C بقدرة 5V/2A، والمحول يباع منفصلًا.",
+  "description_en": "The Tapo H110 puts the infrared remotes for all your appliances into one small device and also acts as a hub for Tapo sensors. It is ideal for air conditioning in Kuwait: switch the AC off from work if you forgot it, or turn it on as you drive home so the room is cool when you arrive.\n\nIt supports over 8,000 brands across TVs, ACs, fans, lights, projectors and set-top boxes, with the database updated every 3 months. Pairing is simple: press a button on the original remote and run a quick test in the app. Then control appliances in the Tapo app from anywhere, set schedules, use GPS-based location control, and give voice commands via Siri, Alexa or Google Assistant.\n\nIt is Matter certified and links Tapo sensors for Smart Actions, such as starting the AC when the room passes 28°C. It has a 93 dB siren and keeps working on the local network if the internet drops. It uses 2.4 GHz Wi-Fi and is powered over USB-C at 5 V/2 A; the adapter is sold separately.",
+  "highlights_ar": [
+    "ريموت IR موحد لأكثر من 8000 علامة تجارية",
+    "تحكم بالمكيف والتلفزيون من أي مكان",
+    "معتمد Matter مع Apple Home وAlexa وGoogle",
+    "هب لحساسات Tapo مع إجراءات ذكية",
+    "تحكم بالصوت وجداول وتحكم حسب الموقع",
+    "صفارة 93 ديسيبل وتحكم محلي بدون إنترنت"
+  ],
+  "highlights_en": [
+    "Universal IR remote for 8,000+ brands",
+    "Control AC and TV from anywhere",
+    "Matter certified: Apple Home, Alexa, Google",
+    "Hub for Tapo sensors with Smart Actions",
+    "Voice, schedules and location control",
+    "93 dB siren and offline local control"
+  ],
+  "specs": {
+    "device_type": "hub",
+    "works_with": [
+      "matter",
+      "apple_home",
+      "alexa",
+      "google",
+      "smartthings"
+    ],
+    "connectivity": "wifi",
+    "requires_hub": false
+  },
+  "faq": [
+    {
+      "question_ar": "هل يشغل مكيفي؟",
+      "answer_ar": "إذا كان المكيف يعمل بريموت أشعة تحت حمراء فالغالب أنه مدعوم، فالجهاز يدعم أكثر من 8000 علامة تجارية.",
+      "question_en": "Will it work with my AC?",
+      "answer_en": "If your AC uses an infrared remote it is likely supported; the hub covers over 8,000 brands."
+    },
+    {
+      "question_ar": "هل يحتاج الجهاز أن يكون مقابل المكيف؟",
+      "answer_ar": "نعم، لأنه يرسل إشارة أشعة تحت حمراء مثل الريموت العادي، لذا ضعه في نفس الغرفة.",
+      "question_en": "Does it need line of sight to the AC?",
+      "answer_en": "It sends infrared like a normal remote, so place it in the same room facing the appliances."
+    },
+    {
+      "question_ar": "هل يأتي مع محول كهرباء؟",
+      "answer_ar": "لا، يأتي مع كيبل USB-C فقط، والمحول 5V/2A يشترى منفصلًا.",
+      "question_en": "Does it come with a power adapter?",
+      "answer_en": "No, only a USB-C cable is included; a 5 V/2 A adapter is sold separately."
+    },
+    {
+      "question_ar": "هل يعمل مع Apple Home؟",
+      "answer_ar": "نعم عبر Matter، ويتطلب هب Apple مثل HomePod أو Apple TV.",
+      "question_en": "Does it work with Apple Home?",
+      "answer_en": "Yes, via Matter, which requires an Apple home hub such as HomePod or Apple TV."
+    }
+  ],
+  "seo_title_ar": "ريموت ذكي Tapo H110 للمكيف والتلفزيون Matter",
+  "seo_title_en": "Tapo H110 Smart IR Remote and IoT Hub, Matter",
+  "seo_description_ar": "Tapo H110 ريموت IR ذكي للمكيف والتلفزيون لأكثر من 8000 علامة، تحكم من الجوال وبالصوت، معتمد Matter وهب لحساسات Tapo. متوفر في الكويت.",
+  "seo_description_en": "Tapo H110 smart IR remote and IoT hub: control AC and TV from your phone or by voice, 8,000+ brands, Matter certified, links Tapo sensors. In Kuwait.",
+  "mpn": "Tapo H110",
+  "source_url": "https://www.tp-link.com/ae/home-networking/smart-hub/tapo-h110/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/smart-hub/tapo-h110/"
+  ],
+  "notes": "Specs from tp-link.com/ae Tapo H110 page (2.4 GHz Wi-Fi + 868 MHz + BT setup, 5V 2A USB-C with adapter not included, 79x79x32 mm, 93 dB siren, Matter). Page is inconsistent on device types (18 vs 21), so no count is claimed. Line-of-sight answer reflects how IR works; the page does not state range. works_with uses the page's Matter ecosystem list (Apple Home, Google Home, Alexa, SmartThings). Page text says temperature automation needs \"T300 or T315\" which looks like a TP-Link typo (T300 is a water leak sensor); not repeated."
+}

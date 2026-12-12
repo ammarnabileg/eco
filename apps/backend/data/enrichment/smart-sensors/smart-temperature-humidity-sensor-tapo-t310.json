@@ -1,0 +1,65 @@
+{
+  "handle": "smart-temperature-humidity-sensor-tapo-t310",
+  "title_ar": "حساس حرارة ورطوبة ذكي صغير Tapo T310 بدقة عالية",
+  "title_en": "Tapo T310 Smart Temperature & Humidity Sensor",
+  "subtitle_ar": "حساس سويسري دقيق يحدث كل ثانيتين، مع سجل بيانات لسنتين وتنبيهات فورية",
+  "subtitle_en": "Accurate Swiss-made sensor with 2-second refresh, 2 years of data and instant alerts",
+  "description_ar": "Tapo T310 حساس حرارة ورطوبة صغير بدون شاشة، صُمم ليوضع في أي مكان تريد مراقبته من جوالك: غرفة الطفل، أو غرفة الخادم، أو المخزن، أو حوض الزواحف، أو خزانة الأجهزة الموسيقية، أو البيت الزراعي.\n\nيستخدم الحساس قطعة سويسرية الصنع بدقة ±0.3 درجة مئوية و±3% رطوبة نسبية، ويحدث البيانات كل ثانيتين. يقيس من -20 إلى 60 درجة، ومن 0 إلى 99% رطوبة. عبر هب Tapo تتابع القراءات من التطبيق في أي وقت، ويصلك تنبيه فوري عندما تخرج القيم عن النطاق الذي تحدده، ويحفظ التطبيق حتى سنتين من البيانات مجانًا مع إمكانية تصديرها بملف CSV إلى بريدك.\n\nويمكنه أيضًا تشغيل الأجهزة وإطفاؤها تلقائيًا عبر مقابس Tapo الذكية، مثل تشغيل المروحة عند ارتفاع الحرارة أو جهاز الترطيب عند جفاف الجو.\n\nالتركيب مرن: علّقه بالحبل المرفق، أو ثبته بلاصق 3M، أو بالمغناطيس على الأسطح المعدنية، أو ضعه على الطاولة. يعمل ببطارية CR2450 تدوم حتى سنتين، ويتطلب هب Tapo يباع منفصلًا. الأبعاد 46 × 46 × 12.3 مم.",
+  "description_en": "The Tapo T310 is a small screenless temperature and humidity sensor made to sit anywhere you want to watch from your phone: a nursery, server cupboard, storeroom, reptile tank, instrument cabinet or greenhouse.\n\nIts Swiss-made sensor is accurate to ±0.3°C and ±3% RH and refreshes every 2 seconds, covering -20 to 60°C and 0 to 99% RH. Through a Tapo hub you check readings in the app at any time, get instant alerts when values leave your chosen range, and keep up to two years of data free, exportable as a CSV file to your email.\n\nIt can also switch devices automatically through Tapo smart plugs, such as running a fan when it gets hot or a humidifier when the air is dry.\n\nMounting is flexible: hang it on the lanyard, stick it with 3M adhesive, attach it magnetically, or stand it on a desk. A CR2450 battery lasts up to two years. Requires a Tapo hub, sold separately. Size: 46 x 46 x 12.3 mm.",
+  "highlights_ar": [
+    "حساس سويسري بدقة ±0.3 درجة و±3% رطوبة",
+    "تحديث البيانات كل ثانيتين",
+    "سجل بيانات لسنتين وتصدير CSV مجانًا",
+    "تنبيهات فورية عند خروج القيم عن النطاق",
+    "تعليق أو لاصق أو مغناطيس أو على الطاولة",
+    "بطارية CR2450 تدوم حتى سنتين"
+  ],
+  "highlights_en": [
+    "Swiss-made sensor, ±0.3°C and ±3% RH",
+    "Refreshes every 2 seconds",
+    "2 years of free data with CSV export",
+    "Instant alerts outside your set range",
+    "Lanyard, adhesive, magnet or tabletop",
+    "CR2450 battery lasts up to two years"
+  ],
+  "specs": {
+    "device_type": "temp_humidity",
+    "works_with": [
+      "alexa",
+      "google"
+    ],
+    "connectivity": "sub_ghz",
+    "requires_hub": true,
+    "battery": "CR2450"
+  },
+  "faq": [
+    {
+      "question_ar": "هل فيه شاشة؟",
+      "answer_ar": "لا، القراءات تظهر في تطبيق Tapo. إذا تريد شاشة فهناك موديل T315.",
+      "question_en": "Does it have a display?",
+      "answer_en": "No, readings appear in the Tapo app. The T315 is the model with a screen."
+    },
+    {
+      "question_ar": "هل يحتاج هب؟",
+      "answer_ar": "نعم، يتطلب هب Tapo يباع منفصلًا.",
+      "question_en": "Does it need a hub?",
+      "answer_en": "Yes, it requires a Tapo hub, sold separately."
+    },
+    {
+      "question_ar": "أقدر أصدّر البيانات؟",
+      "answer_ar": "نعم، يحفظ حتى سنتين من البيانات ويمكن تصديرها بملف CSV إلى بريدك مجانًا.",
+      "question_en": "Can I export the data?",
+      "answer_en": "Yes, it keeps up to two years of data, exportable free as a CSV to your email."
+    }
+  ],
+  "seo_title_ar": "حساس حرارة ورطوبة ذكي Tapo T310",
+  "seo_title_en": "Tapo T310 Smart Temperature & Humidity Sensor",
+  "seo_description_ar": "حساس حرارة ورطوبة Tapo T310 بدقة ±0.3°C وتحديث كل ثانيتين، تنبيهات فورية وسجل بيانات لسنتين، بطارية CR2450 ويعمل عبر هب Tapo. في الكويت.",
+  "seo_description_en": "Tapo T310 temperature and humidity sensor: ±0.3°C accuracy, 2 s refresh, instant alerts, 2 years of data with CSV export, needs a Tapo hub. In Kuwait.",
+  "mpn": "Tapo T310",
+  "source_url": "https://www.tp-link.com/ae/smart-home/smart-sensor/tapo-t310/",
+  "sources": [
+    "https://www.tp-link.com/ae/smart-home/smart-sensor/tapo-t310/"
+  ],
+  "notes": "Specs from tp-link.com/ae Tapo T310 page (hub required, 868/922 MHz, ±0.3°C/±3% RH, 2 s, -20~60°C, 0-99% RH, CR2450, 46x46x12.3 mm, Alexa/Google Assistant). Page bullet mentions the H100 hub specifically."
+}

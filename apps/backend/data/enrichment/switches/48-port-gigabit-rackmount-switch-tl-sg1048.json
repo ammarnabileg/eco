@@ -1,0 +1,64 @@
+{
+  "handle": "48-port-gigabit-rackmount-switch-tl-sg1048",
+  "title_ar": "سويتش شبكة جيجابت 48 منفذ راك 19 إنش TP-Link TL-SG1048",
+  "title_en": "TP-Link TL-SG1048 48-Port Gigabit Rackmount Switch",
+  "subtitle_ar": "48 منفذ جيجابت في وحدة راك واحدة للشركات والمباني ذات النقاط الكثيرة",
+  "subtitle_en": "Forty-eight gigabit ports in one rack unit for businesses and buildings with many outlets",
+  "description_ar": "TL-SG1048 سويتش غير مُدار من TP-Link يجمع 48 منفذ RJ45 بسرعة 10/100/1000 ميجابت في هيكل حديد واحد يركب في كابينة راك 19 إنش. صُمم للشركات والمدارس والعيادات والعمارات والفلل الكبيرة التي فيها عشرات نقاط الشبكة في الجدران وتحتاج توصيلها كلها في غرفة الشبكة.\n\nلا توجد إعدادات أو واجهة إدارة: توصل كيبل الراوتر أو الفايروول بأي منفذ، ثم توصل لوحة الباتش بانل بالمنافذ الأخرى. سعة التحويل 96 جيجابت/ث وسرعة تمرير 71.4 مليون حزمة في الثانية وجدول MAC بحجم 16K وذاكرة مؤقتة 12Mb، أي أن كل المنافذ تعمل بسرعتها الكاملة معاً.\n\nالأبعاد 440 × 220 × 44 ملم (وحدة راك واحدة)، ومصدر الطاقة داخلي 100-240 فولت، وأقصى استهلاك 32.29 واط مع تقنية توفير الطاقة من TP-Link. تأتي في العلبة أذرع التركيب في الراك وأرجل مطاطية وكيبل الكهرباء.\n\nالسويتش لا يدعم PoE ولا منافذ SFP، فإذا كنت ستشغل كاميرات أو نقاط وصول بالكيبل فأضف سويتش PoE، وإذا كنت تحتاج VLAN فاختر سويتشاً مُداراً.",
+  "description_en": "TL-SG1048 is a TP-Link unmanaged switch with 48 RJ45 ports at 10/100/1000 Mbps in a single steel chassis for a 19-inch rack. It is built for companies, schools, clinics, apartment buildings and large villas with dozens of wall outlets that all need to land in the network room.\n\nThere is no setup or management interface: connect the router or firewall to any port and patch the remaining outlets in. Switching capacity is 96 Gbps, forwarding rate 71.4 Mpps, with a 16K MAC table and 12 Mb buffer, so all ports run at full speed together.\n\nIt measures 440 × 220 × 44 mm (1U), has an internal 100-240 V power supply and draws 32.29 W at most with TP-Link's energy-saving design. Rackmount brackets, rubber feet and a power cord are in the box.\n\nIt has no PoE and no SFP ports; add a PoE switch for cameras or access points, or pick a managed switch if you need VLANs.",
+  "highlights_ar": [
+    "48 منفذ جيجابت 10/100/1000 ميجابت",
+    "راك 19 إنش بوحدة واحدة 1U",
+    "سعة تحويل 96 جيجابت/ث",
+    "هيكل حديد ومصدر طاقة داخلي",
+    "توصيل مباشر بدون إعدادات",
+    "أذرع الراك مرفقة"
+  ],
+  "highlights_en": [
+    "48 gigabit 10/100/1000 Mbps ports",
+    "19-inch 1U rackmount",
+    "96 Gbps switching capacity",
+    "Steel case with internal power supply",
+    "Plug and play",
+    "Rackmount kit included"
+  ],
+  "specs": {
+    "ports_total": 48,
+    "port_speed": "1g",
+    "poe_ports": 0,
+    "sfp_ports": 0,
+    "management": "unmanaged",
+    "form_factor": "rackmount",
+    "housing": "metal"
+  },
+  "faq": [
+    {
+      "question_ar": "هل يحتاج إلى إعدادات؟",
+      "answer_ar": "لا، سويتش غير مُدار يعمل مباشرة ولا يدعم VLAN.",
+      "question_en": "Does it need setup?",
+      "answer_en": "No. It is unmanaged, plug and play, and does not support VLANs."
+    },
+    {
+      "question_ar": "هل يشغل كاميرات PoE؟",
+      "answer_ar": "لا، لا يوفر طاقة PoE.",
+      "question_en": "Can it power PoE cameras?",
+      "answer_en": "No, it does not supply PoE."
+    },
+    {
+      "question_ar": "هل فيه منافذ فايبر SFP؟",
+      "answer_ar": "لا، كل المنافذ الـ48 نحاسية RJ45.",
+      "question_en": "Does it have SFP fibre ports?",
+      "answer_en": "No, all 48 ports are copper RJ45."
+    }
+  ],
+  "seo_title_ar": "سويتش TP-Link TL-SG1048 جيجابت 48 منفذ راك",
+  "seo_title_en": "TP-Link TL-SG1048 48-Port Gigabit Rack Switch",
+  "seo_description_ar": "سويتش TP-Link TL-SG1048 بثمانية وأربعين منفذ جيجابت في راك 19 إنش، سعة 96 جيجابت/ث وهيكل حديد ومصدر طاقة داخلي للشركات والمباني.",
+  "seo_description_en": "TP-Link TL-SG1048 48-port gigabit unmanaged rackmount switch: 96 Gbps capacity, 1U steel case, internal power supply, ideal for offices and buildings.",
+  "mpn": "TL-SG1048",
+  "source_url": "https://www.tp-link.com/ae/business-networking/unmanaged-switch/tl-sg1048/",
+  "sources": [
+    "https://www.tp-link.com/ae/business-networking/unmanaged-switch/tl-sg1048/"
+  ],
+  "notes": "Fan presence not stated on the official page. Brand null in store input; product is TP-Link."
+}

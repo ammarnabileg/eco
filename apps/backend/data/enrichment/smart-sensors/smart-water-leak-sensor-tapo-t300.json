@@ -1,0 +1,68 @@
+{
+  "handle": "smart-water-leak-sensor-tapo-t300",
+  "title_ar": "حساس تسريب ماء ذكي Tapo T300 مع إنذار 90 ديسيبل",
+  "title_en": "Tapo T300 Smart Water Leak Sensor with 90 dB Alarm",
+  "subtitle_ar": "يكتشف التنقيط من الأعلى والتسرب من الأسفل، ينذر بصوت عالٍ ويرسل تنبيهًا لجوالك",
+  "subtitle_en": "Detects drips from above and leaks from below, sounds a loud alarm and alerts your phone",
+  "description_ar": "Tapo T300 حساس صغير يوضع تحت المغسلة، أو بجانب سخان الماء، أو خلف الغسالة وغسالة الصحون، أو قرب خزان الماء وفتحات المكيف، ليكتشف تسرب الماء مبكرًا قبل أن يتلف الأرضيات والأثاث.\n\nفيه نقاط استشعار في الأعلى والأسفل، فيكتشف الماء المتساقط من فوق والماء المتجمع تحته، ويصدر الحساس نفسه إنذارًا يصل إلى 90 ديسيبل. وعند ربطه مع هب Tapo يطلق الهب إنذاره أيضًا، ويصلك تنبيه فوري في تطبيق Tapo حتى وأنت خارج البيت.\n\nالحساس مصمم للأماكن الرطبة والمغبرة بتصنيف مقاومة للماء IP67. يعمل ببطاريتين AAA مرفقتين، ونطاق الرطوبة التشغيلية من 0 إلى 99%. يتصل بتردد 868/922 ميغاهرتز ويتطلب هب Tapo يباع منفصلًا، ويدعم Amazon Alexa وGoogle Assistant. الأبعاد 84.5 × 46.5 × 30 مم.\n\nفكرة عملية للفلل والشقق في الكويت: ضع حساسًا عند كل مصدر ماء محتمل، خصوصًا في الملاحق والسطوح التي لا تراها يوميًا.",
+  "description_en": "The Tapo T300 is a small sensor to place under sinks, beside the water heater, behind the washing machine or dishwasher, or near water tanks and AC drains, so leaks are caught early before they damage floors and furniture.\n\nIt has detection points on the top and bottom, catching water dripping from above and pooling underneath, and the sensor itself sounds an alarm of up to 90 dB. Paired with a Tapo hub, the hub alarm also sounds and you get an instant Tapo app alert, even away from home.\n\nIt is built for damp, dusty spots with an IP67 waterproof rating. It runs on two included AAA batteries and operates at 0 to 99% humidity. It uses 868/922 MHz, needs a Tapo hub (sold separately), and supports Amazon Alexa and Google Assistant. Size: 84.5 x 46.5 x 30 mm.\n\nA practical tip for villas and flats: put one at every likely water source, especially in annexes and roofs you rarely check.",
+  "highlights_ar": [
+    "استشعار مزدوج للتنقيط من الأعلى والتسرب من الأسفل",
+    "إنذار من الحساس حتى 90 ديسيبل",
+    "تنبيه فوري على الجوال وإنذار الهب",
+    "مقاوم للماء IP67",
+    "بطاريتان AAA مرفقتان",
+    "يعمل مع Alexa وGoogle Assistant"
+  ],
+  "highlights_en": [
+    "Dual detection for drips above and leaks below",
+    "Built-in alarm up to 90 dB",
+    "Instant phone alert plus hub alarm",
+    "IP67 waterproof",
+    "Two AAA batteries included",
+    "Works with Alexa and Google Assistant"
+  ],
+  "specs": {
+    "device_type": "water_leak",
+    "works_with": [
+      "alexa",
+      "google"
+    ],
+    "connectivity": "sub_ghz",
+    "requires_hub": true,
+    "battery": {
+      "ar": "بطاريتان AAA",
+      "en": "2 × AAA"
+    }
+  },
+  "faq": [
+    {
+      "question_ar": "هل يصدر صوتًا بدون الهب؟",
+      "answer_ar": "الحساس نفسه يصدر إنذارًا حتى 90 ديسيبل، لكن تنبيهات الجوال تحتاج هب Tapo.",
+      "question_en": "Does it sound without the hub?",
+      "answer_en": "The sensor itself sounds up to 90 dB, but phone alerts need a Tapo hub."
+    },
+    {
+      "question_ar": "أين أضعه؟",
+      "answer_ar": "تحت المغاسل وبجانب السخان والغسالة وخزان الماء، وأي مكان يحتمل فيه التسرب.",
+      "question_en": "Where should I put it?",
+      "answer_en": "Under sinks, beside the water heater, washing machine or water tank, and anywhere a leak could start."
+    },
+    {
+      "question_ar": "هل يتحمل الماء؟",
+      "answer_ar": "نعم، مصنف IP67 لمقاومة الماء والغبار.",
+      "question_en": "Is it waterproof?",
+      "answer_en": "Yes, it is rated IP67 against water and dust."
+    }
+  ],
+  "seo_title_ar": "حساس تسريب ماء ذكي Tapo T300 إنذار 90dB",
+  "seo_title_en": "Tapo T300 Smart Water Leak Sensor 90 dB Alarm",
+  "seo_description_ar": "حساس تسريب ماء Tapo T300 يكتشف التنقيط والتسرب، إنذار 90 ديسيبل وتنبيه فوري على الجوال، مقاوم IP67 ويعمل عبر هب Tapo. متوفر في الكويت.",
+  "seo_description_en": "Tapo T300 smart water leak sensor: detects drips and pooling water, 90 dB alarm, instant phone alerts, IP67 rated, works via a Tapo hub. In Kuwait.",
+  "mpn": "Tapo T300",
+  "source_url": "https://www.tp-link.com/ae/smart-home/smart-sensor/tapo-t300/",
+  "sources": [
+    "https://www.tp-link.com/ae/smart-home/smart-sensor/tapo-t300/"
+  ],
+  "notes": "Specs from tp-link.com/ae Tapo T300 page (hub required, 868/922 MHz, 2x AAA included, 0-40°C, 0-99% RH, 84.5x46.5x30 mm, Alexa/Google Assistant). The page is inconsistent on ingress rating: bullet says \"IP67 Waterproof Rating - IP66 waterproofing protects...\" while body says IP67; copy uses IP67 (stated twice) - verify on the box."
+}

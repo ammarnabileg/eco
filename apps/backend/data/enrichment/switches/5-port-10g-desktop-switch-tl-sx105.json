@@ -1,0 +1,64 @@
+{
+  "handle": "5-port-10g-desktop-switch-tl-sx105",
+  "title_ar": "سويتش شبكة 10 جيجابت 5 منافذ مكتبي TP-Link TL-SX105",
+  "title_en": "TP-Link TL-SX105 5-Port 10G Multi-Gigabit Desktop Switch",
+  "subtitle_ar": "خمسة منافذ 10 جيجابت لأجهزة NAS والسيرفرات وأجهزة الألعاب والفايبر فائق السرعة",
+  "subtitle_en": "Five 10 Gbps ports for NAS, servers, gaming PCs and ultra-fast fibre",
+  "description_ar": "TL-SX105 سويتش من TP-Link بخمسة منافذ RJ45 بسرعة 10 جيجابت، لمن تجاوز حدود الجيجابت العادي: محرر فيديو ينقل ملفات ضخمة من جهاز NAS، أو مكتب فيه سيرفر، أو لاعب بجهاز قوي، أو بيت فيه نقطة وصول واي فاي 6/7 بمنفذ متعدد الجيجابت.\n\nكل منفذ يتفاوض تلقائياً على خمس سرعات: 100 ميجابت و1 و2.5 و5 و10 جيجابت، فتعمل معه الأجهزة القديمة والجديدة في نفس الوقت. سعة التحويل 100 جيجابت/ث وجدول MAC بحجم 32K، ويدعم أولوية 802.1p/DSCP QoS والتحكم بالتدفق.\n\nالهيكل معدني متين بتصميم يبدد الحرارة، وبدون مروحة فيعمل بصمت تام، ويوضع على المكتب أو يعلق على الجدار. يعمل بمحول خارجي 12 فولت، وأقصى استهلاك 21.4 واط. لا يحتاج إلى إعداد: توصيل مباشر.\n\nللاستفادة من سرعة 10 جيجابت تحتاج إلى بطاقات شبكة 10G في الأجهزة وكيبلات مناسبة (Cat6A أو أفضل يُنصح بها عادة لمسافات طويلة). السويتش لا يوفر PoE ولا منافذ SFP.",
+  "description_en": "TL-SX105 is a TP-Link switch with five 10 Gbps RJ45 ports, for anyone who has outgrown gigabit: a video editor moving huge files from a NAS, an office with a server, a gamer with a high-end PC, or a home with a multi-gig Wi-Fi 6/7 access point.\n\nEach port auto-negotiates five speeds, 100 Mbps, 1, 2.5, 5 and 10 Gbps, so old and new devices work side by side. Switching capacity is 100 Gbps with a 32K MAC table, plus 802.1p/DSCP QoS and flow control.\n\nThe durable metal case is designed for heat dissipation and is fanless and silent, for desk or wall mounting. It runs from a 12 V external adapter and draws 21.4 W at most. No setup is needed.\n\nTo reach 10 Gbps you need 10G network cards and suitable cabling. It has no PoE and no SFP ports.",
+  "highlights_ar": [
+    "5 منافذ RJ45 بسرعة 10 جيجابت",
+    "تفاوض تلقائي على 100M/1G/2.5G/5G/10G",
+    "سعة تحويل 100 جيجابت/ث",
+    "هيكل معدني بدون مروحة",
+    "دعم QoS بأولوية 802.1p/DSCP",
+    "مكتبي أو على الجدار، توصيل مباشر"
+  ],
+  "highlights_en": [
+    "Five 10 Gbps RJ45 ports",
+    "Auto-negotiates 100M/1G/2.5G/5G/10G",
+    "100 Gbps switching capacity",
+    "Fanless metal case",
+    "802.1p/DSCP QoS",
+    "Desktop or wall mount, plug and play"
+  ],
+  "specs": {
+    "ports_total": 5,
+    "port_speed": "10g",
+    "poe_ports": 0,
+    "sfp_ports": 0,
+    "management": "unmanaged",
+    "form_factor": "desktop",
+    "housing": "metal"
+  },
+  "faq": [
+    {
+      "question_ar": "هل يعمل مع أجهزة جيجابت عادية؟",
+      "answer_ar": "نعم، كل منفذ يدعم 100 ميجابت و1 و2.5 و5 و10 جيجابت تلقائياً.",
+      "question_en": "Does it work with ordinary gigabit devices?",
+      "answer_en": "Yes, each port auto-negotiates 100 Mbps, 1, 2.5, 5 and 10 Gbps."
+    },
+    {
+      "question_ar": "هل يحتاج إلى إعدادات؟",
+      "answer_ar": "لا، توصيل مباشر بدون إعداد.",
+      "question_en": "Does it need setup?",
+      "answer_en": "No, it is plug and play."
+    },
+    {
+      "question_ar": "هل هو صامت؟",
+      "answer_ar": "نعم، بدون مروحة.",
+      "question_en": "Is it silent?",
+      "answer_en": "Yes, it is fanless."
+    }
+  ],
+  "seo_title_ar": "سويتش TP-Link TL-SX105 بخمسة منافذ 10 جيجابت",
+  "seo_title_en": "TP-Link TL-SX105 5-Port 10G Desktop Switch",
+  "seo_description_ar": "سويتش TP-Link TL-SX105 بخمسة منافذ 10 جيجابت تدعم 2.5G و5G، سعة 100 جيجابت/ث وهيكل معدني صامت بدون مروحة لأجهزة NAS والألعاب.",
+  "seo_description_en": "TP-Link TL-SX105 5-port 10G multi-gigabit switch: 100M to 10G per port, 100 Gbps capacity, fanless metal case for NAS, servers and gaming PCs.",
+  "mpn": "TL-SX105",
+  "source_url": "https://www.tp-link.com/ae/home-networking/soho-switch/tl-sx105/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/soho-switch/tl-sx105/"
+  ],
+  "notes": "Title and features say desktop/wall-mounting; package list names it 'Desktop/Rackmount Switch' but no rack kit listed, so form_factor desktop. Cable category advice is general guidance, not from the page. Brand null in store input; product is TP-Link."
+}
