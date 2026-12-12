@@ -1,0 +1,88 @@
+{
+  "handle": "8-mp-acusense-smart-hybrid-light-fixed-mini-dome-network-camera-ds-2cd2583g2-lis2u28mm",
+  "title_ar": "كاميرا ميني دوم 8 ميجا 4K إضاءة هجينة مع مايك مزدوج Hikvision DS-2CD2583G2-LIS2U",
+  "title_en": "Hikvision DS-2CD2583G2-LIS2U 8 MP 4K Smart Hybrid Light Mini Dome with Dual Mic (2.8 mm)",
+  "subtitle_ar": "ميني دوم 4K بإضاءة هجينة حتى 30 متراً ومايك مزدوج لصوت أوضح",
+  "subtitle_en": "4K mini dome with hybrid light up to 30 m and a dual-microphone array",
+  "description_ar": "Hikvision DS-2CD2583G2-LIS2U كاميرا ميني دوم صغيرة بدقة 8 ميجابكسل 4K (3840 × 2160)، بعدسة 2.8 مم وزاوية أفقية 108 درجات. حجمها الصغير يجعلها مناسبة لمداخل الشقق والعيادات والمحلات الصغيرة والممرات.\n\nالحرف 2U يعني ميكروفوناً مزدوجاً مدمجاً (Arrayed dual-microphone) لتسجيل صوت أوضح مع الفيديو، والحرف S يضيف منافذ دخل وخرج صوت ومنفذ إنذار لتوصيل سماعة أو حساس خارجي.\n\nالإضاءة الهجينة الذكية تجمع الأشعة تحت الحمراء والضوء الأبيض بثلاثة أوضاع، بمدى يصل إلى 30 متراً، فتختار صورة ليلية ملونة عند الحدث أو إضاءة غير مرئية. وتقنية AcuSense تميز الإنسان والمركبة مع عبور الخط والتسلل. WDR بقوة 120 dB.\n\nحمايتها IP67 وIK08، وتعمل من -30 إلى 60 درجة مئوية. التشغيل بكيبل PoE (802.3af) أو 12 فولت، مع microSD حتى 512 جيجابايت يدعم التشفير وفحص صحة البطاقة مع بطاقات Hikvision، وتطبيق Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2583G2-LIS2U is a small 8 MP 4K (3840 × 2160) mini dome with a 2.8 mm lens and a 108° horizontal view, sized for apartment entrances, clinics, small shops and corridors.\n\n2U means a built-in arrayed dual microphone for clearer audio with video, and S adds audio line in/out and an alarm port for an external speaker or sensor.\n\nSmart Hybrid Light combines IR and white light in three modes, up to 30 m, so you get colour at an event or discreet IR. AcuSense separates people and vehicles, with line crossing and intrusion. WDR is 120 dB.\n\nIt is IP67 and IK08 rated, for -30 °C to 60 °C. Power by 802.3af PoE or 12 VDC; microSD up to 512 GB with card encryption and health detection on Hikvision cards; Hik-Connect app.",
+  "highlights_ar": [
+    "دقة 8 ميجابكسل 4K في حجم ميني دوم",
+    "ميكروفون مزدوج مدمج",
+    "إضاءة هجينة ذكية حتى 30 متراً",
+    "AcuSense لتمييز الإنسان والمركبة",
+    "منافذ صوت وإنذار (S)",
+    "IP67 وIK08 وPoE"
+  ],
+  "highlights_en": [
+    "8 MP 4K mini dome",
+    "Built-in dual microphone",
+    "Smart Hybrid Light up to 30 m",
+    "AcuSense human/vehicle",
+    "Audio and alarm ports (S)",
+    "IP67, IK08, PoE"
+  ],
+  "specs": {
+    "resolution_mp": 8,
+    "form_factor": "dome",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "108°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "smart_hybrid"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter"
+    ],
+    "audio": "mic",
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, IK08",
+    "vandal_proof": false,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل فيها سماعة للتحدث؟",
+      "answer_ar": "لا توجد سماعة مدمجة حسب الداتاشيت، لكن فيها ميكروفون مزدوج ومنفذ خرج صوت لتوصيل سماعة خارجية.",
+      "question_en": "Does it have a speaker for talk-back?",
+      "answer_en": "No built-in speaker per the datasheet, but it has a dual mic and an audio-out port for an external speaker."
+    },
+    {
+      "question_ar": "كم مدى الإضاءة الليلية؟",
+      "answer_ar": "حتى 30 متراً بالأشعة تحت الحمراء أو الضوء الأبيض.",
+      "question_en": "What is the night range?",
+      "answer_en": "Up to 30 m with IR or white light."
+    },
+    {
+      "question_ar": "ما الفرق عن DS-2CD2583G2-IS؟",
+      "answer_ar": "هذه فيها إضاءة هجينة (ضوء أبيض مع IR) وميكروفون مزدوج، بينما IS بالأشعة تحت الحمراء فقط.",
+      "question_en": "How does it differ from the DS-2CD2583G2-IS?",
+      "answer_en": "This one adds hybrid white light and a dual mic; the IS uses IR only."
+    },
+    {
+      "question_ar": "هل تصلح للخارج؟",
+      "answer_ar": "نعم، IP67، ومقاومة الصدمات IK08.",
+      "question_en": "Can it go outdoors?",
+      "answer_en": "Yes, IP67, with IK08 impact rating."
+    }
+  ],
+  "seo_title_ar": "كاميرا ميني دوم 4K بمايك هيكفيجن DS-2CD2583G2-LIS2U",
+  "seo_title_en": "Hikvision DS-2CD2583G2-LIS2U 8MP Hybrid Light Mini Dome",
+  "seo_description_ar": "كاميرا ميني دوم Hikvision بدقة 4K وإضاءة هجينة ذكية حتى 30 م، ميكروفون مزدوج مدمج، تمييز الإنسان والمركبة، عدسة 2.8 مم، IP67 وتعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD2583G2-LIS2U 8MP 4K mini dome: Smart Hybrid Light up to 30 m, built-in dual mic, AcuSense human/vehicle, 2.8 mm lens, IP67, PoE.",
+  "mpn": "DS-2CD2583G2-LIS2U",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/sm000108884/DS-2CD2583G2-LIWS2U_Datasheet_20250714.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000108884/DS-2CD2583G2-LIWS2U_Datasheet_20250714.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2583G2-LI(W)(S)(2U) family datasheet dated 2025-07-14 (assets.hikvision.com, WebFetch + pdftotext). LIS2U values used: -2U arrayed dual mic, -S audio/alarm interface. No built-in speaker listed, so audio = mic. IK08 -> vandal_proof false. 'Face detection' only, so face left out."
+}

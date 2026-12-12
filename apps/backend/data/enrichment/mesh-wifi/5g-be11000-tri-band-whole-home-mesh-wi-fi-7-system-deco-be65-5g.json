@@ -1,0 +1,79 @@
+{
+  "handle": "5g-be11000-tri-band-whole-home-mesh-wi-fi-7-system-deco-be65-5g",
+  "title_ar": "راوتر ميش 5G واي فاي 7 ثلاثي التردد BE9300 TP-Link Deco BE65-5G",
+  "title_en": "TP-Link Deco BE65-5G 5G BE9300 Tri-Band Whole Home Mesh Wi-Fi 7 System",
+  "subtitle_ar": "مودم 5G مع واي فاي 7 ثلاثي التردد وقنوات 320 ميجاهرتز و3 منافذ 2.5 جيجا",
+  "subtitle_en": "5G modem plus tri-band Wi-Fi 7, 320 MHz channels and three 2.5 Gbps ports",
+  "description_ar": "TP-Link Deco BE65-5G هو الخيار الأعلى لمن يريد إنترنت عبر شريحة 5G مع أحدث جيل من الواي فاي. المودم المدمج يدعم 5G Sub-6 بسرعة تنزيل حتى 3.4 جيجابت، والواي فاي 7 ثلاثي التردد: 5765 ميجابت على 6 جيجاهرتز، و2882 على 5 جيجاهرتز، و574 على 2.4 جيجاهرتز.\n\nمزايا واي فاي 7 هنا كاملة: قنوات 320 ميجاهرتز، وMLO لاستخدام أكثر من تردد في نفس الوقت، و4K-QAM، وتردد 6 جيجاهرتز الأقل ازدحاماً. ثلاثة منافذ 2.5 جيجابت تتعرف تلقائياً على WAN أو LAN، ومنفذ USB، ومنفذان SMA لهوائيات 5G/4G خارجية.\n\nيناسب البيوت والاستراحات والمزارع البعيدة عن الفايبر، أو كاتصال رئيسي سريع في بيت كبير، ويتحمل أكثر من 200 جهاز حسب TP-Link. يمكن إضافة قطع Deco أخرى لتوسيع التغطية، ويدعم الربط اللاسلكي والسلكي معاً بين القطع.\n\nالإدارة من تطبيق Deco مع HomeShield والرقابة الأبوية، ويعمل مع Alexa وGoogle Assistant.",
+  "description_en": "The TP-Link Deco BE65-5G is the top choice for SIM-based 5G with the newest Wi-Fi. Its Sub-6 5G modem reaches downloads up to 3.4 Gbps, and tri-band Wi-Fi 7 delivers 5765 Mbps on 6 GHz, 2882 Mbps on 5 GHz and 574 Mbps on 2.4 GHz.\n\nThe full Wi-Fi 7 set is here: 320 MHz channels, MLO across bands, 4K-QAM and the uncongested 6 GHz band. It has three 2.5 Gbps auto-sensing WAN/LAN ports, one USB port and two SMA ports for external 5G/4G antennas.\n\nIt suits homes, rest houses and farms beyond fibre, or a fast primary line in a large home, with 200+ devices per TP-Link. Add more Deco units to extend coverage, using combined wireless and wired backhaul.\n\nManage it in the Deco app with HomeShield and parental controls; works with Alexa and Google Assistant.",
+  "highlights_ar": [
+    "مودم 5G مدمج بسرعة تنزيل حتى 3.4 جيجابت",
+    "واي فاي 7 ثلاثي التردد BE9300 مع 6 جيجاهرتز",
+    "قنوات 320 ميجاهرتز وMLO و4K-QAM",
+    "3 منافذ 2.5 جيجابت ومنفذ USB",
+    "أكثر من 200 جهاز متصل",
+    "منفذا هوائي خارجي ويتوسع بقطع Deco"
+  ],
+  "highlights_en": [
+    "Built-in 5G modem, downloads up to 3.4 Gbps",
+    "Tri-band BE9300 Wi-Fi 7 with 6 GHz",
+    "320 MHz, MLO, 4K-QAM",
+    "3× 2.5 Gbps ports and USB",
+    "200+ connected devices",
+    "External antenna ports, Deco-expandable"
+  ],
+  "specs": {
+    "wifi_standard": "wifi7",
+    "speed_class": "BE9300",
+    "bands": "tri",
+    "internet_connection": [
+      "fiber",
+      "5g",
+      "4g"
+    ],
+    "wan_speed": "2_5g",
+    "mesh": [
+      "deco"
+    ],
+    "max_devices": 200,
+    "mounting": "desktop",
+    "usb_ports": "1× USB"
+  },
+  "faq": [
+    {
+      "question_ar": "هل هو BE11000 أم BE9300؟",
+      "answer_ar": "حسب موقع TP-Link الرسمي هو BE9300 (5765 + 2882 + 574 ميجابت).",
+      "question_en": "Is it BE11000 or BE9300?",
+      "answer_en": "TP-Link's official page rates it BE9300 (5765 + 2882 + 574 Mbps)."
+    },
+    {
+      "question_ar": "ما نطاقات 5G المدعومة؟",
+      "answer_ar": "منها n1 وn3 وn5 وn7 وn8 وn20 وn28 وn38 وn40 وn41 وn75 وn76 وn77 وn78.",
+      "question_en": "Which 5G bands?",
+      "answer_en": "n1/n3/n5/n7/n8/n20/n28/n38/n40/n41/n75/n76/n77/n78."
+    },
+    {
+      "question_ar": "هل يعمل مع الفايبر أيضاً؟",
+      "answer_ar": "نعم، منافذ 2.5 جيجا تقبل خط الفايبر، ويبقى 5G متاحاً.",
+      "question_en": "Does it work with fibre too?",
+      "answer_en": "Yes, its 2.5 Gbps ports accept a fibre line, with 5G still available."
+    },
+    {
+      "question_ar": "كم جهاز يتحمل؟",
+      "answer_ar": "أكثر من 200 جهاز حسب اختبارات TP-Link.",
+      "question_en": "How many devices?",
+      "answer_en": "Over 200, per TP-Link lab tests."
+    }
+  ],
+  "seo_title_ar": "راوتر 5G واي فاي 7 TP-Link Deco BE65-5G",
+  "seo_title_en": "TP-Link Deco BE65-5G 5G Wi-Fi 7 Tri-Band Mesh",
+  "seo_description_ar": "TP-Link Deco BE65-5G راوتر ميش بمودم 5G حتى 3.4 جيجابت، واي فاي 7 ثلاثي التردد BE9300، 3 منافذ 2.5 جيجا، USB، وأكثر من 200 جهاز.",
+  "seo_description_en": "TP-Link Deco BE65-5G: 5G modem up to 3.4 Gbps, tri-band BE9300 Wi-Fi 7 with 320 MHz and MLO, 3× 2.5 Gbps ports, USB and 200+ devices.",
+  "mpn": "Deco BE65-5G",
+  "source_url": "https://www.tp-link.com/ae/home-networking/deco/deco-be65-5g/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/deco/deco-be65-5g/",
+    "https://www.tp-link.com/en/home-networking/deco/deco-be65-5g/"
+  ],
+  "notes": "MODEL CLASS MISMATCH: store handle/title says BE11000, but TP-Link /ae/, /en/ and /uk/ pages all call Deco BE65-5G 'BE9300'. Copy and specs use BE9300. max_speed_mbps omitted (page headline 9214 Mbps vs band sum 9221 Mbps vs class 9300). Page lists hardware 'Deco BE65-5G (EU) V1/V2'. coverage_sqm not published."
+}

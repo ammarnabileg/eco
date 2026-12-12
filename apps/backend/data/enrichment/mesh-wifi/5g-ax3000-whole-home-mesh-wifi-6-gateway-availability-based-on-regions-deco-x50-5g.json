@@ -1,0 +1,77 @@
+{
+  "handle": "5g-ax3000-whole-home-mesh-wifi-6-gateway-availability-based-on-regions-deco-x50-5g",
+  "title_ar": "راوتر ميش 5G بشريحة واي فاي 6 AX3000 بمنفذ 2.5 جيجا TP-Link Deco X50-5G",
+  "title_en": "TP-Link Deco X50-5G 5G AX3000 Whole Home Mesh Wi-Fi 6 Gateway",
+  "subtitle_ar": "إنترنت 5G بسرعة تنزيل حتى 4.67 جيجابت مع واي فاي 6 ميش ومنفذ 2.5 جيجا",
+  "subtitle_en": "5G downloads up to 4.67 Gbps, Wi-Fi 6 mesh and a 2.5 Gbps port",
+  "description_ar": "TP-Link Deco X50-5G يجمع مودم 5G وراوتر واي فاي 6 ونظام ميش في جهاز واحد. ضع شريحة Nano-SIM من شركة الاتصالات وستحصل على إنترنت 5G بسرعة تنزيل نظرية حتى 4.67 جيجابت، وهو خيار عملي للبيوت والمكاتب التي لم يصلها الفايبر بعد أو تحتاج خطاً ثانياً.\n\nالواي فاي 6 بفئة AX3000: 2402 ميجابت على 5 جيجاهرتز و574 على 2.4 جيجاهرتز. المنافذ: منفذ 2.5 جيجابت ومنفذا جيجابت، كلها تتعرف تلقائياً على WAN أو LAN، فيمكن أيضاً توصيل خط فايبر واستخدام 5G احتياطياً.\n\nفي داخله 8 هوائيات 5G/4G وثلاثة هوائيات واي فاي، مع منفذين SMA لهوائيات خارجية. يدعم نطاقات 5G منها n1 وn3 وn28 وn41 وn78، و4G على B1 وB3 وB20 وغيرها.\n\nبما أنه من عائلة Deco، يمكن إضافة قطع Deco لتغطية الأدوار والغرف البعيدة بشبكة واحدة. حماية HomeShield والرقابة الأبوية والإعداد من تطبيق Deco.",
+  "description_en": "The TP-Link Deco X50-5G combines a 5G modem, a Wi-Fi 6 router and Deco mesh in one unit. Insert a Nano-SIM for 5G with theoretical downloads up to 4.67 Gbps, a practical choice for homes and offices still waiting for fibre, or as a second line.\n\nWi-Fi 6 is rated AX3000: 2402 Mbps on 5 GHz and 574 Mbps on 2.4 GHz. Ports are one 2.5 Gbps and two Gigabit, all auto-sensing WAN/LAN, so you can also plug in fibre and keep 5G as backup.\n\nInside are eight 5G/4G antennas and three Wi-Fi antennas, plus two SMA ports for external antennas. 5G bands include n1, n3, n28, n41 and n78; 4G covers B1, B3, B20 and more.\n\nAs a Deco, it accepts extra Deco units to cover other floors under one network. HomeShield, parental controls and setup run in the Deco app.",
+  "highlights_ar": [
+    "مودم 5G مدمج بسرعة تنزيل حتى 4.67 جيجابت",
+    "واي فاي 6 AX3000",
+    "منفذ 2.5 جيجابت ومنفذا جيجابت",
+    "يدعم الفايبر و5G و4G",
+    "منفذا SMA لهوائيات خارجية",
+    "يتوسع بقطع Deco مع HomeShield"
+  ],
+  "highlights_en": [
+    "Built-in 5G modem, downloads up to 4.67 Gbps",
+    "AX3000 Wi-Fi 6",
+    "1× 2.5 Gbps + 2× Gigabit ports",
+    "Fibre, 5G and 4G access",
+    "Two SMA external antenna ports",
+    "Deco-expandable with HomeShield"
+  ],
+  "specs": {
+    "wifi_standard": "wifi6",
+    "speed_class": "AX3000",
+    "bands": "dual",
+    "max_speed_mbps": 3000,
+    "internet_connection": [
+      "fiber",
+      "5g",
+      "4g"
+    ],
+    "wan_speed": "2_5g",
+    "mesh": [
+      "deco"
+    ],
+    "mounting": "desktop"
+  },
+  "faq": [
+    {
+      "question_ar": "ما نوع الشريحة؟",
+      "answer_ar": "Nano-SIM.",
+      "question_en": "Which SIM size?",
+      "answer_en": "Nano-SIM."
+    },
+    {
+      "question_ar": "هل يدعم 5G في الكويت؟",
+      "answer_ar": "يدعم نطاقات 5G منها n1 وn3 وn28 وn41 وn78. تأكد من نطاقات شركتك قبل الشراء.",
+      "question_en": "Does it support 5G in Kuwait?",
+      "answer_en": "It supports 5G bands including n1, n3, n28, n41 and n78. Check your carrier's bands first."
+    },
+    {
+      "question_ar": "هل يمكن استخدامه مع الفايبر؟",
+      "answer_ar": "نعم، يوصل خط الفايبر بأحد المنافذ، ويمكن إبقاء 5G كاتصال احتياطي.",
+      "question_en": "Can I use fibre too?",
+      "answer_en": "Yes, plug fibre into a port and keep 5G as a backup."
+    },
+    {
+      "question_ar": "هل يمكن توسيع التغطية؟",
+      "answer_ar": "نعم، بإضافة قطع Deco أخرى لتكوين شبكة ميش واحدة.",
+      "question_en": "Can I extend coverage?",
+      "answer_en": "Yes, add other Deco units to form one mesh network."
+    }
+  ],
+  "seo_title_ar": "راوتر 5G ميش TP-Link Deco X50-5G واي فاي 6",
+  "seo_title_en": "TP-Link Deco X50-5G 5G AX3000 Mesh Wi-Fi 6 Router",
+  "seo_description_ar": "راوتر TP-Link Deco X50-5G بمودم 5G بسرعة حتى 4.67 جيجابت، واي فاي 6 AX3000، منفذ 2.5 جيجا، يدعم الفايبر و4G، ويتوسع بقطع Deco.",
+  "seo_description_en": "TP-Link Deco X50-5G: 5G modem up to 4.67 Gbps, AX3000 Wi-Fi 6 mesh, 2.5 Gbps port, fibre and 4G support, expandable with Deco units.",
+  "mpn": "Deco X50-5G",
+  "source_url": "https://www.tp-link.com/ae/home-networking/deco/deco-x50-5g/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/deco/deco-x50-5g/"
+  ],
+  "notes": "Specs from the official TP-Link UAE page (current hardware V2). max_devices not published for this model, omitted. coverage_sqm not published (only '1-3 bedroom houses'). lan_ports omitted (3 auto-sensing ports)."
+}

@@ -1,0 +1,89 @@
+{
+  "handle": "4-mp-acusense-smart-hybrid-light-vari-focal-mini-dome-network-camera-ds-2cd2543g2-lizs2uy284mm",
+  "title_ar": "كاميرا ميني دوم 4 ميجا إضاءة هجينة زووم بمحرك 2.8-4 مم Hikvision DS-2CD2543G2-LIZS2UY",
+  "title_en": "Hikvision DS-2CD2543G2-LIZS2UY 4 MP Smart Hybrid Light Varifocal Mini Dome (2.8-4 mm)",
+  "subtitle_ar": "ميني دوم بزووم بمحرك وإضاءة هجينة ومايك مزدوج، ومقاومة للتآكل NEMA 4X",
+  "subtitle_en": "Mini dome with motorized zoom, hybrid light, dual mic and NEMA 4X anti-corrosion",
+  "description_ar": "كاميرا Hikvision DS-2CD2543G2-LIZS2UY هي ميني دوم شبكية بدقة 4 ميجابكسل (2688 × 1520) من سلسلة Pro، ونادراً ما تجد في هذا الحجم الصغير عدسة متغيرة بمحرك. العدسة من 2.8 إلى 4 مم، والزاوية الأفقية من 99.3 إلى 80 درجة، ويُضبط الزووم والتركيز عن بُعد بعد التركيب.\n\nالإضاءة الهجينة الذكية تجمع بين الأشعة تحت الحمراء والضوء الأبيض بمدى يصل إلى 30 متراً، مع ثلاثة أوضاع، منها وضع يشغّل الضوء الأبيض عند اكتشاف شخص أو سيارة لتصبح الصورة ملونة. تقنية AcuSense تميز الإنسان والمركبة، وتدعم عبور الخط والتسلل والتقاط الوجوه.\n\nفيها ميكروفون مزدوج مدمج (2U) ومنافذ صوت وإنذار (S). الحرف Y يدل على التصميم المقاوم للتآكل بمعيار NEMA 4X، وهو مفيد في المناطق الساحلية والرطبة في الكويت. الهيكل IP67 وIK08، وWDR بقوة 120 dB، ويعمل من -30 إلى 60 درجة مئوية.\n\nتعمل بكيبل PoE (حتى 9 واط) أو محول 12 فولت، وتسجل على NVR أو microSD حتى 512 جيجابايت، مع Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2543G2-LIZS2UY is a 4 MP (2688 × 1520) Pro Series mini dome with something rare at this size: a motorized varifocal lens. It covers 2.8-4 mm, 99.3° to 80° horizontally, and zoom and focus are set remotely after installation.\n\nSmart Hybrid Light combines IR and white light up to 30 m with three modes, including one that turns on white light for colour when a person or vehicle is detected. AcuSense classifies humans and vehicles with line crossing, intrusion and face capture.\n\nIt has a built-in dual mic (2U) and audio and alarm terminals (S). Y marks the NEMA 4X anti-corrosion design, useful in coastal and humid areas. The housing is IP67 and IK08, WDR is 120 dB, and it runs from -30 °C to 60 °C.\n\nPower it by PoE (up to 9 W) or 12 VDC, record to an NVR or microSD up to 512 GB, with Hik-Connect.",
+  "highlights_ar": [
+    "عدسة زووم بمحرك 2.8-4 مم في حجم ميني دوم",
+    "إضاءة هجينة ذكية IR وبيضاء حتى 30 متراً",
+    "AcuSense مع حماية المحيط والتقاط الوجوه",
+    "مايك مزدوج مدمج ومنافذ صوت وإنذار",
+    "IP67 وIK08 ومقاومة تآكل NEMA 4X",
+    "PoE أو 12 فولت، microSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "Motorized 2.8-4 mm lens in a mini dome",
+    "Smart Hybrid Light (IR + white) up to 30 m",
+    "AcuSense perimeter protection and face capture",
+    "Built-in dual mic, audio and alarm I/O",
+    "IP67, IK08, NEMA 4X anti-corrosion",
+    "PoE or 12 VDC, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "form_factor": "dome",
+    "lens_type": "varifocal_motorized",
+    "focal_length": "2.8-4 mm",
+    "field_of_view": "99.3° to 80.0°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "smart_hybrid",
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "mic",
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, IK08, NEMA 4X",
+    "vandal_proof": false,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "كم الزووم في هذه الكاميرا؟",
+      "answer_ar": "العدسة من 2.8 إلى 4 مم، أي تضييق خفيف للزاوية من 99.3 إلى 80 درجة، يُضبط عن بُعد.",
+      "question_en": "How much zoom does it have?",
+      "answer_en": "2.8 to 4 mm, a modest narrowing from 99.3° to 80°, set remotely."
+    },
+    {
+      "question_ar": "هل الصورة ملونة في الليل؟",
+      "answer_ar": "نعم عند تشغيل الضوء الأبيض يدوياً أو تلقائياً عند الحركة، وإلا فبالأبيض والأسود مع IR حتى 30 متراً.",
+      "question_en": "Is it in colour at night?",
+      "answer_en": "Yes when white light is on, manually or on detection; otherwise black and white with IR up to 30 m."
+    },
+    {
+      "question_ar": "هل تصلح قرب البحر؟",
+      "answer_ar": "نعم، لها تصميم مقاوم للتآكل بمعيار NEMA 4X وتصنيف IP67.",
+      "question_en": "Is it fine near the sea?",
+      "answer_en": "Yes, it has a NEMA 4X anti-corrosion design and IP67 rating."
+    },
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "نعم، بميكروفون مزدوج مدمج.",
+      "question_en": "Does it record audio?",
+      "answer_en": "Yes, with a built-in dual microphone."
+    }
+  ],
+  "seo_title_ar": "ميني دوم زووم إضاءة هجينة هيكفيجن DS-2CD2543G2-LIZS2UY",
+  "seo_title_en": "Hikvision DS-2CD2543G2-LIZS2UY 4MP Varifocal Mini Dome",
+  "seo_description_ar": "كاميرا ميني دوم 4 ميجا من Hikvision بزووم بمحرك 2.8-4 مم، إضاءة هجينة حتى 30 م، مايك مزدوج، التقاط الوجوه، IP67 ومقاومة تآكل NEMA 4X.",
+  "seo_description_en": "Hikvision DS-2CD2543G2-LIZS2UY 4MP mini dome: motorized 2.8-4 mm lens, Smart Hybrid Light 30 m, dual mic, face capture, IP67, NEMA 4X, PoE.",
+  "mpn": "DS-2CD2543G2-LIZS2UY",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/m000167602/DS-2CD2543G2-LIWZS2UY_Datasheet_20251112.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/m000167602/DS-2CD2543G2-LIWZS2UY_Datasheet_20251112.pdf"
+  ],
+  "notes": "Family datasheet DS-2CD2543G2-LI(W)Z(S)(2U)Y dated 2025-11-12; lists DS-2CD2543G2-LIZS2UY(2.8/4mm) and (BLACK). LIZS2UY values used. NEMA 4X is stated as a feature bullet. IK08 only, so vandal_proof=false. Optical zoom ratio not stated."
+}

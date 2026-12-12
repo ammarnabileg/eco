@@ -1,0 +1,67 @@
+{
+  "handle": "ac1300-nano-wireless-dual-band-usb-adapter",
+  "title_ar": "قطعة واي فاي USB نانو ثنائية التردد AC1300 من Mercusys MA30N",
+  "title_en": "Mercusys MA30N AC1300 Nano Wireless Dual Band USB Adapter",
+  "subtitle_ar": "أصغر من فلاشة USB: ركّبها واتركها في اللابتوب لواي فاي 5 GHz أسرع",
+  "subtitle_en": "Smaller than a USB flash drive: plug it in, leave it in, and get faster 5 GHz Wi-Fi",
+  "description_ar": "Mercusys MA30N قطعة واي فاي USB بحجم نانو (26.9 × 16.1 × 7.6 ملم)، صغيرة لدرجة أنك تركبها في منفذ USB وتنساها هناك حتى أثناء حمل اللابتوب في الشنطة. هي حل سريع للابتوب كرت الواي فاي فيه تالف أو قديم لا يدعم تردد 5 GHz، أو لكمبيوتر مكتبي قريب من الراوتر.\n\nتعمل على ترددين: حتى 867 ميجابت/ث على 5 GHz للبث بدقة عالية والألعاب، وحتى 400 ميجابت/ث على 2.4 GHz للتصفح والبريد. تدعم MU-MIMO مع الراوترات المتوافقة، وتشفير WPA3 لحماية كلمة مرور الشبكة.\n\nلا تحتاج قرص تعريف: التعريف مدمج في Windows 11 و10، فتعمل خلال ثوانٍ من توصيلها. الواجهة USB 2.0 والهوائي داخلي.\n\nلأن الهوائي داخلي وصغير، فهي مناسبة أكثر عندما يكون الجهاز في نفس الغرفة أو غرفة مجاورة للراوتر. إذا كان الكمبيوتر بعيداً أو في دور آخر فالنسخة MA30H بهوائي خارجي عالي الكسب خيار أفضل. الأنظمة المدعومة رسمياً هي Windows 11 و10 (32/64 بت).",
+  "description_en": "Mercusys MA30N is a nano USB Wi-Fi adapter (26.9 × 16.1 × 7.6 mm), small enough to stay plugged in even when the laptop goes in a bag. It is a quick fix for a laptop whose Wi-Fi card is broken or too old for 5 GHz, or for a desktop near the router.\n\nIt is dual band: up to 867 Mbps on 5 GHz for HD streaming and gaming, and up to 400 Mbps on 2.4 GHz for browsing and email. It supports MU-MIMO with compatible routers and WPA3 for stronger network password protection.\n\nNo driver CD is needed: the driver is built into Windows 11 and 10, so it works seconds after you plug it in. The interface is USB 2.0 and the antenna is internal.\n\nBecause the antenna is small and internal, it suits devices in the same or next room as the router. For a PC that is far away or on another floor, the MA30H with its external high-gain antenna is a better pick. Officially supported systems are Windows 11 and 10 (32/64-bit).",
+  "highlights_ar": [
+    "حجم نانو 26.9 × 16.1 × 7.6 ملم",
+    "واي فاي ثنائي التردد AC1300: حتى 867 + 400 ميجابت/ث",
+    "تعريف مدمج في Windows 11/10",
+    "MU-MIMO وتشفير WPA3",
+    "واجهة USB 2.0"
+  ],
+  "highlights_en": [
+    "Nano size: 26.9 × 16.1 × 7.6 mm",
+    "AC1300 dual band: up to 867 + 400 Mbps",
+    "Driver built into Windows 11/10",
+    "MU-MIMO and WPA3",
+    "USB 2.0 interface"
+  ],
+  "specs": {
+    "interface": "usb2",
+    "wifi_standard": "wifi5",
+    "max_speed_mbps": 867,
+    "bluetooth": "none",
+    "antenna": "internal",
+    "os_support": "Windows 11/10 (32/64-bit)"
+  },
+  "faq": [
+    {
+      "question_ar": "هل تعمل على ماك أو لينكس؟",
+      "answer_ar": "الأنظمة المدعومة رسمياً هي Windows 11 و10 فقط.",
+      "question_en": "Does it work on Mac or Linux?",
+      "answer_en": "Officially supported systems are Windows 11 and 10 only."
+    },
+    {
+      "question_ar": "هل تناسب كمبيوتراً بعيداً عن الراوتر؟",
+      "answer_ar": "هوائيها داخلي وصغير، فهي أنسب للمسافات القريبة. للمسافات الأبعد اختر MA30H بهوائي خارجي.",
+      "question_en": "Is it good for a PC far from the router?",
+      "answer_en": "Its antenna is small and internal, so it suits shorter distances. For longer range choose the MA30H with an external antenna."
+    },
+    {
+      "question_ar": "هل أحتاج تعريفاً؟",
+      "answer_ar": "لا، التعريف مدمج في ويندوز 10 و11.",
+      "question_en": "Do I need a driver?",
+      "answer_en": "No. The driver is built into Windows 10 and 11."
+    },
+    {
+      "question_ar": "هل تدعم بلوتوث؟",
+      "answer_ar": "لا، هي قطعة واي فاي فقط.",
+      "question_en": "Does it include Bluetooth?",
+      "answer_en": "No, it is Wi-Fi only."
+    }
+  ],
+  "seo_title_ar": "Mercusys MA30N قطعة واي فاي USB نانو AC1300",
+  "seo_title_en": "Mercusys MA30N AC1300 Nano Dual Band USB Wi-Fi Adapter",
+  "seo_description_ar": "قطعة واي فاي USB نانو من Mercusys MA30N بسرعة AC1300 على ترددين، حتى 867 ميجابت على 5 GHz، تعريف مدمج في ويندوز وتشفير WPA3. مثالية للابتوب.",
+  "seo_description_en": "Mercusys MA30N nano USB Wi-Fi adapter: AC1300 dual band, up to 867 Mbps on 5 GHz, MU-MIMO, WPA3 and plug-and-play on Windows 11/10. Ideal for laptops.",
+  "mpn": "MA30N",
+  "source_url": "https://www.mercusys.com/en/product/details/ma30n",
+  "sources": [
+    "https://www.mercusys.com/en/product/details/ma30n"
+  ],
+  "notes": "Input had no MPN; identified as MA30N because the official Mercusys title matches exactly (page shows MA30N v1). max_speed_mbps = 5 GHz rate (867). USB 2.0, internal antenna. Windows only."
+}

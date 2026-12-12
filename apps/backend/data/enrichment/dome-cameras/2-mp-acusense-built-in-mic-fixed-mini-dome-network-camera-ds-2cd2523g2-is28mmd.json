@@ -1,0 +1,80 @@
+{
+  "handle": "2-mp-acusense-built-in-mic-fixed-mini-dome-network-camera-ds-2cd2523g2-is28mmd",
+  "title_ar": "كاميرا مراقبة ميني دوم 2 ميجا AcuSense بميكروفون ومنافذ إنذار عدسة 2.8 مم Hikvision DS-2CD2523G2-IS",
+  "title_en": "Hikvision DS-2CD2523G2-IS 2 MP AcuSense Mini Dome with Mic, Audio and Alarm I/O (2.8 mm)",
+  "subtitle_ar": "ميني دوم مسطحة بارتفاع 57 مم فقط، بميكروفون مدمج وأشعة IR حتى 30 متراً وتصنيف IP67",
+  "subtitle_en": "Low-profile mini dome only 57 mm tall, with built-in mic, 30 m IR and IP67",
+  "description_ar": "Hikvision DS-2CD2523G2-IS كاميرا ميني دوم شبكية (IP) بدقة 2 ميجابكسل (1920 × 1080) بتصميم منخفض: قطرها 110 مم وارتفاعها 57.4 مم فقط، فتبدو هادئة على أسقف الجبس والممرات ومداخل الشقق والمحلات الصغيرة. العدسة 2.8 مم بزاوية أفقية 108 درجات.\n\nفيها ميكروفون مدمج يسجل الصوت مع الصورة، ونسخة -IS تضيف منفذ دخل وخرج للصوت لتوصيل سماعة خارجية، ومنفذ دخل وخرج للإنذار لربطها بحساس باب أو صفارة.\n\nتقنية AcuSense تميّز الإنسان والمركبة مع عبور الخط والتسلل، فتقل التنبيهات الكاذبة. الصورة ملونة حتى 0.005 لوكس، وفي الظلام تعمل الأشعة تحت الحمراء حتى 30 متراً، وWDR بقوة 120 dB.\n\nالقاعدة ألمنيوم والغطاء بلاستيك، مصنفة IP67 ضد الماء والغبار وIK08 ضد الصدمات، وتعمل من -30 إلى 60 درجة. تُغذّى بكيبل PoE أو 12 فولت، وتسجل على microSD حتى 512 جيجابايت أو على NVR، وتُشاهد عبر Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2523G2-IS is a 2 MP (1920 × 1080) mini dome network camera with a low profile: 110 mm across and only 57.4 mm tall, so it looks discreet on plaster ceilings, corridors, flat entrances and small shops. The 2.8 mm lens covers 108°.\n\nA built-in microphone records sound with video, and the -IS version adds audio in/out for an external speaker plus alarm in/out for a door sensor or siren.\n\nAcuSense classifies humans and vehicles with line crossing and intrusion to cut false alerts. Colour holds to 0.005 lux, IR covers 30 m in the dark, and WDR is 120 dB.\n\nThe aluminium base and plastic cover are rated IP67 and IK08, working from -30 °C to 60 °C. Power by PoE or 12 VDC, record to microSD up to 512 GB or an NVR, and view on Hik-Connect.",
+  "highlights_ar": [
+    "تصميم ميني دوم منخفض: 110 × 57.4 مم",
+    "ميكروفون مدمج ومنافذ صوت وإنذار",
+    "دقة 2 ميجابكسل بعدسة 2.8 مم وزاوية 108°",
+    "AcuSense مع عبور الخط والتسلل",
+    "أشعة IR حتى 30 متراً، IP67 وIK08",
+    "PoE أو 12 فولت، وmicroSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "Low-profile mini dome: 110 × 57.4 mm",
+    "Built-in mic plus audio and alarm I/O",
+    "2 MP, 2.8 mm lens, 108° view",
+    "AcuSense line crossing and intrusion",
+    "IR up to 30 m, IP67 and IK08",
+    "PoE or 12 VDC, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 2,
+    "form_factor": "dome",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "108°",
+    "wdr_db": 120,
+    "night_technologies": ["ir"],
+    "night_range_m": 30,
+    "ai_features": ["human_vehicle", "perimeter"],
+    "audio": "mic",
+    "active_deterrence": false,
+    "power": ["poe", "12v_dc"],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, IK08",
+    "vandal_proof": false,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "ما الفرق بين الميني دوم والدوم العادية؟",
+      "answer_ar": "الميني دوم أصغر وأقل بروزاً (ارتفاع 57.4 مم)، لكن مقاومتها للصدمات IK08 بدل IK10 في موديلات الدوم المعدنية.",
+      "question_en": "How does a mini dome differ from a standard dome?",
+      "answer_en": "It is smaller and lower (57.4 mm tall), but its impact rating is IK08 rather than the IK10 of metal dome models."
+    },
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "نعم، فيها ميكروفون مدمج. لا توجد سماعة مدمجة، لكن يمكن توصيل سماعة بمنفذ خرج الصوت.",
+      "question_en": "Does it record audio?",
+      "answer_en": "Yes, with a built-in mic. There is no built-in speaker, but one can connect to the audio-out port."
+    },
+    {
+      "question_ar": "كم مدى الرؤية الليلية؟",
+      "answer_ar": "حتى 30 متراً بالأشعة تحت الحمراء.",
+      "question_en": "What is the night range?",
+      "answer_en": "Up to 30 m with IR."
+    },
+    {
+      "question_ar": "هل تصلح للخارج؟",
+      "answer_ar": "نعم، مصنفة IP67 وتعمل من -30 إلى 60 درجة، ويفضل تركيبها تحت مظلة أو سقف بعيداً عن متناول اليد.",
+      "question_en": "Is it suitable outdoors?",
+      "answer_en": "Yes, IP67 and -30 °C to 60 °C. Mounting under an eave and out of reach is advisable."
+    }
+  ],
+  "seo_title_ar": "كاميرا ميني دوم 2 ميجا بميكروفون DS-2CD2523G2-IS",
+  "seo_title_en": "Hikvision DS-2CD2523G2-IS 2MP Mini Dome with Mic",
+  "seo_description_ar": "كاميرا ميني دوم 2 ميجا من Hikvision بميكروفون مدمج ومنافذ صوت وإنذار، AcuSense، أشعة IR حتى 30 م، IP67، تصميم منخفض، تعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD2523G2-IS low-profile 2MP mini dome: built-in mic, audio/alarm I/O, AcuSense detection, 30 m IR, IP67, PoE and microSD.",
+  "mpn": "DS-2CD2523G2-IS",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/sm000058925/DS-2CD2523G2-IS-D_Datasheet_20240724.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000058925/DS-2CD2523G2-IS-D_Datasheet_20240724.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2523G2-I(S) (D) datasheet dated 2024-07-24; store variant DS-2CD2523G2-IS(2.8mm)(D) is listed. Built-in mic: Yes. FOV for 2.8 mm. IK08 only, so vandal_proof is false. No face capture listed. Sheet states no specific anti-corrosion protection."
+}

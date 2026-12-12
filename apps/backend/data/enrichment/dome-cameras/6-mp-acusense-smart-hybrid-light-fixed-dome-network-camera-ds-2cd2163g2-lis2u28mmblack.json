@@ -1,0 +1,89 @@
+{
+  "handle": "6-mp-acusense-smart-hybrid-light-fixed-dome-network-camera-ds-2cd2163g2-lis2u28mmblack",
+  "title_ar": "كاميرا دوم 6 ميجا إضاءة هجينة بمايك مزدوج 2.8 مم أسود Hikvision DS-2CD2163G2-LIS2U",
+  "title_en": "Hikvision DS-2CD2163G2-LIS2U 6 MP AcuSense Smart Hybrid Light Dome, Black (2.8 mm)",
+  "subtitle_ar": "صورة ملونة عند رصد حركة بالإضاءة الهجينة حتى 30 متراً، مع مايك مزدوج",
+  "subtitle_en": "Switches to colour on detection with hybrid light up to 30 m, plus a dual mic",
+  "description_ar": "Hikvision DS-2CD2163G2-LIS2U باللون الأسود كاميرا دوم ثابتة بدقة 6 ميجابكسل (3200 × 1800) بعدسة 2.8 مم وزاوية أفقية 105 درجة. ميزتها الإضاءة الهجينة الذكية: في الليل تعمل بالأشعة تحت الحمراء بهدوء، وعند رصد شخص أو مركبة تشغّل الضوء الأبيض لتسجيل صورة ملونة توضح الملابس ولون السيارة. مدى الإضاءة حتى 30 متراً.\n\nتمييز الإنسان والمركبة يقلل التنبيهات الكاذبة، مع عبور الخط والتسلل. نسخة 2U فيها مايك مزدوج مدمج لالتقاط صوت أوضح، ونسخة S تضيف منفذ إنذار.\n\nالهيكل مصنف IP67 ومقاوم للتخريب IK10، مناسب لمداخل البيوت والفلل والمحلات وكراجات البنايات في الكويت. WDR بقوة 120 dB يساعد عند الأبواب المقابلة للشمس.\n\nتعمل بكيبل PoE ‏802.3af أو 12 فولت، وتسجل على microSD حتى 512 جيجابايت أو على NVR من Hikvision، والمشاهدة عبر Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2163G2-LIS2U in black is a 6 MP (3200 × 1800) fixed dome with a 2.8 mm lens and 105° view. Its Smart Hybrid Light runs quietly on IR at night, then switches on white light when a person or vehicle is detected, recording colour that shows clothing and car colour. Light range is up to 30 m.\n\nHuman and vehicle filtering cuts false alerts, with line crossing and intrusion. The -2U version has a built-in dual mic for clearer audio, and -S adds alarm I/O.\n\nThe housing is IP67 and IK10, suited to home, villa and shop entrances and building garages. 120 dB WDR helps with doors facing the sun.\n\nPower it by 802.3af PoE or 12 VDC, record to microSD up to 512 GB or a Hikvision NVR, and view on Hik-Connect.",
+  "highlights_ar": [
+    "6 ميجابكسل بعدسة 2.8 مم وزاوية 105°",
+    "إضاءة هجينة ذكية IR وضوء أبيض حتى 30 متراً",
+    "مايك مزدوج مدمج",
+    "تمييز الإنسان والمركبة مع عبور الخط والتسلل",
+    "IP67 وIK10، لون أسود",
+    "PoE أو 12 فولت وmicroSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "6 MP, 2.8 mm, 105° view",
+    "Smart Hybrid Light: IR and white light up to 30 m",
+    "Built-in dual mic",
+    "Human/vehicle filtering, line crossing, intrusion",
+    "IP67 / IK10, black",
+    "PoE or 12 VDC, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 6,
+    "form_factor": "dome",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "105°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "smart_hybrid",
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter"
+    ],
+    "audio": "mic",
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, IK10",
+    "vandal_proof": true,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل الصورة ملونة في الليل؟",
+      "answer_ar": "في الوضع الذكي تعمل بالأشعة تحت الحمراء، وعند رصد إنسان أو مركبة تشغّل الضوء الأبيض فتصبح الصورة ملونة. المدى حتى 30 متراً.",
+      "question_en": "Is the night picture in colour?",
+      "answer_en": "In smart mode it uses IR, then turns on white light for colour when a person or vehicle is detected. Range is up to 30 m."
+    },
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "نعم، فيها مايك مزدوج مدمج.",
+      "question_en": "Does it record audio?",
+      "answer_en": "Yes, it has a built-in dual mic."
+    },
+    {
+      "question_ar": "هل تتحمل العبث؟",
+      "answer_ar": "نعم، مصنفة IK10 لمقاومة التخريب وIP67 ضد الماء والغبار.",
+      "question_en": "Is it tamper resistant?",
+      "answer_en": "Yes, IK10 vandal resistant and IP67."
+    },
+    {
+      "question_ar": "هل تحتاج محول كهرباء؟",
+      "answer_ar": "لا مع PoE ‏802.3af، وتقبل أيضاً 12 فولت.",
+      "question_en": "Do I need a power adapter?",
+      "answer_en": "Not with 802.3af PoE; 12 VDC also works."
+    }
+  ],
+  "seo_title_ar": "كاميرا دوم 6 ميجا هجينة هيكفيجن DS-2CD2163G2-LIS2U",
+  "seo_title_en": "Hikvision DS-2CD2163G2-LIS2U 6MP Hybrid Light Dome",
+  "seo_description_ar": "كاميرا دوم 6 ميجا سوداء من Hikvision بإضاءة هجينة ذكية حتى 30 م ومايك مزدوج، تمييز الإنسان والمركبة، عدسة 2.8 مم، IP67 وIK10، PoE.",
+  "seo_description_en": "Hikvision DS-2CD2163G2-LIS2U 6MP dome: Smart Hybrid Light up to 30 m, dual mic, human/vehicle alerts, 2.8 mm, IP67, IK10, black, PoE power.",
+  "mpn": "DS-2CD2163G2-LIS2U",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000064811/DS-2CD2163G2-LIS2U_Datasheet_20250716.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000064811/DS-2CD2163G2-LIS2U_Datasheet_20250716.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2163G2-LI(S)(2U) family datasheet dated 2025-07-16; -LIS2U values (dual mic, alarm I/O) and 2.8 mm FOV used. Sheet lists DS-2CD2163G2-LIS2U(2.8mm)(BLACK). Face capture not listed. ColorVu not claimed: the sheet describes Smart Hybrid Light, not ColorVu."
+}

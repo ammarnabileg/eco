@@ -1,0 +1,90 @@
+{
+  "handle": "4-mp-smart-hybrid-light-with-colorvu-fixed-dome-network-camera-ds-2cd2147g2h-lisu28mmefo-stdblack",
+  "title_ar": "كاميرا دوم 4 ميجا ColorVu وإضاءة هجينة بمايك 2.8 مم Hikvision DS-2CD2147G2H-LISU أسود",
+  "title_en": "Hikvision DS-2CD2147G2H-LISU 4 MP Smart Hybrid Light ColorVu Dome (2.8 mm, Black)",
+  "subtitle_ar": "ColorVu بعدسة F1.0 مع إضاءة هجينة IR وبيضاء، ومايك مدمج وWDR 130 dB",
+  "subtitle_en": "ColorVu F1.0 imaging with hybrid IR/white light, built-in mic and 130 dB WDR",
+  "description_ar": "كاميرا Hikvision DS-2CD2147G2H-LISU هي كاميرا دوم شبكية بدقة 4 ميجابكسل (2688 × 1520) من سلسلة Pro، باللون الأسود وعدسة ثابتة 2.8 مم بزاوية أفقية 104 درجات. تجمع بين تقنيتين: ColorVu بمستشعر 1/1.8 بوصة وعدسة F1.0 لصورة ملونة حتى 0.0005 لوكس، وإضاءة هجينة ذكية فيها أشعة تحت الحمراء وضوء أبيض بمدى يصل إلى 30 متراً.\n\nالفائدة العملية أنك تختار السلوك المناسب للمكان: صورة ملونة دائماً بالضوء الأبيض، أو مراقبة هادئة بالأشعة تحت الحمراء مع تشغيل الضوء الأبيض عند اكتشاف شخص أو سيارة. هذا مناسب لمداخل الفلل والحوش والممرات الجانبية التي لا تريد إضاءتها طوال الليل.\n\nتقنية AcuSense تميز الإنسان والمركبة، مع عبور الخط والتسلل والتقاط الوجوه. فيها ميكروفون مدمج (U) ومنافذ صوت وإنذار (S)، وWDR بقوة 130 dB. الهيكل IP67 وIK10، ويعمل من -30 إلى 60 درجة مئوية.\n\nتعمل بكيبل PoE (حتى 8.5 واط) أو محول 12 فولت، وتسجل على NVR أو microSD حتى 512 جيجابايت، مع Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2147G2H-LISU is a 4 MP (2688 × 1520) Pro Series dome in black, with a fixed 2.8 mm lens and a 104° horizontal view. It combines ColorVu, a 1/1.8\" sensor with an F1.0 lens for colour down to 0.0005 lux, and Smart Hybrid Light with IR and white light up to 30 m.\n\nIn practice you choose how it behaves: constant colour with white light, or quiet IR monitoring that switches on white light when a person or vehicle is detected. That suits villa entrances, yards and side paths you do not want lit all night.\n\nAcuSense classifies humans and vehicles with line crossing, intrusion and face capture. It has a built-in microphone (U) and audio and alarm terminals (S), with 130 dB WDR. The housing is IP67 and IK10, from -30 °C to 60 °C.\n\nPower it by PoE (up to 8.5 W) or 12 VDC, record to an NVR or microSD up to 512 GB, with Hik-Connect.",
+  "highlights_ar": [
+    "ColorVu بمستشعر 1/1.8 بوصة وعدسة F1.0",
+    "إضاءة هجينة ذكية IR وبيضاء حتى 30 متراً",
+    "AcuSense مع حماية المحيط والتقاط الوجوه",
+    "مايك مدمج ومنافذ صوت وإنذار",
+    "WDR بقوة 130 dB وزاوية 104°",
+    "IP67 وIK10، PoE أو 12 فولت"
+  ],
+  "highlights_en": [
+    "ColorVu: 1/1.8\" sensor, F1.0 lens",
+    "Smart Hybrid Light (IR + white) up to 30 m",
+    "AcuSense perimeter protection and face capture",
+    "Built-in mic, audio and alarm I/O",
+    "130 dB WDR, 104° view",
+    "IP67 and IK10, PoE or 12 VDC"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "form_factor": "dome",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "104°",
+    "wdr_db": 130,
+    "night_technologies": [
+      "colorvu",
+      "smart_hybrid",
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "mic",
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, IK10",
+    "vandal_proof": true,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "ما الفرق بينها وبين كاميرات ColorVu العادية؟",
+      "answer_ar": "ColorVu العادية تعتمد على الضوء الأبيض فقط، أما هذه ففيها أيضاً أشعة تحت الحمراء، فتستطيع المراقبة بدون ضوء ظاهر وتشغيل الأبيض عند الحاجة.",
+      "question_en": "How is it different from regular ColorVu?",
+      "answer_en": "Regular ColorVu uses white light only; this one also has IR, so it can watch without visible light and switch to white light when needed."
+    },
+    {
+      "question_ar": "ما مدى الإضاءة الليلية؟",
+      "answer_ar": "حتى 30 متراً للأشعة تحت الحمراء والضوء الأبيض.",
+      "question_en": "What is the night range?",
+      "answer_en": "Up to 30 m for both IR and white light."
+    },
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "نعم، فيها ميكروفون مدمج.",
+      "question_en": "Does it record audio?",
+      "answer_en": "Yes, it has a built-in microphone."
+    },
+    {
+      "question_ar": "هل تصلح للخارج؟",
+      "answer_ar": "نعم، مصنفة IP67 وIK10 وتعمل حتى 60 درجة مئوية.",
+      "question_en": "Is it suitable outdoors?",
+      "answer_en": "Yes, IP67 and IK10 rated, working up to 60 °C."
+    }
+  ],
+  "seo_title_ar": "كاميرا دوم ColorVu هجينة هيكفيجن DS-2CD2147G2H-LISU",
+  "seo_title_en": "Hikvision DS-2CD2147G2H-LISU 4MP Hybrid ColorVu Dome",
+  "seo_description_ar": "كاميرا دوم 4 ميجا من Hikvision بتقنية ColorVu وإضاءة هجينة ذكية حتى 30 م، عدسة F1.0، مايك مدمج، التقاط الوجوه، WDR 130 dB، IP67 وIK10.",
+  "seo_description_en": "Hikvision DS-2CD2147G2H-LISU 4MP dome: ColorVu F1.0, Smart Hybrid Light up to 30 m, built-in mic, face capture, 130 dB WDR, IP67, IK10, PoE.",
+  "mpn": "DS-2CD2147G2H-LISU",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000051126/DS-2CD2147G2H-LISU_Datasheet_20240116.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000051126/DS-2CD2147G2H-LISU_Datasheet_20240116.pdf"
+  ],
+  "notes": "Family datasheet DS-2CD2147G2H-LI(SU) dated 2024-01-16; lists DS-2CD2147G2H-LISU (2.8/4 mm). LISU and 2.8 mm values used. Store SKU (2.8mm)/eF/O-STD/BLACK is a regional/colour variant. A newer LI-only sheet (2026-06-03) exists but does not list LISU. One retailer calls the LISU end-of-life; not confirmed on Hikvision's own site."
+}

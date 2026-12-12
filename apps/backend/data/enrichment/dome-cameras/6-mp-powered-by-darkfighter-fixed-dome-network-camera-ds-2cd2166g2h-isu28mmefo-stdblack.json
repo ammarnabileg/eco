@@ -1,0 +1,90 @@
+{
+  "handle": "6-mp-powered-by-darkfighter-fixed-dome-network-camera-ds-2cd2166g2h-isu28mmefo-stdblack",
+  "title_ar": "كاميرا دوم 6 ميجا DarkFighter عدسة F1.0 بمايك 2.8 مم Hikvision DS-2CD2166G2H-ISU",
+  "title_en": "Hikvision DS-2CD2166G2H-ISU 6 MP DarkFighter Fixed Dome with Mic (2.8 mm)",
+  "subtitle_ar": "عدسة F1.0 لألوان حتى 0.001 لوكس وزاوية واسعة 114.8° مع مايك مدمج",
+  "subtitle_en": "F1.0 lens for colour down to 0.001 lux, a wide 114.8° view and a built-in mic",
+  "description_ar": "Hikvision DS-2CD2166G2H-ISU كاميرا دوم ثابتة بدقة 6 ميجابكسل (3200 × 1800) من الجيل G2H، وأهم ما يميزها عدسة بفتحة F1.0 مع Powered by DarkFighter، فتبقى الصورة ملونة في الإضاءة الضعيفة جداً حتى 0.001 لوكس. هذا مفيد للحوش والمداخل وأماكن الشوارع التي فيها إضاءة خافتة فقط.\n\nالعدسة 2.8 مم تعطي زاوية أفقية واسعة 114.8 درجة، والأشعة تحت الحمراء تعمل حتى 30 متراً في الظلام التام، وWDR بقوة 120 dB.\n\nتدعم تمييز الإنسان والمركبة مع عبور الخط والتسلل ودخول المنطقة والخروج منها والتقاط الوجوه. نسخة SU فيها مايك مدمج ومنافذ صوت وإنذار. الهيكل IP67 ومقاوم للتخريب IK10.\n\nتعمل بكيبل PoE ‏802.3af أو 12 فولت، وتسجل على microSD حتى 512 جيجابايت أو NVR من Hikvision، والمشاهدة عبر Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2166G2H-ISU is a G2H-generation 6 MP (3200 × 1800) fixed dome whose key feature is an F1.0 lens with Powered by DarkFighter, keeping colour in very dim light down to 0.001 lux. That helps in yards, entrances and street-facing spots with only faint lighting.\n\nThe 2.8 mm lens gives a wide 114.8° view, IR works up to 30 m in total darkness, and WDR is 120 dB.\n\nIt supports human/vehicle filtering, line crossing, intrusion, region entrance/exit and face capture. The -SU version adds a built-in mic and audio/alarm I/O. The housing is IP67 and IK10.\n\nPower it by 802.3af PoE or 12 VDC, record to microSD up to 512 GB or a Hikvision NVR, and view on Hik-Connect.",
+  "highlights_ar": [
+    "6 ميجابكسل بعدسة F1.0 وDarkFighter حتى 0.001 لوكس",
+    "زاوية واسعة 114.8° بعدسة 2.8 مم",
+    "أشعة IR حتى 30 متراً",
+    "تمييز الإنسان والمركبة والتقاط الوجوه",
+    "مايك مدمج ومنافذ صوت وإنذار",
+    "IP67 وIK10، PoE أو 12 فولت"
+  ],
+  "highlights_en": [
+    "6 MP, F1.0 lens, DarkFighter to 0.001 lux",
+    "Wide 114.8° view (2.8 mm)",
+    "IR up to 30 m",
+    "Human/vehicle filtering and face capture",
+    "Built-in mic, audio and alarm I/O",
+    "IP67 / IK10, PoE or 12 VDC"
+  ],
+  "specs": {
+    "resolution_mp": 6,
+    "form_factor": "dome",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "114.8°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "darkfighter",
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "mic",
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, IK10",
+    "vandal_proof": true,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "ما فائدة عدسة F1.0؟",
+      "answer_ar": "تدخل ضوءاً أكثر فتبقى الصورة ملونة في الإضاءة الضعيفة جداً، حتى 0.001 لوكس لهذه الكاميرا.",
+      "question_en": "Why does F1.0 matter?",
+      "answer_en": "It lets in more light, keeping colour in very dim scenes, down to 0.001 lux on this camera."
+    },
+    {
+      "question_ar": "ما مدى الرؤية الليلية في الظلام التام؟",
+      "answer_ar": "حتى 30 متراً بالأشعة تحت الحمراء.",
+      "question_en": "What is the range in total darkness?",
+      "answer_en": "Up to 30 m with IR."
+    },
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "نعم، نسخة ISU فيها مايك مدمج.",
+      "question_en": "Does it record audio?",
+      "answer_en": "Yes, the -ISU has a built-in mic."
+    },
+    {
+      "question_ar": "هل تحتاج سويتش PoE خاص؟",
+      "answer_ar": "تعمل مع PoE ‏802.3af العادي، واستهلاكها حتى 9.5 واط.",
+      "question_en": "Does it need a special PoE switch?",
+      "answer_en": "Standard 802.3af PoE is enough; it draws up to 9.5 W."
+    }
+  ],
+  "seo_title_ar": "كاميرا دوم 6 ميجا DarkFighter هيكفيجن DS-2CD2166G2H-ISU",
+  "seo_title_en": "Hikvision DS-2CD2166G2H-ISU 6MP DarkFighter Dome",
+  "seo_description_ar": "كاميرا دوم 6 ميجا من Hikvision بعدسة F1.0 وDarkFighter حتى 0.001 لوكس، زاوية 114.8°، أشعة IR حتى 30 م، مايك مدمج، IP67 وIK10، PoE.",
+  "seo_description_en": "Hikvision DS-2CD2166G2H-ISU 6MP dome: F1.0 DarkFighter to 0.001 lux, 114.8° view, IR up to 30 m, built-in mic, face capture, IP67, IK10, PoE.",
+  "mpn": "DS-2CD2166G2H-ISU",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000050847/DS-2CD2166G2H-ISU_Datasheet_20240513.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000050847/DS-2CD2166G2H-ISU_Datasheet_20240513.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2166G2H-I(SU) datasheet dated 2024-05-13; -ISU values (mic, audio/alarm I/O) and 2.8 mm FOV used. Sheet lists DS-2CD2166G2H-ISU(2.8mm); store suffix (eF)/O-STD/BLACK is a firmware/colour variant not separately listed."
+}

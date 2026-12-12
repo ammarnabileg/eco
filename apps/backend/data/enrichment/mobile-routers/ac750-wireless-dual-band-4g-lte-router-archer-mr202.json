@@ -1,0 +1,84 @@
+{
+  "handle": "ac750-wireless-dual-band-4g-lte-router-archer-mr202",
+  "title_ar": "راوتر شريحة 4G LTE ثنائي التردد AC750 من TP-Link Archer MR202",
+  "title_en": "TP-Link Archer MR202 AC750 Wireless Dual Band 4G LTE Router",
+  "subtitle_ar": "راوتر شريحة 4G بترددين 2.4 و5 GHz، 4 منافذ شبكة ودعم OneMesh لحتى 64 جهازاً",
+  "subtitle_en": "Dual-band 4G SIM router with 4 Ethernet ports and OneMesh support for up to 64 devices",
+  "description_ar": "TP-Link Archer MR202 راوتر بشريحة 4G LTE للبيوت والمكاتب الصغيرة التي تعتمد على إنترنت الشريحة. تضع شريحة Nano SIM وتشغله فيشارك اتصال 4G بسرعة تنزيل حتى 150 ميجابت/ث بدون إعدادات، مع رجوع إلى 3G عند الحاجة.\n\nالفرق عن راوترات الشريحة الأبسط أنه ثنائي التردد بفئة AC750: حتى 300 ميجابت/ث على 2.4 GHz و433 ميجابت/ث على 5 GHz، فتضع الهواتف والتلفزيون القريب على 5 GHz الأسرع، والأجهزة البعيدة أو الذكية على 2.4 GHz. تذكر TP-Link أنه يخدم حتى 64 جهازاً لاسلكياً في نفس الوقت.\n\nفي الخلف 3 منافذ LAN ومنفذ LAN/WAN بسرعة 10/100، فيمكن توصيل كمبيوتر مكتبي أو رسيفر بكيبل، أو توصيل خط إنترنت سلكي مع ميزة WAN Failover للتحويل الاحتياطي. الهوائيان الخارجيان قابلان للفك (منافذ SMA-F)، فيمكن تركيب هوائيات 4G أقوى عند ضعف الإشارة.\n\nيدعم OneMesh لتوسيع التغطية مع مقويات TP-Link المتوافقة، وخادم VPN بنوعي PPTP وOpenVPN، ورقابة أبوية وQoS وشبكة ضيوف على الترددين.",
+  "description_en": "TP-Link Archer MR202 is a 4G LTE SIM router for homes and small offices that rely on mobile internet. Insert a Nano SIM and switch it on to share 4G at up to 150 Mbps download with no setup, falling back to 3G when needed.\n\nUnlike simpler SIM routers it is dual-band AC750: up to 300 Mbps on 2.4 GHz and 433 Mbps on 5 GHz, so nearby phones and TVs use faster 5 GHz while distant or smart devices stay on 2.4 GHz. TP-Link rates it for up to 64 wireless devices at once.\n\nOn the back are three LAN ports and one LAN/WAN port at 10/100, for a desktop PC or receiver, or a wired internet line with WAN failover. The two external antennas detach from SMA-F connectors, so stronger 4G antennas can be fitted where signal is weak.\n\nIt supports OneMesh with compatible TP-Link extenders, PPTP and OpenVPN VPN server, parental controls, QoS and guest Wi-Fi on both bands.",
+  "highlights_ar": [
+    "4G LTE بتنزيل حتى 150 ميجابت/ث وتشغيل فوري",
+    "واي فاي ثنائي التردد AC750: حتى 300 + 433 ميجابت/ث",
+    "حتى 64 جهازاً لاسلكياً حسب TP-Link",
+    "3 منافذ LAN ومنفذ LAN/WAN مع WAN Failover",
+    "هوائيان خارجيان قابلان للفك ودعم OneMesh وVPN"
+  ],
+  "highlights_en": [
+    "4G LTE up to 150 Mbps download, plug and play",
+    "Dual-band AC750 Wi-Fi: up to 300 + 433 Mbps",
+    "Up to 64 wireless devices, per TP-Link",
+    "3 LAN ports plus LAN/WAN with WAN failover",
+    "Detachable external antennas, OneMesh and VPN"
+  ],
+  "specs": {
+    "wifi_standard": "wifi5",
+    "speed_class": "AC750",
+    "bands": "dual",
+    "max_speed_mbps": 733,
+    "internet_connection": [
+      "4g",
+      "fiber"
+    ],
+    "wan_speed": "100m",
+    "lan_ports": 3,
+    "mesh": [
+      "onemesh"
+    ],
+    "max_devices": 64,
+    "mounting": "desktop",
+    "gaming": false,
+    "poe_powered": false,
+    "vpn": true,
+    "usb_ports": {
+      "ar": "لا يوجد",
+      "en": "None"
+    }
+  },
+  "faq": [
+    {
+      "question_ar": "كم جهازاً يمكن توصيله؟",
+      "answer_ar": "حتى 64 جهازاً لاسلكياً حسب TP-Link، إضافة إلى أجهزة سلكية على منافذ LAN.",
+      "question_en": "How many devices can connect?",
+      "answer_en": "Up to 64 wireless devices per TP-Link, plus wired devices on the LAN ports."
+    },
+    {
+      "question_ar": "هل يمكن تركيب هوائي أقوى؟",
+      "answer_ar": "نعم، الهوائيان قابلان للفك على منافذ SMA-F، فيمكن استبدالهما بهوائيات 4G خارجية.",
+      "question_en": "Can I fit a stronger antenna?",
+      "answer_en": "Yes. The two antennas detach from SMA-F connectors and can be replaced with external 4G antennas."
+    },
+    {
+      "question_ar": "هل يعمل مع خط سلكي؟",
+      "answer_ar": "نعم، عبر منفذ LAN/WAN، ويدعم WAN Failover بين الخط والشريحة.",
+      "question_en": "Does it work with a wired line?",
+      "answer_en": "Yes, through the LAN/WAN port, with WAN failover between the line and the SIM."
+    },
+    {
+      "question_ar": "هل يدعم 5G؟",
+      "answer_ar": "لا، يدعم شبكات 4G LTE و3G فقط.",
+      "question_en": "Does it support 5G?",
+      "answer_en": "No. It supports 4G LTE and 3G networks only."
+    }
+  ],
+  "seo_title_ar": "TP-Link Archer MR202 راوتر شريحة 4G ثنائي التردد",
+  "seo_title_en": "TP-Link Archer MR202 AC750 Dual Band 4G LTE Router",
+  "seo_description_ar": "راوتر شريحة TP-Link Archer MR202: إنترنت 4G حتى 150 ميجابت، واي فاي AC750 ثنائي التردد لحتى 64 جهازاً، 4 منافذ شبكة، هوائيات قابلة للفك ودعم OneMesh.",
+  "seo_description_en": "TP-Link Archer MR202 4G LTE SIM router: up to 150 Mbps, dual-band AC750 Wi-Fi for 64 devices, 4 Ethernet ports, detachable antennas, OneMesh and VPN.",
+  "mpn": "Archer MR202",
+  "source_url": "https://www.tp-link.com/ae/home-networking/5g-4g-router/archer-mr202/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/5g-4g-router/archer-mr202/",
+    "https://www.tp-link.com/ae/home-networking/5g-4g-router/archer-mr202/#specifications"
+  ],
+  "notes": "max_speed_mbps = 300+433. lan_ports=3 (plus one LAN/WAN). All ports 10/100. VPN server: PPTP and OpenVPN per spec table. Device count 64 from overview."
+}

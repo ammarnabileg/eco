@@ -1,0 +1,88 @@
+{
+  "handle": "6-mp-acusense-vandal-fixed-dome-network-camera-ds-2cd2163g2-is28mmblack",
+  "title_ar": "كاميرا دوم 6 ميجا AcuSense مقاومة للتخريب 2.8 مم أسود Hikvision DS-2CD2163G2-IS",
+  "title_en": "Hikvision DS-2CD2163G2-IS 6 MP AcuSense Vandal Fixed Dome, Black (2.8 mm)",
+  "subtitle_ar": "دوم أسود 6 ميجا مقاوم للعبث IK10 مع منفذ صوت وإنذار",
+  "subtitle_en": "Black 6 MP IK10 dome with audio and alarm interfaces",
+  "description_ar": "Hikvision DS-2CD2163G2-IS باللون الأسود كاميرا دوم ثابتة بدقة 6 ميجابكسل (3200 × 1800) مصممة للأماكن المعرضة للعبث: مداخل البنايات، المواقف، الممرات العامة والمحلات. هيكلها مقاوم للتخريب IK10 ومصنف IP67 ضد الماء والغبار.\n\nالعدسة 2.8 مم تعطي زاوية أفقية 105 درجة. في الليل تعمل الأشعة تحت الحمراء حتى 30 متراً، والصورة ملونة في الإضاءة الضعيفة حتى 0.005 لوكس. WDR بقوة 120 dB.\n\nAcuSense يفلتر التنبيهات حسب الإنسان والمركبة مع عبور الخط والتسلل، فلا تصلك تنبيهات من حركة الأشجار أو الحيوانات. نسخة IS فيها مدخل ومخرج صوت ومنفذ إنذار لربط مايك أو سماعة أو حساس، لكن بدون مايك مدمج (النسخة IU هي التي فيها مايك).\n\nتعمل بكيبل PoE ‏802.3af أو 12 فولت، مع منفذ microSD حتى 512 جيجابايت، وتتوافق مع NVR من Hikvision وتطبيق Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2163G2-IS in black is a 6 MP (3200 × 1800) fixed dome built for places exposed to tampering: building entrances, car parks, public corridors and shops. The housing is IK10 vandal resistant and IP67 rated.\n\nThe 2.8 mm lens gives a 105° view. IR covers up to 30 m at night and colour holds down to 0.005 lux. WDR is 120 dB.\n\nAcuSense filters alerts for people and vehicles with line crossing and intrusion, so trees and animals do not flood your phone. The -IS version has audio in/out and alarm I/O for an external mic, speaker or sensor, but no built-in mic (the -IU version has one).\n\nPower it by 802.3af PoE or 12 VDC, record to microSD up to 512 GB, and use it with Hikvision NVRs and Hik-Connect.",
+  "highlights_ar": [
+    "6 ميجابكسل بعدسة 2.8 مم وزاوية 105°",
+    "مقاومة للتخريب IK10 وIP67",
+    "أشعة IR حتى 30 متراً",
+    "AcuSense للإنسان والمركبة",
+    "منافذ صوت وإنذار",
+    "لون أسود، PoE أو 12 فولت"
+  ],
+  "highlights_en": [
+    "6 MP, 2.8 mm, 105° view",
+    "IK10 vandal resistant, IP67",
+    "IR up to 30 m",
+    "AcuSense human/vehicle filtering",
+    "Audio and alarm interfaces",
+    "Black, PoE or 12 VDC"
+  ],
+  "specs": {
+    "resolution_mp": 6,
+    "form_factor": "dome",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "105°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter"
+    ],
+    "audio": "none",
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, IK10",
+    "vandal_proof": true,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل فيها مايك؟",
+      "answer_ar": "لا، نسخة IS فيها منفذ صوت لتوصيل مايك خارجي. إذا تريد مايكاً مدمجاً اختر DS-2CD2163G2-IU.",
+      "question_en": "Does it have a mic?",
+      "answer_en": "No. The -IS has an audio input for an external mic; choose the DS-2CD2163G2-IU for a built-in one."
+    },
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "حتى 30 متراً بالأشعة تحت الحمراء.",
+      "question_en": "What is the night range?",
+      "answer_en": "Up to 30 m with IR."
+    },
+    {
+      "question_ar": "هل تتحمل الضرب والعبث؟",
+      "answer_ar": "نعم، مصنفة IK10.",
+      "question_en": "Is it vandal resistant?",
+      "answer_en": "Yes, it is IK10 rated."
+    },
+    {
+      "question_ar": "هل تعمل بدون NVR؟",
+      "answer_ar": "نعم، على بطاقة microSD حتى 512 جيجابايت مع Hik-Connect.",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Yes, with microSD up to 512 GB and Hik-Connect."
+    }
+  ],
+  "seo_title_ar": "كاميرا دوم 6 ميجا IK10 هيكفيجن DS-2CD2163G2-IS",
+  "seo_title_en": "Hikvision DS-2CD2163G2-IS 6MP AcuSense Vandal Dome",
+  "seo_description_ar": "كاميرا دوم 6 ميجا سوداء من Hikvision مقاومة للتخريب IK10 وIP67، عدسة 2.8 مم، أشعة IR حتى 30 م، تمييز الإنسان والمركبة، تعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD2163G2-IS black 6MP vandal dome: IK10, IP67, 2.8 mm lens, IR up to 30 m, AcuSense, audio and alarm I/O, PoE or 12 VDC power.",
+  "mpn": "DS-2CD2163G2-IS",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000058876/DS-2CD2163G2-IS_Datasheet_V5.7.11_20230201.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000058876/DS-2CD2163G2-IS_Datasheet_V5.7.11_20230201.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2163G2-I(S) datasheet V5.7.11 (2023-02-01); -IS values and 2.8 mm FOV used. Sheet lists DS-2CD2163G2-IS (2.8 mm)(Black). Audio 'none' = no built-in mic; -S has audio/alarm I/O. Face capture not listed."
+}

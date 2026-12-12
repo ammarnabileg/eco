@@ -1,0 +1,87 @@
+{
+  "handle": "8-mp-acusense-vandal-wdr-fixed-dome-network-camera-ds-2cd2183g2-is28mmblack",
+  "title_ar": "كاميرا دوم 8 ميجا 4K AcuSense مقاومة للتخريب أسود Hikvision DS-2CD2183G2-IS",
+  "title_en": "Hikvision DS-2CD2183G2-IS 8 MP 4K AcuSense Vandal WDR Fixed Dome (2.8 mm, Black)",
+  "subtitle_ar": "دوم 4K أسود IK10 مع منافذ صوت وإنذار لربط سماعة أو حساس خارجي",
+  "subtitle_en": "Black IK10 4K dome with audio and alarm ports for external speakers or sensors",
+  "description_ar": "Hikvision DS-2CD2183G2-IS بالنسخة السوداء كاميرا دوم ثابتة بدقة 8 ميجابكسل 4K (3840 × 2160) وعدسة 2.8 مم بزاوية أفقية 107 درجات. اللون الأسود ينسجم مع الواجهات والأسقف الداكنة في المحلات والمطاعم والمكاتب الحديثة.\n\nحرف S يعني منافذ صوت (دخل وخرج) ومنفذ إنذار بمدخل ومخرج، فيمكن ربطها بميكروفون أو سماعة خارجية، أو بحساس باب أو جرس إنذار يعمل عند الحدث. لكن ليس فيها ميكروفون مدمج.\n\nتقنية AcuSense تصنف الإنسان والمركبة في كشف الحركة وعبور الخط والتسلل، وWDR بقوة 120 dB يوضح الوجوه عند المداخل المضاءة من الخلف. في الليل تعطي رؤية بالأشعة تحت الحمراء حتى 30 متراً.\n\nهيكلها من سبيكة الألمنيوم بتصنيف IP67 وIK10، ويعمل من -30 إلى 60 درجة مئوية. تُشغل بكيبل PoE (802.3af) أو 12 فولت، مع microSD حتى 512 جيجابايت، وتعمل مع NVR من Hikvision وتطبيق Hik-Connect.",
+  "description_en": "The black Hikvision DS-2CD2183G2-IS is an 8 MP 4K (3840 × 2160) fixed dome with a 2.8 mm lens and 107° horizontal view. The black finish blends with dark fronts and ceilings in shops, restaurants and modern offices.\n\nThe S means audio line in/out and an alarm input and output, so you can add an external mic or speaker, or link a door sensor or siren to events. There is no built-in microphone.\n\nAcuSense classifies humans and vehicles in motion detection, line crossing and intrusion, and 120 dB WDR keeps faces visible at backlit entrances. IR night vision reaches 30 m.\n\nThe aluminium housing is IP67 and IK10, for -30 °C to 60 °C. Power by 802.3af PoE or 12 VDC, with microSD up to 512 GB, Hikvision NVRs and Hik-Connect.",
+  "highlights_ar": [
+    "دقة 8 ميجابكسل 4K بعدسة 2.8 مم",
+    "منافذ صوت وإنذار لربط أجهزة خارجية",
+    "AcuSense لتمييز الإنسان والمركبة",
+    "WDR بقوة 120 dB وأشعة IR حتى 30 متراً",
+    "هيكل ألمنيوم أسود IP67 وIK10",
+    "PoE أو 12 فولت"
+  ],
+  "highlights_en": [
+    "8 MP 4K, 2.8 mm",
+    "Audio and alarm ports for external devices",
+    "AcuSense human/vehicle",
+    "120 dB WDR, IR up to 30 m",
+    "Black aluminium IP67/IK10",
+    "PoE or 12 VDC"
+  ],
+  "specs": {
+    "resolution_mp": 8,
+    "form_factor": "dome",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "107°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter"
+    ],
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67",
+    "vandal_proof": true,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل فيها مايك؟",
+      "answer_ar": "لا يوجد مايك مدمج، لكن فيها منفذ دخل صوت لتوصيل ميكروفون خارجي. إذا تريد مايك مدمج اختر DS-2CD2183G2-IU.",
+      "question_en": "Does it have a microphone?",
+      "answer_en": "No built-in mic, but it has audio-in for an external one. For a built-in mic choose the DS-2CD2183G2-IU."
+    },
+    {
+      "question_ar": "ما فائدة منفذ الإنذار؟",
+      "answer_ar": "يمكن ربط حساس باب أو جرس إنذار، فتشغل الكاميرا الجرس عند رصد متسلل مثلاً.",
+      "question_en": "What is the alarm port for?",
+      "answer_en": "You can connect a door sensor or a siren, for example to sound it when an intrusion is detected."
+    },
+    {
+      "question_ar": "كم مدى الرؤية الليلية؟",
+      "answer_ar": "حتى 30 متراً بالأشعة تحت الحمراء.",
+      "question_en": "What is the night range?",
+      "answer_en": "Up to 30 m with IR."
+    },
+    {
+      "question_ar": "هل تعمل بكيبل واحد؟",
+      "answer_ar": "نعم مع PoE بمعيار 802.3af.",
+      "question_en": "Does it work on one cable?",
+      "answer_en": "Yes, with 802.3af PoE."
+    }
+  ],
+  "seo_title_ar": "كاميرا دوم 4K أسود هيكفيجن DS-2CD2183G2-IS",
+  "seo_title_en": "Hikvision DS-2CD2183G2-IS 8MP 4K Vandal Dome, Black",
+  "seo_description_ar": "كاميرا دوم Hikvision بدقة 4K ولون أسود، منافذ صوت وإنذار، تمييز الإنسان والمركبة، WDR 120 dB، أشعة IR حتى 30 م، IP67 وIK10، تعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD2183G2-IS black 8MP 4K dome: audio and alarm ports, AcuSense human/vehicle, 120 dB WDR, IR up to 30 m, IP67, IK10, PoE.",
+  "mpn": "DS-2CD2183G2-IS",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/sm000058962/DS-2CD2183G2-IS-Black_Datasheet_20260525.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000058962/DS-2CD2183G2-IS-Black_Datasheet_20260525.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2183G2-IS (Black) datasheet dated 2026-05-25 (assets.hikvision.com, WebFetch + pdftotext). Audio key left out: -S has audio line in/out terminals but no built-in mic. Sheet lists 'face detection' only, so face left out."
+}

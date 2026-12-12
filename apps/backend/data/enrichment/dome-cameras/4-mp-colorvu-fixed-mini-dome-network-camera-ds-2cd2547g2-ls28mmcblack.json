@@ -1,0 +1,88 @@
+{
+  "handle": "4-mp-colorvu-fixed-mini-dome-network-camera-ds-2cd2547g2-ls28mmcblack",
+  "title_ar": "كاميرا ميني دوم 4 ميجا ColorVu ملونة ليلاً بمايك 2.8 مم Hikvision DS-2CD2547G2-LS أسود",
+  "title_en": "Hikvision DS-2CD2547G2-LS(C) 4 MP ColorVu Fixed Mini Dome Camera (2.8 mm, Black)",
+  "subtitle_ar": "صورة ملونة 24 ساعة بعدسة F1.0 وإضاءة بيضاء حتى 30 متراً، مع مايك مدمج",
+  "subtitle_en": "24/7 colour through an F1.0 lens and white light up to 30 m, with built-in mic",
+  "description_ar": "كاميرا Hikvision DS-2CD2547G2-LS(C) هي ميني دوم شبكية بدقة 4 ميجابكسل (2688 × 1520) من سلسلة Pro، بتقنية ColorVu التي تعطي صورة ملونة ليلاً ونهاراً. السر في مستشعر كبير 1/1.8 بوصة وعدسة بفتحة F1.0 تجمع ضوءاً أكثر، فتبقى الصورة ملونة حتى 0.0005 لوكس، وعند الظلام الكامل يعمل ضوء أبيض دافئ بمدى يصل إلى 30 متراً.\n\nالعدسة ثابتة 2.8 مم بزاوية أفقية واسعة 112 درجة، وهذه النسخة باللون الأسود. الصورة الملونة في الليل تساعد على تمييز لون الملابس والسيارات، وهي مناسبة للحوش ومداخل البيوت والمحلات التي تبقى مفتوحة حتى وقت متأخر في الكويت.\n\nتقنية AcuSense تميز الإنسان والمركبة، وتدعم عبور الخط والتسلل ودخول المنطقة والخروج منها، مع التقاط الوجوه. فيها ميكروفون مدمج ومنافذ صوت وإنذار، وWDR بقوة 130 dB. الهيكل IP67 وIK08، ويعمل من -30 إلى 60 درجة مئوية.\n\nتعمل بكيبل PoE أو محول 12 فولت، وتسجل على NVR أو بطاقة microSD حتى 512 جيجابايت، مع Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2547G2-LS(C) is a 4 MP (2688 × 1520) Pro Series mini dome with ColorVu, giving colour video day and night. A large 1/1.8\" sensor and an F1.0 lens gather more light, keeping colour down to 0.0005 lux, and in full darkness a warm white light covers up to 30 m.\n\nThe fixed 2.8 mm lens gives a wide 112° horizontal view, and this version is black. Colour at night helps tell clothing and car colours apart, useful for yards, home entrances and shops that stay open late.\n\nAcuSense classifies humans and vehicles with line crossing, intrusion, region entrance and exit, plus face capture. It has a built-in microphone, audio and alarm terminals, and 130 dB WDR. The housing is IP67 and IK08, from -30 °C to 60 °C.\n\nPower it by PoE or 12 VDC, record to an NVR or microSD up to 512 GB, with Hik-Connect.",
+  "highlights_ar": [
+    "ColorVu: صورة ملونة ليلاً حتى 0.0005 لوكس",
+    "مستشعر 1/1.8 بوصة وعدسة F1.0",
+    "إضاءة بيضاء حتى 30 متراً وزاوية 112°",
+    "AcuSense مع حماية المحيط والتقاط الوجوه",
+    "مايك مدمج ومنافذ صوت وإنذار، WDR 130 dB",
+    "IP67 وIK08، PoE أو 12 فولت"
+  ],
+  "highlights_en": [
+    "ColorVu: colour at night down to 0.0005 lux",
+    "1/1.8\" sensor and F1.0 lens",
+    "White light up to 30 m, 112° view",
+    "AcuSense perimeter protection and face capture",
+    "Built-in mic, audio and alarm I/O, 130 dB WDR",
+    "IP67 and IK08, PoE or 12 VDC"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "form_factor": "dome",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "112°",
+    "wdr_db": 130,
+    "night_technologies": [
+      "colorvu"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "mic",
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, IK08",
+    "vandal_proof": false,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل تبقى الصورة ملونة في الظلام التام؟",
+      "answer_ar": "نعم، عند عدم وجود أي إضاءة يعمل الضوء الأبيض المدمج حتى 30 متراً فتبقى الصورة ملونة.",
+      "question_en": "Does it stay in colour in total darkness?",
+      "answer_en": "Yes, its built-in white light covers up to 30 m so the picture stays in colour."
+    },
+    {
+      "question_ar": "هل فيها أشعة تحت الحمراء؟",
+      "answer_ar": "لا، هذه كاميرا ColorVu تعتمد على الضوء الأبيض فقط، فلا تعطي وضع أبيض وأسود خفياً.",
+      "question_en": "Does it have IR?",
+      "answer_en": "No. It is a ColorVu camera with white light only, so there is no hidden IR black-and-white mode."
+    },
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "نعم، فيها ميكروفون مدمج.",
+      "question_en": "Does it record audio?",
+      "answer_en": "Yes, it has a built-in microphone."
+    },
+    {
+      "question_ar": "هل هي مقاومة للتخريب؟",
+      "answer_ar": "تصنيفها IK08 ضد الصدمات، فيُفضّل تركيبها على ارتفاع بعيد عن متناول اليد.",
+      "question_en": "Is it vandal-resistant?",
+      "answer_en": "It is IK08 rated, so mount it high, out of reach."
+    }
+  ],
+  "seo_title_ar": "ميني دوم ColorVu ملونة ليلاً هيكفيجن DS-2CD2547G2-LS",
+  "seo_title_en": "Hikvision DS-2CD2547G2-LS 4MP ColorVu Mini Dome Camera",
+  "seo_description_ar": "كاميرا ميني دوم 4 ميجا ColorVu من Hikvision بصورة ملونة ليلاً، عدسة F1.0، إضاءة بيضاء 30 م، مايك مدمج، التقاط الوجوه، WDR 130 dB، IP67.",
+  "seo_description_en": "Hikvision DS-2CD2547G2-LS(C) 4MP ColorVu mini dome: colour at night, F1.0 lens, 30 m white light, built-in mic, face capture, 130 dB WDR, IP67.",
+  "mpn": "DS-2CD2547G2-LS",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000058379/DS-2CD2547G2-LS-C_Datasheet_V5.5.115_20230418.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000058379/DS-2CD2547G2-LS-C_Datasheet_V5.5.115_20230418.pdf"
+  ],
+  "notes": "Official DS-2CD2547G2-LS (C) datasheet V5.5.115, 2023-04-18; lists 2.8/4 mm and (2.8 mm)(Black). 2.8 mm values used. Supplement light is white light only (no IR). IK08, so vandal_proof=false."
+}

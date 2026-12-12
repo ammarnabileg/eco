@@ -1,0 +1,88 @@
+{
+  "handle": "4-mp-acusense-smart-hybrid-light-fixed-dome-network-camera-ds-2cd2143g2-lis2u28mmblack",
+  "title_ar": "كاميرا دوم 4 ميجا إضاءة هجينة ذكية بمايكين 2.8 مم Hikvision DS-2CD2143G2-LIS2U أسود",
+  "title_en": "Hikvision DS-2CD2143G2-LIS2U 4 MP AcuSense Smart Hybrid Light Dome (2.8 mm, Black)",
+  "subtitle_ar": "إضاءة هجينة IR وبيضاء تعطي ليلاً ملوناً عند الحاجة، مع مايك مزدوج ومنافذ إنذار",
+  "subtitle_en": "Hybrid IR and white light for colour at night when needed, dual mic and alarm I/O",
+  "description_ar": "كاميرا Hikvision DS-2CD2143G2-LIS2U هي كاميرا دوم شبكية بدقة 4 ميجابكسل (2688 × 1520) من سلسلة Pro، باللون الأسود وعدسة ثابتة 2.8 مم بزاوية أفقية 104 درجات. فكرتها الأساسية الإضاءة الهجينة الذكية: فيها أشعة تحت الحمراء وضوء أبيض معاً، مع 4 أوضاع للإضاءة.\n\nفي الوضع الذكي تعمل الكاميرا بالأشعة تحت الحمراء بهدوء، وعندما تكتشف شخصاً أو سيارة تشغّل الضوء الأبيض فتتحول الصورة إلى ملونة لتظهر ملابس الشخص ولون السيارة، ثم تعود إلى IR. مدى الإضاءة يصل إلى 30 متراً. هذا مناسب لمداخل الفلل والحوش والمحلات في الكويت.\n\nتقنية AcuSense تميز الإنسان والمركبة وتدعم عبور الخط والتسلل. الرمز 2U يعني ميكروفوناً مزدوجاً مدمجاً لصوت أوضح، وS يعني منافذ صوت وإنذار. WDR بقوة 120 dB، والهيكل IP67 وIK10، ويعمل من -30 إلى 60 درجة مئوية.\n\nتعمل بكيبل PoE (حتى 8.5 واط) أو محول 12 فولت، وتسجل على NVR أو بطاقة microSD حتى 512 جيجابايت، مع Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2143G2-LIS2U is a 4 MP (2688 × 1520) Pro Series dome in black, with a fixed 2.8 mm lens and a 104° horizontal view. Its key feature is Smart Hybrid Light: IR and white light in one camera, with four lighting modes.\n\nIn smart mode it watches quietly with IR, and when it detects a person or vehicle it turns on the white light so the picture goes to colour, showing clothing and car colour, then returns to IR. Light range is up to 30 m. This suits villa entrances, yards and shops.\n\nAcuSense classifies humans and vehicles with line crossing and intrusion. 2U means a built-in dual microphone for clearer audio, and S means audio and alarm terminals. WDR is 120 dB; the housing is IP67 and IK10, from -30 °C to 60 °C.\n\nPower it by PoE (up to 8.5 W) or 12 VDC, record to an NVR or microSD up to 512 GB, and use Hik-Connect.",
+  "highlights_ar": [
+    "إضاءة هجينة ذكية IR وبيضاء حتى 30 متراً",
+    "صورة ملونة ليلاً عند اكتشاف شخص أو سيارة",
+    "مايك مزدوج مدمج ومنافذ صوت وإنذار",
+    "AcuSense مع عبور الخط والتسلل",
+    "4 ميجابكسل بعدسة 2.8 مم وزاوية 104°",
+    "IP67 وIK10، PoE أو 12 فولت"
+  ],
+  "highlights_en": [
+    "Smart Hybrid Light (IR + white) up to 30 m",
+    "Colour at night when a person or vehicle is detected",
+    "Built-in dual mic, audio and alarm I/O",
+    "AcuSense line crossing and intrusion",
+    "4 MP, 2.8 mm lens, 104° view",
+    "IP67 and IK10, PoE or 12 VDC"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "form_factor": "dome",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "104°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "smart_hybrid",
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter"
+    ],
+    "audio": "mic",
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, IK10",
+    "vandal_proof": true,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل الصورة ملونة طوال الليل؟",
+      "answer_ar": "حسب وضع الإضاءة: يمكن تشغيل الضوء الأبيض دائماً لصورة ملونة، أو الوضع الذكي الذي يشغّله فقط عند اكتشاف شخص أو سيارة.",
+      "question_en": "Is the picture in colour all night?",
+      "answer_en": "It depends on the light mode: white light on for constant colour, or smart mode that turns it on only when a person or vehicle is detected."
+    },
+    {
+      "question_ar": "هل يزعج الضوء الأبيض الجيران؟",
+      "answer_ar": "يمكن اختيار وضع IR فقط فلا يظهر ضوء أبيض، أو الوضع الذكي فيعمل الضوء لفترة قصيرة عند الحركة.",
+      "question_en": "Will the white light bother neighbours?",
+      "answer_en": "Choose IR-only mode for no visible light, or smart mode so it comes on only briefly on detection."
+    },
+    {
+      "question_ar": "ماذا يعني 2U؟",
+      "answer_ar": "ميكروفون مزدوج مدمج لتسجيل صوت أوضح.",
+      "question_en": "What does 2U mean?",
+      "answer_en": "A built-in dual microphone for clearer audio."
+    },
+    {
+      "question_ar": "هل تعمل مع أي NVR؟",
+      "answer_ar": "تعمل مع أجهزة Hikvision NVR، وتدعم بروتوكول ONVIF للأجهزة الأخرى المتوافقة.",
+      "question_en": "Will it work with any NVR?",
+      "answer_en": "It works with Hikvision NVRs and supports ONVIF for other compatible recorders."
+    }
+  ],
+  "seo_title_ar": "كاميرا دوم إضاءة هجينة هيكفيجن DS-2CD2143G2-LIS2U",
+  "seo_title_en": "Hikvision DS-2CD2143G2-LIS2U 4MP Smart Hybrid Light Dome",
+  "seo_description_ar": "كاميرا دوم 4 ميجا من Hikvision بإضاءة هجينة ذكية IR وبيضاء حتى 30 م، صورة ملونة عند الحركة، مايك مزدوج، تمييز الإنسان والمركبة، IP67 وIK10.",
+  "seo_description_en": "Hikvision DS-2CD2143G2-LIS2U 4MP dome: Smart Hybrid Light up to 30 m, colour on detection, dual mic, AcuSense human/vehicle detection, IP67, IK10.",
+  "mpn": "DS-2CD2143G2-LIS2U",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/sm000108880/DS-2CD2143G2-LIS2U_Datasheet_20251110.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000108880/DS-2CD2143G2-LIS2U_Datasheet_20251110.pdf"
+  ],
+  "notes": "Family datasheet DS-2CD2143G2-LI(S)(2U) dated 2025-11-10; lists LIS2U 2.8/4 mm incl. (2.8mm)(BLACK). LIS2U and 2.8 mm values used. ONVIF Profile S and G per sheet. Face detection only (not capture), so 'face' not set. No strobe/speaker, so active_deterrence left out."
+}

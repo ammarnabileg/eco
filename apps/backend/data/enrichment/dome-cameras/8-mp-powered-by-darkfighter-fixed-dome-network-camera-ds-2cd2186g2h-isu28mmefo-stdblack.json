@@ -1,0 +1,91 @@
+{
+  "handle": "8-mp-powered-by-darkfighter-fixed-dome-network-camera-ds-2cd2186g2h-isu28mmefo-stdblack",
+  "title_ar": "كاميرا مراقبة دوم 8 ميجا 4K DarkFighter بفتحة F1.0 مع مايك Hikvision DS-2CD2186G2H-ISU",
+  "title_en": "Hikvision DS-2CD2186G2H-ISU 8 MP 4K DarkFighter F1.0 Fixed Dome with Mic (2.8 mm, Black)",
+  "subtitle_ar": "تفاصيل 4K في الإضاءة الضعيفة بفتحة F1.0 ومستشعر 1/1.8 بوصة، مع مايك مدمج",
+  "subtitle_en": "4K detail in poor light with an F1.0 lens and 1/1.8\" sensor, plus a built-in mic",
+  "description_ar": "Hikvision DS-2CD2186G2H-ISU كاميرا دوم ثابتة بدقة 8 ميجابكسل 4K (3840 × 2160) مصممة للأماكن قليلة الإضاءة مثل المواقف والممرات الخارجية والحدائق. فهي تجمع مستشعراً كبيراً 1/1.8 بوصة مع عدسة بفتحة F1.0 وتقنية DarkFighter، فتبقى الصورة ملونة حتى 0.0008 لوكس، وعند الظلام التام تعمل الأشعة تحت الحمراء حتى 30 متراً.\n\nالعدسة 2.8 مم بزاوية أفقية 105.1 درجة، وتقنية WDR بقوة 130 dB تتعامل مع التباين القوي بين الظل والشمس.\n\nفيها مايك مدمج (U) ومنافذ صوت وإنذار (S). وتصنف الإنسان والمركبة مع عبور الخط والتسلل ودخول المنطقة والخروج منها والتقاط الوجوه.\n\nمصنفة IP67 وIK10 وتعمل من -30 إلى 60 درجة مئوية. التشغيل بـPoE (802.3af) أو 12 فولت، مع microSD حتى 512 جيجابايت، والربط بجهاز NVR يدعم 4K وتطبيق Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2186G2H-ISU is an 8 MP 4K (3840 × 2160) fixed dome made for dim places such as car parks, outdoor walkways and gardens. A large 1/1.8\" sensor, an F1.0 lens and DarkFighter keep colour down to 0.0008 lux, and IR covers up to 30 m in total darkness.\n\nThe 2.8 mm lens gives a 105.1° horizontal view, and 130 dB WDR handles strong contrast between shade and sun.\n\nIt has a built-in mic (U) and audio/alarm terminals (S). It classifies humans and vehicles, with line crossing, intrusion, region entrance/exit and face capture.\n\nIP67 and IK10 rated, for -30 °C to 60 °C. Power by 802.3af PoE or 12 VDC, with microSD up to 512 GB, a 4K NVR and Hik-Connect.",
+  "highlights_ar": [
+    "دقة 8 ميجابكسل 4K بمستشعر 1/1.8 بوصة",
+    "فتحة F1.0 وDarkFighter حتى 0.0008 لوكس",
+    "WDR بقوة 130 dB",
+    "مايك مدمج ومنافذ صوت وإنذار",
+    "تمييز الإنسان والمركبة والتقاط الوجوه",
+    "IP67 وIK10 وPoE"
+  ],
+  "highlights_en": [
+    "8 MP 4K on a 1/1.8\" sensor",
+    "F1.0 and DarkFighter to 0.0008 lux",
+    "130 dB WDR",
+    "Built-in mic plus audio/alarm ports",
+    "Human/vehicle classification, face capture",
+    "IP67, IK10, PoE"
+  ],
+  "specs": {
+    "resolution_mp": 8,
+    "form_factor": "dome",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "105.1°",
+    "wdr_db": 130,
+    "night_technologies": [
+      "darkfighter",
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "mic",
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67",
+    "vandal_proof": true,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل الصورة ملونة في الليل؟",
+      "answer_ar": "تبقى ملونة في الإضاءة الخافتة حتى 0.0008 لوكس، وفي الظلام التام تتحول للأبيض والأسود بالأشعة تحت الحمراء حتى 30 متراً.",
+      "question_en": "Is the image in colour at night?",
+      "answer_en": "Colour is kept down to 0.0008 lux; in total darkness it switches to black-and-white IR up to 30 m."
+    },
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "نعم، فيها مايك مدمج.",
+      "question_en": "Does it record audio?",
+      "answer_en": "Yes, it has a built-in mic."
+    },
+    {
+      "question_ar": "ما فائدة فتحة F1.0؟",
+      "answer_ar": "تدخل ضوءاً أكثر إلى المستشعر، فتكون الصورة أنظف وأوضح في الليل.",
+      "question_en": "Why does F1.0 matter?",
+      "answer_en": "It lets more light reach the sensor, giving cleaner night images."
+    },
+    {
+      "question_ar": "أي PoE تحتاج؟",
+      "answer_ar": "802.3af الفئة 3، والاستهلاك حتى 9.5 واط.",
+      "question_en": "Which PoE does it need?",
+      "answer_en": "802.3af Class 3, up to 9.5 W."
+    }
+  ],
+  "seo_title_ar": "كاميرا دوم 4K DarkFighter هيكفيجن DS-2CD2186G2H-ISU",
+  "seo_title_en": "Hikvision DS-2CD2186G2H-ISU 8MP DarkFighter Dome Camera",
+  "seo_description_ar": "كاميرا دوم Hikvision بدقة 4K وفتحة F1.0 وDarkFighter، أشعة IR حتى 30 م، WDR 130 dB، مايك مدمج، تمييز الإنسان والمركبة، IP67 وIK10 وتعمل بـPoE.",
+  "seo_description_en": "Hikvision DS-2CD2186G2H-ISU 8MP 4K dome: F1.0 DarkFighter, IR up to 30 m, 130 dB WDR, built-in mic, human/vehicle detection, IP67, IK10, PoE.",
+  "mpn": "DS-2CD2186G2H-ISU",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000062421/DS-2CD2186G2H-ISU_Datasheet_20240115.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000062421/DS-2CD2186G2H-ISU_Datasheet_20240115.pdf",
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000062421/DS-2CD2186G2H-ISU-Black_Datasheet_20260603.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2186G2H-I(SU) family datasheet dated 2024-01-15 (assets.hikvision.com, WebFetch + pdftotext); the ISU (Black) sheet dated 2026-06-03 was also read and is consistent. ISU values used: -U built-in mic, -S audio/alarm. FOV for 2.8 mm. Store suffix (eF)/O-STD/BLACK is packaging/colour."
+}

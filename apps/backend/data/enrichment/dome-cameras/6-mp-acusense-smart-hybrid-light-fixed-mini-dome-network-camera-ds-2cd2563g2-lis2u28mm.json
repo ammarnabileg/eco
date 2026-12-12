@@ -1,0 +1,48 @@
+{
+  "handle": "6-mp-acusense-smart-hybrid-light-fixed-mini-dome-network-camera-ds-2cd2563g2-lis2u28mm",
+  "title_ar": "كاميرا ميني دوم 6 ميجا AcuSense إضاءة هجينة بمايك 2.8 مم Hikvision DS-2CD2563G2-LIS2U",
+  "title_en": "Hikvision DS-2CD2563G2-LIS2U 6 MP AcuSense Smart Hybrid Light Mini Dome (2.8 mm)",
+  "subtitle_ar": "ميني دوم 6 ميجا بإضاءة هجينة ذكية ومايك مزدوج",
+  "subtitle_en": "6 MP mini dome with Smart Hybrid Light and a dual mic",
+  "description_ar": "Hikvision DS-2CD2563G2-LIS2U كاميرا ميني دوم صغيرة بدقة 6 ميجابكسل وعدسة ثابتة 2.8 مم، حسب اسم الموديل وعنوانه. تجمع بين الحجم الصغير غير اللافت والإضاءة الهجينة الذكية: أشعة تحت حمراء في الوضع العادي، وضوء أبيض لصورة ملونة عند الحاجة.\n\nتقنية AcuSense توجّه التنبيهات إلى الإنسان والمركبة بدل كل حركة، والرمز 2U يشير إلى مايك مزدوج مدمج، والرمز S إلى منافذ صوت وإنذار. مناسبة للمحلات والمكاتب والعيادات ومداخل الشقق في الكويت.\n\nلم نتمكن من قراءة الداتاشيت الرسمي لهذا الموديل، لذلك لم ننشر أرقام المدى والطاقة والحماية. تواصل معنا لتأكيدها ولاختيار جهاز التسجيل المناسب.",
+  "description_en": "The Hikvision DS-2CD2563G2-LIS2U is a compact 6 MP mini dome with a fixed 2.8 mm lens, as its model name and title indicate. It pairs a discreet size with Smart Hybrid Light: IR in normal mode and white light for colour when needed.\n\nAcuSense focuses alerts on people and vehicles instead of every movement. The 2U suffix indicates a built-in dual mic and S indicates audio/alarm interfaces. It suits shops, offices, clinics and apartment entrances.\n\nWe could not read the official datasheet for this exact model, so range, power and protection figures are not published. Contact us to confirm them and choose the right recorder.",
+  "highlights_ar": [
+    "6 ميجابكسل بحجم ميني دوم",
+    "عدسة 2.8 مم",
+    "إضاءة هجينة ذكية IR وضوء أبيض",
+    "مايك مزدوج مدمج (2U)",
+    "AcuSense للإنسان والمركبة"
+  ],
+  "highlights_en": [
+    "6 MP mini dome",
+    "2.8 mm lens",
+    "Smart Hybrid Light (IR + white light)",
+    "Built-in dual mic (2U)",
+    "AcuSense human/vehicle alerts"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "نعم، الرمز 2U يعني مايكاً مزدوجاً مدمجاً.",
+      "question_en": "Does it record audio?",
+      "answer_en": "Yes, 2U means a built-in dual mic."
+    },
+    {
+      "question_ar": "هل الصورة ملونة في الليل؟",
+      "answer_ar": "الإضاءة الهجينة تشغّل الضوء الأبيض لصورة ملونة عند الحاجة. تواصل معنا لتأكيد المدى.",
+      "question_en": "Is the night picture in colour?",
+      "answer_en": "Hybrid light turns on white light for colour when needed. Contact us to confirm the range."
+    }
+  ],
+  "seo_title_ar": "ميني دوم 6 ميجا هجينة هيكفيجن DS-2CD2563G2-LIS2U",
+  "seo_title_en": "Hikvision DS-2CD2563G2-LIS2U 6MP Hybrid Light Mini Dome",
+  "seo_description_ar": "كاميرا ميني دوم Hikvision بدقة 6 ميجا وعدسة 2.8 مم، إضاءة هجينة ذكية ومايك مزدوج وتمييز الإنسان والمركبة. تواصل معنا لتأكيد المواصفات.",
+  "seo_description_en": "Hikvision DS-2CD2563G2-LIS2U 6MP mini dome: 2.8 mm lens, Smart Hybrid Light, dual mic and AcuSense alerts. Contact us to confirm full specs.",
+  "mpn": "DS-2CD2563G2-LIS2U",
+  "source_url": "",
+  "sources": [
+    "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2563g2-li-w--s--2u-/"
+  ],
+  "notes": "specs left empty: no official DS-2CD2563G2-LI(W)(S)(2U) datasheet found on assets.hikvision.com, and the hikvision.com product page returns empty to WebFetch. A search summary of that page suggests its available-models list names DS-2CD2563G2-LI2U (not LIS2U); not verified, so check the exact model with the supplier. DS-2CD2563G2-I(S) and DS-2CD2163G2-LIS2U sheets are different models and were not reused."
+}

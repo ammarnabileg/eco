@@ -1,0 +1,88 @@
+{
+  "handle": "4-mp-acusense-smart-hybrid-light-fixed-mini-dome-network-camera-ds-2cd2543g2-lis2u28mm",
+  "title_ar": "كاميرا ميني دوم 4 ميجا إضاءة هجينة ذكية بمايكين 2.8 مم Hikvision DS-2CD2543G2-LIS2U",
+  "title_en": "Hikvision DS-2CD2543G2-LIS2U 4 MP AcuSense Smart Hybrid Light Mini Dome (2.8 mm)",
+  "subtitle_ar": "ميني دوم صغيرة بإضاءة IR وبيضاء حتى 30 متراً ومايك مزدوج ومنافذ صوت وإنذار",
+  "subtitle_en": "Compact mini dome with IR and white light up to 30 m, dual mic and audio/alarm I/O",
+  "description_ar": "كاميرا Hikvision DS-2CD2543G2-LIS2U هي ميني دوم شبكية بدقة 4 ميجابكسل (2688 × 1520) من سلسلة Pro، بعدسة ثابتة 2.8 مم وزاوية أفقية 104 درجات. حجمها الصغير يجعلها مناسبة للأسقف المنخفضة والأماكن الداخلية مثل الكاشير والمكاتب وصالات الفلل، ومع تصنيف IP67 يمكن تركيبها أيضاً تحت المظلات والمداخل الخارجية.\n\nتستخدم إضاءة هجينة ذكية تجمع بين الأشعة تحت الحمراء والضوء الأبيض بثلاثة أوضاع. يمكن إبقاء الصورة بالأبيض والأسود بالـ IR، أو تشغيل الضوء الأبيض لصورة ملونة، أو تركها تشغّله تلقائياً عند اكتشاف شخص أو سيارة. مدى الإضاءة حتى 30 متراً.\n\nتقنية AcuSense تميز الإنسان والمركبة مع عبور الخط والتسلل. فيها ميكروفون مزدوج مدمج (2U) ومنافذ صوت وإنذار (S). المستشعر 1/2.9 بوصة، وWDR بقوة 120 dB. تصنيف الصدمات IK08، وتعمل من -30 إلى 60 درجة مئوية.\n\nتعمل بكيبل PoE (حتى 7 واط) أو محول 12 فولت، وتسجل على NVR أو بطاقة microSD حتى 512 جيجابايت، مع Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2543G2-LIS2U is a 4 MP (2688 × 1520) Pro Series mini dome with a fixed 2.8 mm lens and a 104° horizontal view. Its small size suits low ceilings and interiors such as counters, offices and villa halls, and the IP67 rating allows covered outdoor entrances too.\n\nSmart Hybrid Light combines IR and white light in three modes: black and white with IR, white light for colour, or white light switched on automatically when a person or vehicle is detected. Light range is up to 30 m.\n\nAcuSense classifies humans and vehicles with line crossing and intrusion. It has a built-in dual microphone (2U) and audio and alarm terminals (S). The sensor is 1/2.9\", WDR is 120 dB, impact rating is IK08, and it runs from -30 °C to 60 °C.\n\nPower it by PoE (up to 7 W) or 12 VDC, record to an NVR or microSD up to 512 GB, with Hik-Connect.",
+  "highlights_ar": [
+    "ميني دوم 4 ميجابكسل بعدسة 2.8 مم وزاوية 104°",
+    "إضاءة هجينة ذكية IR وبيضاء حتى 30 متراً",
+    "مايك مزدوج مدمج ومنافذ صوت وإنذار",
+    "AcuSense مع عبور الخط والتسلل",
+    "WDR بقوة 120 dB",
+    "IP67 وIK08، PoE أو 12 فولت"
+  ],
+  "highlights_en": [
+    "4 MP mini dome, 2.8 mm lens, 104° view",
+    "Smart Hybrid Light (IR + white) up to 30 m",
+    "Built-in dual mic, audio and alarm I/O",
+    "AcuSense line crossing and intrusion",
+    "120 dB WDR",
+    "IP67 and IK08, PoE or 12 VDC"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "form_factor": "dome",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "104°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "smart_hybrid",
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter"
+    ],
+    "audio": "mic",
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, IK08",
+    "vandal_proof": false,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل تصلح للتركيب الخارجي؟",
+      "answer_ar": "نعم، مصنفة IP67 ضد الماء والغبار، لكن مقاومة الصدمات IK08 فقط، فالأفضل تركيبها في مكان بعيد عن العبث.",
+      "question_en": "Can it go outdoors?",
+      "answer_en": "Yes, it is IP67, but impact rating is only IK08, so mount it out of reach."
+    },
+    {
+      "question_ar": "كيف تعمل الإضاءة الهجينة؟",
+      "answer_ar": "تختار بين IR فقط أو ضوء أبيض للصورة الملونة أو وضع ذكي يشغّل الضوء الأبيض عند اكتشاف شخص أو سيارة.",
+      "question_en": "How does the hybrid light work?",
+      "answer_en": "Choose IR only, white light for colour, or smart mode that turns on the white light when a person or vehicle is detected."
+    },
+    {
+      "question_ar": "هل تسجل الصوت بوضوح؟",
+      "answer_ar": "فيها ميكروفون مزدوج مدمج مخصص لتسجيل صوت أوضح.",
+      "question_en": "Does it record clear audio?",
+      "answer_en": "It has a built-in dual microphone for clearer audio."
+    },
+    {
+      "question_ar": "هل تحتاج محول كهرباء؟",
+      "answer_ar": "لا مع سويتش أو NVR يدعم PoE 802.3af، أو يمكن استخدام محول 12 فولت.",
+      "question_en": "Does it need a power adapter?",
+      "answer_en": "Not with an 802.3af PoE switch or NVR; a 12 VDC adapter also works."
+    }
+  ],
+  "seo_title_ar": "ميني دوم إضاءة هجينة هيكفيجن DS-2CD2543G2-LIS2U",
+  "seo_title_en": "Hikvision DS-2CD2543G2-LIS2U 4MP Hybrid Light Mini Dome",
+  "seo_description_ar": "كاميرا ميني دوم 4 ميجا من Hikvision بإضاءة هجينة ذكية حتى 30 م، صورة ملونة ليلاً، مايك مزدوج، تمييز الإنسان والمركبة، IP67، تعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD2543G2-LIS2U 4MP mini dome: Smart Hybrid Light up to 30 m, colour at night, dual mic, AcuSense human/vehicle detection, IP67, PoE.",
+  "mpn": "DS-2CD2543G2-LIS2U",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000064826/DS-2CD2543G2-LIWS2U_Datasheet_20250211.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000064826/DS-2CD2543G2-LIWS2U_Datasheet_20250211.pdf"
+  ],
+  "notes": "Family datasheet DS-2CD2543G2-LI(W)(S)(2U) dated 2025-02-11; lists LIS2U 2.8/4 mm. LIS2U, 2.8 mm values used. IK08 only, so vandal_proof=false. No face capture listed. Store title has no colour; sheet offers white and (Black) for 2.8 mm."
+}

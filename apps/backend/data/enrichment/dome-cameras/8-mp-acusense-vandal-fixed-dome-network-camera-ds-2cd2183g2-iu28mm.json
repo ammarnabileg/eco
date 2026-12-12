@@ -1,0 +1,89 @@
+{
+  "handle": "8-mp-acusense-vandal-fixed-dome-network-camera-ds-2cd2183g2-iu28mm",
+  "title_ar": "كاميرا مراقبة دوم 8 ميجا 4K AcuSense مقاومة للتخريب مع مايك Hikvision DS-2CD2183G2-IU",
+  "title_en": "Hikvision DS-2CD2183G2-IU 8 MP 4K AcuSense Vandal Fixed Dome Camera with Mic (2.8 mm)",
+  "subtitle_ar": "دوم 4K متين IK10 بمايك مدمج وتمييز الإنسان والمركبة وأشعة IR حتى 30 متراً",
+  "subtitle_en": "Rugged IK10 4K dome with built-in mic, human/vehicle detection and IR up to 30 m",
+  "description_ar": "Hikvision DS-2CD2183G2-IU من أكثر كاميرات الدوم 4K طلباً للبيوت والمحلات: دقة 8 ميجابكسل (3840 × 2160)، عدسة 2.8 مم بزاوية أفقية 107 درجات، ومايك مدمج يسجل الصوت مع الصورة، وهو مفيد عند الكاشير أو باب الاستقبال.\n\nالهيكل مقاوم للتخريب بمعيار IK10 ومصنف IP67 ضد الماء والغبار، فيمكن تركيبها على مدخل خارجي أو في موقف سيارات. وتعمل من -30 إلى 60 درجة مئوية.\n\nتقنية AcuSense تصنف الإنسان والمركبة في كشف الحركة وعبور الخط والتسلل، فتصلك التنبيهات المهمة فقط. WDR بقوة 120 dB يحسن الصورة أمام الضوء القوي، والأشعة تحت الحمراء تعطي رؤية ليلية حتى 30 متراً بالأبيض والأسود.\n\nتعمل بكيبل شبكة PoE (802.3af) أو محول 12 فولت، وتسجل على microSD حتى 512 جيجابايت أو على جهاز NVR يدعم 4K، مع المشاهدة من الجوال عبر Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2183G2-IU is a popular 4K dome for homes and shops: 8 MP (3840 × 2160), a 2.8 mm lens with a 107° horizontal view, and a built-in mic that records sound with the picture, useful at a till or reception door.\n\nThe housing is IK10 vandal resistant and IP67 rated, so it can go on an outdoor entrance or in a car park, and runs from -30 °C to 60 °C.\n\nAcuSense classifies humans and vehicles in motion detection, line crossing and intrusion, so you only get the alerts that matter. 120 dB WDR helps against bright light, and IR gives black-and-white night vision up to 30 m.\n\nPower it by 802.3af PoE or 12 VDC, record to microSD up to 512 GB or a 4K NVR, and watch on Hik-Connect.",
+  "highlights_ar": [
+    "دقة 8 ميجابكسل 4K بعدسة 2.8 مم وزاوية 107°",
+    "مايك مدمج لتسجيل الصوت",
+    "AcuSense لتمييز الإنسان والمركبة",
+    "أشعة IR حتى 30 متراً وWDR 120 dB",
+    "IP67 ومقاومة التخريب IK10",
+    "PoE أو 12 فولت وmicroSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "8 MP 4K, 2.8 mm, 107° view",
+    "Built-in microphone",
+    "AcuSense human/vehicle",
+    "IR up to 30 m, 120 dB WDR",
+    "IP67 and IK10",
+    "PoE or 12 VDC, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 8,
+    "form_factor": "dome",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "107°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter"
+    ],
+    "audio": "mic",
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67",
+    "vandal_proof": true,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "نعم، فيها مايك مدمج (الحرف U).",
+      "question_en": "Does it record audio?",
+      "answer_en": "Yes, it has a built-in mic (the U)."
+    },
+    {
+      "question_ar": "هل الصورة ملونة في الليل؟",
+      "answer_ar": "لا، في الظلام تتحول للأبيض والأسود بالأشعة تحت الحمراء بمدى حتى 30 متراً.",
+      "question_en": "Is it in colour at night?",
+      "answer_en": "No, in darkness it switches to black and white IR, up to 30 m."
+    },
+    {
+      "question_ar": "هل تصلح للتركيب الخارجي؟",
+      "answer_ar": "نعم، IP67 وIK10. لكنها بدون حماية خاصة من التآكل حسب الداتاشيت.",
+      "question_en": "Can it be installed outdoors?",
+      "answer_en": "Yes, IP67 and IK10, though the datasheet lists no specific anti-corrosion protection."
+    },
+    {
+      "question_ar": "هل تعمل بدون NVR؟",
+      "answer_ar": "نعم، على بطاقة microSD حتى 512 جيجابايت مع تطبيق Hik-Connect.",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Yes, with a microSD card up to 512 GB and Hik-Connect."
+    }
+  ],
+  "seo_title_ar": "كاميرا دوم 4K بمايك هيكفيجن DS-2CD2183G2-IU",
+  "seo_title_en": "Hikvision DS-2CD2183G2-IU 8MP AcuSense Vandal Dome",
+  "seo_description_ar": "كاميرا دوم Hikvision بدقة 4K ومايك مدمج، تمييز الإنسان والمركبة AcuSense، أشعة IR حتى 30 م، WDR 120 dB، حماية IP67 وIK10، تعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD2183G2-IU 8MP 4K dome: built-in mic, AcuSense human/vehicle detection, IR up to 30 m, 120 dB WDR, IP67 and IK10, PoE powered.",
+  "mpn": "DS-2CD2183G2-IU",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000058934/DS-2CD2183G2-IU_Datasheet_20240724.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000058934/DS-2CD2183G2-IU_Datasheet_20240724.pdf",
+    "https://assets.hikvision.com/prd/normal/all/doc/m000037915/DS-2CD2183G2-IU_Datasheet_20260320.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2183G2-IU datasheet dated 2024-07-24 (assets.hikvision.com, WebFetch + pdftotext). A newer 2026-03-20 revision is listed in sources but returned HTTP 403 and could not be read. IK10 per the sheet's feature list. 'Face detection' not listed here, face left out."
+}

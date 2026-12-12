@@ -1,0 +1,67 @@
+{
+  "handle": "ac1300-high-gain-wireless-dual-band-usb-adapter",
+  "title_ar": "قطعة واي فاي USB ثنائية التردد AC1300 بهوائي عالي الكسب من Mercusys MA30H",
+  "title_en": "Mercusys MA30H AC1300 High Gain Wireless Dual Band USB Adapter",
+  "subtitle_ar": "وصّل كمبيوترك المكتبي بالواي فاي من غرفة بعيدة بهوائي 5dBi قابل للتوجيه",
+  "subtitle_en": "Get a desktop PC onto Wi-Fi from a far room with an adjustable 5dBi antenna",
+  "description_ar": "Mercusys MA30H قطعة واي فاي (USB Wi-Fi Adapter) تضيف اتصالاً لاسلكياً سريعاً لكمبيوتر مكتبي لا يحتوي واي فاي، أو تستبدل كرت الواي فاي الضعيف في لابتوب قديم. ما يميزها هو الهوائي الخارجي عالي الكسب بقوة 5dBi، الذي يمكن تدويره وتوجيهه نحو الراوتر، فيلتقط الإشارة من مسافة أبعد من القطع الصغيرة، وهذا مفيد عندما يكون الكمبيوتر في غرفة بعيدة أو في دور آخر.\n\nتعمل على الترددين: حتى 867 ميجابت/ث على 5 GHz للألعاب والبث بدقة عالية، وحتى 400 ميجابت/ث على 2.4 GHz للمسافات الأبعد. تدعم MU-MIMO لتحسين الأداء مع الراوترات المتوافقة، وتشفير WPA3 لحماية أفضل لكلمة المرور.\n\nالتركيب بسيط: التعريف مدمج في ويندوز 10 و11، فتوصلها بمنفذ USB وتعمل خلال ثوانٍ بدون قرص. الواجهة USB 2.0.\n\nملاحظة: الأنظمة المدعومة رسمياً هي Windows 11 و10 (32/64 بت) فقط، فلا تناسب أجهزة Mac أو Linux حسب صفحة الشركة.",
+  "description_en": "Mercusys MA30H is a USB Wi-Fi adapter that adds fast wireless to a desktop PC without Wi-Fi, or replaces a weak card in an older laptop. Its standout feature is the external 5dBi high-gain antenna, which you can rotate and aim toward the router to pick up signal from farther away than small adapters, useful when the PC sits in a far room or on another floor.\n\nIt is dual band: up to 867 Mbps on 5 GHz for gaming and HD streaming, and up to 400 Mbps on 2.4 GHz for longer range. MU-MIMO improves throughput with compatible routers, and WPA3 adds stronger password protection.\n\nSetup is simple: the driver is built into Windows 10 and 11, so you plug it into a USB port and it works in seconds, no CD needed. The interface is USB 2.0.\n\nNote: the official supported systems are Windows 11 and 10 (32/64-bit) only, so per Mercusys it is not intended for Mac or Linux.",
+  "highlights_ar": [
+    "واي فاي ثنائي التردد AC1300: حتى 867 + 400 ميجابت/ث",
+    "هوائي خارجي عالي الكسب 5dBi قابل للتوجيه",
+    "تعريف مدمج في Windows 10/11 بدون قرص",
+    "MU-MIMO وتشفير WPA3",
+    "واجهة USB 2.0"
+  ],
+  "highlights_en": [
+    "AC1300 dual band: up to 867 + 400 Mbps",
+    "Adjustable external 5dBi high-gain antenna",
+    "Driver built into Windows 10/11, no CD",
+    "MU-MIMO and WPA3 security",
+    "USB 2.0 interface"
+  ],
+  "specs": {
+    "interface": "usb2",
+    "wifi_standard": "wifi5",
+    "max_speed_mbps": 867,
+    "bluetooth": "none",
+    "antenna": "high_gain",
+    "os_support": "Windows 11/10 (32/64-bit)"
+  },
+  "faq": [
+    {
+      "question_ar": "هل تعمل على ماك؟",
+      "answer_ar": "لا، الأنظمة المدعومة رسمياً هي Windows 11 و10 فقط.",
+      "question_en": "Does it work on Mac?",
+      "answer_en": "No. Officially supported systems are Windows 11 and 10 only."
+    },
+    {
+      "question_ar": "هل أحتاج تعريفاً؟",
+      "answer_ar": "لا، التعريف مدمج في ويندوز 10 و11، فتوصلها وتعمل مباشرة.",
+      "question_en": "Do I need to install a driver?",
+      "answer_en": "No. The driver is built into Windows 10 and 11; just plug it in."
+    },
+    {
+      "question_ar": "ما الفرق بينها وبين MA30N؟",
+      "answer_ar": "الاثنتان AC1300 بنفس السرعات، لكن MA30H فيها هوائي خارجي 5dBi لمدى أبعد، بينما MA30N صغيرة جداً بهوائي داخلي.",
+      "question_en": "How does it differ from MA30N?",
+      "answer_en": "Both are AC1300 with the same speeds, but MA30H has an external 5dBi antenna for longer range, while MA30N is a tiny adapter with an internal antenna."
+    },
+    {
+      "question_ar": "هل سأحصل على 867 ميجابت فعلاً؟",
+      "answer_ar": "هذه أقصى سرعة نظرية على 5 GHz. السرعة الفعلية تعتمد على الراوتر والمسافة، كما أن منفذ USB 2.0 قد يحد منها.",
+      "question_en": "Will I really get 867 Mbps?",
+      "answer_en": "That is the theoretical 5 GHz maximum. Real speed depends on the router and distance, and the USB 2.0 interface can limit it."
+    }
+  ],
+  "seo_title_ar": "Mercusys MA30H قطعة واي فاي USB AC1300 بهوائي",
+  "seo_title_en": "Mercusys MA30H AC1300 High Gain Dual Band USB Wi-Fi",
+  "seo_description_ar": "قطعة واي فاي USB من Mercusys MA30H بسرعة AC1300 على ترددين وهوائي عالي الكسب 5dBi، تعريف مدمج في ويندوز 10/11 وتشفير WPA3. للكمبيوتر المكتبي.",
+  "seo_description_en": "Mercusys MA30H AC1300 dual band USB Wi-Fi adapter with an adjustable 5dBi high-gain antenna, MU-MIMO, WPA3 and plug-and-play on Windows 10/11.",
+  "mpn": "MA30H",
+  "source_url": "https://www.mercusys.com/en/product/details/ma30h",
+  "sources": [
+    "https://www.mercusys.com/en/product/details/ma30h"
+  ],
+  "notes": "Input had no MPN; identified as MA30H because the official Mercusys title matches exactly. Official page is MA30H v2. max_speed_mbps = 5 GHz rate (867); 2.4 GHz is 400 Mbps. USB 2.0 interface. OS support Windows only."
+}

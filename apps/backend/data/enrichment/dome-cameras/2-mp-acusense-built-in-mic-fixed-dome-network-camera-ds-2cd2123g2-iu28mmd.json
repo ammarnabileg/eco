@@ -1,0 +1,81 @@
+{
+  "handle": "2-mp-acusense-built-in-mic-fixed-dome-network-camera-ds-2cd2123g2-iu28mmd",
+  "title_ar": "كاميرا مراقبة دوم 2 ميجا AcuSense بميكروفون مدمج عدسة 2.8 مم Hikvision DS-2CD2123G2-IU",
+  "title_en": "Hikvision DS-2CD2123G2-IU 2 MP AcuSense Built-in Mic Fixed Dome Camera (2.8 mm)",
+  "subtitle_ar": "دوم Full HD تسجل الصورة والصوت معاً، بأشعة IR حتى 30 متراً وهيكل IP67 وIK10",
+  "subtitle_en": "Full HD dome that records picture and sound, with 30 m IR and an IP67/IK10 body",
+  "description_ar": "Hikvision DS-2CD2123G2-IU كاميرا دوم شبكية (IP) بدقة 2 ميجابكسل (1920 × 1080) مع ميكروفون مدمج، فتسجل الصوت مع الفيديو. هذا مهم في كاونتر المحل ومكتب الاستقبال والعيادة، حيث يفيد سماع ما قيل عند مراجعة خلاف أو شكوى. العدسة 2.8 مم بزاوية أفقية 107 درجات تغطي غرفة أو مدخلاً بالكامل.\n\nتقنية AcuSense تميّز الإنسان والمركبة، فتأتي التنبيهات من الحركة المهمة فقط، مع عبور الخط والتسلل واكتشاف الوجه. الصورة ملونة حتى إضاءة 0.005 لوكس، وفي الظلام تعمل الأشعة تحت الحمراء حتى 30 متراً، وWDR بقوة 120 dB يوازن الإضاءة الخلفية.\n\nالجسم من سبيكة ألمنيوم مع قبة بلاستيكية، ومصنفة IP67 وIK10، وتعمل من -30 إلى 60 درجة مئوية، فتصلح للداخل والخارج.\n\nتُغذّى بكيبل شبكة PoE أو محول 12 فولت، وتسجل على microSD حتى 512 جيجابايت أو على جهاز NVR من Hikvision، وتُشاهد وتُسمع عبر Hik-Connect. لا تحتوي على سماعة، فالصوت باتجاه واحد.",
+  "description_en": "The Hikvision DS-2CD2123G2-IU is a 2 MP (1920 × 1080) dome network camera with a built-in microphone, so it records sound with video. That matters at shop counters, reception desks and clinics, where hearing what was said helps when reviewing a dispute or complaint. The 2.8 mm lens covers 107° horizontally, enough for a full room or entrance.\n\nAcuSense classifies humans and vehicles so alerts come from relevant motion only, with line crossing, intrusion and face detection. Colour holds down to 0.005 lux, IR covers 30 m in the dark, and 120 dB WDR balances backlight.\n\nThe aluminium-alloy body with a plastic bubble is IP67 and IK10 rated and runs from -30 °C to 60 °C, so it works indoors or out.\n\nPower by PoE or 12 VDC, record to microSD up to 512 GB or a Hikvision NVR, and watch and listen in Hik-Connect. There is no speaker, so audio is one-way.",
+  "highlights_ar": [
+    "ميكروفون مدمج لتسجيل الصوت مع الفيديو",
+    "دقة 2 ميجابكسل بعدسة 2.8 مم وزاوية 107°",
+    "AcuSense مع عبور الخط والتسلل واكتشاف الوجه",
+    "أشعة IR حتى 30 متراً وWDR بقوة 120 dB",
+    "هيكل IP67 ومقاوم للتخريب IK10",
+    "PoE أو 12 فولت، وmicroSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "Built-in mic records audio with video",
+    "2 MP, 2.8 mm lens, 107° view",
+    "AcuSense line crossing, intrusion and face detection",
+    "IR up to 30 m, 120 dB WDR",
+    "IP67 housing, IK10 vandal resistant",
+    "PoE or 12 VDC, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 2,
+    "form_factor": "dome",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "107°",
+    "wdr_db": 120,
+    "night_technologies": ["ir"],
+    "night_range_m": 30,
+    "ai_features": ["human_vehicle", "perimeter", "face"],
+    "audio": "mic",
+    "active_deterrence": false,
+    "power": ["poe", "12v_dc"],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67",
+    "vandal_proof": true,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل أستطيع التحدث من خلالها؟",
+      "answer_ar": "لا، فيها ميكروفون فقط لتسمع وتسجل الصوت، ولا توجد سماعة للرد.",
+      "question_en": "Can I talk through it?",
+      "answer_en": "No. It has a microphone to listen and record, but no speaker to answer."
+    },
+    {
+      "question_ar": "كم مدى الرؤية الليلية؟",
+      "answer_ar": "حتى 30 متراً بالأشعة تحت الحمراء، والصورة الليلية بالأبيض والأسود.",
+      "question_en": "What is the night range?",
+      "answer_en": "Up to 30 m with IR, in black and white."
+    },
+    {
+      "question_ar": "هل تصلح للخارج؟",
+      "answer_ar": "نعم، مصنفة IP67 وIK10 وتعمل من -30 إلى 60 درجة. لا يصنفها المصنع للحماية من التآكل، فتجنب تركيبها على الواجهة البحرية مباشرة.",
+      "question_en": "Is it suitable outdoors?",
+      "answer_en": "Yes, IP67 and IK10, -30 °C to 60 °C. Hikvision lists no anti-corrosion protection, so avoid the immediate seafront."
+    },
+    {
+      "question_ar": "هل تعمل بدون NVR؟",
+      "answer_ar": "نعم، تسجل على بطاقة microSD حتى 512 جيجابايت وتُشاهد عبر Hik-Connect.",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Yes. It records to microSD up to 512 GB and works with Hik-Connect."
+    }
+  ],
+  "seo_title_ar": "كاميرا دوم 2 ميجا بميكروفون Hikvision DS-2CD2123G2-IU",
+  "seo_title_en": "Hikvision DS-2CD2123G2-IU 2MP Dome Camera with Mic",
+  "seo_description_ar": "كاميرا مراقبة دوم 2 ميجا من Hikvision بميكروفون مدمج، AcuSense، أشعة IR حتى 30 م، WDR 120 dB، هيكل IP67 وIK10، تعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD2123G2-IU 2MP dome with built-in mic: AcuSense human/vehicle detection, 30 m IR, 120 dB WDR, IP67 and IK10, PoE, microSD.",
+  "mpn": "DS-2CD2123G2-IU",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000058942/DS-2CD2123G2-IU-D_Datasheet_2024724.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000058942/DS-2CD2123G2-IU-D_Datasheet_2024724.pdf",
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000058944/DS-2CD2123G2-IU_Datasheet_20260525.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2123G2-IU (D) datasheet dated 2024-07-24, which lists the store variant (2.8mm)(D); cross-checked against the 2026-05-25 DS-2CD2123G2-IU sheet (same values). Audio 'mic' (no speaker). FOV for 2.8 mm. A web search snippet suggested a Hikvision regional page marks the -IU as discontinued; not confirmed on an official page I could read, so check availability."
+}
