@@ -1,0 +1,49 @@
+{
+  "handle": "4-mp-colorvu-fixed-dome-network-camera-ds-2cd2147g228mmc",
+  "title_ar": "كاميرا مراقبة دوم 4 ميجا ColorVu عدسة 2.8 مم Hikvision DS-2CD2147G2",
+  "title_en": "Hikvision DS-2CD2147G2(C) 4 MP ColorVu Fixed Dome Network Camera (2.8 mm)",
+  "subtitle_ar": "كاميرا دوم ColorVu أساسية بدقة 4 ميجا وعدسة 2.8 مم من الجيل G2",
+  "subtitle_en": "Entry G2 ColorVu dome with 4 MP resolution and a 2.8 mm lens",
+  "description_ar": "كاميرا Hikvision DS-2CD2147G2(C) هي الموديل الأساسي في عائلة دوم ColorVu من الجيل G2 ضمن سلسلة Pro، بدقة 4 ميجابكسل وعدسة ثابتة 2.8 مم. تقنية ColorVu من Hikvision هدفها أن تبقى الصورة ملونة في الليل وفي الأماكن قليلة الإضاءة، وهذا يساعد عند مراجعة التسجيلات لمعرفة لون سيارة أو ملابس شخص.\n\nالعدسة 2.8 مم واسعة الزاوية، وتناسب تغطية مداخل الشقق والبيوت، الكراجات، وواجهات المحلات والممرات في المكاتب. شكل الدوم أقل لفتاً للانتباه من كاميرات البولت ويصعب معرفة اتجاهه.\n\nاسم الموديل بدون لاحقة SU، وهي اللاحقة التي تضيف منافذ الصوت والإنذار والميكروفون في نسخة DS-2CD2147G2-SU، لذلك نتوقع أن هذه النسخة بدون صوت، ونؤكد ذلك عند الطلب.\n\nلم نتمكن من قراءة النشرة الرسمية من موقع Hikvision (الرابط الرسمي رفض الوصول)، ولذلك لا ننشر أرقام المواصفات. صفحة Hikvision الإقليمية تشير إلى أن نسخة SU (C) متوقفة، فتواصل معنا لتأكيد التوفر أو اقتراح بديل أحدث. تعمل عادة مع جهاز NVR من Hikvision وتطبيق Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2147G2(C) is the base model of the G2 ColorVu dome family in the Pro Series, with 4 MP resolution and a fixed 2.8 mm lens. ColorVu is Hikvision's approach to keeping the picture in colour at night and in dim places, which helps when reviewing footage to see the colour of a car or clothing.\n\nThe wide 2.8 mm lens suits apartment and home entrances, garages, shop fronts and office corridors. A dome is less conspicuous than a bullet camera and its direction is harder to read.\n\nThe model has no SU suffix, which on the DS-2CD2147G2-SU adds audio, alarm terminals and a microphone, so we expect this version to have no audio; we confirm on order.\n\nWe could not read the official datasheet (the Hikvision link refused access), so no spec figures are published. A Hikvision regional page marks the SU (C) version discontinued; contact us to confirm stock or a newer alternative. It normally works with a Hikvision NVR and Hik-Connect.",
+  "highlights_ar": [
+    "كاميرا دوم 4 ميجابكسل من عائلة ColorVu",
+    "عدسة 2.8 مم بزاوية واسعة",
+    "الموديل الأساسي بدون لاحقة SU",
+    "من سلسلة Pro – الجيل G2",
+    "تعمل مع Hikvision NVR وHik-Connect"
+  ],
+  "highlights_en": [
+    "4 MP ColorVu dome",
+    "Wide 2.8 mm lens",
+    "Base model without the SU suffix",
+    "Pro Series, G2 generation",
+    "Works with Hikvision NVRs and Hik-Connect"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "لماذا لا تظهر المواصفات التفصيلية لهذا الموديل؟",
+      "answer_ar": "لم نتمكن من قراءة النشرة الرسمية لموديل DS-2CD2147G2 من موقع Hikvision، لذلك لا ننشر أرقاماً غير موثقة. تواصل معنا لتأكيد المواصفات والتوفر قبل الشراء.",
+      "question_en": "Why are detailed specs not shown?",
+      "answer_en": "We could not read Hikvision's official datasheet for the DS-2CD2147G2, so we do not publish unverified figures. Contact us to confirm specs and availability before buying."
+    },
+    {
+      "question_ar": "هل أحتاج جهاز تسجيل؟",
+      "answer_ar": "كاميرات Hikvision الشبكية تعمل عادة مع جهاز NVR من Hikvision وتطبيق Hik-Connect؛ نؤكد لك طريقة التوصيل المناسبة لهذا الموديل عند الطلب.",
+      "question_en": "Do I need a recorder?",
+      "answer_en": "Hikvision network cameras normally work with a Hikvision NVR and the Hik-Connect app; we will confirm the right setup for this model when you order."
+    }
+  ],
+  "seo_title_ar": "كاميرا دوم ColorVu 4 ميجا هيكفيجن DS-2CD2147G2",
+  "seo_title_en": "Hikvision DS-2CD2147G2 4MP ColorVu Dome Camera 2.8mm",
+  "seo_description_ar": "كاميرا مراقبة دوم 4 ميجا من Hikvision من عائلة ColorVu بعدسة 2.8 مم، الموديل الأساسي من الجيل G2. تواصل معنا لتأكيد المواصفات والتوفر قبل الشراء.",
+  "seo_description_en": "Hikvision DS-2CD2147G2(C) 4MP ColorVu dome camera with 2.8 mm lens, the base G2 model. Contact us to confirm specifications and stock before buying.",
+  "mpn": "DS-2CD2147G2",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000058350/DS-2CD2147G2-SU-C_Datasheet_V5.5.112_20230418.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000058350/DS-2CD2147G2-SU-C_Datasheet_V5.5.112_20230418.pdf",
+    "https://www.hikvision.com/mena-en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2147g2--su-/"
+  ],
+  "notes": "specs left empty: the official DS-2CD2147G2(-SU) (C) datasheet on assets.hikvision.com returned HTTP 403 and the product pages render empty, so no figures could be verified. Search snippet of Hikvision MEA page shows 'DS-2CD2147G2-SU (C) Discontinued'; the base DS-2CD2147G2(C) is likely discontinued too - flag. 'No audio' is an inference from the missing SU suffix and is stated as such in the copy."
+}

@@ -1,0 +1,49 @@
+{
+  "handle": "4-mp-colorvu-motorized-varifocal-dome-network-camera-ds-2cd2747g2-lzs36-9mmc",
+  "title_ar": "كاميرا دوم 4 ميجا ColorVu زووم بمحرك 3.6-9 مم Hikvision DS-2CD2747G2-LZS",
+  "title_en": "Hikvision DS-2CD2747G2-LZS(C) 4 MP ColorVu Motorized Varifocal Dome (3.6-9 mm)",
+  "subtitle_ar": "دوم ColorVu بعدسة زووم بمحرك 3.6-9 مم لضبط الزاوية عن بُعد",
+  "subtitle_en": "ColorVu dome with a motorized 3.6-9 mm lens you adjust remotely",
+  "description_ar": "كاميرا Hikvision DS-2CD2747G2-LZS(C) هي كاميرا دوم شبكية بدقة 4 ميجابكسل من سلسلة Pro، تجمع بين تقنية ColorVu للصورة الملونة في الإضاءة الضعيفة وعدسة متغيرة بمحرك من 3.6 إلى 9 مم. العدسة بمحرك تعني أن الزووم والتركيز يُضبطان عن بُعد من المتصفح أو جهاز التسجيل، دون الحاجة إلى فك الكاميرا.\n\nهذا النوع مناسب عندما تريد تقريب المشهد إلى بوابة أو موقف سيارات أو ممر طويل في فيلا أو مجمع، مع الاحتفاظ بصورة ملونة في الليل تساعد على تمييز الألوان.\n\nالحرف L يعني إضاءة بيضاء، وZ عدسة بمحرك، وS منافذ صوت وإنذار، حسب تسمية Hikvision.\n\nحاولنا قراءة النشرة الرسمية على assets.hikvision.com لكن الرابط رفض الوصول، ولذلك لا ننشر أرقام المواصفات. عدة موزعين يذكرون أن هذا الموديل متوقف وأن له بديلاً أحدث، فتواصل معنا قبل الطلب لتأكيد التوفر أو اقتراح البديل المناسب. تعمل عادة مع جهاز NVR من Hikvision وتطبيق Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2747G2-LZS(C) is a Pro Series 4 MP dome network camera that pairs ColorVu colour imaging in low light with a motorized 3.6-9 mm lens. Motorized means zoom and focus are set remotely from a browser or recorder, without opening the camera.\n\nThis suits zooming in on a gate, a car park or a long corridor at a villa or compound while keeping colour at night to tell colours apart.\n\nUnder Hikvision naming, L means white light, Z a motorized lens and S audio and alarm terminals.\n\nWe tried to read the official datasheet on assets.hikvision.com but the link refused access, so no spec figures are published. Several distributors list this model as discontinued with a newer replacement; contact us before ordering to confirm stock or the right alternative. It normally works with a Hikvision NVR and Hik-Connect.",
+  "highlights_ar": [
+    "كاميرا دوم 4 ميجابكسل من عائلة ColorVu",
+    "عدسة زووم بمحرك 3.6-9 مم",
+    "ضبط الزووم والتركيز عن بُعد",
+    "منافذ صوت وإنذار (S) حسب التسمية",
+    "تعمل مع Hikvision NVR وHik-Connect"
+  ],
+  "highlights_en": [
+    "4 MP ColorVu dome",
+    "Motorized 3.6-9 mm lens",
+    "Remote zoom and focus",
+    "Audio and alarm I/O (S) per naming",
+    "Works with Hikvision NVRs and Hik-Connect"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "لماذا لا تظهر المواصفات التفصيلية لهذا الموديل؟",
+      "answer_ar": "لم نتمكن من قراءة النشرة الرسمية لموديل DS-2CD2747G2-LZS من موقع Hikvision، لذلك لا ننشر أرقاماً غير موثقة. تواصل معنا لتأكيد المواصفات والتوفر قبل الشراء.",
+      "question_en": "Why are detailed specs not shown?",
+      "answer_en": "We could not read Hikvision's official datasheet for the DS-2CD2747G2-LZS, so we do not publish unverified figures. Contact us to confirm specs and availability before buying."
+    },
+    {
+      "question_ar": "هل أحتاج جهاز تسجيل؟",
+      "answer_ar": "كاميرات Hikvision الشبكية تعمل عادة مع جهاز NVR من Hikvision وتطبيق Hik-Connect؛ نؤكد لك طريقة التوصيل المناسبة لهذا الموديل عند الطلب.",
+      "question_en": "Do I need a recorder?",
+      "answer_en": "Hikvision network cameras normally work with a Hikvision NVR and the Hik-Connect app; we will confirm the right setup for this model when you order."
+    }
+  ],
+  "seo_title_ar": "كاميرا دوم ColorVu زووم هيكفيجن DS-2CD2747G2-LZS",
+  "seo_title_en": "Hikvision DS-2CD2747G2-LZS 4MP ColorVu Varifocal Dome",
+  "seo_description_ar": "كاميرا دوم 4 ميجا من Hikvision من عائلة ColorVu بعدسة زووم بمحرك 3.6-9 مم تُضبط عن بُعد. موديل قديم، تواصل معنا لتأكيد التوفر أو البديل.",
+  "seo_description_en": "Hikvision DS-2CD2747G2-LZS(C) 4MP ColorVu dome with a motorized 3.6-9 mm lens set remotely. Older model; contact us to confirm stock or a replacement.",
+  "mpn": "DS-2CD2747G2-LZS",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/m000043224/DS-2CD2747G2-LZS-C_Datasheet_V5.5.113_20230418.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/m000043224/DS-2CD2747G2-LZS-C_Datasheet_V5.5.113_20230418.pdf",
+    "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2747g2-lzs/"
+  ],
+  "notes": "specs left empty: official datasheet URL (assets.hikvision.com, V5.5.113 2023-04-18) returned HTTP 403; product page renders empty; us-legacy.hikvision.com unreachable. Likely DISCONTINUED: distributors (Polvision, use-ip) list it as EOL, use-ip suggests DS-2CD2747G2H-LIPTRZS2U/SL as replacement - not confirmed on Hikvision's site."
+}
