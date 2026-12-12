@@ -1,6 +1,6 @@
 {
   "handle": "2-mp-acusense-fixed-dome-network-camera-ds-2cd2126g2-isu28mmd",
-  "title_ar": "كاميرا مراقبة دوم 2 ميجا DarkFighter بميكروفون ومنافذ إنذار عدسة 2.8 مم Hikvision DS-2CD2126G2-ISU",
+  "title_ar": "كاميرا دوم 2 ميجا DarkFighter بميكروفون 2.8 مم Hikvision DS-2CD2126G2-ISU",
   "title_en": "Hikvision DS-2CD2126G2-ISU 2 MP AcuSense DarkFighter Dome Camera with Mic (2.8 mm)",
   "subtitle_ar": "صورة ملونة في إضاءة 0.002 لوكس، ميكروفون مدمج، منافذ صوت وإنذار، وهيكل معدني IP67 وIK10",
   "subtitle_en": "Colour down to 0.002 lux, built-in mic, audio and alarm I/O, metal IP67/IK10 body",
@@ -29,12 +29,22 @@
     "focal_length": "2.8 mm",
     "field_of_view": "107°",
     "wdr_db": 120,
-    "night_technologies": ["darkfighter", "ir"],
+    "night_technologies": [
+      "darkfighter",
+      "ir"
+    ],
     "night_range_m": 30,
-    "ai_features": ["human_vehicle", "perimeter", "face"],
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
     "audio": "mic",
     "active_deterrence": false,
-    "power": ["poe", "12v_dc"],
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
     "video_compression": "H.265+, H.265, H.264+, H.264",
     "onboard_storage": "microSD up to 512 GB",
     "protection": "IP67",

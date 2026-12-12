@@ -1,6 +1,6 @@
 {
   "handle": "2-mp-acusense-smart-hybrid-light-fixed-dome-network-camera-ds-2cd2123g2-lis2u28mmblack",
-  "title_ar": "كاميرا مراقبة دوم 2 ميجا إضاءة هجينة ذكية بميكروفون مزدوج لون أسود 2.8 مم Hikvision DS-2CD2123G2-LIS2U",
+  "title_ar": "كاميرا دوم 2 ميجا إضاءة هجينة سوداء 2.8 مم Hikvision DS-2CD2123G2-LIS2U",
   "title_en": "Hikvision DS-2CD2123G2-LIS2U 2 MP Smart Hybrid Light Dome Camera, Black (2.8 mm)",
   "subtitle_ar": "دوم سوداء بإضاءة IR وبيضاء حتى 30 متراً، ميكروفون مزدوج، منافذ صوت وإنذار، IP67 وIK10",
   "subtitle_en": "Black dome with IR and white light up to 30 m, dual mic, audio and alarm I/O, IP67/IK10",
@@ -29,12 +29,21 @@
     "focal_length": "2.8 mm",
     "field_of_view": "112°",
     "wdr_db": 120,
-    "night_technologies": ["smart_hybrid", "ir"],
+    "night_technologies": [
+      "smart_hybrid",
+      "ir"
+    ],
     "night_range_m": 30,
-    "ai_features": ["human_vehicle", "perimeter"],
+    "ai_features": [
+      "human_vehicle",
+      "perimeter"
+    ],
     "audio": "mic",
     "active_deterrence": false,
-    "power": ["poe", "12v_dc"],
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
     "video_compression": "H.265+, H.265, H.264+, H.264",
     "onboard_storage": "microSD up to 512 GB",
     "protection": "IP67",

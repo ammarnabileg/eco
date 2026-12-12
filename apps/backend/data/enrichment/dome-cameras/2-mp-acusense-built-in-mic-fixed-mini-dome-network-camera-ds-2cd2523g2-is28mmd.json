@@ -1,6 +1,6 @@
 {
   "handle": "2-mp-acusense-built-in-mic-fixed-mini-dome-network-camera-ds-2cd2523g2-is28mmd",
-  "title_ar": "كاميرا مراقبة ميني دوم 2 ميجا AcuSense بميكروفون ومنافذ إنذار عدسة 2.8 مم Hikvision DS-2CD2523G2-IS",
+  "title_ar": "كاميرا ميني دوم 2 ميجا بميكروفون عدسة 2.8 مم Hikvision DS-2CD2523G2-IS",
   "title_en": "Hikvision DS-2CD2523G2-IS 2 MP AcuSense Mini Dome with Mic, Audio and Alarm I/O (2.8 mm)",
   "subtitle_ar": "ميني دوم مسطحة بارتفاع 57 مم فقط، بميكروفون مدمج وأشعة IR حتى 30 متراً وتصنيف IP67",
   "subtitle_en": "Low-profile mini dome only 57 mm tall, with built-in mic, 30 m IR and IP67",
@@ -29,12 +29,20 @@
     "focal_length": "2.8 mm",
     "field_of_view": "108°",
     "wdr_db": 120,
-    "night_technologies": ["ir"],
+    "night_technologies": [
+      "ir"
+    ],
     "night_range_m": 30,
-    "ai_features": ["human_vehicle", "perimeter"],
+    "ai_features": [
+      "human_vehicle",
+      "perimeter"
+    ],
     "audio": "mic",
     "active_deterrence": false,
-    "power": ["poe", "12v_dc"],
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
     "video_compression": "H.265+, H.265, H.264+, H.264",
     "onboard_storage": "microSD up to 512 GB",
     "protection": "IP67, IK08",

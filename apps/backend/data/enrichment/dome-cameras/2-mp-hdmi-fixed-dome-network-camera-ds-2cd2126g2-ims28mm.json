@@ -1,6 +1,6 @@
 {
   "handle": "2-mp-hdmi-fixed-dome-network-camera-ds-2cd2126g2-ims28mm",
-  "title_ar": "كاميرا مراقبة دوم 2 ميجا بمخرج HDMI للعرض المباشر على الشاشة عدسة 2.8 مم Hikvision DS-2CD2126G2-IMS",
+  "title_ar": "كاميرا دوم 2 ميجا بمخرج HDMI عدسة 2.8 مم Hikvision DS-2CD2126G2-IMS",
   "title_en": "Hikvision DS-2CD2126G2-IMS 2 MP HDMI Fixed Dome Network Camera (2.8 mm)",
   "subtitle_ar": "اعرض البث مباشرة على تلفزيون أو شاشة عبر HDMI، مع AcuSense ومنافذ صوت وإنذار وهيكل معدني IK10",
   "subtitle_en": "Show live video straight on a TV or monitor via HDMI, with AcuSense, audio/alarm I/O and an IK10 metal body",
@@ -29,12 +29,21 @@
     "focal_length": "2.8 mm",
     "field_of_view": "106°",
     "wdr_db": 120,
-    "night_technologies": ["ir"],
+    "night_technologies": [
+      "ir"
+    ],
     "night_range_m": 30,
-    "ai_features": ["human_vehicle", "perimeter", "face"],
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
     "audio": "none",
     "active_deterrence": false,
-    "power": ["poe", "12v_dc"],
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
     "video_compression": "H.265+, H.265, H.264+, H.264",
     "onboard_storage": "microSD up to 512 GB",
     "vandal_proof": true,
