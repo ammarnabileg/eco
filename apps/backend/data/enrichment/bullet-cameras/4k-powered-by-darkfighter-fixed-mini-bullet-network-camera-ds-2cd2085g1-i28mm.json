@@ -4,14 +4,14 @@
   "title_en": "Hikvision DS-2CD2085G1-I 4K (8 MP) DarkFighter Mini Bullet Network Camera (2.8 mm)",
   "subtitle_ar": "دقة 8 ميجا مع رؤية ليلية حتى 30 متراً",
   "subtitle_en": "8 MP detail, night range up to 30 m",
-  "description_ar": "كاميرا Hikvision DS-2CD2085G1-I هي كاميرا مراقبة ميني بولت شبكية (IP) بدقة 8 ميجابكسل (3840 × 2160) ومستشعر 1/2\"، مع عدسة 2.8 مم وزاوية رؤية أفقية 102°. تناسب مداخل البيوت والفلل ومحيطها، والمحلات والمكاتب والمستودعات ومواقف السيارات في الكويت.\n\nتقنية DarkFighter تحافظ على صورة ملونة واضحة في الإضاءة الخافتة حتى 0.008 لوكس، وفي الظلام التام تعمل الأشعة تحت الحمراء بمدى يصل إلى 30 متراً. تقنية WDR بقوة 120 dB توضح الصورة أمام الإضاءة الخلفية القوية مثل المداخل المواجهة للشمس.\n\nتدعم أحداثاً ذكية مثل عبور الخط والتسلل واكتشاف الأغراض المتروكة أو المأخوذة، لكنها لا تميّز الإنسان عن المركبة. هذه النسخة بدون ميكروفون. مصنفة IP67, IK10 لمقاومة الماء والغبار، ومقاومة للصدمات والتخريب IK10، وتعمل من -30 إلى 60 درجة مئوية.\n\nتعمل عبر كيبل شبكة PoE ‏(802.3af) أو محول 12 فولت DC. يمكن ربطها بجهاز تسجيل NVR من Hikvision يدعم دقة 8 ميجا مع قرص صلب، أو التسجيل على بطاقة microSD حتى 128 جيجابايت، والمشاهدة من الجوال عبر تطبيق Hik-Connect.",
+  "description_ar": "كاميرا Hikvision DS-2CD2085G1-I هي كاميرا مراقبة ميني بولت شبكية (IP) بدقة 8 ميجابكسل (3840 × 2160) ومستشعر 1/2\"، مع عدسة 2.8 مم وزاوية رؤية أفقية 102°. تناسب مداخل البيوت والفلل ومحيطها، والمحلات والمكاتب والمستودعات ومواقف السيارات في الكويت.\n\nتقنية DarkFighter تحافظ على صورة ملونة واضحة في الإضاءة الخافتة حتى 0.008 لوكس، وفي الظلام التام تعمل الأشعة تحت الحمراء بمدى يصل إلى 30 متراً. تقنية WDR بقوة 120 dB توضح الصورة أمام الإضاءة الخلفية القوية مثل المداخل المواجهة للشمس.\n\nتدعم أحداثاً ذكية مثل عبور الخط والتسلل واكتشاف الأغراض المتروكة أو المأخوذة، لكنها لا تميّز الإنسان عن المركبة. هذه النسخة بدون ميكروفون. مصنفة IP67 لمقاومة الماء والغبار، ومقاومة للصدمات والتخريب IK10، وتعمل من -30 إلى 60 درجة مئوية.\n\nتعمل عبر كيبل شبكة PoE ‏(802.3af) أو محول 12 فولت DC. يمكن ربطها بجهاز تسجيل NVR من Hikvision يدعم دقة 8 ميجا مع قرص صلب، أو التسجيل على بطاقة microSD حتى 128 جيجابايت، والمشاهدة من الجوال عبر تطبيق Hik-Connect.",
   "description_en": "The Hikvision DS-2CD2085G1-I is a 8 MP (3840 × 2160) mini bullet network camera with a 1/2\" sensor, a fixed 2.8 mm lens and a 102° horizontal field of view. It suits home and villa entrances and perimeters, shops, offices, warehouses and car parks.\n\nDarkFighter keeps colour in dim light down to 0.008 lux, and IR covers up to 30 m in total darkness. 120 dB WDR handles strong backlight such as sun-facing entrances.\n\nSmart events include line crossing, intrusion, unattended baggage and object removal; it does not classify humans and vehicles. This version has no microphone. Rated IP67, IK10 vandal resistant; operates from -30 °C to 60 °C.\n\nPower it by PoE (802.3af) or 12 VDC. Record to a 8 MP-capable Hikvision NVR with a hard drive or to a microSD card up to 128 GB, and view on your phone with Hik-Connect.",
   "highlights_ar": [
-    "دقة 8 ميجابكسل (3840 × 2160) مع عدسة 2.8 مم وزاوية 102°",
+    "دقة 8 ميجابكسل (3840 × 2160) مع عدسة 2.8 مم وزاوية رؤية أفقية 102°",
     "DarkFighter للإضاءة المنخفضة مع أشعة IR حتى 30 متراً",
     "عبور الخط والتسلل واكتشاف الأغراض",
     "WDR بقوة 120 dB وضغط H.265+",
-    "هيكل مصنف IP67, IK10 لمقاومة الماء والغبار، ومقاومة للصدمات والتخريب IK10",
+    "هيكل مصنف IP67 لمقاومة الماء والغبار، ومقاومة للصدمات والتخريب IK10",
     "تعمل بكيبل PoE ‏(802.3af) أو محول 12 فولت، وتدعم microSD حتى 128 جيجابايت"
   ],
   "highlights_en": [
@@ -76,7 +76,7 @@
     },
     {
       "question_ar": "هل تصلح للتركيب الخارجي؟",
-      "answer_ar": "نعم، مصنفة IP67, IK10 لمقاومة الماء والغبار، ومقاومة للصدمات والتخريب IK10، وتعمل من -30 إلى 60 درجة مئوية.",
+      "answer_ar": "نعم، مصنفة IP67 لمقاومة الماء والغبار، ومقاومة للصدمات والتخريب IK10، وتعمل من -30 إلى 60 درجة مئوية.",
       "question_en": "Is it suitable outdoors?",
       "answer_en": "Yes. Rated IP67, IK10 vandal resistant; operates from -30 °C to 60 °C."
     }

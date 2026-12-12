@@ -1,0 +1,88 @@
+{
+  "handle": "4-k-colorvu-fixed-bullet-network-camera-ds-2cd2t87g2-l28mmc",
+  "title_ar": "كاميرا بولت 4K (8 ميجا) ColorVu ملونة ليلاً عدسة 2.8 مم Hikvision DS-2CD2T87G2-L",
+  "title_en": "Hikvision DS-2CD2T87G2-L 4K (8 MP) ColorVu Fixed Bullet Network Camera (2.8 mm)",
+  "subtitle_ar": "صورة ملونة على مدار 24 ساعة بدقة 4K مع عدسة F1.0 وضوء أبيض حتى 60 متراً",
+  "subtitle_en": "24/7 colour at 4K with an F1.0 lens and white light up to 60 m",
+  "description_ar": "كاميرا Hikvision DS-2CD2T87G2-L هي كاميرا بولت شبكية (IP) بدقة 8 ميجابكسل (4K، 3840 × 2160) من عائلة ColorVu، بعدسة ثابتة 2.8 مم وزاوية رؤية أفقية 102°. فكرتها أن الصورة تبقى ملونة ليلاً ونهاراً، فتعرف لون الملابس والسيارات بدل صورة أبيض وأسود، وهذا مفيد لمحيط الفلل والحوش ومداخل المحلات والمواقف في الكويت.\n\nتعتمد على مستشعر كبير 1/1.2 بوصة وعدسة بفتحة F1.0 تجمع ضوءاً أكثر، فتعطي صورة ملونة حتى 0.0005 لوكس، ومع ضوء أبيض ذكي بمدى 60 متراً عند الظلام التام. تقنية WDR بقوة 130 dB تعالج الإضاءة الخلفية القوية.\n\nتدعم تمييز الإنسان والمركبة بالتعلم العميق، مع عبور الخط والتسلل ودخول المنطقة والخروج منها والتقاط الوجوه. الهيكل معدني مصنف IP67.\n\nتعمل بكيبل PoE (802.3af) أو محول 12 فولت، وتسجل على جهاز NVR يدعم 4K أو على بطاقة microSD حتى 512 جيجابايت، مع تطبيق Hik-Connect. لا تحتوي على ميكروفون.",
+  "description_en": "The Hikvision DS-2CD2T87G2-L is an 8 MP (4K, 3840 × 2160) ColorVu bullet network camera with a fixed 2.8 mm lens and a 102° horizontal view. Its point is colour day and night, so you can tell clothing and car colours instead of seeing grey footage, useful for villa perimeters, yards, shop entrances and car parks.\n\nA large 1/1.2\" sensor and an F1.0 lens give colour down to 0.0005 lux, with smart white light up to 60 m in total darkness. 130 dB WDR handles strong backlight.\n\nDeep-learning human and vehicle classification works with line crossing, intrusion, region entrance/exit and face capture. The metal housing is IP67 rated.\n\nPower it by PoE (802.3af) or 12 VDC, record to a 4K-capable NVR or microSD up to 512 GB, and view with Hik-Connect. No microphone.",
+  "highlights_ar": [
+    "دقة 4K (8 ميجابكسل) بعدسة 2.8 مم وزاوية 102°",
+    "ColorVu: صورة ملونة 24 ساعة",
+    "مستشعر 1/1.2 بوصة وفتحة F1.0 وضوء أبيض حتى 60 متراً",
+    "تمييز الإنسان والمركبة مع حماية المحيط والتقاط الوجوه",
+    "WDR بقوة 130 dB وهيكل معدني IP67",
+    "PoE (802.3af) أو 12 فولت، microSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "4K (8 MP), 2.8 mm lens, 102° view",
+    "ColorVu: 24/7 colour imaging",
+    "1/1.2\" sensor, F1.0 lens, white light up to 60 m",
+    "Human/vehicle classification, perimeter protection, face capture",
+    "130 dB WDR; metal IP67 housing",
+    "PoE (802.3af) or 12 VDC; microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 8,
+    "form_factor": "bullet",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "102°",
+    "wdr_db": 130,
+    "night_technologies": [
+      "colorvu"
+    ],
+    "night_range_m": 60,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "none",
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل الصورة ملونة في الليل؟",
+      "answer_ar": "نعم، هذه كاميرا ColorVu تعطي صورة ملونة حتى 0.0005 لوكس، وفي الظلام التام يعمل ضوء أبيض بمدى 60 متراً.",
+      "question_en": "Is the picture in colour at night?",
+      "answer_en": "Yes. It is a ColorVu camera with colour down to 0.0005 lux and white light up to 60 m in total darkness."
+    },
+    {
+      "question_ar": "هل الضوء الأبيض مزعج للجيران؟",
+      "answer_ar": "الضوء الأبيض ذكي ويمكن ضبطه أو جدولته أو إطفاؤه من إعدادات الكاميرا.",
+      "question_en": "Will the white light bother neighbours?",
+      "answer_en": "The smart white light can be adjusted, scheduled or switched off in the camera settings."
+    },
+    {
+      "question_ar": "هل تحتاج NVR خاص؟",
+      "answer_ar": "تحتاج NVR يدعم دقة 4K (8 ميجا) لتسجيل الدقة الكاملة، أو بطاقة microSD حتى 512 جيجابايت.",
+      "question_en": "Does it need a special NVR?",
+      "answer_en": "Use an NVR that supports 4K (8 MP) for full resolution, or a microSD card up to 512 GB."
+    },
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "لا، لا تحتوي على ميكروفون.",
+      "question_en": "Does it record audio?",
+      "answer_en": "No, it has no microphone."
+    }
+  ],
+  "seo_title_ar": "كاميرا بولت 4K ملونة ليلاً هيكفيجن DS-2CD2T87G2-L",
+  "seo_title_en": "Hikvision DS-2CD2T87G2-L 4K ColorVu Bullet Camera",
+  "seo_description_ar": "كاميرا بولت 4K من Hikvision بتقنية ColorVu لصورة ملونة 24 ساعة، فتحة F1.0 وضوء أبيض حتى 60 م، تمييز الإنسان والمركبة، IP67، تعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD2T87G2-L 4K ColorVu bullet: 24/7 colour, F1.0 lens, white light up to 60 m, human/vehicle detection, 130 dB WDR, IP67, PoE.",
+  "mpn": "DS-2CD2T87G2-L",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000064613/DS-2CD2T87G2-L-C_Datasheet_V5.5.115_20230418.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000064613/DS-2CD2T87G2-L-C_Datasheet_V5.5.115_20230418.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2T87G2-L (C) datasheet V5.5.115 dated 2023-04-18. FOV for the 2.8 mm store variant. Several Hikvision regional pages list this model as discontinued/EOL. No microphone or IK rating in the sheet. PoE is 802.3af Class 3."
+}

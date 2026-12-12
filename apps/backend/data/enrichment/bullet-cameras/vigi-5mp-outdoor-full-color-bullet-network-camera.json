@@ -1,0 +1,86 @@
+{
+  "handle": "vigi-5mp-outdoor-full-color-bullet-network-camera",
+  "title_ar": "كاميرا مراقبة بولت 5 ميجا ملونة ليلاً خارجية VIGI C350 من TP-Link",
+  "title_en": "VIGI C350 5MP Outdoor Full-Colour Bullet Network Camera",
+  "subtitle_ar": "صورة ملونة ليلاً بإضاءة بيضاء حتى 30 متراً، تمييز الإنسان والمركبة، وصوت باتجاهين",
+  "subtitle_en": "Colour night vision with 30 m white light, human/vehicle detection and two-way audio",
+  "description_ar": "كاميرا VIGI C350 هي كاميرا بولت شبكية (IP) خارجية بدقة 5 ميجابكسل (2880 × 1620) ومستشعر 1/2.7 بوصة، من فئة كاميرات VIGI للأعمال من TP-Link. تأتي بعدسة ثابتة بفتحة F1.6 وتتوفر بأبعاد 2.8 أو 4 أو 6 مم، وتناسب البيوت والفلل والمحلات والمكاتب الصغيرة في الكويت.\n\nفيها مصباحان للأشعة تحت الحمراء ومصباحان للإضاءة البيضاء بمدى 30 متراً لكل منهما، فتعطي صورة ملونة في الليل عند تشغيل الإضاءة البيضاء، أو صورة بالأبيض والأسود بالأشعة تحت الحمراء. تقنية WDR بقوة 120 dB توضح الصورة أمام الإضاءة الخلفية.\n\nتميز الإنسان والمركبة، وتدعم عبور الخط والتسلل ودخول المنطقة والخروج منها، والتسكع، والأغراض المتروكة أو المأخوذة. عند الإنذار يمكنها إطلاق تحذير صوتي ووميض الضوء الأبيض. فيها ميكروفون وسماعة مدمجان للتحدث عبر التطبيق.\n\nمصنفة IP67 ضد الماء والغبار وتعمل من -30 إلى 60 درجة مئوية. تعمل عبر كيبل شبكة PoE أو محول 12 فولت، وتسجل على بطاقة microSD حتى 256 جيجابايت (غير مرفقة) أو على جهاز تسجيل VIGI NVR، وتُدار من تطبيق VIGI.",
+  "description_en": "The VIGI C350 is a 5 MP (2880 × 1620) outdoor bullet network camera from TP-Link's VIGI business range, with a 1/2.7\" sensor and an F1.6 fixed lens offered in 2.8, 4 or 6 mm. It suits homes, villas, shops and small offices.\n\nTwo IR LEDs and two white LEDs each reach 30 m, so you get colour at night with white light on, or black and white with IR. 120 dB WDR handles backlight.\n\nIt classifies humans and vehicles and supports line crossing, intrusion, region entering/exiting, loitering and abandoned/removed object detection. Alarms can trigger an audible warning and flashing white light, and the built-in microphone and speaker give two-way audio.\n\nIt is IP67 rated and runs from -30 °C to 60 °C. Power it by PoE or 12 VDC, and record to a microSD card up to 256 GB (not included) or a VIGI NVR, managed through the VIGI app.",
+  "highlights_ar": [
+    "دقة 5 ميجابكسل (2880 × 1620) ومستشعر 1/2.7 بوصة",
+    "إضاءة بيضاء وأشعة IR بمدى 30 متراً لصورة ملونة ليلاً",
+    "تمييز الإنسان والمركبة مع عبور الخط والتسلل",
+    "تحذير صوتي ووميض ضوئي مع صوت باتجاهين",
+    "WDR بقوة 120 dB وضغط H.265+",
+    "IP67، تعمل بكيبل PoE أو 12 فولت، microSD حتى 256 جيجابايت"
+  ],
+  "highlights_en": [
+    "5 MP (2880 × 1620), 1/2.7\" sensor",
+    "White light and IR up to 30 m for colour night vision",
+    "Human/vehicle classification, line crossing, intrusion",
+    "Audible warning, flashing light and two-way audio",
+    "120 dB WDR and H.265+",
+    "IP67, PoE or 12 VDC, microSD up to 256 GB"
+  ],
+  "specs": {
+    "resolution_mp": 5,
+    "form_factor": "bullet",
+    "lens_type": "fixed",
+    "wdr_db": 120,
+    "night_technologies": [
+      "smart_hybrid",
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter"
+    ],
+    "audio": "two_way",
+    "active_deterrence": true,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 256 GB",
+    "protection": "IP67",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل الصورة ملونة في الليل؟",
+      "answer_ar": "نعم عند تشغيل الإضاءة البيضاء بمدى 30 متراً، ويمكن اختيار الأشعة تحت الحمراء لصورة بالأبيض والأسود بنفس المدى.",
+      "question_en": "Is the picture in colour at night?",
+      "answer_en": "Yes with the white light on (30 m); you can switch to IR for black and white over the same range."
+    },
+    {
+      "question_ar": "هل تعمل بدون جهاز تسجيل NVR؟",
+      "answer_ar": "نعم، تسجل على بطاقة microSD حتى 256 جيجابايت وتُشاهد من تطبيق VIGI. البطاقة غير مرفقة.",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Yes. It records to a microSD card up to 256 GB (not included) and works with the VIGI app."
+    },
+    {
+      "question_ar": "هل تحتاج إلى محول كهرباء؟",
+      "answer_ar": "لا يلزم مع سويتش أو NVR يدعم PoE (802.3af/at). وتقبل أيضاً محول 12 فولت.",
+      "question_en": "Do I need a power adapter?",
+      "answer_en": "Not with an 802.3af/at PoE switch or NVR. It also accepts 12 VDC."
+    },
+    {
+      "question_ar": "هل أستطيع التحدث عبر الكاميرا؟",
+      "answer_ar": "نعم، فيها ميكروفون وسماعة مدمجان للصوت باتجاهين.",
+      "question_en": "Can I talk through the camera?",
+      "answer_en": "Yes, it has a built-in microphone and speaker for two-way audio."
+    }
+  ],
+  "seo_title_ar": "كاميرا بولت 5 ميجا ملونة ليلاً VIGI C350",
+  "seo_title_en": "VIGI C350 5MP Full-Colour Outdoor Bullet Camera",
+  "seo_description_ar": "كاميرا مراقبة VIGI C350 بدقة 5 ميجا، رؤية ليلية ملونة حتى 30 متراً، تمييز الإنسان والمركبة، صوت باتجاهين، IP67، تعمل بكيبل PoE.",
+  "seo_description_en": "VIGI C350 5MP outdoor bullet camera: colour night vision up to 30 m, human/vehicle detection, two-way audio, 120 dB WDR, IP67 and PoE.",
+  "mpn": "VIGI C350",
+  "source_url": "https://www.vigi.com/ae/business-networking/vigi-network-camera/vigi-c350/",
+  "sources": [
+    "https://www.vigi.com/ae/business-networking/vigi-network-camera/vigi-c350/"
+  ],
+  "notes": "Specs from the official VIGI C350 page on vigi.com/ae (tp-link.com/ae redirects there). The store SKU does not state lens size (2.8/4/6 mm options exist), so focal_length and field_of_view are left out (2.8 mm = 109° H). night_technologies uses smart_hybrid+ir because the camera has both IR and white LEDs; 'colorvu' is a Hikvision trademark and was not used. Hardware version not listed on the page. No IK rating listed."
+}

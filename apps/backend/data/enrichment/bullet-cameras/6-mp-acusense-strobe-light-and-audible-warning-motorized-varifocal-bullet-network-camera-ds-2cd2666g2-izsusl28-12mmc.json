@@ -1,0 +1,48 @@
+{
+  "handle": "6-mp-acusense-strobe-light-and-audible-warning-motorized-varifocal-bullet-network-camera-ds-2cd2666g2-izsusl28-12mmc",
+  "title_ar": "كاميرا بولت 6 ميجا AcuSense بزووم 2.8–12 مم وإنذار Hikvision DS-2CD2666G2-IZSU/SL",
+  "title_en": "Hikvision DS-2CD2666G2-IZSU/SL 6MP AcuSense Strobe Light & Audible Warning Varifocal Bullet (2.8–12 mm)",
+  "subtitle_ar": "دقة 6 ميجا مع زووم بمحرك وتمييز الإنسان والمركبة وضوء وإنذار لردع المتسللين",
+  "subtitle_en": "6MP detail, motorized zoom, human/vehicle detection, strobe light and audible warning",
+  "description_ar": "كاميرا Hikvision DS-2CD2666G2-IZSU/SL هي كاميرا بولت شبكية (IP) بدقة 6 ميجابكسل، من سلسلة Pro، بعدسة زووم بمحرك 2.8–12 مم تُضبط عن بُعد. تناسب المواقف والبوابات والأسوار الطويلة ومحيط الفلل والمستودعات في الكويت.\n\nتقنية AcuSense بالتعلم العميق تميز الإنسان والمركبة وتقلل الإنذارات الكاذبة. وعند رصد متسلل تُطلق الكاميرا ضوءاً وامضاً وإنذاراً صوتياً لردعه.\n\nتعمل مع أجهزة التسجيل NVR من Hikvision التي تدعم 6 ميجا مع قرص صلب، وتُشاهد من الجوال عبر تطبيق Hik-Connect.\n\nلم نتمكن بعد من قراءة ورقة المواصفات الرسمية لهذا الموديل، لذلك لا نعرض أرقام المواصفات حالياً. تواصل معنا وسنرسل لك ورقة المواصفات الرسمية.",
+  "description_en": "The Hikvision DS-2CD2666G2-IZSU/SL is a Pro Series 6 MP bullet network camera with a remotely adjustable 2.8–12 mm motorized lens, for car parks, gates, long fences, villa perimeters and warehouses.\n\nAcuSense deep learning separates people and vehicles from other motion to cut false alarms, and the camera can fire a strobe light and audible warning when it detects an intruder.\n\nPair it with a 6 MP-capable Hikvision NVR with a hard drive and view it on Hik-Connect.\n\nWe could not yet read the official datasheet for this model, so spec figures are not shown for now. Contact us and we will send the official datasheet.",
+  "highlights_ar": [
+    "دقة 6 ميجابكسل",
+    "عدسة زووم بمحرك 2.8–12 مم",
+    "تمييز الإنسان والمركبة AcuSense",
+    "ضوء وامض وإنذار صوتي لردع المتسللين",
+    "تعمل مع NVR من Hikvision وتطبيق Hik-Connect"
+  ],
+  "highlights_en": [
+    "6 MP resolution",
+    "2.8–12 mm motorized varifocal lens",
+    "AcuSense human/vehicle detection",
+    "Strobe light and audible warning",
+    "Works with Hikvision NVRs and Hik-Connect"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "هل تعمل بدون جهاز تسجيل NVR؟",
+      "answer_ar": "كاميرات Hikvision الشبكية تُشاهد عبر تطبيق Hik-Connect، ولعدة كاميرات أو حفظ أطول يُنصح بجهاز NVR مع قرص صلب. تواصل معنا لتأكيد دعم بطاقة الذاكرة لهذا الموديل.",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Hikvision network cameras work with Hik-Connect; for several cameras or longer retention use an NVR with a hard drive. Contact us to confirm memory card support for this model."
+    },
+    {
+      "question_ar": "كيف أتأكد من المواصفات الدقيقة؟",
+      "answer_ar": "تواصل معنا وسنرسل لك ورقة المواصفات الرسمية من Hikvision للموديل المتوفر.",
+      "question_en": "How can I confirm the exact specs?",
+      "answer_en": "Contact us and we will send the official Hikvision datasheet for the model in stock."
+    }
+  ],
+  "seo_title_ar": "كاميرا بولت 6 ميجا هيكفيجن DS-2CD2666G2-IZSU/SL",
+  "seo_title_en": "Hikvision DS-2CD2666G2-IZSU/SL 6MP Varifocal Bullet",
+  "seo_description_ar": "كاميرا مراقبة بولت 6 ميجا من Hikvision بزووم بمحرك 2.8–12 مم، تمييز الإنسان والمركبة AcuSense، وضوء تحذيري وإنذار صوتي لردع المتسللين.",
+  "seo_description_en": "Hikvision DS-2CD2666G2-IZSU/SL 6MP AcuSense bullet with 2.8–12 mm motorized lens, human/vehicle detection, strobe light and audible warning.",
+  "mpn": "DS-2CD2666G2-IZSU/SL",
+  "source_url": "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2666g2-izsu-sl/",
+  "sources": [
+    "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2666g2-izsu-sl/"
+  ],
+  "notes": "Official datasheet exists (DS-2CD2666G2-IZSU_SL-C_Datasheet_V5.7.11_20230202.pdf on hikvision.com content/dam) but WebFetch returned empty content twice and no assets.hikvision.com copy was found, so specs is empty. Copy uses only the store title and SKU (2.8–12 mm). The base DS-2CD2666G2-IZS sheet was NOT used because the /SL variant differs (strobe, audio)."
+}

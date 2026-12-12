@@ -4,14 +4,14 @@
   "title_en": "Hikvision DS-2CD20126G3-IUY/SL 12 MP AcuSense Bullet Camera (2.8 mm)",
   "subtitle_ar": "دقة 12 ميجا مع رؤية ليلية حتى 40 متراً وتمييز الإنسان والمركبة وإنذار ضوئي وصوتي",
   "subtitle_en": "12 MP detail, night range up to 40 m, human/vehicle detection, strobe and audible warning",
-  "description_ar": "كاميرا Hikvision DS-2CD20126G3-IUY/SL هي كاميرا مراقبة بولت شبكية (IP) بدقة 12 ميجابكسل (4608 × 2592) ومستشعر 1/1.8\"، مع عدسة 2.8 مم وزاوية رؤية أفقية 94.2°. تناسب مداخل البيوت والفلل ومحيطها، والمحلات والمكاتب والمستودعات ومواقف السيارات في الكويت.\n\nتقنية DarkFighter تحافظ على صورة ملونة واضحة في الإضاءة الخافتة حتى 0.0008 لوكس، وفي الظلام التام تعمل الأشعة تحت الحمراء بمدى يصل إلى 40 متراً. تقنية WDR بقوة 130 dB توضح الصورة أمام الإضاءة الخلفية القوية مثل المداخل المواجهة للشمس.\n\nتعتمد على AcuSense بالتعلم العميق لتمييز الإنسان والمركبة، فتقل الإنذارات الكاذبة من الحيوانات وحركة الأشجار والظلال، مع عبور الخط والتسلل، والتعرف على الوجوه. وعند اكتشاف متسلل يمكنها تشغيل ضوء وامض وإنذار صوتي لإبعاده قبل وقوع الضرر. فيها ميكروفون وسماعة مدمجة للتحدث مع الزائر أو تحذير المتسلل بصوت عبر التطبيق. مصنفة IP67, NEMA 4X لمقاومة الماء والغبار، ومقاومة للتآكل بمعيار NEMA 4X المناسب للمناطق الساحلية، وتعمل من -30 إلى 60 درجة مئوية.\n\nتعمل عبر كيبل شبكة PoE+ ‏(802.3at) أو محول 12 فولت DC. يمكن ربطها بجهاز تسجيل NVR من Hikvision يدعم دقة 12 ميجا مع قرص صلب، أو التسجيل على بطاقة microSD حتى 512 جيجابايت، والمشاهدة من الجوال عبر تطبيق Hik-Connect.",
+  "description_ar": "كاميرا Hikvision DS-2CD20126G3-IUY/SL هي كاميرا مراقبة بولت شبكية (IP) بدقة 12 ميجابكسل (4608 × 2592) ومستشعر 1/1.8\"، مع عدسة 2.8 مم وزاوية رؤية أفقية 94.2°. تناسب مداخل البيوت والفلل ومحيطها، والمحلات والمكاتب والمستودعات ومواقف السيارات في الكويت.\n\nتقنية DarkFighter تحافظ على صورة ملونة واضحة في الإضاءة الخافتة حتى 0.0008 لوكس، وفي الظلام التام تعمل الأشعة تحت الحمراء بمدى يصل إلى 40 متراً. تقنية WDR بقوة 130 dB توضح الصورة أمام الإضاءة الخلفية القوية مثل المداخل المواجهة للشمس.\n\nتعتمد على AcuSense بالتعلم العميق لتمييز الإنسان والمركبة، فتقل الإنذارات الكاذبة من الحيوانات وحركة الأشجار والظلال، مع عبور الخط والتسلل، والتعرف على الوجوه. وعند اكتشاف متسلل يمكنها تشغيل ضوء وامض وإنذار صوتي لإبعاده قبل وقوع الضرر. فيها ميكروفون وسماعة مدمجة للتحدث مع الزائر أو تحذير المتسلل بصوت عبر التطبيق. مصنفة IP67 لمقاومة الماء والغبار، ومقاومة للتآكل بمعيار NEMA 4X المناسب للمناطق الساحلية، وتعمل من -30 إلى 60 درجة مئوية.\n\nتعمل عبر كيبل شبكة PoE+ ‏(802.3at) أو محول 12 فولت DC. يمكن ربطها بجهاز تسجيل NVR من Hikvision يدعم دقة 12 ميجا مع قرص صلب، أو التسجيل على بطاقة microSD حتى 512 جيجابايت، والمشاهدة من الجوال عبر تطبيق Hik-Connect.",
   "description_en": "The Hikvision DS-2CD20126G3-IUY/SL is a 12 MP (4608 × 2592) bullet network camera with a 1/1.8\" sensor, a fixed 2.8 mm lens and a 94.2° horizontal field of view. It suits home and villa entrances and perimeters, shops, offices, warehouses and car parks.\n\nDarkFighter keeps colour in dim light down to 0.0008 lux, and IR covers up to 40 m in total darkness. 130 dB WDR handles strong backlight such as sun-facing entrances.\n\nAcuSense deep learning separates humans and vehicles from other motion to cut false alarms, with line crossing and intrusion detection and face capture. On a detection it can fire a flashing light and an audible warning to deter intruders. A built-in microphone and speaker allow talk-back and voice warnings from the app. Rated IP67, NEMA 4X anti-corrosion for coastal sites; operates from -30 °C to 60 °C.\n\nPower it by PoE+ (802.3at) or 12 VDC. Record to a 12 MP-capable Hikvision NVR with a hard drive or to a microSD card up to 512 GB, and view on your phone with Hik-Connect.",
   "highlights_ar": [
-    "دقة 12 ميجابكسل (4608 × 2592) مع عدسة 2.8 مم وزاوية 94.2°",
+    "دقة 12 ميجابكسل (4608 × 2592) مع عدسة 2.8 مم وزاوية رؤية أفقية 94.2°",
     "DarkFighter للإضاءة المنخفضة مع أشعة IR حتى 40 متراً",
     "تمييز الإنسان والمركبة AcuSense مع عبور الخط والتسلل",
     "ضوء وامض وإنذار صوتي لردع المتسللين مع صوت ثنائي الاتجاه",
-    "هيكل مصنف IP67, NEMA 4X لمقاومة الماء والغبار، ومقاومة للتآكل بمعيار NEMA 4X المناسب للمناطق الساحلية",
+    "هيكل مصنف IP67 لمقاومة الماء والغبار، ومقاومة للتآكل بمعيار NEMA 4X المناسب للمناطق الساحلية",
     "تعمل بكيبل PoE+ ‏(802.3at) أو محول 12 فولت، وتدعم microSD حتى 512 جيجابايت"
   ],
   "highlights_en": [
@@ -77,7 +77,7 @@
     },
     {
       "question_ar": "هل تصلح للتركيب الخارجي؟",
-      "answer_ar": "نعم، مصنفة IP67, NEMA 4X لمقاومة الماء والغبار، ومقاومة للتآكل بمعيار NEMA 4X المناسب للمناطق الساحلية، وتعمل من -30 إلى 60 درجة مئوية.",
+      "answer_ar": "نعم، مصنفة IP67 لمقاومة الماء والغبار، ومقاومة للتآكل بمعيار NEMA 4X المناسب للمناطق الساحلية، وتعمل من -30 إلى 60 درجة مئوية.",
       "question_en": "Is it suitable outdoors?",
       "answer_en": "Yes. Rated IP67, NEMA 4X anti-corrosion for coastal sites; operates from -30 °C to 60 °C."
     }

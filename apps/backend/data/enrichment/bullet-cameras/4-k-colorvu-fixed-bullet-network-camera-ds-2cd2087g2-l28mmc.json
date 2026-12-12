@@ -1,0 +1,46 @@
+{
+  "handle": "4-k-colorvu-fixed-bullet-network-camera-ds-2cd2087g2-l28mmc",
+  "title_ar": "كاميرا بولت 4K ColorVu عدسة 2.8 مم Hikvision DS-2CD2087G2-L",
+  "title_en": "Hikvision DS-2CD2087G2-L 4K ColorVu Fixed Bullet Network Camera (2.8 mm)",
+  "subtitle_ar": "دقة 4K مع رؤية ليلية ملونة بتقنية ColorVu",
+  "subtitle_en": "4K detail with ColorVu colour night vision",
+  "description_ar": "كاميرا Hikvision DS-2CD2087G2-L هي كاميرا بولت شبكية (IP) بدقة 4K (8 ميجابكسل)، من سلسلة Pro، بعدسة ثابتة 2.8 مم. تناسب مداخل البيوت والفلل والمحلات والمكاتب في الكويت.\n\nتقنية ColorVu من Hikvision مصممة لإعطاء صورة ملونة في الليل بدلاً من الأبيض والأسود، بالاعتماد على عدسة بفتحة واسعة وإضاءة بيضاء.\n\nتعمل مع أجهزة التسجيل NVR من Hikvision التي تدعم دقة 4K مع قرص صلب، وتُشاهد من الجوال عبر تطبيق Hik-Connect.\n\nلم نتمكن بعد من قراءة ورقة المواصفات الرسمية لهذا الموديل، لذلك لا نعرض أرقام المواصفات حالياً. تواصل معنا وسنرسل لك ورقة المواصفات الرسمية.",
+  "description_en": "The Hikvision DS-2CD2087G2-L is a Pro Series 4K (8 MP) bullet network camera with a fixed 2.8 mm lens, for home and villa entrances, shops and offices.\n\nHikvision ColorVu is designed to give colour images at night instead of black and white, using a wide-aperture lens and white light.\n\nPair it with a 4K-capable Hikvision NVR with a hard drive and view it on Hik-Connect.\n\nWe could not yet read the official datasheet for this model, so spec figures are not shown for now. Contact us and we will send the official datasheet.",
+  "highlights_ar": [
+    "دقة 4K (8 ميجابكسل)",
+    "رؤية ليلية ملونة ColorVu",
+    "عدسة ثابتة 2.8 مم",
+    "تعمل مع NVR من Hikvision وتطبيق Hik-Connect"
+  ],
+  "highlights_en": [
+    "4K (8 MP) resolution",
+    "ColorVu colour night vision",
+    "Fixed 2.8 mm lens",
+    "Works with Hikvision NVRs and Hik-Connect"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "هل تعمل بدون جهاز تسجيل NVR؟",
+      "answer_ar": "كاميرات Hikvision الشبكية تُشاهد عبر تطبيق Hik-Connect، ولعدة كاميرات أو حفظ أطول يُنصح بجهاز NVR مع قرص صلب. تواصل معنا لتأكيد دعم بطاقة الذاكرة لهذا الموديل.",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Hikvision network cameras work with Hik-Connect; for several cameras or longer retention use an NVR with a hard drive. Contact us to confirm memory card support for this model."
+    },
+    {
+      "question_ar": "كيف أتأكد من المواصفات الدقيقة؟",
+      "answer_ar": "تواصل معنا وسنرسل لك ورقة المواصفات الرسمية من Hikvision للموديل المتوفر.",
+      "question_en": "How can I confirm the exact specs?",
+      "answer_en": "Contact us and we will send the official Hikvision datasheet for the model in stock."
+    }
+  ],
+  "seo_title_ar": "كاميرا بولت 4K ColorVu هيكفيجن DS-2CD2087G2-L",
+  "seo_title_en": "Hikvision DS-2CD2087G2-L 4K ColorVu Bullet Camera",
+  "seo_description_ar": "كاميرا مراقبة بولت 4K من Hikvision موديل DS-2CD2087G2-L برؤية ليلية ملونة ColorVu وعدسة 2.8 مم، تعمل مع NVR وتطبيق Hik-Connect.",
+  "seo_description_en": "Hikvision DS-2CD2087G2-L 4K ColorVu fixed bullet camera with a 2.8 mm lens for colour night vision. Works with Hikvision NVRs and the Hik-Connect app.",
+  "mpn": "DS-2CD2087G2-L",
+  "source_url": "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2087g2-l-u-/",
+  "sources": [
+    "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2087g2-l-u-/"
+  ],
+  "notes": "Official datasheets found (DS-2CD2087G2-L(U) V5.5.115 2023-04-18 at assets.hikvision.com sm000064598/sm000064599/sm000064604 and the hikvision.com/usa copy) but every fetch returned 403 or empty, so no sheet could be read and specs is empty. Search snippets disagree between sheet revisions (1/1.2\" vs 1/1.8\" sensor for the K variant), another reason not to fill from snippets. Hikvision regional pages mark the model discontinued/EOL. The 2.8 mm lens is from the store SKU."
+}

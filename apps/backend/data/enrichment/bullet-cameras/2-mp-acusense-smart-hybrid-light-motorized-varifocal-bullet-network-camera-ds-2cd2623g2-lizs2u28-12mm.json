@@ -1,0 +1,89 @@
+{
+  "handle": "2-mp-acusense-smart-hybrid-light-motorized-varifocal-bullet-network-camera-ds-2cd2623g2-lizs2u28-12mm",
+  "title_ar": "كاميرا بولت 2 ميجا زووم 2.8-12 مم بإضاءة هجينة AcuSense Hikvision DS-2CD2623G2-LIZS2U",
+  "title_en": "Hikvision DS-2CD2623G2-LIZS2U 2 MP AcuSense Smart Hybrid Light Motorized Varifocal Bullet (2.8-12 mm)",
+  "subtitle_ar": "عدسة زووم بمحرك وإضاءة هجينة حتى 60 متراً مع ميكروفون مزدوج وتمييز الإنسان والمركبة",
+  "subtitle_en": "Motorized zoom, hybrid light up to 60 m, dual microphones and human/vehicle detection",
+  "description_ar": "كاميرا Hikvision DS-2CD2623G2-LIZS2U هي كاميرا بولت شبكية (IP) بدقة 2 ميجابكسل (1920 × 1080) بعدسة متغيرة بمحرك من 2.8 إلى 12 مم، وزاوية رؤية أفقية من 111.5° إلى 33.4°. تضبط الزووم والتركيز عن بعد بعد التركيب، فتناسب البوابات ومواقف السيارات والممرات الطويلة في الفلل والشركات والمحلات بالكويت.\n\nالإضاءة الهجينة الذكية تجمع بين الأشعة تحت الحمراء والضوء الأبيض بمدى يصل إلى 60 متراً، مع أربعة أوضاع إضاءة، فتختار صورة ملونة ليلاً أو أبيض وأسود. تقنية WDR بقوة 120 dB تعالج الإضاءة الخلفية.\n\nتعتمد على AcuSense لتمييز الإنسان والمركبة وتقليل الإنذارات الكاذبة، مع عبور الخط والتسلل. فيها ميكروفون مزدوج مدمج لتسجيل الصوت، وهيكل من سبائك الألمنيوم مصنف IP67 وIK10 ضد التخريب.\n\nتعمل بكيبل PoE (802.3at) أو محول 12 فولت، وتسجل على جهاز NVR أو بطاقة microSD حتى 512 جيجابايت، وتُشاهد عبر تطبيق Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2623G2-LIZS2U is a 2 MP (1920 × 1080) bullet network camera with a 2.8-12 mm motorized varifocal lens and a horizontal view from 111.5° to 33.4°. Zoom and focus are adjusted remotely, which suits gates, car parks and long driveways at villas, offices and shops.\n\nSmart Hybrid Light combines IR and white light up to 60 m with four lighting modes, so you can choose colour or black-and-white at night. 120 dB WDR handles backlight.\n\nAcuSense classifies humans and vehicles to cut false alarms, with line crossing and intrusion detection. A built-in dual microphone records audio, and the aluminium alloy body is rated IP67 and IK10.\n\nPower it by PoE (802.3at) or 12 VDC, record to an NVR or microSD up to 512 GB, and view with Hik-Connect.",
+  "highlights_ar": [
+    "دقة 2 ميجابكسل (1080p)",
+    "عدسة زووم بمحرك 2.8-12 مم",
+    "إضاءة هجينة ذكية (IR وضوء أبيض) حتى 60 متراً",
+    "AcuSense لتمييز الإنسان والمركبة مع عبور الخط والتسلل",
+    "ميكروفون مزدوج مدمج",
+    "IP67 وIK10، PoE أو 12 فولت، microSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "2 MP (1080p) resolution",
+    "2.8-12 mm motorized varifocal lens",
+    "Smart Hybrid Light (IR + white) up to 60 m",
+    "AcuSense human/vehicle, line crossing and intrusion",
+    "Built-in dual microphone",
+    "IP67 and IK10; PoE or 12 VDC; microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 2,
+    "form_factor": "bullet",
+    "lens_type": "varifocal_motorized",
+    "focal_length": "2.8-12 mm",
+    "field_of_view": "111.5° to 33.4°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "smart_hybrid",
+      "ir"
+    ],
+    "night_range_m": 60,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter"
+    ],
+    "audio": "mic",
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, IK10",
+    "vandal_proof": true,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "نعم، فيها ميكروفون مزدوج مدمج يسجل الصوت مع الفيديو. لا تحتوي على سماعة مدمجة.",
+      "question_en": "Does it record audio?",
+      "answer_en": "Yes, a built-in dual microphone records audio with video. There is no built-in speaker."
+    },
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "الإضاءة الهجينة تصل إلى 60 متراً، ملونة مع الضوء الأبيض أو أبيض وأسود مع الأشعة تحت الحمراء.",
+      "question_en": "What is the night range?",
+      "answer_en": "Hybrid light reaches up to 60 m, in colour with white light or black-and-white with IR."
+    },
+    {
+      "question_ar": "هل أقدر أغيّر الزووم بعد التركيب؟",
+      "answer_ar": "نعم، العدسة بمحرك من 2.8 إلى 12 مم ويُضبط الزووم والتركيز عن بعد.",
+      "question_en": "Can I change the zoom later?",
+      "answer_en": "Yes, the 2.8-12 mm motorized lens is adjusted remotely."
+    },
+    {
+      "question_ar": "هل تحتاج محول كهرباء؟",
+      "answer_ar": "لا مع سويتش أو NVR يدعم PoE بمعيار 802.3at، وتقبل أيضاً 12 فولت DC.",
+      "question_en": "Do I need a power adapter?",
+      "answer_en": "Not with an 802.3at PoE switch or NVR; 12 VDC also works."
+    }
+  ],
+  "seo_title_ar": "كاميرا بولت زووم 2 ميجا هيكفيجن DS-2CD2623G2-LIZS2U",
+  "seo_title_en": "Hikvision DS-2CD2623G2-LIZS2U 2MP Hybrid Light Bullet",
+  "seo_description_ar": "كاميرا بولت 2 ميجا من Hikvision بعدسة زووم 2.8-12 مم وإضاءة هجينة حتى 60 م، تمييز الإنسان والمركبة، ميكروفون مزدوج، IP67 وIK10، تعمل بـ PoE.",
+  "seo_description_en": "Hikvision DS-2CD2623G2-LIZS2U 2MP bullet: 2.8-12 mm motorized zoom, hybrid light up to 60 m, AcuSense, dual microphone, IP67/IK10, PoE.",
+  "mpn": "DS-2CD2623G2-LIZS2U",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/m000117796/es-la/DS-2CD2623G2-LIZS2U_Datasheet_20250208.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/m000117796/es-la/DS-2CD2623G2-LIZS2U_Datasheet_20250208.pdf"
+  ],
+  "notes": "Specs from the official Hikvision DS-2CD2623G2-LIZS2U datasheet dated 2025-02-08, Latin-American Spanish edition (the English PDF was not reachable); values are numeric and match the model. Perimeter protection lists line crossing and intrusion only; no face capture listed, so 'face' left out. Audio 'mic': dual built-in microphone, no built-in speaker (line in/out terminals exist)."
+}

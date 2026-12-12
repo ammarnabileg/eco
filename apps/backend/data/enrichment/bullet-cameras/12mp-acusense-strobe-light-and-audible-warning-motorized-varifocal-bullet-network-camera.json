@@ -1,0 +1,46 @@
+{
+  "handle": "12mp-acusense-strobe-light-and-audible-warning-motorized-varifocal-bullet-network-camera",
+  "title_ar": "كاميرا بولت 12 ميجا AcuSense بزووم بمحرك وضوء تحذيري وإنذار صوتي Hikvision",
+  "title_en": "Hikvision 12MP AcuSense Strobe Light & Audible Warning Motorized Varifocal Bullet Camera",
+  "subtitle_ar": "دقة 12 ميجا مع زووم بمحرك وتمييز الإنسان والمركبة وضوء وإنذار لردع المتسللين",
+  "subtitle_en": "12MP detail with motorized zoom, human/vehicle detection, strobe light and audible warning",
+  "description_ar": "كاميرا مراقبة بولت شبكية (IP) من Hikvision بدقة 12 ميجابكسل، من سلسلة Pro، بعدسة زووم بمحرك تُضبط عن بُعد. تناسب المواقف والبوابات والأسوار الطويلة ومحيط الفلل والمستودعات في الكويت حيث تحتاج تفاصيل أوضح على مسافة.\n\nتقنية AcuSense بالتعلم العميق تميز الإنسان والمركبة وتقلل الإنذارات الكاذبة من الحيوانات أو حركة الأشجار. وعند رصد متسلل تُطلق الكاميرا ضوءاً وامضاً وإنذاراً صوتياً لردعه قبل وقوع الضرر.\n\nتعمل مع أجهزة التسجيل NVR من Hikvision التي تدعم دقة 12 ميجا مع قرص صلب، وتُشاهد من الجوال عبر تطبيق Hik-Connect. وتحتاج إلى كيبل شبكة وسويتش أو NVR يدعم PoE حسب الموديل.\n\nلم نحدد بعد رقم الموديل الدقيق لهذا المنتج، لذلك لا نعرض أرقام مواصفات (مدى الرؤية الليلية، البعد البؤري، درجة الحماية) حتى نتحقق منها من ورقة المواصفات الرسمية. تواصل معنا لتأكيد الموديل والمواصفات قبل الشراء.",
+  "description_en": "A Hikvision Pro Series 12 MP bullet network camera with a remotely adjustable motorized zoom lens. It suits car parks, gates, long fences, villa perimeters and warehouses where you need more detail at a distance.\n\nAcuSense deep learning separates people and vehicles from other motion to cut false alarms, and when an intruder is detected the camera can fire a strobe light and an audible warning to deter them.\n\nPair it with a 12 MP-capable Hikvision NVR with a hard drive and view it on Hik-Connect. You will need a network cable and a PoE switch or NVR, depending on the model.\n\nWe have not yet confirmed the exact model number for this listing, so we do not show spec figures (night range, focal length, protection rating) until they are checked against the official datasheet. Contact us to confirm the model and specs before buying.",
+  "highlights_ar": [
+    "دقة 12 ميجابكسل",
+    "عدسة زووم بمحرك تُضبط عن بُعد",
+    "تمييز الإنسان والمركبة AcuSense",
+    "ضوء وامض وإنذار صوتي لردع المتسللين",
+    "تعمل مع NVR من Hikvision وتطبيق Hik-Connect"
+  ],
+  "highlights_en": [
+    "12 MP resolution",
+    "Remotely adjustable motorized zoom lens",
+    "AcuSense human/vehicle detection",
+    "Strobe light and audible warning",
+    "Works with Hikvision NVRs and Hik-Connect"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "هل تعمل بدون جهاز تسجيل NVR؟",
+      "answer_ar": "كاميرات Hikvision الشبكية تُشاهد عبر تطبيق Hik-Connect، ولعدة كاميرات أو حفظ أطول يُنصح بجهاز NVR مع قرص صلب. تواصل معنا لتأكيد دعم بطاقة الذاكرة لهذا الموديل.",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Hikvision network cameras work with Hik-Connect; for several cameras or longer retention use an NVR with a hard drive. Contact us to confirm memory card support for this model."
+    },
+    {
+      "question_ar": "كيف أتأكد من المواصفات الدقيقة؟",
+      "answer_ar": "تواصل معنا وسنرسل لك ورقة المواصفات الرسمية من Hikvision للموديل المتوفر.",
+      "question_en": "How can I confirm the exact specs?",
+      "answer_en": "Contact us and we will send the official Hikvision datasheet for the model in stock."
+    }
+  ],
+  "seo_title_ar": "كاميرا بولت 12 ميجا AcuSense بزووم Hikvision",
+  "seo_title_en": "Hikvision 12MP AcuSense Varifocal Strobe Bullet Camera",
+  "seo_description_ar": "كاميرا مراقبة بولت 12 ميجا من Hikvision بزووم بمحرك، تمييز الإنسان والمركبة AcuSense، ضوء تحذيري وإنذار صوتي لردع المتسللين.",
+  "seo_description_en": "Hikvision 12MP AcuSense motorized varifocal bullet camera with human/vehicle detection, strobe light and audible warning to deter intruders.",
+  "mpn": null,
+  "source_url": null,
+  "sources": [],
+  "notes": "NO MODEL: the input has mpn=null and sku=null, and the title matches several possible Hikvision 12 MP strobe varifocal models (e.g. G3-generation DS-2CD26126G3-family variants). Guessing would risk wrong specs, so specs is empty and the copy uses only claims in the store title. Store team must supply the exact model; then rerun."
+}

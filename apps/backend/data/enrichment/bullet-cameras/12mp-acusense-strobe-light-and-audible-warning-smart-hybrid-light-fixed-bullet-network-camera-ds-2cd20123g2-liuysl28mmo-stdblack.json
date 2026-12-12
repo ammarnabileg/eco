@@ -1,0 +1,89 @@
+{
+  "handle": "12mp-acusense-strobe-light-and-audible-warning-smart-hybrid-light-fixed-bullet-network-camera-ds-2cd20123g2-liuysl28mmo-stdblack",
+  "title_ar": "كاميرا بولت 12 ميجا بإضاءة هجينة وفلاش وإنذار صوتي 2.8 مم Hikvision DS-2CD20123G2-LIUY/SL",
+  "title_en": "Hikvision DS-2CD20123G2-LIUY/SL 12 MP AcuSense Strobe & Audible Warning Hybrid Light Bullet (2.8 mm)",
+  "subtitle_ar": "دقة 12 ميجا مع إضاءة هجينة حتى 40 متراً وفلاش أبيض وسماعة تحذير لردع المتسللين",
+  "subtitle_en": "12 MP with hybrid light up to 40 m, white strobe and a warning speaker to deter intruders",
+  "description_ar": "كاميرا Hikvision DS-2CD20123G2-LIUY/SL هي كاميرا بولت شبكية (IP) بدقة 12 ميجابكسل (4608 × 2592) بعدسة ثابتة 2.8 مم وزاوية رؤية أفقية 94.2°. ما يميزها أنها لا تكتفي بالتسجيل، بل تردع المتسلل: عند رصد شخص أو مركبة تشغّل فلاشاً أبيض وتطلق إنذاراً صوتياً من سماعة مدمجة تصل شدتها إلى 110 dB على بعد 10 سم.\n\nالإضاءة الهجينة الذكية تجمع بين الأشعة تحت الحمراء والضوء الأبيض بمدى يصل إلى 40 متراً، فتختار بين صورة أبيض وأسود هادئة أو صورة ملونة ليلاً عند الحاجة. تقنية WDR بقوة 120 dB تساعد أمام الإضاءة الخلفية.\n\nتعتمد على AcuSense لتمييز الإنسان والمركبة، مع عبور الخط والتسلل ودخول المنطقة والخروج منها والتقاط الوجوه، وفيها ميكروفون مدمج. هيكلها معدني IP67 ومقاوم للتآكل NEMA 4X، مناسبة لمداخل الفلل والمحلات والمخازن في الكويت.\n\nتعمل بكيبل PoE (802.3at) أو محول 12 فولت، وتسجل على NVR يدعم 12 ميجا أو بطاقة microSD حتى 512 جيجابايت، مع تطبيق Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD20123G2-LIUY/SL is a 12 MP (4608 × 2592) bullet network camera with a fixed 2.8 mm lens and 94.2° horizontal view. It does more than record: when it detects a person or vehicle it can fire a white strobe and sound an alarm from a built-in speaker rated up to 110 dB at 10 cm.\n\nSmart Hybrid Light combines IR and white light up to 40 m, so you can choose discreet black-and-white or colour at night. 120 dB WDR helps with backlight.\n\nAcuSense classifies humans and vehicles, with line crossing, intrusion, region entrance/exit and face capture, plus a built-in microphone. The metal housing is IP67 with NEMA 4X anti-corrosion, good for villa entrances, shops and stores.\n\nPower by PoE (802.3at) or 12 VDC; record to a 12 MP-capable NVR or microSD up to 512 GB, and use Hik-Connect.",
+  "highlights_ar": [
+    "دقة 12 ميجابكسل بعدسة 2.8 مم وزاوية 94.2°",
+    "فلاش أبيض وإنذار صوتي حتى 110 dB لردع المتسللين",
+    "إضاءة هجينة ذكية (IR وضوء أبيض) حتى 40 متراً",
+    "AcuSense لتمييز الإنسان والمركبة مع حماية المحيط والتقاط الوجوه",
+    "ميكروفون وسماعة مدمجان",
+    "هيكل معدني IP67 وNEMA 4X، PoE أو 12 فولت"
+  ],
+  "highlights_en": [
+    "12 MP, 2.8 mm lens, 94.2° view",
+    "White strobe and audible warning up to 110 dB",
+    "Smart Hybrid Light (IR + white) up to 40 m",
+    "AcuSense human/vehicle, perimeter protection, face capture",
+    "Built-in microphone and speaker",
+    "Metal IP67, NEMA 4X housing; PoE or 12 VDC"
+  ],
+  "specs": {
+    "resolution_mp": 12,
+    "form_factor": "bullet",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "94.2°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "smart_hybrid",
+      "ir"
+    ],
+    "night_range_m": 40,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "two_way",
+    "active_deterrence": true,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, NEMA 4X",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "ماذا يحدث عند اقتراب شخص من البيت؟",
+      "answer_ar": "عند رصد إنسان أو مركبة في المنطقة المحددة يمكن للكاميرا تشغيل فلاش أبيض وإطلاق إنذار صوتي من سماعتها، مع إرسال تنبيه للتطبيق.",
+      "question_en": "What happens when someone approaches?",
+      "answer_en": "When it detects a person or vehicle in a set zone, it can flash a white strobe, sound an alarm from its speaker and send an app alert."
+    },
+    {
+      "question_ar": "هل الصورة ملونة في الليل؟",
+      "answer_ar": "نعم عند تشغيل الضوء الأبيض، والإضاءة الهجينة تصل إلى 40 متراً. ويمكن اختيار وضع الأشعة تحت الحمراء لصورة أبيض وأسود دون ضوء ظاهر.",
+      "question_en": "Is the night picture in colour?",
+      "answer_en": "Yes when the white light is on; hybrid light reaches 40 m. IR mode gives black-and-white without visible light."
+    },
+    {
+      "question_ar": "هل أقدر أتكلم مع الشخص من الجوال؟",
+      "answer_ar": "فيها ميكروفون وسماعة مدمجان، فتسمع وتتكلم عبر تطبيق Hik-Connect.",
+      "question_en": "Can I talk through it?",
+      "answer_en": "It has a built-in microphone and speaker, so you can listen and talk via Hik-Connect."
+    },
+    {
+      "question_ar": "هل تعمل بدون NVR؟",
+      "answer_ar": "نعم، تسجل على بطاقة microSD حتى 512 جيجابايت. لعدة كاميرات يُفضّل NVR يدعم 12 ميجا.",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Yes, it records to microSD up to 512 GB. For several cameras use a 12 MP-capable NVR."
+    }
+  ],
+  "seo_title_ar": "كاميرا بولت 12 ميجا بفلاش هيكفيجن DS-2CD20123G2-LIUY/SL",
+  "seo_title_en": "Hikvision DS-2CD20123G2-LIUY/SL 12MP Strobe Bullet",
+  "seo_description_ar": "كاميرا بولت 12 ميجا من Hikvision بفلاش أبيض وإنذار صوتي وإضاءة هجينة حتى 40 م، تمييز الإنسان والمركبة، صوت باتجاهين، IP67، تعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD20123G2-LIUY/SL 12MP bullet: white strobe and audible warning, hybrid light up to 40 m, AcuSense, two-way audio, IP67, PoE.",
+  "mpn": "DS-2CD20123G2-LIUY/SL",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/sm000108287/DS-2CD20123G2-LIUY_SLRB_Datasheet_20260105.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000108287/DS-2CD20123G2-LIUY_SLRB_Datasheet_20260105.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD20123G2-LIUY/S(L)(RB) family datasheet dated 2026-01-05; /SL = white strobe (SRB = red/blue). FOV for the 2.8 mm store variant. Audio 'two_way' = built-in single microphone plus built-in speaker (110 dB at 10 cm). Store suffix O-STD/BLACK indicates the black housing; colour not verified in the sheet. No IK rating, so vandal_proof left out."
+}

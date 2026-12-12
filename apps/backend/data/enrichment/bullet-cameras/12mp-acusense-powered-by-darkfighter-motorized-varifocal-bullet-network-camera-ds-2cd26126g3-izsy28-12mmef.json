@@ -1,0 +1,96 @@
+{
+  "handle": "12mp-acusense-powered-by-darkfighter-motorized-varifocal-bullet-network-camera-ds-2cd26126g3-izsy28-12mmef",
+  "title_ar": "كاميرا مراقبة بولت 12 ميجا AcuSense DarkFighter زووم 2.8-12 مم Hikvision DS-2CD26126G3-IZSY",
+  "title_en": "Hikvision DS-2CD26126G3-IZSY 12 MP AcuSense DarkFighter Motorized Varifocal Bullet Camera (2.8-12 mm)",
+  "subtitle_ar": "دقة 12 ميجا مع عدسة زووم بمحرك 2.8-12 مم وDarkFighter وأشعة IR حتى 60 متراً",
+  "subtitle_en": "12 MP detail, 2.8-12 mm motorized zoom lens, DarkFighter low light and IR up to 60 m",
+  "description_ar": "كاميرا Hikvision DS-2CD26126G3-IZSY هي كاميرا بولت شبكية (IP) بدقة 12 ميجابكسل (4608 × 2592) من سلسلة Pro، بعدسة متغيرة بمحرك من 2.8 إلى 12 مم. تتيح لك ضبط الزووم والتركيز من المتصفح أو البرنامج بعد التركيب، وزاوية الرؤية الأفقية تتغير من 102° إلى 44°. مناسبة لمواقف السيارات والبوابات ومحيط الفلل والمستودعات والمحلات في الكويت حين تحتاج تغطية مسافة أبعد بتفاصيل عالية.\n\nتقنية DarkFighter مع مستشعر 1/1.8 بوصة وفتحة F1.2 تعطي صورة ملونة في الإضاءة الضعيفة حتى 0.0008 لوكس، وفي الظلام التام تعمل الأشعة تحت الحمراء الذكية بمدى يصل إلى 60 متراً. تقنية WDR بقوة 130 dB توضح الصورة أمام الشمس والإضاءة الخلفية.\n\nتعتمد على AcuSense لتمييز الإنسان والمركبة وتقليل الإنذارات الكاذبة، مع عبور الخط والتسلل ودخول المنطقة والخروج منها والتقاط الوجوه. الهيكل معدني مصنف IP67 وIK10 ضد التخريب، ومقاوم للتآكل بمعيار NEMA 4X.\n\nتعمل بكيبل شبكة PoE (802.3at) أو محول 12 فولت، وتسجل على جهاز NVR من Hikvision يدعم 12 ميجا مع قرص صلب أو على بطاقة microSD حتى 512 جيجابايت، والمشاهدة عبر تطبيق Hik-Connect. لا تحتوي هذه النسخة على ميكروفون مدمج.",
+  "description_en": "The Hikvision DS-2CD26126G3-IZSY is a 12 MP (4608 × 2592) Pro Series bullet network camera with a 2.8-12 mm motorized varifocal lens. Zoom and focus are set remotely after installation, with a horizontal field of view from 102° to 44°. It suits car parks, gates, villa perimeters, warehouses and shops that need high detail at longer distances.\n\nDarkFighter, a 1/1.8\" sensor and an F1.2 lens keep colour down to 0.0008 lux, and smart IR reaches up to 60 m in darkness. 130 dB WDR handles strong backlight.\n\nAcuSense separates humans and vehicles from other motion, with line crossing, intrusion, region entrance/exit and face capture. The metal housing is rated IP67 and IK10, with NEMA 4X anti-corrosion.\n\nPower it by PoE (802.3at) or 12 VDC. Record to a 12 MP-capable Hikvision NVR or a microSD card up to 512 GB, and view with Hik-Connect. No built-in microphone.",
+  "highlights_ar": [
+    "دقة 12 ميجابكسل (4608 × 2592)",
+    "عدسة زووم بمحرك 2.8-12 مم وزاوية من 102° إلى 44°",
+    "DarkFighter للإضاءة المنخفضة وأشعة IR حتى 60 متراً",
+    "تمييز الإنسان والمركبة AcuSense مع حماية المحيط والتقاط الوجوه",
+    "WDR بقوة 130 dB وهيكل معدني IP67 وIK10 وNEMA 4X",
+    "PoE أو 12 فولت، وmicroSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "12 MP (4608 × 2592) resolution",
+    "2.8-12 mm motorized varifocal lens, 102° to 44° view",
+    "DarkFighter low light, IR up to 60 m",
+    "AcuSense human/vehicle detection, perimeter protection, face capture",
+    "130 dB WDR; metal IP67, IK10, NEMA 4X housing",
+    "PoE or 12 VDC, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 12,
+    "form_factor": "bullet",
+    "lens_type": "varifocal_motorized",
+    "focal_length": "2.8-12 mm",
+    "field_of_view": "102° to 44°",
+    "wdr_db": 130,
+    "night_technologies": [
+      "darkfighter",
+      "ir"
+    ],
+    "night_range_m": 60,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "none",
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, IK10, NEMA 4X",
+    "vandal_proof": true,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل أقدر أكبّر الصورة بعد التركيب؟",
+      "answer_ar": "نعم، العدسة بمحرك من 2.8 إلى 12 مم، فتضبط الزووم والتركيز من المتصفح أو البرنامج دون صعود السلم.",
+      "question_en": "Can I zoom after installation?",
+      "answer_en": "Yes. The 2.8-12 mm motorized lens lets you adjust zoom and focus remotely from the web interface or software."
+    },
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "تعطي صورة ملونة في الإضاءة الخافتة حتى 0.0008 لوكس، وفي الظلام التام تعمل بالأشعة تحت الحمراء بمدى يصل إلى 60 متراً.",
+      "question_en": "What is the night range?",
+      "answer_en": "Colour down to 0.0008 lux in low light; in total darkness IR covers up to 60 m."
+    },
+    {
+      "question_ar": "هل تعمل بدون جهاز NVR؟",
+      "answer_ar": "نعم، تسجل على بطاقة microSD حتى 512 جيجابايت وتُشاهد عبر Hik-Connect. لعدة كاميرات يُفضّل NVR يدعم 12 ميجا.",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Yes. It records to a microSD card up to 512 GB and works with Hik-Connect. For several cameras, use a 12 MP-capable NVR."
+    },
+    {
+      "question_ar": "ما نوع الـ PoE المطلوب؟",
+      "answer_ar": "تحتاج سويتش أو NVR يدعم PoE بمعيار 802.3at (Class 4)، أو محول 12 فولت DC.",
+      "question_en": "Which PoE does it need?",
+      "answer_en": "An 802.3at (Class 4) PoE switch or NVR, or a 12 VDC adapter."
+    },
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "لا تحتوي على ميكروفون مدمج.",
+      "question_en": "Does it record audio?",
+      "answer_en": "It has no built-in microphone."
+    }
+  ],
+  "seo_title_ar": "كاميرا بولت زووم 12 ميجا هيكفيجن DS-2CD26126G3-IZSY",
+  "seo_title_en": "Hikvision DS-2CD26126G3-IZSY 12MP Varifocal Bullet",
+  "seo_description_ar": "كاميرا مراقبة بولت 12 ميجا من Hikvision بعدسة زووم 2.8-12 مم وتقنية DarkFighter وأشعة IR حتى 60 م، تمييز الإنسان والمركبة، IP67 وIK10.",
+  "seo_description_en": "Hikvision DS-2CD26126G3-IZSY 12MP bullet: 2.8-12 mm motorized zoom, DarkFighter, IR up to 60 m, human/vehicle detection, 130 dB WDR, IP67/IK10.",
+  "mpn": "DS-2CD26126G3-IZSY",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/sm000106760/DS-2CD26126G3-IZSY_Datasheet_20251029.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000106760/DS-2CD26126G3-IZSY_Datasheet_20251029.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD26126G3-IZSY datasheet dated 2025-10-29 (WebFetch + pdftotext). Audio 'none': no built-in microphone; the sheet lists a line-in/line-out terminal and mentions mono audio for -2U versions only. Optical zoom not stated in the sheet, so left out. Main stream is 20 fps at full 4608 x 2592. Store suffix (eF) is a packaging/version code."
+}

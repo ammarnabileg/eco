@@ -4,14 +4,14 @@
   "title_en": "Hikvision DS-2CD2663G2-LIZS2U 6 MP AcuSense Bullet Network Camera",
   "subtitle_ar": "دقة 6 ميجا مع رؤية ليلية حتى 60 متراً وتمييز الإنسان والمركبة",
   "subtitle_en": "6 MP detail, night range up to 60 m, human/vehicle detection",
-  "description_ar": "كاميرا Hikvision DS-2CD2663G2-LIZS2U هي كاميرا مراقبة بولت شبكية (IP) بدقة 6 ميجابكسل (3200 × 1800) ومستشعر 1/2.4\"، مع عدسة متغيرة بمحرك 2.8–12 mm وزاوية رؤية أفقية 102.3° to 35°. تناسب مداخل البيوت والفلل ومحيطها، والمحلات والمكاتب والمستودعات ومواقف السيارات في الكويت.\n\nالإضاءة الهجينة الذكية تجمع بين الأشعة تحت الحمراء والضوء الأبيض بمدى يصل إلى 60 متراً: صورة أبيض وأسود هادئة في الوضع العادي، ويمكن تشغيل الضوء الأبيض لصورة ملونة عند الحاجة. أقل إضاءة للصورة الملونة 0.005 لوكس. تقنية WDR بقوة 120 dB توضح الصورة أمام الإضاءة الخلفية القوية مثل المداخل المواجهة للشمس.\n\nتعتمد على AcuSense بالتعلم العميق لتمييز الإنسان والمركبة، فتقل الإنذارات الكاذبة من الحيوانات وحركة الأشجار والظلال، مع عبور الخط والتسلل، والتعرف على الوجوه. فيها ميكروفون مدمج لتسجيل الصوت مع الفيديو، بدون سماعة. مصنفة IP67, IK10 لمقاومة الماء والغبار، ومقاومة للصدمات والتخريب IK10، وتعمل من -30 إلى 60 درجة مئوية.\n\nتعمل عبر كيبل شبكة PoE+ ‏(802.3at) أو محول 12 فولت DC. يمكن ربطها بجهاز تسجيل NVR من Hikvision يدعم دقة 6 ميجا مع قرص صلب، أو التسجيل على بطاقة microSD حتى 512 جيجابايت، والمشاهدة من الجوال عبر تطبيق Hik-Connect.",
+  "description_ar": "كاميرا Hikvision DS-2CD2663G2-LIZS2U هي كاميرا مراقبة بولت شبكية (IP) بدقة 6 ميجابكسل (3200 × 1800) ومستشعر 1/2.4\"، مع عدسة متغيرة بمحرك 2.8–12 مم وزاوية رؤية أفقية 102.3° إلى 35°. تناسب مداخل البيوت والفلل ومحيطها، والمحلات والمكاتب والمستودعات ومواقف السيارات في الكويت.\n\nالإضاءة الهجينة الذكية تجمع بين الأشعة تحت الحمراء والضوء الأبيض بمدى يصل إلى 60 متراً: صورة أبيض وأسود هادئة في الوضع العادي، ويمكن تشغيل الضوء الأبيض لصورة ملونة عند الحاجة. أقل إضاءة للصورة الملونة 0.005 لوكس. تقنية WDR بقوة 120 dB توضح الصورة أمام الإضاءة الخلفية القوية مثل المداخل المواجهة للشمس.\n\nتعتمد على AcuSense بالتعلم العميق لتمييز الإنسان والمركبة، فتقل الإنذارات الكاذبة من الحيوانات وحركة الأشجار والظلال، مع عبور الخط والتسلل، والتعرف على الوجوه. فيها ميكروفون مدمج لتسجيل الصوت مع الفيديو، بدون سماعة. مصنفة IP67 لمقاومة الماء والغبار، ومقاومة للصدمات والتخريب IK10، وتعمل من -30 إلى 60 درجة مئوية.\n\nتعمل عبر كيبل شبكة PoE+ ‏(802.3at) أو محول 12 فولت DC. يمكن ربطها بجهاز تسجيل NVR من Hikvision يدعم دقة 6 ميجا مع قرص صلب، أو التسجيل على بطاقة microSD حتى 512 جيجابايت، والمشاهدة من الجوال عبر تطبيق Hik-Connect.",
   "description_en": "The Hikvision DS-2CD2663G2-LIZS2U is a 6 MP (3200 × 1800) bullet network camera with a 1/2.4\" sensor, a motorized 2.8–12 mm varifocal lens and a 102.3° to 35° horizontal field of view. It suits home and villa entrances and perimeters, shops, offices, warehouses and car parks.\n\nSmart Hybrid Light combines IR and white light with a range of up to 60 m: discreet IR by default, with white light for colour when needed. Colour down to 0.005 lux. 120 dB WDR handles strong backlight such as sun-facing entrances.\n\nAcuSense deep learning separates humans and vehicles from other motion to cut false alarms, with line crossing and intrusion detection and face capture. A built-in microphone records audio with the video; there is no speaker. Rated IP67, IK10 vandal resistant; operates from -30 °C to 60 °C.\n\nPower it by PoE+ (802.3at) or 12 VDC. Record to a 6 MP-capable Hikvision NVR with a hard drive or to a microSD card up to 512 GB, and view on your phone with Hik-Connect.",
   "highlights_ar": [
-    "دقة 6 ميجابكسل (3200 × 1800) مع عدسة متغيرة بمحرك 2.8–12 mm وزاوية 102.3° to 35°",
+    "دقة 6 ميجابكسل (3200 × 1800) مع عدسة متغيرة بمحرك 2.8–12 مم وزاوية رؤية أفقية 102.3° إلى 35°",
     "إضاءة هجينة ذكية (IR + ضوء أبيض) حتى 60 متراً",
     "تمييز الإنسان والمركبة AcuSense مع عبور الخط والتسلل",
     "WDR بقوة 120 dB وضغط H.265+",
-    "هيكل مصنف IP67, IK10 لمقاومة الماء والغبار، ومقاومة للصدمات والتخريب IK10",
+    "هيكل مصنف IP67 لمقاومة الماء والغبار، ومقاومة للصدمات والتخريب IK10",
     "تعمل بكيبل PoE+ ‏(802.3at) أو محول 12 فولت، وتدعم microSD حتى 512 جيجابايت"
   ],
   "highlights_en": [
@@ -78,7 +78,7 @@
     },
     {
       "question_ar": "هل تصلح للتركيب الخارجي؟",
-      "answer_ar": "نعم، مصنفة IP67, IK10 لمقاومة الماء والغبار، ومقاومة للصدمات والتخريب IK10، وتعمل من -30 إلى 60 درجة مئوية.",
+      "answer_ar": "نعم، مصنفة IP67 لمقاومة الماء والغبار، ومقاومة للصدمات والتخريب IK10، وتعمل من -30 إلى 60 درجة مئوية.",
       "question_en": "Is it suitable outdoors?",
       "answer_en": "Yes. Rated IP67, IK10 vandal resistant; operates from -30 °C to 60 °C."
     }
