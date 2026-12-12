@@ -1,0 +1,54 @@
+{
+  "handle": "2-mp-acusense-fixed-turret-network-camera-ds-2cd2323g2-iu28mmdblack",
+  "title_ar": "كاميرا مراقبة تريت 2 ميجا AcuSense مع مايك عدسة 2.8 مم Hikvision DS-2CD2323G2-IU أسود",
+  "title_en": "Hikvision DS-2CD2323G2-IU 2 MP AcuSense Fixed Turret with Mic (2.8 mm, Black)",
+  "subtitle_ar": "كاميرا 1080p بلون أسود مع مايك مدمج وتمييز ذكي للإنسان والسيارة",
+  "subtitle_en": "Black 1080p turret with built-in mic and smart human/vehicle alerts",
+  "description_ar": "كاميرا Hikvision DS-2CD2323G2-IU كاميرا تريت شبكية بدقة 2 ميجابكسل (Full HD) من سلسلة Pro، بلون أسود وعدسة ثابتة 2.8 مم بزاوية واسعة. اللون الأسود يجعلها أقل لفتاً للنظر على الواجهات الداكنة والأسقف المعتمة.\n\nالحرف U في اسم الموديل يعني وجود ميكروفون مدمج لتسجيل الصوت مع الفيديو. تقنية AcuSense تفرّق بين الإنسان والمركبة وبقية الحركة، فتقل التنبيهات الكاذبة على الجوال. خيار اقتصادي للمداخل والممرات والمحلات الصغيرة والمكاتب في الكويت، ويعمل مع أجهزة NVR من Hikvision وتطبيق Hik-Connect.\n\nلم نعرض أرقام المدى الليلي والاستهلاك والحماية هنا لأننا لم نتمكن من التحقق منها من ورقة المواصفات الرسمية لهذا الموديل. تواصل معنا قبل الشراء لتأكيد التفاصيل الفنية والتوافق مع جهاز التسجيل لديك.",
+  "description_en": "The Hikvision DS-2CD2323G2-IU is a 2 MP (Full HD) Pro Series turret in black with a fixed wide-angle 2.8 mm lens. The black finish is less conspicuous on dark façades and ceilings.\n\nThe U in the model name means a built-in microphone for recording sound with video. AcuSense separates people and vehicles from other motion, so you get fewer false alerts on your phone. A budget choice for entrances, corridors, small shops and offices, working with Hikvision NVRs and the Hik-Connect app.\n\nWe have not listed night range, power draw or protection ratings because we could not verify them from Hikvision's official datasheet for this exact model. Contact us before buying to confirm the technical details and compatibility with your recorder.",
+  "highlights_ar": [
+    "دقة 2 ميجابكسل Full HD",
+    "عدسة ثابتة 2.8 مم",
+    "ميكروفون مدمج",
+    "AcuSense لتمييز الإنسان والمركبة",
+    "لون أسود"
+  ],
+  "highlights_en": [
+    "2 MP Full HD",
+    "Fixed 2.8 mm lens",
+    "Built-in microphone",
+    "AcuSense human/vehicle classification",
+    "Black finish"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "نعم، نسخة IU فيها ميكروفون مدمج.",
+      "question_en": "Does it record audio?",
+      "answer_en": "Yes, the -IU version has a built-in microphone."
+    },
+    {
+      "question_ar": "هل تعمل مع تطبيق الجوال؟",
+      "answer_ar": "نعم، تعمل مع تطبيق Hik-Connect من Hikvision.",
+      "question_en": "Does it work with a phone app?",
+      "answer_en": "Yes, with Hikvision's Hik-Connect app."
+    },
+    {
+      "question_ar": "أين أجد المواصفات الكاملة؟",
+      "answer_ar": "لم نتمكن من قراءة ورقة المواصفات الرسمية لهذا الموديل بعد، لذلك لا نعرض أرقاماً غير مؤكدة. تواصل معنا وسنرسل لك المواصفات المعتمدة من Hikvision.",
+      "question_en": "Where are the full specs?",
+      "answer_en": "We could not yet read Hikvision's official datasheet for this exact model, so we do not list unverified figures. Contact us and we will send the confirmed specs."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 2 ميجا سوداء DS-2CD2323G2-IU",
+  "seo_title_en": "Hikvision DS-2CD2323G2-IU 2MP AcuSense Turret Black",
+  "seo_description_ar": "كاميرا مراقبة تريت 2 ميجا سوداء من Hikvision بعدسة 2.8 مم وميكروفون مدمج وتقنية AcuSense لتمييز الإنسان والمركبة، مناسبة للمداخل والمحلات.",
+  "seo_description_en": "Hikvision DS-2CD2323G2-IU 2MP AcuSense turret in black with a 2.8 mm lens, built-in microphone and human/vehicle detection for entrances and shops.",
+  "mpn": "DS-2CD2323G2-IU",
+  "source_url": "https://www.hikvision.com/sg/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2323g2-i-u-/",
+  "sources": [
+    "https://www.hikvision.com/sg/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2323g2-i-u-/"
+  ],
+  "notes": "specs left empty: no official datasheet PDF for DS-2CD2323G2-I(U) found on hikvision.com/assets.hikvision.com; product pages render empty to WebFetch. Only reseller copies (videor, aio.lv) found, which are not allowed. Store variant is (D)(BLACK). Copy uses only title facts plus the documented Hikvision -U = microphone naming."
+}

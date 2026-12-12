@@ -1,0 +1,55 @@
+{
+  "handle": "4-mp-acusense-fixed-turret-network-camera-ds-2cd2343g2-iu28mmblack",
+  "title_ar": "كاميرا مراقبة تريت 4 ميجا AcuSense مع مايك عدسة 2.8 مم Hikvision DS-2CD2343G2-IU أسود",
+  "title_en": "Hikvision DS-2CD2343G2-IU 4 MP AcuSense Fixed Turret with Mic (2.8 mm, Black)",
+  "subtitle_ar": "تريت 4 ميجا بلون أسود مع ميكروفون مدمج وتنبيهات ذكية",
+  "subtitle_en": "Black 4 MP turret with built-in mic and smart alerts",
+  "description_ar": "كاميرا Hikvision DS-2CD2343G2-IU كاميرا تريت شبكية بدقة 4 ميجابكسل من سلسلة Pro، بلون أسود وعدسة ثابتة 2.8 مم بزاوية واسعة. دقة 4 ميجا تعطي تفاصيل أوضح من كاميرات 2 ميجا عند تكبير الصورة للتعرف على الوجوه أو الأشياء.\n\nالحرف U يعني وجود ميكروفون مدمج لتسجيل الصوت. تقنية AcuSense تميّز الإنسان والمركبة لتقليل التنبيهات الكاذبة. اللون الأسود يناسب الواجهات والأسقف الداكنة. خيار متوازن للبيوت والمحلات والمكاتب في الكويت، ويعمل مع أجهزة NVR من Hikvision وتطبيق Hik-Connect.\n\nلم نعرض أرقام المدى الليلي والاستهلاك والحماية هنا لأننا لم نتمكن من التحقق منها من ورقة المواصفات الرسمية لهذا الموديل. تواصل معنا قبل الشراء لتأكيد التفاصيل الفنية والتوافق مع جهاز التسجيل لديك.",
+  "description_en": "The Hikvision DS-2CD2343G2-IU is a 4 MP Pro Series turret in black with a fixed wide-angle 2.8 mm lens. 4 MP gives clearer detail than 2 MP when you zoom into footage to identify faces or objects.\n\nThe U means a built-in microphone. AcuSense separates people and vehicles to reduce false alerts. The black finish suits dark façades and ceilings. A balanced choice for homes, shops and offices, working with Hikvision NVRs and Hik-Connect.\n\nWe have not listed night range, power draw or protection ratings because we could not verify them from Hikvision's official datasheet for this exact model. Contact us before buying to confirm the technical details and compatibility with your recorder.",
+  "highlights_ar": [
+    "دقة 4 ميجابكسل",
+    "عدسة ثابتة 2.8 مم",
+    "ميكروفون مدمج",
+    "AcuSense لتمييز الإنسان والمركبة",
+    "لون أسود"
+  ],
+  "highlights_en": [
+    "4 MP resolution",
+    "Fixed 2.8 mm lens",
+    "Built-in microphone",
+    "AcuSense human/vehicle classification",
+    "Black finish"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "نعم، نسخة IU فيها ميكروفون مدمج.",
+      "question_en": "Does it record audio?",
+      "answer_en": "Yes, the -IU version has a built-in microphone."
+    },
+    {
+      "question_ar": "لماذا 4 ميجا بدل 2 ميجا؟",
+      "answer_ar": "4 ميجا تعطي تفاصيل أكثر عند تكبير التسجيل، مفيدة للتعرف على الوجوه والأشياء.",
+      "question_en": "Why 4 MP instead of 2 MP?",
+      "answer_en": "4 MP holds more detail when you zoom into recordings, useful for identifying faces and objects."
+    },
+    {
+      "question_ar": "أين أجد المواصفات الكاملة؟",
+      "answer_ar": "لم نتمكن من قراءة ورقة المواصفات الرسمية لهذا الموديل بعد، لذلك لا نعرض أرقاماً غير مؤكدة. تواصل معنا وسنرسل لك المواصفات المعتمدة من Hikvision.",
+      "question_en": "Where are the full specs?",
+      "answer_en": "We could not yet read Hikvision's official datasheet for this exact model, so we do not list unverified figures. Contact us and we will send the confirmed specs."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 4 ميجا سوداء DS-2CD2343G2-IU",
+  "seo_title_en": "Hikvision DS-2CD2343G2-IU 4MP AcuSense Turret Black",
+  "seo_description_ar": "كاميرا مراقبة تريت 4 ميجا سوداء من Hikvision بعدسة 2.8 مم وميكروفون مدمج وتقنية AcuSense لتمييز الإنسان والمركبة، للبيوت والمحلات والمكاتب.",
+  "seo_description_en": "Hikvision DS-2CD2343G2-IU 4MP AcuSense turret in black with 2.8 mm lens, built-in microphone and human/vehicle detection for homes, shops and offices.",
+  "mpn": "DS-2CD2343G2-IU",
+  "source_url": "https://www.hikvision.com/content/dam/hikvision/usa/data-sheet/acusense-series/Datasheet-for-DS-2CD2343G2-IU.pdf",
+  "sources": [
+    "https://www.hikvision.com/content/dam/hikvision/usa/data-sheet/acusense-series/Datasheet-for-DS-2CD2343G2-IU.pdf",
+    "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2343g2-i-u-/"
+  ],
+  "notes": "specs left empty: official Hikvision USA datasheet URL found (in sources) but WebFetch returned no PDF content; product page renders empty. Re-fetch to fill specs. Copy uses title facts plus Hikvision -U = microphone naming."
+}

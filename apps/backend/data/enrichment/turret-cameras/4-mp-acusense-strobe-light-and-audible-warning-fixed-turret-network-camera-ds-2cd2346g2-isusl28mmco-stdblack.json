@@ -1,0 +1,52 @@
+{
+  "handle": "4-mp-acusense-strobe-light-and-audible-warning-fixed-turret-network-camera-ds-2cd2346g2-isusl28mmco-stdblack",
+  "title_ar": "كاميرا تريت 4 ميجا بضوء تحذيري وإنذار صوتي 2.8 مم Hikvision DS-2CD2346G2-ISU/SL أسود",
+  "title_en": "Hikvision DS-2CD2346G2-ISU/SL 4 MP AcuSense Strobe Turret (2.8 mm, Black)",
+  "subtitle_ar": "تريت 4 ميجا سوداء تومض وتنذر صوتياً عند رصد إنسان أو مركبة",
+  "subtitle_en": "Black 4 MP turret that flashes and warns when it detects people or vehicles",
+  "description_ar": "كاميرا Hikvision DS-2CD2346G2-ISU/SL كاميرا تريت شبكية بدقة 4 ميجابكسل بلون أسود وعدسة ثابتة 2.8 مم، مصممة للردع النشط. عند دخول شخص أو مركبة منطقة تحددها، تومض بضوء أبيض وتطلق تحذيراً صوتياً، فيعرف المتسلل أنه مرصود قبل أن يقترب أكثر.\n\nتقنية AcuSense تميّز الإنسان والمركبة لتجنب تشغيل الإنذار بسبب الحيوانات أو الأشجار. الحرف U يشير إلى ميكروفون مدمج. مناسبة لمداخل الفلل والحوش ومخازن المحلات في الكويت، وتعمل مع أجهزة NVR من Hikvision وتطبيق Hik-Connect.\n\nلم نعرض أرقام المدى الليلي والاستهلاك والحماية هنا لأننا لم نتمكن من التحقق منها من ورقة المواصفات الرسمية لهذا الموديل. تواصل معنا قبل الشراء لتأكيد التفاصيل الفنية والتوافق مع جهاز التسجيل لديك.",
+  "description_en": "The Hikvision DS-2CD2346G2-ISU/SL is a 4 MP turret in black with a fixed 2.8 mm lens, built for active deterrence. When a person or vehicle enters a zone you set, it flashes white light and plays an audible warning, so intruders know they are seen before they get closer.\n\nAcuSense separates people and vehicles so animals and trees do not set off the alarm. The U indicates a built-in microphone. It suits villa entrances, yards and shop stores, and works with Hikvision NVRs and Hik-Connect.\n\nWe have not listed night range, power draw or protection ratings because we could not verify them from Hikvision's official datasheet for this exact model. Contact us before buying to confirm the technical details and compatibility with your recorder.",
+  "highlights_ar": [
+    "دقة 4 ميجابكسل بلون أسود",
+    "عدسة ثابتة 2.8 مم",
+    "ضوء وامض أبيض وتحذير صوتي",
+    "AcuSense لتمييز الإنسان والمركبة"
+  ],
+  "highlights_en": [
+    "4 MP, black finish",
+    "Fixed 2.8 mm lens",
+    "White strobe and audible warning",
+    "AcuSense human/vehicle classification"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "متى يعمل الضوء والإنذار؟",
+      "answer_ar": "عند رصد إنسان أو مركبة داخل المنطقة المحددة في الإعدادات.",
+      "question_en": "When do the light and siren trigger?",
+      "answer_en": "When a person or vehicle is detected inside the configured zone."
+    },
+    {
+      "question_ar": "ما معنى SL؟",
+      "answer_ar": "SL تعني ضوءاً وامضاً أبيض.",
+      "question_en": "What does SL mean?",
+      "answer_en": "SL means a white strobe light."
+    },
+    {
+      "question_ar": "أين أجد المواصفات الكاملة؟",
+      "answer_ar": "لم نتمكن من قراءة ورقة المواصفات الرسمية لهذا الموديل بعد، لذلك لا نعرض أرقاماً غير مؤكدة. تواصل معنا وسنرسل لك المواصفات المعتمدة من Hikvision.",
+      "question_en": "Where are the full specs?",
+      "answer_en": "We could not yet read Hikvision's official datasheet for this exact model, so we do not list unverified figures. Contact us and we will send the confirmed specs."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 4 ميجا بضوء تحذيري DS-2CD2346G2-ISU/SL",
+  "seo_title_en": "Hikvision DS-2CD2346G2-ISU/SL 4MP Strobe Turret",
+  "seo_description_ar": "كاميرا تريت 4 ميجا سوداء من Hikvision بعدسة 2.8 مم وضوء وامض أبيض وتحذير صوتي وتقنية AcuSense لتمييز الإنسان والمركبة، للفلل والمحلات.",
+  "seo_description_en": "Hikvision DS-2CD2346G2-ISU/SL 4MP turret in black: 2.8 mm lens, white strobe, audible warning and AcuSense human/vehicle detection for villas and shops.",
+  "mpn": "DS-2CD2346G2-ISU/SL",
+  "source_url": "https://www.hikvision.com/tr/products/IP-Products/Network-Cameras/acusense-series/ds-2cd2346g2-isu-sl",
+  "sources": [
+    "https://www.hikvision.com/tr/products/IP-Products/Network-Cameras/acusense-series/ds-2cd2346g2-isu-sl"
+  ],
+  "notes": "specs left empty: only a French Hikvision fiche (hikvision.com/content/dam/hikvision/fr/...) and reseller copies were found; the French fiche returned no PDF content to WebFetch and the product page renders empty. Likely discontinued like its DS-2CD2346G2-IU sibling (successor DS-2CD2346G2H series), not confirmed. Copy uses title facts plus Hikvision -U = microphone naming."
+}

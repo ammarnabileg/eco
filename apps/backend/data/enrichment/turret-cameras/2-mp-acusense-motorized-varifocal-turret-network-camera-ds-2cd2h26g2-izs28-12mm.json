@@ -1,0 +1,52 @@
+{
+  "handle": "2-mp-acusense-motorized-varifocal-turret-network-camera-ds-2cd2h26g2-izs28-12mm",
+  "title_ar": "كاميرا مراقبة تريت 2 ميجا زووم بمحرك 2.8-12 مم AcuSense Hikvision DS-2CD2H26G2-IZS",
+  "title_en": "Hikvision DS-2CD2H26G2-IZS 2 MP AcuSense Motorized Varifocal Turret (2.8-12 mm)",
+  "subtitle_ar": "تريت 2 ميجا بعدسة زووم بمحرك وتنبيهات ذكية للإنسان والمركبة",
+  "subtitle_en": "2 MP turret with motorized zoom and smart human/vehicle alerts",
+  "description_ar": "كاميرا Hikvision DS-2CD2H26G2-IZS كاميرا تريت شبكية بدقة 2 ميجابكسل من سلسلة Pro، بعدسة زووم بمحرك من 2.8 إلى 12 مم. هذا النوع من العدسات يوفر وقت التركيب ويعطي مرونة لاحقاً: إذا تغير ما تريد مراقبته، تعيد ضبط الزاوية والتركيز من البرنامج دون الوصول إلى الكاميرا.\n\nتقنية AcuSense تميّز الإنسان والمركبة، فتصل التنبيهات للأحداث المهمة فقط. مناسبة للمستودعات وساحات المصانع ومداخل الفلل والمواقف في الكويت، وتعمل مع أجهزة NVR من Hikvision وتطبيق Hik-Connect.\n\nلم نعرض أرقام المدى الليلي والاستهلاك والحماية هنا لأننا لم نتمكن من التحقق منها من ورقة المواصفات الرسمية لهذا الموديل. تواصل معنا قبل الشراء لتأكيد التفاصيل الفنية والتوافق مع جهاز التسجيل لديك.",
+  "description_en": "The Hikvision DS-2CD2H26G2-IZS is a 2 MP Pro Series turret with a 2.8–12 mm motorized zoom lens. This kind of lens saves install time and adds flexibility later: if what you need to watch changes, re-frame and refocus from the software without reaching the camera.\n\nAcuSense separates people and vehicles, so alerts come only for events that matter. It suits warehouses, factory yards, villa entrances and car parks, and works with Hikvision NVRs and Hik-Connect.\n\nWe have not listed night range, power draw or protection ratings because we could not verify them from Hikvision's official datasheet for this exact model. Contact us before buying to confirm the technical details and compatibility with your recorder.",
+  "highlights_ar": [
+    "دقة 2 ميجابكسل Full HD",
+    "عدسة زووم بمحرك 2.8–12 مم",
+    "إعادة ضبط الزاوية عن بُعد",
+    "AcuSense لتمييز الإنسان والمركبة"
+  ],
+  "highlights_en": [
+    "2 MP Full HD",
+    "2.8–12 mm motorized zoom lens",
+    "Re-frame remotely",
+    "AcuSense human/vehicle classification"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "هل يمكن تغيير زاوية الرؤية بعد التركيب؟",
+      "answer_ar": "نعم، الزووم والتركيز يُضبطان عن بُعد ضمن مدى 2.8 إلى 12 مم.",
+      "question_en": "Can I change the view after installing?",
+      "answer_en": "Yes, zoom and focus are set remotely within 2.8–12 mm."
+    },
+    {
+      "question_ar": "هل تعمل مع تطبيق الجوال؟",
+      "answer_ar": "نعم، مع تطبيق Hik-Connect.",
+      "question_en": "Does it work with a phone app?",
+      "answer_en": "Yes, with Hik-Connect."
+    },
+    {
+      "question_ar": "أين أجد المواصفات الكاملة؟",
+      "answer_ar": "لم نتمكن من قراءة ورقة المواصفات الرسمية لهذا الموديل بعد، لذلك لا نعرض أرقاماً غير مؤكدة. تواصل معنا وسنرسل لك المواصفات المعتمدة من Hikvision.",
+      "question_en": "Where are the full specs?",
+      "answer_en": "We could not yet read Hikvision's official datasheet for this exact model, so we do not list unverified figures. Contact us and we will send the confirmed specs."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 2 ميجا زووم DS-2CD2H26G2-IZS",
+  "seo_title_en": "Hikvision DS-2CD2H26G2-IZS 2MP Motorized Turret",
+  "seo_description_ar": "كاميرا مراقبة تريت 2 ميجا من Hikvision بعدسة زووم بمحرك 2.8-12 مم وتقنية AcuSense لتمييز الإنسان والمركبة، للمستودعات والمواقف ومداخل الفلل.",
+  "seo_description_en": "Hikvision DS-2CD2H26G2-IZS 2MP AcuSense turret with a 2.8-12 mm motorized zoom lens and human/vehicle detection for warehouses, car parks and villas.",
+  "mpn": "DS-2CD2H26G2-IZS",
+  "source_url": "https://www.hikvision.com/content/dam/hikvision/products/S000000001/S000000002/S000000003/S000000025/OFR000041/M000038002/SM000059078/Data_Sheet/DS-2CD2H26G2-IZS-C_Datasheet_V5.5.113_20230217.pdf",
+  "sources": [
+    "https://www.hikvision.com/content/dam/hikvision/products/S000000001/S000000002/S000000003/S000000025/OFR000041/M000038002/SM000059078/Data_Sheet/DS-2CD2H26G2-IZS-C_Datasheet_V5.5.113_20230217.pdf"
+  ],
+  "notes": "specs left empty: the official DS-2CD2H26G2-IZS (C) datasheet URL on hikvision.com was found (in sources) but WebFetch returned no PDF content. Re-fetch to fill specs. Copy uses title facts only."
+}

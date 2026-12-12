@@ -1,0 +1,52 @@
+{
+  "handle": "2-mp-acusense-strobe-light-and-audible-warning-smart-hybrid-light-fixed-turret-network-camera-ds-2cd2323g2-li2usl28mm",
+  "title_ar": "كاميرا تريت 2 ميجا بضوء تحذيري وإضاءة هجينة عدسة 2.8 مم Hikvision DS-2CD2323G2-LI2U/SL",
+  "title_en": "Hikvision DS-2CD2323G2-LI2U/SL 2 MP Strobe & Smart Hybrid Light Turret (2.8 mm)",
+  "subtitle_ar": "تريت 2 ميجا بإضاءة هجينة ذكية وضوء وامض وتحذير صوتي",
+  "subtitle_en": "2 MP turret with Smart Hybrid Light, strobe and audible warning",
+  "description_ar": "كاميرا Hikvision DS-2CD2323G2-LI2U/SL كاميرا تريت شبكية بدقة 2 ميجابكسل بعدسة ثابتة 2.8 مم، تجمع بين الإضاءة الهجينة الذكية والردع النشط. الإضاءة الهجينة تجمع الأشعة تحت الحمراء والضوء الأبيض، فتراقب ليلاً بهدوء ثم تشغّل الضوء الأبيض عند وقوع حدث لتسجيل لقطة ملونة.\n\nعند رصد متسلل تومض بضوء أبيض وتطلق تحذيراً صوتياً. تقنية AcuSense تميّز الإنسان والمركبة لتقليل الإنذارات الكاذبة، والرمز 2U يشير إلى ميكروفون مزدوج. مناسبة لمداخل البيوت والمحلات في الكويت، وتعمل مع أجهزة NVR من Hikvision وتطبيق Hik-Connect.\n\nلم نعرض أرقام المدى الليلي والاستهلاك والحماية هنا لأننا لم نتمكن من التحقق منها من ورقة المواصفات الرسمية لهذا الموديل. تواصل معنا قبل الشراء لتأكيد التفاصيل الفنية والتوافق مع جهاز التسجيل لديك.",
+  "description_en": "The Hikvision DS-2CD2323G2-LI2U/SL is a 2 MP turret with a fixed 2.8 mm lens that combines Smart Hybrid Light with active deterrence. Hybrid light pairs IR with white light: it watches quietly at night, then turns on white light during an event to capture colour.\n\nWhen it detects an intruder it flashes white strobe and plays an audible warning. AcuSense separates people and vehicles to cut false alarms, and 2U indicates a dual microphone. It suits house entrances and shops and works with Hikvision NVRs and Hik-Connect.\n\nWe have not listed night range, power draw or protection ratings because we could not verify them from Hikvision's official datasheet for this exact model. Contact us before buying to confirm the technical details and compatibility with your recorder.",
+  "highlights_ar": [
+    "دقة 2 ميجابكسل بعدسة 2.8 مم",
+    "إضاءة هجينة ذكية IR وضوء أبيض",
+    "ضوء وامض أبيض وتحذير صوتي",
+    "AcuSense لتمييز الإنسان والمركبة"
+  ],
+  "highlights_en": [
+    "2 MP, 2.8 mm lens",
+    "Smart Hybrid Light (IR + white)",
+    "White strobe and audible warning",
+    "AcuSense human/vehicle classification"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "هل الصورة ملونة ليلاً؟",
+      "answer_ar": "تعمل بالأشعة تحت الحمراء بشكل افتراضي، ويعمل الضوء الأبيض عند وقوع حدث فتصبح اللقطة ملونة.",
+      "question_en": "Is night video in colour?",
+      "answer_en": "It runs on IR by default; the white light turns on during an event for colour."
+    },
+    {
+      "question_ar": "ما معنى SL؟",
+      "answer_ar": "SL تعني ضوءاً وامضاً أبيض.",
+      "question_en": "What does SL mean?",
+      "answer_en": "SL means a white strobe light."
+    },
+    {
+      "question_ar": "أين أجد المواصفات الكاملة؟",
+      "answer_ar": "لم نتمكن من قراءة ورقة المواصفات الرسمية لهذا الموديل بعد، لذلك لا نعرض أرقاماً غير مؤكدة. تواصل معنا وسنرسل لك المواصفات المعتمدة من Hikvision.",
+      "question_en": "Where are the full specs?",
+      "answer_en": "We could not yet read Hikvision's official datasheet for this exact model, so we do not list unverified figures. Contact us and we will send the confirmed specs."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 2 ميجا بضوء تحذيري DS-2CD2323G2-LI2U/SL",
+  "seo_title_en": "Hikvision DS-2CD2323G2-LI2U/SL 2MP Strobe Turret",
+  "seo_description_ar": "كاميرا تريت 2 ميجا من Hikvision بإضاءة هجينة ذكية وضوء وامض أبيض وتحذير صوتي وتقنية AcuSense لتمييز الإنسان والمركبة، عدسة 2.8 مم.",
+  "seo_description_en": "Hikvision DS-2CD2323G2-LI2U/SL 2MP turret with Smart Hybrid Light, white strobe, audible warning and AcuSense detection, 2.8 mm lens.",
+  "mpn": "DS-2CD2323G2-LI2U/SL",
+  "source_url": "https://www.hikvision.com/id/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2323g2-li2u-s-l--rb-/",
+  "sources": [
+    "https://www.hikvision.com/id/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2323g2-li2u-s-l--rb-/"
+  ],
+  "notes": "specs left empty: Hikvision lists the DS-2CD2323G2-LI2U/S(L)(RB) on its product pages (id, cis), but no datasheet PDF for it was found and the pages render empty to WebFetch. Do not reuse the DS-2CD2323G2-LI2U (non-SL) sheet: per search snippets the /SL needs 802.3at PoE, unlike the non-SL. Copy uses title facts only."
+}

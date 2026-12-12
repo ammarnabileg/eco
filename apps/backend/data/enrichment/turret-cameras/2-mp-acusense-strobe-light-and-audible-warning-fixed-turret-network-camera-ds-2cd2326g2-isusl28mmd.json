@@ -1,0 +1,52 @@
+{
+  "handle": "2-mp-acusense-strobe-light-and-audible-warning-fixed-turret-network-camera-ds-2cd2326g2-isusl28mmd",
+  "title_ar": "كاميرا تريت 2 ميجا بضوء تحذيري وإنذار صوتي عدسة 2.8 مم Hikvision DS-2CD2326G2-ISU/SL",
+  "title_en": "Hikvision DS-2CD2326G2-ISU/SL 2 MP AcuSense Strobe & Audible Warning Turret (2.8 mm)",
+  "subtitle_ar": "تريت 2 ميجا تومض وتطلق تحذيراً صوتياً عند رصد متسلل",
+  "subtitle_en": "2 MP turret that flashes and sounds a warning when it spots an intruder",
+  "description_ar": "كاميرا Hikvision DS-2CD2326G2-ISU/SL كاميرا تريت شبكية بدقة 2 ميجابكسل بعدسة ثابتة 2.8 مم، من فئة الردع النشط. عند رصد شخص أو مركبة في منطقة تحددها، تشغّل ضوءاً وامضاً أبيض وتحذيراً صوتياً لتنبيه المتسلل أنه مرصود، بدل الاكتفاء بالتسجيل.\n\nتقنية AcuSense تميّز الإنسان والمركبة لتقليل تشغيل الإنذار بسبب القطط أو الأشجار. الحرف U في الاسم يشير إلى وجود ميكروفون. مناسبة لأبواب البيوت والحوش والمحلات الصغيرة في الكويت، وتعمل مع أجهزة NVR من Hikvision وتطبيق Hik-Connect.\n\nلم نعرض أرقام المدى الليلي والاستهلاك والحماية هنا لأننا لم نتمكن من التحقق منها من ورقة المواصفات الرسمية لهذا الموديل. تواصل معنا قبل الشراء لتأكيد التفاصيل الفنية والتوافق مع جهاز التسجيل لديك.",
+  "description_en": "The Hikvision DS-2CD2326G2-ISU/SL is a 2 MP turret with a fixed 2.8 mm lens and active deterrence. When a person or vehicle enters a zone you set, it fires a white strobe and an audible warning to let the intruder know they are seen, rather than just recording.\n\nAcuSense separates people and vehicles so cats and trees do not trigger the siren. The U in the name indicates a microphone. It suits house doors, yards and small shops, and works with Hikvision NVRs and Hik-Connect.\n\nWe have not listed night range, power draw or protection ratings because we could not verify them from Hikvision's official datasheet for this exact model. Contact us before buying to confirm the technical details and compatibility with your recorder.",
+  "highlights_ar": [
+    "دقة 2 ميجابكسل بعدسة 2.8 مم",
+    "ضوء وامض أبيض وتحذير صوتي",
+    "AcuSense لتمييز الإنسان والمركبة",
+    "ميكروفون مدمج"
+  ],
+  "highlights_en": [
+    "2 MP, 2.8 mm lens",
+    "White strobe and audible warning",
+    "AcuSense human/vehicle classification",
+    "Built-in microphone"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "متى يعمل الضوء والإنذار؟",
+      "answer_ar": "عند رصد إنسان أو مركبة في المنطقة التي تحددها في الإعدادات.",
+      "question_en": "When do the light and siren trigger?",
+      "answer_en": "When a person or vehicle is detected in the zone you set."
+    },
+    {
+      "question_ar": "ما معنى SL؟",
+      "answer_ar": "SL تعني ضوءاً وامضاً أبيض.",
+      "question_en": "What does SL mean?",
+      "answer_en": "SL means a white strobe light."
+    },
+    {
+      "question_ar": "أين أجد المواصفات الكاملة؟",
+      "answer_ar": "لم نتمكن من قراءة ورقة المواصفات الرسمية لهذا الموديل بعد، لذلك لا نعرض أرقاماً غير مؤكدة. تواصل معنا وسنرسل لك المواصفات المعتمدة من Hikvision.",
+      "question_en": "Where are the full specs?",
+      "answer_en": "We could not yet read Hikvision's official datasheet for this exact model, so we do not list unverified figures. Contact us and we will send the confirmed specs."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 2 ميجا بضوء تحذيري DS-2CD2326G2-ISU/SL",
+  "seo_title_en": "Hikvision DS-2CD2326G2-ISU/SL 2MP Strobe Turret",
+  "seo_description_ar": "كاميرا تريت 2 ميجا من Hikvision بعدسة 2.8 مم وضوء وامض أبيض وتحذير صوتي وميكروفون وتقنية AcuSense لتمييز الإنسان والمركبة، للبيوت والمحلات.",
+  "seo_description_en": "Hikvision DS-2CD2326G2-ISU/SL 2MP turret with 2.8 mm lens, white strobe, audible warning, microphone and AcuSense human/vehicle detection.",
+  "mpn": "DS-2CD2326G2-ISU/SL",
+  "source_url": "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2326g2-isu-sl/",
+  "sources": [
+    "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2326g2-isu-sl/"
+  ],
+  "notes": "specs left empty: the known Hikvision datasheet path (DS-2CD2326G2-ISU_SL-D_Datasheet_V5.7.0_20220323.pdf) returns 404, and the product page renders empty to WebFetch; only reseller copies found. A retailer (polvision) reports the model withdrawn from production, which could not be confirmed on hikvision.com. Copy uses title facts plus Hikvision -U = microphone naming."
+}

@@ -1,0 +1,52 @@
+{
+  "handle": "16mp-acusense-powered-by-darkfighter-motorized-varifocal-turret-network-camera-ds-2cd2h166g3-izsy28-12mmef",
+  "title_ar": "كاميرا تريت 16 ميجا زووم بمحرك 2.8-12 مم DarkFighter Hikvision DS-2CD2H166G3-IZSY",
+  "title_en": "Hikvision DS-2CD2H166G3-IZSY 16 MP DarkFighter Motorized Varifocal Turret (2.8-12 mm)",
+  "subtitle_ar": "دقة 16 ميجا مع عدسة زووم بمحرك 2.8–12 مم تضبطها عن بُعد",
+  "subtitle_en": "16 MP with a 2.8–12 mm motorized zoom you adjust remotely",
+  "description_ar": "كاميرا Hikvision DS-2CD2H166G3-IZSY كاميرا تريت شبكية بدقة 16 ميجابكسل من سلسلة Pro، بعدسة متغيرة بمحرك من 2.8 إلى 12 مم. العدسة بمحرك تعني أنك تضبط الزووم والتركيز عن بُعد من البرنامج أو جهاز التسجيل، فتختار تغطية واسعة لساحة كاملة أو تقرّب الصورة على بوابة أو موقف سيارات بعيد دون صعود السلم.\n\nتحمل الكاميرا تقنية DarkFighter المخصصة للتصوير في الإضاءة الضعيفة، وتقنية AcuSense لتمييز الإنسان والمركبة وتقليل الإنذارات الكاذبة. الدقة العالية تناسب المواقع الكبيرة مثل الفلل ذات الأسوار الطويلة والمستودعات والمجمعات التجارية في الكويت، وتحتاج جهاز NVR يدعم 16 ميجا.\n\nلم نعرض أرقام المدى الليلي والاستهلاك والحماية هنا لأننا لم نتمكن من التحقق منها من ورقة المواصفات الرسمية لهذا الموديل. تواصل معنا قبل الشراء لتأكيد التفاصيل الفنية والتوافق مع جهاز التسجيل لديك.",
+  "description_en": "The Hikvision DS-2CD2H166G3-IZSY is a 16 MP Pro Series turret with a 2.8–12 mm motorized varifocal lens. Motorized means you set zoom and focus remotely from the software or recorder: go wide over a whole yard, or tighten onto a distant gate or car park, without a ladder.\n\nIt carries DarkFighter for low-light imaging and AcuSense human/vehicle classification to cut false alarms. The high resolution suits large sites such as villas with long walls, warehouses and commercial compounds, and needs a 16 MP-capable NVR.\n\nWe have not listed night range, power draw or protection ratings because we could not verify them from Hikvision's official datasheet for this exact model. Contact us before buying to confirm the technical details and compatibility with your recorder.",
+  "highlights_ar": [
+    "دقة 16 ميجابكسل",
+    "عدسة زووم بمحرك 2.8–12 مم",
+    "DarkFighter للإضاءة الضعيفة",
+    "AcuSense لتمييز الإنسان والمركبة"
+  ],
+  "highlights_en": [
+    "16 MP resolution",
+    "2.8–12 mm motorized varifocal lens",
+    "DarkFighter low-light imaging",
+    "AcuSense human/vehicle classification"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "هل أستطيع تغيير الزووم بعد التركيب؟",
+      "answer_ar": "نعم، العدسة بمحرك من 2.8 إلى 12 مم وتُضبط عن بُعد من البرنامج أو جهاز التسجيل.",
+      "question_en": "Can I change the zoom after installing?",
+      "answer_en": "Yes. The 2.8–12 mm lens is motorized and is adjusted remotely from the software or recorder."
+    },
+    {
+      "question_ar": "هل يعمل معها أي جهاز تسجيل؟",
+      "answer_ar": "تحتاج جهاز NVR يدعم دقة 16 ميجا لتسجيل الدقة الكاملة.",
+      "question_en": "Will any recorder work?",
+      "answer_en": "You need an NVR that supports 16 MP to record at full resolution."
+    },
+    {
+      "question_ar": "أين أجد المواصفات الكاملة؟",
+      "answer_ar": "لم نتمكن من قراءة ورقة المواصفات الرسمية لهذا الموديل بعد، لذلك لا نعرض أرقاماً غير مؤكدة. تواصل معنا وسنرسل لك المواصفات المعتمدة من Hikvision.",
+      "question_en": "Where are the full specs?",
+      "answer_en": "We could not yet read Hikvision's official datasheet for this exact model, so we do not list unverified figures. Contact us and we will send the confirmed specs."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 16 ميجا زووم DS-2CD2H166G3-IZSY",
+  "seo_title_en": "Hikvision DS-2CD2H166G3-IZSY 16MP Motorized Turret",
+  "seo_description_ar": "كاميرا مراقبة تريت 16 ميجا من Hikvision بعدسة زووم بمحرك 2.8-12 مم وتقنية DarkFighter للإضاءة الضعيفة وAcuSense لتمييز الإنسان والمركبة.",
+  "seo_description_en": "Hikvision DS-2CD2H166G3-IZSY 16MP turret with 2.8-12 mm motorized zoom, DarkFighter low-light imaging and AcuSense human/vehicle detection.",
+  "mpn": "DS-2CD2H166G3-IZSY",
+  "source_url": "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2h166g3-izsy",
+  "sources": [
+    "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2h166g3-izsy"
+  ],
+  "notes": "specs left empty: no readable official datasheet. Hikvision product pages (en, sa) render empty to WebFetch and no assets.hikvision.com datasheet PDF for the -IZSY was found. Copy uses only facts in the store title (16 MP, 2.8-12 mm motorized, DarkFighter, AcuSense). Search snippets suggested IR 40 m, F1.2, IP67/IK10 but these were not read from an official file, so not used."
+}

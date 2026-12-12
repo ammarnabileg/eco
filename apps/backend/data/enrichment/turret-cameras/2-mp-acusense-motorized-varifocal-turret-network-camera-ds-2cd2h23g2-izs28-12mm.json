@@ -1,0 +1,52 @@
+{
+  "handle": "2-mp-acusense-motorized-varifocal-turret-network-camera-ds-2cd2h23g2-izs28-12mm",
+  "title_ar": "كاميرا مراقبة تريت 2 ميجا زووم بمحرك 2.8-12 مم AcuSense Hikvision DS-2CD2H23G2-IZS",
+  "title_en": "Hikvision DS-2CD2H23G2-IZS 2 MP AcuSense Motorized Varifocal Turret (2.8-12 mm)",
+  "subtitle_ar": "كاميرا 1080p بعدسة زووم بمحرك 2.8–12 مم لمراقبة المسافات البعيدة",
+  "subtitle_en": "1080p turret with a 2.8–12 mm motorized zoom for distant areas",
+  "description_ar": "كاميرا Hikvision DS-2CD2H23G2-IZS كاميرا تريت شبكية بدقة 2 ميجابكسل من سلسلة Pro، بعدسة متغيرة بمحرك من 2.8 إلى 12 مم. بدل تثبيت زاوية واحدة عند التركيب، تضبط الزووم والتركيز عن بُعد، فتوسع الصورة لتغطية الحوش أو تقربها على بوابة أو باب مخزن بعيد.\n\nتقنية AcuSense تميّز الإنسان والمركبة وتقلل الإنذارات الكاذبة. مناسبة للأسوار الطويلة ومداخل المجمعات ومواقف السيارات في الكويت حيث تكون المسافات أكبر من مدى العدسات الثابتة. تعمل مع أجهزة NVR من Hikvision وتطبيق Hik-Connect.\n\nلم نعرض أرقام المدى الليلي والاستهلاك والحماية هنا لأننا لم نتمكن من التحقق منها من ورقة المواصفات الرسمية لهذا الموديل. تواصل معنا قبل الشراء لتأكيد التفاصيل الفنية والتوافق مع جهاز التسجيل لديك.",
+  "description_en": "The Hikvision DS-2CD2H23G2-IZS is a 2 MP Pro Series turret with a 2.8–12 mm motorized varifocal lens. Instead of fixing one angle at install, you set zoom and focus remotely: widen to cover a yard, or tighten onto a distant gate or store door.\n\nAcuSense separates people and vehicles to cut false alarms. It suits long walls, compound entrances and car parks where distances exceed what fixed lenses cover, and works with Hikvision NVRs and Hik-Connect.\n\nWe have not listed night range, power draw or protection ratings because we could not verify them from Hikvision's official datasheet for this exact model. Contact us before buying to confirm the technical details and compatibility with your recorder.",
+  "highlights_ar": [
+    "دقة 2 ميجابكسل Full HD",
+    "عدسة زووم بمحرك 2.8–12 مم",
+    "ضبط الزووم والتركيز عن بُعد",
+    "AcuSense لتمييز الإنسان والمركبة"
+  ],
+  "highlights_en": [
+    "2 MP Full HD",
+    "2.8–12 mm motorized varifocal lens",
+    "Remote zoom and focus",
+    "AcuSense human/vehicle classification"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "هل أحتاج فنياً لتعديل الزووم؟",
+      "answer_ar": "لا، العدسة بمحرك وتُضبط عن بُعد من البرنامج أو جهاز التسجيل.",
+      "question_en": "Do I need a technician to change zoom?",
+      "answer_en": "No, the lens is motorized and adjusted remotely from software or the recorder."
+    },
+    {
+      "question_ar": "هل تعمل مع تطبيق الجوال؟",
+      "answer_ar": "نعم، مع تطبيق Hik-Connect من Hikvision.",
+      "question_en": "Does it work with a phone app?",
+      "answer_en": "Yes, with Hikvision's Hik-Connect app."
+    },
+    {
+      "question_ar": "أين أجد المواصفات الكاملة؟",
+      "answer_ar": "لم نتمكن من قراءة ورقة المواصفات الرسمية لهذا الموديل بعد، لذلك لا نعرض أرقاماً غير مؤكدة. تواصل معنا وسنرسل لك المواصفات المعتمدة من Hikvision.",
+      "question_en": "Where are the full specs?",
+      "answer_en": "We could not yet read Hikvision's official datasheet for this exact model, so we do not list unverified figures. Contact us and we will send the confirmed specs."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 2 ميجا زووم DS-2CD2H23G2-IZS",
+  "seo_title_en": "Hikvision DS-2CD2H23G2-IZS 2MP Motorized Turret",
+  "seo_description_ar": "كاميرا مراقبة تريت 2 ميجا من Hikvision بعدسة زووم بمحرك 2.8-12 مم تُضبط عن بُعد وتقنية AcuSense لتمييز الإنسان والمركبة، للمسافات البعيدة.",
+  "seo_description_en": "Hikvision DS-2CD2H23G2-IZS 2MP AcuSense turret with a 2.8-12 mm motorized varifocal lens adjusted remotely, for gates, walls and car parks.",
+  "mpn": "DS-2CD2H23G2-IZS",
+  "source_url": "https://www.hikvision.com/sa/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2h23g2-izs/",
+  "sources": [
+    "https://www.hikvision.com/sa/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2h23g2-izs/"
+  ],
+  "notes": "specs left empty: no official datasheet PDF found (only Scribd/senetic/expressalarm/archiexpo copies, not allowed); Hikvision product pages render empty to WebFetch. Copy uses title facts only."
+}

@@ -1,0 +1,53 @@
+{
+  "handle": "16mp-acusense-strobe-light-and-audible-warning-motorized-varifocal-turret-network-camera-ds-2cd2h166g3-izs2uysl28-12mmefo-std",
+  "title_ar": "كاميرا تريت 16 ميجا زووم بضوء تحذيري وإنذار صوتي Hikvision DS-2CD2H166G3-IZS2UY/SL",
+  "title_en": "Hikvision DS-2CD2H166G3-IZS2UY/SL 16 MP Strobe Motorized Varifocal Turret (2.8-12 mm)",
+  "subtitle_ar": "16 ميجا مع زووم بمحرك وضوء وامض وتحذير صوتي لإبعاد المتسللين",
+  "subtitle_en": "16 MP with motorized zoom, strobe light and audible warning",
+  "description_ar": "كاميرا Hikvision DS-2CD2H166G3-IZS2UY/SL كاميرا تريت شبكية بدقة 16 ميجابكسل تجمع ثلاث مزايا في جهاز واحد: دقة عالية جداً، وعدسة زووم بمحرك من 2.8 إلى 12 مم تُضبط عن بُعد، وردع نشط بضوء وامض وتحذير صوتي عند رصد متسلل.\n\nالرمز SL في اسم الموديل يعني ضوءاً وامضاً أبيض. تقنية AcuSense تميّز الإنسان والمركبة، فيعمل الضوء والإنذار عند الحركة الحقيقية فقط بدل الحيوانات أو الأشجار. هذه الكاميرا مناسبة لمداخل الفلل الكبيرة ومواقف المحلات والمستودعات في الكويت، وتحتاج جهاز NVR يدعم 16 ميجا.\n\nلم نعرض أرقام المدى الليلي والاستهلاك والحماية هنا لأننا لم نتمكن من التحقق منها من ورقة المواصفات الرسمية لهذا الموديل. تواصل معنا قبل الشراء لتأكيد التفاصيل الفنية والتوافق مع جهاز التسجيل لديك.",
+  "description_en": "The Hikvision DS-2CD2H166G3-IZS2UY/SL is a 16 MP turret that combines three things in one unit: very high resolution, a 2.8–12 mm motorized zoom set remotely, and active deterrence with strobe light and an audible warning when an intruder is detected.\n\nThe SL suffix means a white strobe. AcuSense separates people and vehicles from animals and trees, so the light and siren respond to real events. It suits large villa entrances, shop car parks and warehouses, and needs a 16 MP-capable NVR.\n\nWe have not listed night range, power draw or protection ratings because we could not verify them from Hikvision's official datasheet for this exact model. Contact us before buying to confirm the technical details and compatibility with your recorder.",
+  "highlights_ar": [
+    "دقة 16 ميجابكسل",
+    "عدسة زووم بمحرك 2.8–12 مم",
+    "ضوء وامض أبيض وتحذير صوتي",
+    "AcuSense لتمييز الإنسان والمركبة"
+  ],
+  "highlights_en": [
+    "16 MP resolution",
+    "2.8–12 mm motorized varifocal lens",
+    "White strobe and audible warning",
+    "AcuSense human/vehicle classification"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "ما معنى SL في اسم الموديل؟",
+      "answer_ar": "SL تعني ضوءاً وامضاً أبيض. نسخة SRB من نفس الموديل تومض بالأحمر والأزرق.",
+      "question_en": "What does SL mean?",
+      "answer_en": "SL means a white strobe light. The SRB version of the same model flashes red and blue."
+    },
+    {
+      "question_ar": "هل أستطيع تغيير الزووم عن بُعد؟",
+      "answer_ar": "نعم، العدسة بمحرك من 2.8 إلى 12 مم.",
+      "question_en": "Can I zoom remotely?",
+      "answer_en": "Yes, the 2.8–12 mm lens is motorized."
+    },
+    {
+      "question_ar": "أين أجد المواصفات الكاملة؟",
+      "answer_ar": "لم نتمكن من قراءة ورقة المواصفات الرسمية لهذا الموديل بعد، لذلك لا نعرض أرقاماً غير مؤكدة. تواصل معنا وسنرسل لك المواصفات المعتمدة من Hikvision.",
+      "question_en": "Where are the full specs?",
+      "answer_en": "We could not yet read Hikvision's official datasheet for this exact model, so we do not list unverified figures. Contact us and we will send the confirmed specs."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 16 ميجا بضوء تحذيري DS-2CD2H166G3-IZS2UY/SL",
+  "seo_title_en": "Hikvision DS-2CD2H166G3-IZS2UY/SL 16MP Strobe Turret",
+  "seo_description_ar": "كاميرا تريت 16 ميجا من Hikvision بعدسة زووم بمحرك 2.8-12 مم وضوء وامض أبيض وتحذير صوتي وتقنية AcuSense لتمييز الإنسان والمركبة.",
+  "seo_description_en": "Hikvision DS-2CD2H166G3-IZS2UY/SL 16MP turret: 2.8-12 mm motorized zoom, white strobe light, audible warning and AcuSense human/vehicle detection.",
+  "mpn": "DS-2CD2H166G3-IZS2UY/SL",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/m000170438/DS-2CD2H166G3-IZS2UY_SLRB_Datasheet_20251029.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/m000170438/DS-2CD2H166G3-IZS2UY_SLRB_Datasheet_20251029.pdf",
+    "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2h166g3-izs2uy-s-l--rb-/"
+  ],
+  "notes": "specs left empty: the official DS-2CD2H166G3-IZS2UY/S(L)(RB) datasheet exists (URL in sources) but returned HTTP 403 on every attempt (English and pl-pl), and the product page renders empty. Re-fetch the PDF later to fill specs. Copy uses only facts in the store title."
+}
