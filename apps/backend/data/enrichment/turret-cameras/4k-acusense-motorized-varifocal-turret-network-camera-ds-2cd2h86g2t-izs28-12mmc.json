@@ -1,0 +1,46 @@
+{
+  "handle": "4k-acusense-motorized-varifocal-turret-network-camera-ds-2cd2h86g2t-izs28-12mmc",
+  "title_ar": "كاميرا تريت 4K زووم بمحرك AcuSense Hikvision DS-2CD2H86G2T-IZS",
+  "title_en": "Hikvision DS-2CD2H86G2T-IZS 4K AcuSense Motorized Varifocal Turret Camera",
+  "subtitle_ar": "دقة 4K مع عدسة زووم بمحرك تضبطها عن بعد",
+  "subtitle_en": "4K resolution with a motorized zoom lens you adjust remotely",
+  "description_ar": "كاميرا Hikvision DS-2CD2H86G2T-IZS كاميرا تريت شبكية بدقة 4K من سلسلة AcuSense بعدسة متغيرة بمحرك، أي أنك تضبط الزووم والتركيز من البرنامج أو التطبيق دون فك الكاميرا.\n\nدقة 4K تعطي تفاصيل كافية لتكبير التسجيل ورؤية الوجوه أو لوحات السيارات، والعدسة المتغيرة تسمح باختيار مشهد واسع أو تقريب بوابة بعيدة. وAcuSense يميز الإنسان والمركبة لتقليل الإنذارات الكاذبة.\n\nمناسبة للفلل الكبيرة ومواقف السيارات والمستودعات في الكويت. تعمل مع NVR يدعم 4K وتطبيق Hik-Connect.\n\nلم نجد نشرة مواصفات رسمية خاصة بهذا الموديل (مع الحرف T) يمكن قراءتها، والنشرة المتاحة تخص الموديل الشقيق DS-2CD2H86G2-IZS. لذلك لم نذكر أرقاماً تفصيلية. تواصل معنا لتأكيد المواصفات قبل الشراء.",
+  "description_en": "The Hikvision DS-2CD2H86G2T-IZS is a 4K AcuSense turret network camera with a motorized varifocal lens, so zoom and focus are set from software without touching the camera.\n\n4K gives enough detail to zoom into recordings for faces or plates, and the varifocal lens lets you choose a wide scene or a distant gate. AcuSense classifies humans and vehicles to cut false alarms.\n\nIt suits large villas, car parks and warehouses in Kuwait, with a 4K-capable NVR and Hik-Connect.\n\nWe found no readable official datasheet for this exact 'T' model; the available sheet covers the sibling DS-2CD2H86G2-IZS. Detailed figures are therefore not listed. Contact us to confirm before buying.",
+  "highlights_ar": [
+    "كاميرا تريت 4K من Hikvision",
+    "عدسة زووم بمحرك",
+    "AcuSense لتمييز الإنسان والمركبة",
+    "تعمل مع NVR يدعم 4K"
+  ],
+  "highlights_en": [
+    "4K Hikvision turret camera",
+    "Motorized varifocal lens",
+    "AcuSense human/vehicle classification",
+    "Works with 4K-capable NVRs"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "ما الفرق بينها وبين DS-2CD2H86G2-IZS؟",
+      "answer_ar": "الحرف T يدل على نسخة مختلفة من نفس العائلة، ولم نجد نشرة رسمية مقروءة توضح الفرق، فتواصل معنا للتأكد.",
+      "question_en": "How does it differ from DS-2CD2H86G2-IZS?",
+      "answer_en": "The 'T' marks a different version of the same family; we found no readable official sheet explaining the difference, so contact us."
+    },
+    {
+      "question_ar": "هل أضبط الزووم من الجوال؟",
+      "answer_ar": "نعم، العدسة بمحرك وتُضبط من التطبيق أو NVR.",
+      "question_en": "Can I adjust zoom from my phone?",
+      "answer_en": "Yes, the lens is motorized and adjusts from the app or NVR."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 4K زووم هيكفيجن DS-2CD2H86G2T-IZS",
+  "seo_title_en": "Hikvision DS-2CD2H86G2T-IZS 4K Varifocal Turret Camera",
+  "seo_description_ar": "كاميرا مراقبة تريت 4K من Hikvision بعدسة زووم بمحرك وتقنية AcuSense لتمييز الإنسان والمركبة، تعمل مع NVR وتطبيق Hik-Connect.",
+  "seo_description_en": "Hikvision DS-2CD2H86G2T-IZS 4K AcuSense turret camera with motorized varifocal lens and human/vehicle detection. Works with 4K NVRs and Hik-Connect.",
+  "mpn": "DS-2CD2H86G2T-IZS",
+  "source_url": "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2h86g2t-izs0/",
+  "sources": [
+    "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2h86g2t-izs0/"
+  ],
+  "notes": "MODEL MISMATCH RISK: no official datasheet for the exact DS-2CD2H86G2T-IZS was found on assets.hikvision.com; only the sibling DS-2CD2H86G2-IZS sheet exists, and the T suffix appears only in firmware release notes. The hikvision.com product page renders empty to WebFetch. specs left empty rather than copying the sibling's figures."
+}

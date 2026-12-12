@@ -1,0 +1,88 @@
+{
+  "handle": "6-mp-acusense-smart-hybrid-light-fixed-turret-network-camera-ds-2cd2363g2-li2u28mmblack",
+  "title_ar": "كاميرا تريت 6 ميجا بإضاءة هجينة ذكية AcuSense بميكروفونين عدسة 2.8 مم Hikvision DS-2CD2363G2-LI2U",
+  "title_en": "Hikvision DS-2CD2363G2-LI2U 6 MP AcuSense Smart Hybrid Light Turret Camera (2.8 mm, Black)",
+  "subtitle_ar": "6 ميجا تراقب بالأشعة تحت الحمراء وتتحول إلى الألوان عند الحاجة، مع ميكروفون مزدوج",
+  "subtitle_en": "6 MP that watches in IR and switches to colour when needed, with a dual microphone",
+  "description_ar": "كاميرا Hikvision DS-2CD2363G2-LI2U كاميرا تريت شبكية سوداء بدقة 6 ميجابكسل (3200 × 1800) مع الإضاءة الهجينة الذكية. عدستها 2.8 مم بفتحة F1.6 وزاوية أفقية 105 درجات.\n\nفيها أشعة تحت الحمراء وإضاءة بيضاء معاً بمدى حتى 30 متراً. في الليل تراقب بالأشعة تحت الحمراء دون إضاءة مزعجة، وعندما تكتشف شخصاً أو سيارة يمكن أن تشغل الإضاءة البيضاء لتسجيل الحدث بالألوان. المستشعر 1/2.4 بوصة، والألوان حتى 0.005 لوكس، وWDR بقوة 120 dB.\n\nAcuSense يميز الإنسان والمركبة مع عبور الخط والتسلل. والرمز 2U يعني ميكروفوناً مزدوجاً مدمجاً لصوت أوضح في التسجيل.\n\nتعمل بكيبل PoE أو 12 فولت، وتسجل على microSD حتى 512 جيجابايت أو NVR يدعم 6 ميجا، وتُدار من Hik-Connect. هيكل معدني بتصنيف IP67، من -30 إلى 60 درجة مئوية. مناسبة لمداخل البيوت والمحلات والمكاتب.",
+  "description_en": "The Hikvision DS-2CD2363G2-LI2U is a black 6 MP (3200 × 1800) turret camera with Smart Hybrid Light. Its 2.8 mm F1.6 lens gives a 105° horizontal view.\n\nIt carries both IR and white light, up to 30 m. At night it watches in IR without disturbing light, and when it detects a person or vehicle it can turn on white light to record in colour. 1/2.4\" sensor, colour down to 0.005 lux, 120 dB WDR.\n\nAcuSense classifies humans and vehicles, with line crossing and intrusion. '2U' means a built-in arrayed dual microphone for clearer audio.\n\nPower by PoE or 12 VDC, record to microSD up to 512 GB or a 6 MP NVR, and manage it in Hik-Connect. Metal IP67 body, -30 °C to 60 °C. Suits home entrances, shops and offices.",
+  "highlights_ar": [
+    "6 ميجابكسل بعدسة 2.8 مم وزاوية 105°",
+    "إضاءة هجينة ذكية: IR وأبيض حتى 30 م",
+    "AcuSense مع عبور الخط والتسلل",
+    "ميكروفون مزدوج مدمج",
+    "WDR بقوة 120 dB",
+    "IP67، PoE أو 12 فولت، microSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "6 MP, 2.8 mm lens, 105° view",
+    "Smart Hybrid Light: IR and white up to 30 m",
+    "AcuSense with line crossing and intrusion",
+    "Built-in dual microphone",
+    "120 dB WDR",
+    "IP67, PoE or 12 VDC, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 6,
+    "form_factor": "turret",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "105°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "smart_hybrid",
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter"
+    ],
+    "audio": "mic",
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل الصورة ملونة في الليل؟",
+      "answer_ar": "يمكن ذلك: عند اكتشاف حركة تشغل الإضاءة البيضاء فتسجل بالألوان حتى 30 متراً، وفي باقي الوقت تراقب بالأشعة تحت الحمراء.",
+      "question_en": "Is the picture in colour at night?",
+      "answer_en": "It can be: on detection it turns on white light and records in colour up to 30 m; otherwise it watches in IR."
+    },
+    {
+      "question_ar": "هل فيها سماعة؟",
+      "answer_ar": "لا، فيها ميكروفون مزدوج فقط. النسخة /SL أو /SRB هي التي تضيف سماعة وضوءاً تحذيرياً.",
+      "question_en": "Does it have a speaker?",
+      "answer_en": "No, only a dual microphone. The /SL and /SRB versions add a speaker and strobe."
+    },
+    {
+      "question_ar": "هل تحتاج محول؟",
+      "answer_ar": "لا مع PoE (802.3af)، وتقبل 12 فولت أيضاً.",
+      "question_en": "Does it need an adapter?",
+      "answer_en": "Not with 802.3af PoE; it also takes 12 VDC."
+    },
+    {
+      "question_ar": "هل تعمل بدون NVR؟",
+      "answer_ar": "نعم، على microSD حتى 512 جيجابايت.",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Yes, on microSD up to 512 GB."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 6 ميجا هجينة هيكفيجن DS-2CD2363G2-LI2U",
+  "seo_title_en": "Hikvision DS-2CD2363G2-LI2U 6MP Smart Hybrid Turret",
+  "seo_description_ar": "كاميرا Hikvision تريت 6 ميجا بإضاءة هجينة ذكية حتى 30 م، تمييز الإنسان والمركبة، ميكروفون مزدوج، WDR 120 dB، IP67، تعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD2363G2-LI2U 6MP turret with Smart Hybrid Light to 30 m, AcuSense human/vehicle detection, dual mic, 120 dB WDR, IP67, PoE.",
+  "mpn": "DS-2CD2363G2-LI2U",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000064819/DS-2CD2363G2-LI2U_Datasheet_20250212.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000064819/DS-2CD2363G2-LI2U_Datasheet_20250212.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2363G2-LI(2U) datasheet dated 2025-02-12 (assets.hikvision.com); it lists DS-2CD2363G2-LI2U(2.8mm)(Black). FOV is the 2.8 mm figure. Face capture not listed. Not marketed as ColorVu, so only smart_hybrid and ir. Sheet anti-corrosion level: no specific protection."
+}

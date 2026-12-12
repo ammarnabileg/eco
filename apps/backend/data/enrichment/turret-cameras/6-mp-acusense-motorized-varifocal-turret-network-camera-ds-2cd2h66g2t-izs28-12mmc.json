@@ -1,0 +1,46 @@
+{
+  "handle": "6-mp-acusense-motorized-varifocal-turret-network-camera-ds-2cd2h66g2t-izs28-12mmc",
+  "title_ar": "كاميرا تريت 6 ميجا زووم بمحرك AcuSense Hikvision DS-2CD2H66G2T-IZS",
+  "title_en": "Hikvision DS-2CD2H66G2T-IZS 6 MP AcuSense Motorized Varifocal Turret Camera",
+  "subtitle_ar": "دقة 6 ميجا مع زووم بمحرك وتمييز الإنسان والمركبة",
+  "subtitle_en": "6 MP resolution with motorized zoom and human/vehicle detection",
+  "description_ar": "كاميرا Hikvision DS-2CD2H66G2T-IZS كاميرا تريت شبكية بدقة 6 ميجابكسل من سلسلة AcuSense بعدسة متغيرة بمحرك. تضبط الزووم والتركيز من التطبيق أو جهاز التسجيل، فتختار التغطية الواسعة أو التقريب حسب المكان.\n\nدقة 6 ميجا تعطي تفاصيل أكثر من كاميرات 4 ميجا، وAcuSense يميز الإنسان والمركبة فتصلك التنبيهات المهمة فقط.\n\nمناسبة لمداخل الفلل والممرات الطويلة والمواقف والمحلات في الكويت، وتعمل مع NVR من Hikvision يدعم 6 ميجا وتطبيق Hik-Connect.\n\nلم نجد نشرة مواصفات رسمية مقروءة لهذا الموديل بالحرف T؛ النشرة المتاحة تخص الموديل الشقيق DS-2CD2H66G2-IZS. لذلك لم نذكر أرقاماً تفصيلية، وتواصل معنا لتأكيدها قبل الشراء.",
+  "description_en": "The Hikvision DS-2CD2H66G2T-IZS is a 6 MP AcuSense turret network camera with a motorized varifocal lens. Zoom and focus are set from the app or recorder, so you choose wide coverage or a closer view.\n\n6 MP gives more detail than 4 MP cameras, and AcuSense classifies people and vehicles so you get the alerts that matter.\n\nIt suits villa entrances, long corridors, car parks and shops in Kuwait, with a 6 MP-capable Hikvision NVR and Hik-Connect.\n\nWe found no readable official datasheet for this exact 'T' model; the available sheet covers the sibling DS-2CD2H66G2-IZS. Detailed figures are therefore not listed. Contact us to confirm before buying.",
+  "highlights_ar": [
+    "كاميرا تريت 6 ميجا من Hikvision",
+    "عدسة زووم بمحرك",
+    "AcuSense لتمييز الإنسان والمركبة",
+    "تعمل مع NVR وتطبيق Hik-Connect"
+  ],
+  "highlights_en": [
+    "6 MP Hikvision turret camera",
+    "Motorized varifocal lens",
+    "AcuSense human/vehicle classification",
+    "Works with NVRs and Hik-Connect"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "هل أضبط الزووم عن بعد؟",
+      "answer_ar": "نعم، العدسة بمحرك وتُضبط من التطبيق أو NVR.",
+      "question_en": "Can I adjust zoom remotely?",
+      "answer_en": "Yes, the lens is motorized and adjusts from the app or NVR."
+    },
+    {
+      "question_ar": "هل أحصل على المواصفات التفصيلية؟",
+      "answer_ar": "نعم، تواصل معنا وسنؤكدها من Hikvision.",
+      "question_en": "Can I get detailed specs?",
+      "answer_en": "Yes, contact us and we will confirm them with Hikvision."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 6 ميجا زووم هيكفيجن DS-2CD2H66G2T-IZS",
+  "seo_title_en": "Hikvision DS-2CD2H66G2T-IZS 6MP Varifocal Turret",
+  "seo_description_ar": "كاميرا مراقبة تريت 6 ميجا من Hikvision بعدسة زووم بمحرك وتقنية AcuSense لتمييز الإنسان والمركبة، تعمل مع NVR وتطبيق Hik-Connect.",
+  "seo_description_en": "Hikvision DS-2CD2H66G2T-IZS 6MP AcuSense turret with motorized varifocal lens and human/vehicle detection. Works with Hikvision NVRs and Hik-Connect.",
+  "mpn": "DS-2CD2H66G2T-IZS",
+  "source_url": "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2h66g2t-izs/",
+  "sources": [
+    "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2h66g2t-izs/"
+  ],
+  "notes": "MODEL MISMATCH RISK: no official datasheet for the exact DS-2CD2H66G2T-IZS was found on assets.hikvision.com; only the sibling DS-2CD2H66G2-IZS sheet exists, and the T suffix appears only in firmware release notes. Product page renders empty to WebFetch. specs left empty."
+}

@@ -1,0 +1,88 @@
+{
+  "handle": "6-mp-acusense-strobe-light-and-audible-warning-smart-hybrid-light-fixed-turret-network-camera-ds-2cd2363g2-li2usrb28mm",
+  "title_ar": "كاميرا تريت 6 ميجا بإضاءة هجينة ووميض أحمر وأزرق وإنذار Hikvision DS-2CD2363G2-LI2U/SRB",
+  "title_en": "Hikvision DS-2CD2363G2-LI2U/SRB 6 MP Red/Blue Strobe & Smart Hybrid Light Turret (2.8 mm)",
+  "subtitle_ar": "وميض أحمر وأزرق يشبه أضواء الدوريات مع إنذار صوتي وصوت باتجاهين",
+  "subtitle_en": "Patrol-style red and blue strobe with an audible warning and two-way audio",
+  "description_ar": "كاميرا Hikvision DS-2CD2363G2-LI2U/SRB كاميرا تريت شبكية بدقة 6 ميجابكسل (3200 × 1800) تجمع الإضاءة الهجينة الذكية مع الردع النشط. عدستها 2.8 مم بفتحة F1.6 وزاوية أفقية 105 درجات.\n\nالحرفان RB في اسم الموديل يعنيان وميضاً باللونين الأحمر والأزرق، وهو لافت جداً ويجعل المتسلل يتراجع. مع الوميض يصدر إنذار صوتي من السماعة المدمجة، ويمكنك التحدث مع الشخص عبر الميكروفون المزدوج والسماعة.\n\nللرؤية الليلية فيها أشعة تحت الحمراء وإضاءة بيضاء حتى 30 متراً، تراقب بالأشعة وتتحول للألوان عند الحاجة. المستشعر 1/2.4 بوصة وWDR بقوة 120 dB. AcuSense يميز الإنسان والمركبة مع عبور الخط والتسلل.\n\nتحتاج PoE من نوع 802.3at أو محول 12 فولت، وتسجل على microSD حتى 512 جيجابايت أو NVR. هيكل معدني IP67. مناسبة للمحلات والمستودعات ومداخل الفلل.",
+  "description_en": "The Hikvision DS-2CD2363G2-LI2U/SRB is a 6 MP (3200 × 1800) turret camera combining Smart Hybrid Light with active deterrence. Its 2.8 mm F1.6 lens gives a 105° horizontal view.\n\n'RB' means a red and blue strobe, which is very noticeable and pushes intruders back. Alongside it, the built-in speaker sounds a warning, and you can talk to the person through the dual microphone and speaker.\n\nFor night vision it has IR and white light up to 30 m, watching in IR and switching to colour when needed. 1/2.4\" sensor, 120 dB WDR. AcuSense classifies humans and vehicles, with line crossing and intrusion.\n\nIt needs 802.3at PoE or 12 VDC, and records to microSD up to 512 GB or an NVR. Metal IP67 body. Suits shops, warehouses and villa entrances.",
+  "highlights_ar": [
+    "6 ميجابكسل بعدسة 2.8 مم وزاوية 105°",
+    "وميض أحمر وأزرق وإنذار صوتي",
+    "صوت باتجاهين بميكروفون مزدوج وسماعة",
+    "إضاءة هجينة ذكية حتى 30 م",
+    "AcuSense مع عبور الخط والتسلل",
+    "IP67، PoE 802.3at أو 12 فولت"
+  ],
+  "highlights_en": [
+    "6 MP, 2.8 mm lens, 105° view",
+    "Red/blue strobe and audible warning",
+    "Two-way audio: dual mic and speaker",
+    "Smart Hybrid Light up to 30 m",
+    "AcuSense with line crossing and intrusion",
+    "IP67, 802.3at PoE or 12 VDC"
+  ],
+  "specs": {
+    "resolution_mp": 6,
+    "form_factor": "turret",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "105°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "smart_hybrid",
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter"
+    ],
+    "audio": "two_way",
+    "active_deterrence": true,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "ما الفرق بين SRB وSL؟",
+      "answer_ar": "SRB تعطي وميضاً أحمر وأزرق، وSL تعطي وميضاً أبيض. باقي المواصفات في نفس النشرة.",
+      "question_en": "What is the difference between SRB and SL?",
+      "answer_en": "SRB flashes red and blue; SL flashes white. Both share the same datasheet."
+    },
+    {
+      "question_ar": "هل يكفيها سويتش PoE عادي؟",
+      "answer_ar": "تحتاج PoE من نوع 802.3at (Class 4)، أو محول 12 فولت.",
+      "question_en": "Will a normal PoE switch work?",
+      "answer_en": "It needs 802.3at (Class 4) PoE, or 12 VDC."
+    },
+    {
+      "question_ar": "هل أتكلم مع الزائر؟",
+      "answer_ar": "نعم، عبر الميكروفون المزدوج والسماعة المدمجة.",
+      "question_en": "Can I talk to a visitor?",
+      "answer_en": "Yes, through the dual mic and built-in speaker."
+    },
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "حتى 30 متراً بالأشعة تحت الحمراء أو الإضاءة البيضاء.",
+      "question_en": "What is the night range?",
+      "answer_en": "Up to 30 m with IR or white light."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 6 ميجا بوميض أحمر وأزرق DS-2CD2363G2-LI2U/SRB",
+  "seo_title_en": "Hikvision DS-2CD2363G2-LI2U/SRB 6MP Red/Blue Strobe Turret",
+  "seo_description_ar": "كاميرا Hikvision تريت 6 ميجا بوميض أحمر وأزرق وإنذار صوتي، صوت باتجاهين، إضاءة هجينة حتى 30 م، تمييز الإنسان والمركبة، IP67.",
+  "seo_description_en": "Hikvision DS-2CD2363G2-LI2U/SRB 6MP turret: red/blue strobe and siren, two-way audio, Smart Hybrid Light to 30 m, AcuSense, IP67, 802.3at PoE.",
+  "mpn": "DS-2CD2363G2-LI2U/SRB",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000074665/DS-2CD2363G2-LI2U_SLRB_Datasheet_20240929.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000074665/DS-2CD2363G2-LI2U_SLRB_Datasheet_20240929.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2363G2-LI2U/S(L)(RB) datasheet dated 2024-09-29 (assets.hikvision.com), covering SL (white) and SRB (red/blue) variants. FOV is the 2.8 mm figure. PoE 802.3at Class 4 (max 18 W). Face capture not listed."
+}

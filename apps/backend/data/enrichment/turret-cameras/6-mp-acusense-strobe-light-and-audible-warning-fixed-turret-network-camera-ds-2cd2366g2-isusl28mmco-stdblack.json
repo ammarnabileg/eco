@@ -1,0 +1,46 @@
+{
+  "handle": "6-mp-acusense-strobe-light-and-audible-warning-fixed-turret-network-camera-ds-2cd2366g2-isusl28mmco-stdblack",
+  "title_ar": "كاميرا تريت 6 ميجا AcuSense بضوء تحذيري وإنذار صوتي Hikvision DS-2CD2366G2-ISU/SL",
+  "title_en": "Hikvision DS-2CD2366G2-ISU/SL 6 MP AcuSense Strobe Light & Audible Warning Turret Camera",
+  "subtitle_ar": "6 ميجا مع ردع نشط بوميض ضوئي وصوت تحذير",
+  "subtitle_en": "6 MP with active deterrence: strobe light and warning sound",
+  "description_ar": "كاميرا Hikvision DS-2CD2366G2-ISU/SL كاميرا تريت شبكية بدقة 6 ميجابكسل من سلسلة AcuSense، باللون الأسود، مع ميزة الردع النشط.\n\nتميز الإنسان والمركبة بالتعلم العميق، وعند دخول شخص منطقة محمية يمكنها تشغيل وميض ضوئي وإنذار صوتي لإبعاده، مع إمكانية التحدث عبر الكاميرا. هذا يجعلها مناسبة لمداخل المحلات بعد الإغلاق، والمخازن، وأحواش الفلل في الكويت.\n\nتعمل مع NVR من Hikvision يدعم 6 ميجا وتطبيق Hik-Connect، وتحتاج كيبل شبكة مع سويتش أو NVR يدعم PoE.\n\nنشرة المواصفات الرسمية لهذا الموديل لم تكن قابلة للقراءة عندنا، لذلك لم نذكر أرقاماً تفصيلية. كما تشير صفحات Hikvision الإقليمية إلى أن النسخة السوداء متوقفة، فتواصل معنا لتأكيد التوفر والمواصفات.",
+  "description_en": "The Hikvision DS-2CD2366G2-ISU/SL is a black 6 MP AcuSense turret network camera with active deterrence.\n\nIt classifies people and vehicles with deep learning, and when someone enters a protected zone it can flash a strobe and sound a warning, with talk-back through the camera. That suits shop entrances after hours, stores and villa yards in Kuwait.\n\nIt works with a 6 MP-capable Hikvision NVR and Hik-Connect over a PoE network cable.\n\nThe official datasheet was not readable for us, so detailed figures are not listed. Hikvision regional pages also mark the black version as discontinued, so contact us to confirm availability and specs.",
+  "highlights_ar": [
+    "كاميرا تريت 6 ميجا AcuSense",
+    "تمييز الإنسان والمركبة",
+    "وميض ضوئي وإنذار صوتي",
+    "تعمل مع NVR وتطبيق Hik-Connect"
+  ],
+  "highlights_en": [
+    "6 MP AcuSense turret camera",
+    "Human and vehicle classification",
+    "Strobe light and audible warning",
+    "Works with NVRs and Hik-Connect"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "هل الموديل متوفر؟",
+      "answer_ar": "صفحات Hikvision في الفلبين وأستراليا تذكر أن النسخة السوداء متوقفة، فتواصل معنا للتأكد.",
+      "question_en": "Is it still available?",
+      "answer_en": "Hikvision's Philippines and Australia pages list the black version as discontinued, so check with us."
+    },
+    {
+      "question_ar": "كيف يعمل الإنذار؟",
+      "answer_ar": "عند اكتشاف شخص أو سيارة في منطقة محددة تشغل وميضاً وصوت تحذير.",
+      "question_en": "How does the warning work?",
+      "answer_en": "When a person or vehicle enters a set zone it flashes a strobe and plays a warning."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 6 ميجا بإنذار DS-2CD2366G2-ISU/SL",
+  "seo_title_en": "Hikvision DS-2CD2366G2-ISU/SL 6MP Strobe Turret",
+  "seo_description_ar": "كاميرا مراقبة تريت 6 ميجا من Hikvision بتقنية AcuSense لتمييز الإنسان والمركبة، مع وميض ضوئي وإنذار صوتي لردع المتسللين.",
+  "seo_description_en": "Hikvision DS-2CD2366G2-ISU/SL 6MP AcuSense turret with human/vehicle detection, strobe light and audible warning to deter intruders.",
+  "mpn": "DS-2CD2366G2-ISU/SL",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000059169/DS-2CD2366G2-ISU_SL-C_Datasheet_V5.7.11_20230201.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000059169/DS-2CD2366G2-ISU_SL-C_Datasheet_V5.7.11_20230201.pdf"
+  ],
+  "notes": "Official DS-2CD2366G2-ISU/SL (C) datasheet (sm000059169, V5.7.11, 2023-02-01): The official datasheet on assets.hikvision.com was found by search but returned HTTP 403 to WebFetch on repeated tries, and hikvision.com product pages render empty, so no spec could be verified. specs left empty and copy avoids numbers; re-run when the PDF is readable. DISCONTINUED: search snippets show Hikvision Philippines and ANZ pages listing the (C)(Black) variant as discontinued."
+}

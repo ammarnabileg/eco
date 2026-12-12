@@ -1,0 +1,46 @@
+{
+  "handle": "4-mp-smart-hybrid-light-with-colorvu-fixed-turret-network-camera-ds-2cd2347g2h-li28mmef",
+  "title_ar": "كاميرا تريت 4 ميجا ColorVu بإضاءة هجينة ذكية Hikvision DS-2CD2347G2H-LI",
+  "title_en": "Hikvision DS-2CD2347G2H-LI 4 MP Smart Hybrid Light with ColorVu Fixed Turret Camera",
+  "subtitle_ar": "تجمع الأشعة تحت الحمراء والإضاءة البيضاء لمراقبة هادئة وتسجيل ملون عند الحاجة",
+  "subtitle_en": "Combines IR and white light for quiet monitoring and colour recording when it matters",
+  "description_ar": "كاميرا Hikvision DS-2CD2347G2H-LI كاميرا تريت شبكية (IP) بدقة 4 ميجابكسل من فئة ColorVu مع الإضاءة الهجينة الذكية، بعدسة ثابتة.\n\nفكرة الإضاءة الهجينة أن الكاميرا تحمل نوعين من الإضاءة: أشعة تحت الحمراء للمراقبة الليلية دون ضوء مزعج للجيران، وإضاءة بيضاء تعمل عند اكتشاف شخص أو سيارة لتسجيل المشهد بالألوان، فتعرف لون الملابس أو السيارة.\n\nتناسب مداخل البيوت والفلل والمحلات والمكاتب في الكويت. تعمل مع أجهزة التسجيل NVR من Hikvision وتطبيق Hik-Connect للمشاهدة من الجوال، وتحتاج كيبل شبكة مع سويتش أو NVR يدعم PoE.\n\nلم نتمكن بعد من قراءة نشرة المواصفات الرسمية لهذا الموديل، لذلك لم نذكر أرقاماً مثل زاوية الرؤية أو مدى الإضاءة. تواصل معنا لتأكيد المواصفات قبل الشراء.",
+  "description_en": "The Hikvision DS-2CD2347G2H-LI is a 4 MP ColorVu turret network camera with Smart Hybrid Light and a fixed lens.\n\nSmart Hybrid Light means two kinds of illumination: IR for quiet night monitoring without bothering neighbours, and white light that switches on when a person or vehicle is detected so the scene is recorded in colour.\n\nIt suits home and villa entrances, shops and offices in Kuwait, and works with Hikvision NVRs and the Hik-Connect app. You will need a network cable and a PoE switch or NVR.\n\nWe have not yet been able to read the official datasheet for this exact model, so figures such as field of view or light range are not listed here. Contact us to confirm specifications before buying.",
+  "highlights_ar": [
+    "كاميرا تريت 4 ميجا من Hikvision",
+    "ColorVu للصورة الملونة ليلاً",
+    "إضاءة هجينة ذكية: IR وأبيض",
+    "تعمل مع NVR وتطبيق Hik-Connect"
+  ],
+  "highlights_en": [
+    "4 MP Hikvision turret camera",
+    "ColorVu colour at night",
+    "Smart Hybrid Light: IR and white light",
+    "Works with NVRs and Hik-Connect"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "ما معنى الإضاءة الهجينة؟",
+      "answer_ar": "الكاميرا تراقب بالأشعة تحت الحمراء، وتشغل الإضاءة البيضاء عند اكتشاف شخص أو سيارة لتسجيل الألوان.",
+      "question_en": "What does hybrid light mean?",
+      "answer_en": "It watches in IR and turns on white light when it detects a person or vehicle, to record in colour."
+    },
+    {
+      "question_ar": "هل أحصل على المواصفات التفصيلية؟",
+      "answer_ar": "نعم، تواصل معنا وسنؤكدها من نشرة Hikvision الرسمية.",
+      "question_en": "Can I get detailed specs?",
+      "answer_en": "Yes, contact us and we will confirm them from Hikvision's official datasheet."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 4 ميجا هجينة هيكفيجن DS-2CD2347G2H-LI",
+  "seo_title_en": "Hikvision DS-2CD2347G2H-LI 4MP Hybrid Light Turret",
+  "seo_description_ar": "كاميرا مراقبة تريت 4 ميجا من Hikvision بتقنية ColorVu وإضاءة هجينة ذكية تجمع IR والإضاءة البيضاء، تعمل مع NVR وتطبيق Hik-Connect.",
+  "seo_description_en": "Hikvision DS-2CD2347G2H-LI 4MP turret camera with ColorVu and Smart Hybrid Light (IR plus white light). Works with Hikvision NVRs and Hik-Connect.",
+  "mpn": "DS-2CD2347G2H-LI",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000052160/DS-2CD2347G2H-LIU_Datasheet_20240417.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000052160/DS-2CD2347G2H-LIU_Datasheet_20240417.pdf"
+  ],
+  "notes": "Official DS-2CD2347G2H-LI(U) datasheet (sm000052160, 2024-04-17): The official datasheet on assets.hikvision.com was found by search but returned HTTP 403 to WebFetch on repeated tries, and hikvision.com product pages render empty, so no spec could be verified. specs left empty and copy avoids numbers; re-run when the PDF is readable. Store title says 2.8 mm (eF)."
+}

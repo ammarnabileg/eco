@@ -1,0 +1,89 @@
+{
+  "handle": "8mp-powered-by-darkfighter-motorized-varifocal-turret-network-camera-ds-2cd2h86g2h-izsy28-12mmefo-stdblack",
+  "title_ar": "كاميرا تريت 8 ميجا 4K زووم بمحرك 2.8-12 مم DarkFighter Hikvision DS-2CD2H86G2H-IZSY",
+  "title_en": "Hikvision DS-2CD2H86G2H-IZSY 8 MP DarkFighter Motorized Varifocal Turret, Black",
+  "subtitle_ar": "دقة 4K بعدسة زووم 2.8–12 مم تُضبط عن بعد، أشعة IR حتى 40 متراً، IK10 وNEMA 4X",
+  "subtitle_en": "4K with a remotely adjusted 2.8–12 mm zoom, IR up to 40 m, IK10 and NEMA 4X",
+  "description_ar": "كاميرا Hikvision DS-2CD2H86G2H-IZSY تريت بدقة 8 ميجابكسل (4K، 3840 × 2160) بلون أسود وعدسة متغيرة بمحرك 2.8–12 مم. الزووم بمحرك يعني أن الفني يضبط الكادر والتركيز من الكمبيوتر أو الجوال، والزاوية الأفقية تتراوح من 112.3 درجة إلى 41.2 درجة. هذا يجعلها مناسبة لمداخل المجمعات، والبوابات البعيدة، وساحات المستودعات في الكويت حيث تحتاج تقريب لوحة سيارة أو وجه من مسافة.\n\nمستشعر 1/1.8 بوصة بتقنية Powered by DarkFighter يبقي الصورة ملونة حتى 0.0008 لوكس، وأشعة تحت حمراء بمدى 40 متراً للظلام التام. وWDR بقوة 120 dB.\n\nتصنف الشخص والمركبة بالتعلم العميق لحماية المحيط والتقاط الوجوه. هذه النسخة بدون ميكروفون مدمج، وفيها مدخل ومخرج صوت خارجي ومدخل ومخرج إنذار.\n\nالهيكل IP67 وIK10 ضد التخريب ومقاوم للتآكل NEMA 4X. تعمل بـ PoE (802.3af) أو 12 فولت، ومنفذ microSD حتى 512 جيجابايت.",
+  "description_en": "The Hikvision DS-2CD2H86G2H-IZSY is an 8 MP (4K, 3840 × 2160) turret in black with a motorized 2.8–12 mm varifocal lens. The installer sets framing and focus from a PC or phone, with a horizontal view from 112.3° down to 41.2°. That suits compound entrances, distant gates and warehouse yards where you need to zoom in on a plate or a face.\n\nA 1/1.8\" sensor powered by DarkFighter keeps colour down to 0.0008 lux, and IR reaches up to 40 m in total darkness. WDR is 120 dB.\n\nDeep learning classifies people and vehicles for perimeter protection, with face capture. This version has no built-in mic, but offers audio line in/out and alarm I/O.\n\nThe housing is IP67, IK10 vandal resistant and NEMA 4X anti-corrosion. Power by 802.3af PoE or 12 VDC; microSD up to 512 GB.",
+  "highlights_ar": [
+    "دقة 8 ميجابكسل 4K بعدسة زووم بمحرك 2.8–12 مم",
+    "زاوية أفقية من 112.3° إلى 41.2°",
+    "DarkFighter وأشعة IR حتى 40 متراً",
+    "تصنيف الشخص والمركبة والتقاط الوجوه",
+    "IP67 وIK10 وNEMA 4X",
+    "PoE 802.3af أو 12 فولت، microSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "8 MP 4K, motorized 2.8–12 mm lens",
+    "Horizontal view 112.3° to 41.2°",
+    "DarkFighter, IR up to 40 m",
+    "People/vehicle classification, face capture",
+    "IP67, IK10, NEMA 4X",
+    "802.3af PoE or 12 VDC, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 8,
+    "form_factor": "turret",
+    "lens_type": "varifocal_motorized",
+    "focal_length": "2.8–12 mm",
+    "field_of_view": "112.3° to 41.2°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "darkfighter",
+      "ir"
+    ],
+    "night_range_m": 40,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, NEMA 4X",
+    "vandal_proof": true,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل الزووم يدوي؟",
+      "answer_ar": "لا، العدسة بمحرك فتضبط الزووم والتركيز عن بعد بين 2.8 و12 مم.",
+      "question_en": "Is the zoom manual?",
+      "answer_en": "No, the lens is motorized; zoom and focus are set remotely between 2.8 and 12 mm."
+    },
+    {
+      "question_ar": "كم مدى الرؤية الليلية؟",
+      "answer_ar": "حتى 40 متراً بالأشعة تحت الحمراء.",
+      "question_en": "What is the night range?",
+      "answer_en": "Up to 40 m with IR."
+    },
+    {
+      "question_ar": "هل تسجل صوتاً؟",
+      "answer_ar": "لا يوجد ميكروفون مدمج، ويمكن توصيل ميكروفون خارجي بمدخل الصوت.",
+      "question_en": "Does it record sound?",
+      "answer_en": "No built-in mic; an external microphone can be connected to the audio input."
+    },
+    {
+      "question_ar": "هل تصلح قرب البحر؟",
+      "answer_ar": "نعم، فيها تصميم مقاوم للتآكل بمعيار NEMA 4X.",
+      "question_en": "Is it suitable near the sea?",
+      "answer_en": "Yes, it has a NEMA 4X anti-corrosion design."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 8 ميجا زووم بمحرك DS-2CD2H86G2H-IZSY",
+  "seo_title_en": "Hikvision DS-2CD2H86G2H-IZSY 8MP Varifocal Turret Camera",
+  "seo_description_ar": "كاميرا تريت 8 ميجا 4K من Hikvision بعدسة زووم بمحرك 2.8–12 مم، DarkFighter وأشعة IR حتى 40 م، IP67 وIK10 وNEMA 4X، تعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD2H86G2H-IZSY 8MP 4K turret: motorized 2.8–12 mm zoom, DarkFighter, IR up to 40 m, people/vehicle detection, IP67, IK10, NEMA 4X.",
+  "mpn": "DS-2CD2H86G2H-IZSY",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/m000163207/DS-2CD2H86G2H-IZSY_Datasheet_20250916.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/m000163207/DS-2CD2H86G2H-IZSY_Datasheet_20250916.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2H86G2H-IZSY datasheet dated 2025-09-16. Store variant eFO-STD black. Audio spec omitted (no built-in mic but audio line in/out). optical_zoom omitted (no zoom factor in sheet)."
+}

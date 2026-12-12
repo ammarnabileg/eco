@@ -1,0 +1,46 @@
+{
+  "handle": "4mp-acusense-strobe-light-and-audible-warning-fixed-turret-network-camera-ds-2cd2346g2h-is2usl28mmefo-stdblk-1",
+  "title_ar": "كاميرا تريت 4 ميجا AcuSense بضوء تحذيري وإنذار صوتي Hikvision DS-2CD2346G2H-IS2U/SL",
+  "title_en": "Hikvision DS-2CD2346G2H-IS2U/SL 4 MP AcuSense Strobe Light & Audible Warning Turret Camera",
+  "subtitle_ar": "تكتشف الإنسان والمركبة وتردعهما بوميض ضوئي وصوت تحذير",
+  "subtitle_en": "Detects people and vehicles and warns them off with a strobe and warning sound",
+  "description_ar": "كاميرا Hikvision DS-2CD2346G2H-IS2U/SL كاميرا تريت شبكية بدقة 4 ميجابكسل من سلسلة AcuSense مع الردع النشط، باللون الأسود.\n\nAcuSense يعني أن الكاميرا تميز الإنسان والمركبة بالتعلم العميق، فلا تزعجك تنبيهات من القطط أو أوراق الشجر. وعند دخول شخص منطقة محمية يمكن أن تشغل وميضاً ضوئياً أبيض (النسخة SL) وإنذاراً صوتياً لإبعاده، ويمكنك التحدث معه عبر الكاميرا.\n\nمناسبة لمداخل الفلل والمحلات بعد الإغلاق والمخازن في الكويت. تعمل مع NVR من Hikvision وتطبيق Hik-Connect، وتحتاج كيبل شبكة مع سويتش أو NVR يدعم PoE.\n\nلم نتمكن بعد من قراءة نشرة المواصفات الرسمية لهذا الموديل، لذلك لم نذكر أرقاماً مثل مدى الرؤية الليلية أو زاوية العدسة. تواصل معنا لتأكيدها قبل الشراء.",
+  "description_en": "The Hikvision DS-2CD2346G2H-IS2U/SL is a black 4 MP AcuSense turret network camera with active deterrence.\n\nAcuSense uses deep learning to tell people and vehicles apart from other motion, so cats and leaves do not flood you with alerts. When someone enters a protected zone it can flash a white strobe (SL version) and sound a warning, and you can talk to them through the camera.\n\nIt suits villa entrances, shops after hours and stores in Kuwait, and works with Hikvision NVRs and Hik-Connect over a PoE network cable.\n\nWe have not yet been able to read the official datasheet for this exact model, so figures such as night range or lens angle are not listed. Contact us to confirm before buying.",
+  "highlights_ar": [
+    "كاميرا تريت 4 ميجا AcuSense",
+    "تمييز الإنسان والمركبة",
+    "وميض ضوئي وإنذار صوتي",
+    "تعمل مع NVR وتطبيق Hik-Connect"
+  ],
+  "highlights_en": [
+    "4 MP AcuSense turret camera",
+    "Human and vehicle classification",
+    "Strobe light and audible warning",
+    "Works with NVRs and Hik-Connect"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "كيف تردع المتسلل؟",
+      "answer_ar": "عند اكتشاف شخص في منطقة محددة تشغل وميضاً ضوئياً وصوت تحذير.",
+      "question_en": "How does it deter intruders?",
+      "answer_en": "When it detects a person in a set zone it flashes a strobe and plays a warning sound."
+    },
+    {
+      "question_ar": "هل أحصل على المواصفات التفصيلية؟",
+      "answer_ar": "نعم، تواصل معنا وسنؤكدها من نشرة Hikvision الرسمية.",
+      "question_en": "Can I get detailed specs?",
+      "answer_en": "Yes, contact us and we will confirm them from Hikvision's official datasheet."
+    }
+  ],
+  "seo_title_ar": "كاميرا تريت 4 ميجا بإنذار DS-2CD2346G2H-IS2U/SL",
+  "seo_title_en": "Hikvision DS-2CD2346G2H-IS2U/SL 4MP Strobe Turret",
+  "seo_description_ar": "كاميرا مراقبة تريت 4 ميجا من Hikvision بتقنية AcuSense لتمييز الإنسان والمركبة، مع وميض ضوئي وإنذار صوتي لردع المتسللين.",
+  "seo_description_en": "Hikvision DS-2CD2346G2H-IS2U/SL 4MP AcuSense turret with human/vehicle detection, strobe light and audible warning to deter intruders.",
+  "mpn": "DS-2CD2346G2H-IS2U/SL",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000070203/DS-2CD2346G2H-IS2U_SLRB_Datasheet_20240517.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000070203/DS-2CD2346G2H-IS2U_SLRB_Datasheet_20240517.pdf"
+  ],
+  "notes": "Official DS-2CD2346G2H-IS2U/S(L)(RB) datasheet (sm000070203, 2024-05-17): The official datasheet on assets.hikvision.com was found by search but returned HTTP 403 to WebFetch on repeated tries, and hikvision.com product pages render empty, so no spec could be verified. specs left empty and copy avoids numbers; re-run when the PDF is readable. Two-way talk is implied by the IS2U naming and search snippets of the official sheet (dual mic + speaker) but was not read directly."
+}
