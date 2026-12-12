@@ -1,0 +1,63 @@
+{
+  "handle": "axe3000-wi-fi-6e-high-gain-wireless-usb-adapter-archer-txe50uh",
+  "title_ar": "وصلة واي فاي 6E USB ثلاثية النطاق AXE3000 عالية الكسب من TP-Link موديل Archer TXE50UH",
+  "title_en": "TP-Link Archer TXE50UH AXE3000 Wi-Fi 6E High Gain Wireless USB Adapter",
+  "subtitle_ar": "نطاق 6 جيجاهرتز الأقل ازدحاماً مع هوائيين عاليي الكسب وقاعدة USB 3.0",
+  "subtitle_en": "The less congested 6 GHz band, two high-gain antennas and a USB 3.0 cradle",
+  "description_ar": "TP-Link Archer TXE50UH وصلة واي فاي 6E ثلاثية النطاق تُوصل بمنفذ USB 3.0، وتضيف لجهازك نطاق 6 جيجاهرتز الجديد إلى جانب 5 و2.4 جيجاهرتز. نطاق 6 جيجا أقل ازدحاماً لأن الأجهزة القديمة لا تستخدمه، فيعطي اتصالاً أنظف في الشقق والمجمعات المزدحمة بشبكات الجيران.\n\nتصل سرعتها إلى 1201 ميجابت في الثانية على 6 جيجاهرتز، و1201 ميجابت على 5 جيجاهرتز، و574 ميجابت على 2.4 جيجاهرتز. هوائيان عاليا الكسب ثلاثيا النطاق مع تقنية Beamforming يوسعان التغطية، وتقنيتا OFDMA وMU-MIMO تقللان التأخير في الألعاب مع الراوترات الداعمة.\n\nفي العلبة قاعدة USB 3.0 (Cradle) لوضع الوصلة على المكتب بعيداً عن صندوق الكمبيوتر. تدعم تشفير WPA3، والأنظمة المدعومة Windows 10 و11. مهم: للاستفادة من نطاق 6 جيجاهرتز تحتاج راوتر أو نظام ميش يدعم واي فاي 6E؛ ومع الراوترات الأخرى تعمل على 5 و2.4 جيجاهرتز.",
+  "description_en": "The TP-Link Archer TXE50UH is a tri-band Wi-Fi 6E USB 3.0 adapter that adds the new 6 GHz band alongside 5 and 2.4 GHz. The 6 GHz band is less crowded because older devices cannot use it, giving a cleaner link in apartments and compounds full of neighbouring networks.\n\nIt reaches up to 1201 Mbps on 6 GHz, 1201 Mbps on 5 GHz and 574 Mbps on 2.4 GHz. Two tri-band high-gain antennas with beamforming widen coverage, and OFDMA plus MU-MIMO cut latency with supporting routers.\n\nA USB 3.0 cradle is included so the adapter can sit on the desk away from the PC case. It supports WPA3 on Windows 10 and 11. Note: 6 GHz requires a Wi-Fi 6E router or mesh system; with other routers it uses 5 and 2.4 GHz.",
+  "highlights_ar": [
+    "واي فاي 6E ثلاثي النطاق: 6 و5 و2.4 جيجاهرتز",
+    "حتى 1201 ميجابت على 6 جيجا و1201 على 5 جيجا",
+    "هوائيان عاليا الكسب مع Beamforming",
+    "قاعدة USB 3.0 للمكتب مرفقة",
+    "OFDMA وMU-MIMO وتشفير WPA3",
+    "Windows 10 و11"
+  ],
+  "highlights_en": [
+    "Tri-band Wi-Fi 6E: 6, 5 and 2.4 GHz",
+    "Up to 1201 Mbps on 6 GHz and 1201 Mbps on 5 GHz",
+    "Two high-gain antennas with beamforming",
+    "USB 3.0 desk cradle included",
+    "OFDMA, MU-MIMO, WPA3",
+    "Windows 10/11"
+  ],
+  "specs": {
+    "interface": "usb3",
+    "wifi_standard": "wifi6e",
+    "max_speed_mbps": 2976,
+    "bluetooth": "none",
+    "antenna": "high_gain",
+    "os_support": "Windows 11/10"
+  },
+  "faq": [
+    {
+      "question_ar": "هل أحتاج راوتر واي فاي 6E؟",
+      "answer_ar": "نعم لاستخدام نطاق 6 جيجاهرتز؛ مع راوتر عادي تعمل على 5 و2.4 جيجاهرتز.",
+      "question_en": "Do I need a Wi-Fi 6E router?",
+      "answer_en": "Yes, to use 6 GHz. With a regular router it uses 5 and 2.4 GHz."
+    },
+    {
+      "question_ar": "ما فائدة القاعدة المرفقة؟",
+      "answer_ar": "قاعدة USB 3.0 تسمح بوضع الوصلة على المكتب بعيداً عن الصندوق لاستقبال أفضل.",
+      "question_en": "What is the cradle for?",
+      "answer_en": "The USB 3.0 cradle lets the adapter sit on the desk, away from the case, for better reception."
+    },
+    {
+      "question_ar": "ما الفرق بينها وبين TXE70UH؟",
+      "answer_ar": "TXE70UH أسرع (حتى 2402 ميجابت على 6 و5 جيجا)، بينما TXE50UH حتى 1201 ميجابت على كل منهما.",
+      "question_en": "How does it differ from the TXE70UH?",
+      "answer_en": "The TXE70UH is faster (up to 2402 Mbps on 6 and 5 GHz); the TXE50UH tops out at 1201 Mbps on each."
+    }
+  ],
+  "seo_title_ar": "وصلة واي فاي 6E USB عالية الكسب TP-Link TXE50UH",
+  "seo_title_en": "TP-Link Archer TXE50UH AXE3000 Wi-Fi 6E USB Adapter",
+  "seo_description_ar": "TP-Link Archer TXE50UH وصلة واي فاي 6E ثلاثية النطاق بمنفذ USB 3.0: حتى 1201 ميجابت على 6 و5 جيجا، هوائيان عاليا الكسب وقاعدة مكتبية.",
+  "seo_description_en": "TP-Link Archer TXE50UH tri-band Wi-Fi 6E USB 3.0 adapter: up to 1201 Mbps on 6 GHz and 5 GHz, two high-gain antennas and a desk cradle.",
+  "mpn": "Archer TXE50UH",
+  "source_url": "https://www.tp-link.com/ae/home-networking/adapter/archer-txe50uh/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/adapter/archer-txe50uh/"
+  ],
+  "notes": "Interface USB 3.0 taken from the official feature list (\"SuperSpeed USB 3.0\") and package (USB 3.0 Cradle); spec table has no interface row. max_speed_mbps = 1201 + 1201 + 574 (marketed AXE3000)."
+}

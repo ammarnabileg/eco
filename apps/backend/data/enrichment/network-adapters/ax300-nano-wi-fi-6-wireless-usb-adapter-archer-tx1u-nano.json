@@ -1,0 +1,63 @@
+{
+  "handle": "ax300-nano-wi-fi-6-wireless-usb-adapter-archer-tx1u-nano",
+  "title_ar": "وصلة واي فاي 6 USB نانو AX300 من TP-Link موديل Archer TX1U Nano",
+  "title_en": "TP-Link Archer TX1U Nano AX300 Nano Wi-Fi 6 Wireless USB Adapter",
+  "subtitle_ar": "وصلة واي فاي 6 صغيرة جداً على نطاق 2.4 جيجا حتى 287 ميجابت، تدعم Windows وLinux ووضع نقطة الاتصال",
+  "subtitle_en": "A tiny 2.4 GHz Wi-Fi 6 dongle up to 287 Mbps with Windows, Linux and hotspot (AP) mode",
+  "description_ar": "TP-Link Archer TX1U Nano وصلة واي فاي 6 اقتصادية بحجم نانو (حوالي 17.5 × 16 × 7 مم)، مناسبة للاحتياجات اليومية: التصفح والبريد ووسائل التواصل والاجتماعات أونلاين على جهاز مكتبي أو لابتوب بلا واي فاي، أو أجهزة الاستقبال في المكاتب ونقاط البيع.\n\nتعمل على نطاق 2.4 جيجاهرتز فقط وفق معايير 802.11 b/g/n/ax، بسرعة تصل إلى 287 ميجابت في الثانية. هذا النطاق يصل لمسافات أبعد ويخترق الجدران بشكل أفضل، لكنه لا يعطي سرعات نطاق 5 جيجا؛ فإن كنت تحتاج 5 جيجاهرتز فاختر وصلة ثنائية النطاق. تعمل مع راوترات MU-MIMO لتحسين الكفاءة.\n\nالتعريف محمل مسبقاً للتركيب السريع. ومن مزاياها وضع AP الذي يحول الكمبيوتر إلى نقطة اتصال واي فاي لمشاركة الإنترنت مع أجهزة أخرى. الأنظمة المدعومة Windows 11 و10 و7، وLinux بنواة 3.10 أو أحدث. التشفير المدعوم WEP وWPA-PSK/WPA2-PSK. هوائيها داخلي وواجهتها USB 2.0.",
+  "description_en": "The TP-Link Archer TX1U Nano is an entry-level Wi-Fi 6 dongle in a nano size (about 17.5 × 16 × 7 mm) for everyday needs: browsing, email, social media and online meetings on a desktop or laptop without Wi-Fi, or front-desk and point-of-sale PCs.\n\nIt works on 2.4 GHz only, using 802.11 b/g/n/ax, at up to 287 Mbps. That band reaches farther and passes walls better but does not deliver 5 GHz speeds; if you need 5 GHz, choose a dual-band adapter. It works with MU-MIMO routers for better efficiency.\n\nThe driver is pre-loaded for quick setup, and AP mode turns the PC into a Wi-Fi hotspot to share its connection. Supported systems are Windows 11/10/7 and Linux kernel 3.10 and later. Security covers WEP and WPA-PSK/WPA2-PSK. It has an internal antenna and a USB 2.0 interface.",
+  "highlights_ar": [
+    "واي فاي 6 حتى 287 ميجابت على نطاق 2.4 جيجا",
+    "حجم نانو حوالي 17.5 × 16 × 7 مم",
+    "وضع AP لمشاركة الإنترنت كنقطة اتصال",
+    "تعريف محمل مسبقاً",
+    "Windows 11/10/7 وLinux",
+    "منفذ USB 2.0"
+  ],
+  "highlights_en": [
+    "Wi-Fi 6 up to 287 Mbps on 2.4 GHz",
+    "Nano size, about 17.5 × 16 × 7 mm",
+    "AP mode to share the connection as a hotspot",
+    "Pre-loaded driver",
+    "Windows 11/10/7 and Linux",
+    "USB 2.0 interface"
+  ],
+  "specs": {
+    "interface": "usb2",
+    "wifi_standard": "wifi6",
+    "max_speed_mbps": 287,
+    "bluetooth": "none",
+    "antenna": "internal",
+    "os_support": "Windows 11/10/7, Linux (kernel 3.10+)"
+  },
+  "faq": [
+    {
+      "question_ar": "هل تدعم نطاق 5 جيجا؟",
+      "answer_ar": "لا، معاييرها الرسمية b/g/n/ax على نطاق 2.4 جيجاهرتز فقط.",
+      "question_en": "Does it support 5 GHz?",
+      "answer_en": "No. Its official standards are b/g/n/ax on 2.4 GHz only."
+    },
+    {
+      "question_ar": "هل تعمل على Linux؟",
+      "answer_ar": "نعم، تدعم Linux بنواة 3.10 أو أحدث إلى جانب Windows 11 و10 و7.",
+      "question_en": "Does it work on Linux?",
+      "answer_en": "Yes, Linux kernel 3.10 and later, as well as Windows 11, 10 and 7."
+    },
+    {
+      "question_ar": "ما هو وضع AP؟",
+      "answer_ar": "يحول الكمبيوتر إلى نقطة اتصال واي فاي لمشاركة الإنترنت مع أجهزة أخرى.",
+      "question_en": "What is AP mode?",
+      "answer_en": "It turns the PC into a Wi-Fi hotspot so other devices can share its internet."
+    }
+  ],
+  "seo_title_ar": "وصلة واي فاي 6 USB نانو AX300 من TP-Link TX1U Nano",
+  "seo_title_en": "TP-Link Archer TX1U Nano AX300 Wi-Fi 6 Nano USB Adapter",
+  "seo_description_ar": "TP-Link Archer TX1U Nano وصلة واي فاي 6 نانو حتى 287 ميجابت على 2.4 جيجا، وضع AP ودعم Windows 11 وLinux. مناسبة للتصفح والاستخدام اليومي.",
+  "seo_description_en": "TP-Link Archer TX1U Nano Wi-Fi 6 nano USB adapter: up to 287 Mbps on 2.4 GHz, AP hotspot mode, Windows 11/10/7 and Linux support.",
+  "mpn": "Archer TX1U Nano",
+  "source_url": "https://www.tp-link.com/ae/home-networking/adapter/archer-tx1u-nano/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/adapter/archer-tx1u-nano/"
+  ],
+  "notes": "Single-band 2.4 GHz model (standards b/g/n/ax). Official max 287 Mbps (marketed AX300). Official dimensions 17.5 × 15.8 × 7.1 mm."
+}

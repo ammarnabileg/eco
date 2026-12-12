@@ -1,0 +1,63 @@
+{
+  "handle": "16-port-gigabit-desktoprackmount-switch-tl-sg1016d",
+  "title_ar": "سويتش شبكة جيجابت 16 منفذ مكتبي أو راك TP-Link TL-SG1016D",
+  "title_en": "TP-Link TL-SG1016D 16-Port Gigabit Desktop/Rackmount Switch",
+  "subtitle_ar": "16 منفذ جيجابت للمكاتب والمحلات، يوضع على المكتب أو يركب في كابينة راك",
+  "subtitle_en": "Sixteen gigabit ports for offices and shops, on a desk or in a rack cabinet",
+  "description_ar": "TL-SG1016D سويتش غير مُدار من TP-Link بستة عشر منفذ RJ45 بسرعة 10/100/1000 ميجابت، مناسب لمكتب صغير أو محل أو فيلا فيها نقاط شبكة كثيرة موزعة على الغرف. توصل الراوتر بأي منفذ وتستفيد من باقي المنافذ مباشرة بدون أي إعداد.\n\nبحجم 294 × 180 × 44 ملم يمكن وضعه على المكتب بأرجل مطاطية، أو تركيبه في كابينة راك 19 إنش بالأذرع المرفقة في العلبة. يعمل بمصدر طاقة داخلي 100-240 فولت مباشرة من الكهرباء، فلا يوجد محول خارجي.\n\nسعة التحويل 32 جيجابت/ث وجدول عناوين MAC بحجم 8K، فكل المنافذ تعمل بسرعتها الكاملة في نفس الوقت. بدون مروحة فهو هادئ، وتقنية توفير الطاقة تخفض الاستهلاك، وأقصى استهلاك 9.95 واط.\n\nفي الإصدار V9 الحالي يوجد وضع Isolation على المنافذ 1-14 ومنع الحلقات Loop Prevention على كل المنافذ، وهذا يمنع انقطاع الشبكة إذا وُصل كيبل بالخطأ بين منفذين. السويتش لا يوفر PoE، فلكاميرات المراقبة اختر سويتش PoE.",
+  "description_en": "TL-SG1016D is a TP-Link unmanaged switch with sixteen 10/100/1000 Mbps RJ45 ports, suited to a small office, shop or a villa with many network points across rooms. Connect the router to any port and the rest work immediately, with no setup.\n\nAt 294 × 180 × 44 mm it can sit on a desk on rubber feet or go into a 19-inch rack with the included rackmount kit. It has an internal 100-240 V power supply, so there is no external adapter.\n\nSwitching capacity is 32 Gbps with an 8K MAC table, so all ports can run at full speed together. It is fanless and quiet, uses energy-saving technology and draws 9.95 W at most.\n\nThe current V9 adds Isolation Mode on ports 1-14 and Loop Prevention on all ports, which stops a cable plugged between two ports by mistake from bringing the network down. It has no PoE; choose a PoE switch for IP cameras.",
+  "highlights_ar": [
+    "16 منفذ جيجابت 10/100/1000 ميجابت",
+    "مكتبي أو راك 19 إنش مع أذرع التركيب",
+    "مصدر طاقة داخلي 100-240 فولت",
+    "بدون مروحة وأقصى استهلاك 9.95 واط",
+    "منع الحلقات ووضع العزل في الإصدار V9",
+    "سعة تحويل 32 جيجابت/ث"
+  ],
+  "highlights_en": [
+    "16 gigabit 10/100/1000 Mbps ports",
+    "Desktop or 19-inch rack, kit included",
+    "Internal 100-240 V power supply",
+    "Fanless, 9.95 W max",
+    "Loop Prevention and Isolation Mode on V9",
+    "32 Gbps switching capacity"
+  ],
+  "specs": {
+    "ports_total": 16,
+    "port_speed": "1g",
+    "poe_ports": 0,
+    "sfp_ports": 0,
+    "management": "unmanaged",
+    "form_factor": "desktop_rackmount"
+  },
+  "faq": [
+    {
+      "question_ar": "هل يركب في كابينة راك؟",
+      "answer_ar": "نعم، أذرع التركيب في راك مرفقة في العلبة، ويمكن أيضاً وضعه على المكتب.",
+      "question_en": "Can it go in a rack cabinet?",
+      "answer_en": "Yes. A rackmount kit is included, and it can also sit on a desk."
+    },
+    {
+      "question_ar": "هل يحتاج إلى إعدادات؟",
+      "answer_ar": "لا، سويتش غير مُدار يعمل مباشرة.",
+      "question_en": "Does it need setup?",
+      "answer_en": "No, it is unmanaged and plug and play."
+    },
+    {
+      "question_ar": "هل يشغل كاميرات PoE؟",
+      "answer_ar": "لا، لا يوفر طاقة PoE.",
+      "question_en": "Can it power PoE cameras?",
+      "answer_en": "No, it does not supply PoE."
+    }
+  ],
+  "seo_title_ar": "سويتش TP-Link TL-SG1016D جيجابت 16 منفذ",
+  "seo_title_en": "TP-Link TL-SG1016D 16-Port Gigabit Switch",
+  "seo_description_ar": "سويتش TP-Link TL-SG1016D بستة عشر منفذ جيجابت، مكتبي أو راك 19 إنش، بدون مروحة ومصدر طاقة داخلي ومنع الحلقات، للمكاتب والمحلات.",
+  "seo_description_en": "TP-Link TL-SG1016D 16-port gigabit unmanaged switch: desktop or 19-inch rack, fanless, internal power supply and Loop Prevention for offices and shops.",
+  "mpn": "TL-SG1016D",
+  "source_url": "https://www.tp-link.com/ae/business-networking/unmanaged-switch/tl-sg1016d/",
+  "sources": [
+    "https://www.tp-link.com/ae/business-networking/unmanaged-switch/tl-sg1016d/"
+  ],
+  "notes": "Specs from the V9 page (V1 also listed). Isolation/Loop Prevention are V9 features; store unit hardware version unknown. Housing material not stated on the page; housing omitted. Brand null in store input; product is TP-Link."
+}

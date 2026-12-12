@@ -1,0 +1,65 @@
+{
+  "handle": "18-port-gigabit-easy-smart-switch-with-16-port-poe-tl-sg1218mpe",
+  "title_ar": "سويتش Easy Smart جيجابت 18 منفذ منها 16 منفذ PoE+ بقدرة 250 واط TP-Link TL-SG1218MPE",
+  "title_en": "TP-Link TL-SG1218MPE 18-Port Gigabit Easy Smart Switch with 16-Port PoE+, 250 W",
+  "subtitle_ar": "16 منفذ PoE+ وطاقة 250 واط مع VLAN وQoS لأنظمة المراقبة المتوسطة",
+  "subtitle_en": "16 PoE+ ports and 250 W with VLAN and QoS for mid-size camera systems",
+  "description_ar": "TL-SG1218MPE سويتش من فئة Easy Smart من TP-Link يجمع بين طاقة PoE كبيرة وإدارة بسيطة. فيه 16 منفذ جيجابت PoE+ ومنفذان جيجابت بدون PoE ومنفذا SFP جيجابت Combo، والطاقة الكلية لمنافذ PoE تصل إلى 250 واط، لذلك يناسب أنظمة المراقبة في الشركات والمستودعات والعمارات والمدارس.\n\nبخلاف السويتشات غير المُدارة، يمكنك ضبطه من واجهة ويب أو أداة Easy Smart Configuration Utility: إنشاء حتى 32 شبكة VLAN لفصل الكاميرات عن أجهزة الموظفين، وضبط أولوية الحركة QoS، وIGMP Snooping لبث الفيديو، وتجميع المنافذ، ومرآة المنافذ، وفحص الكيبلات، ومنع الحلقات.\n\nخاصية Port Priority تضمن الطاقة للكاميرات المهمة، وإدارة الطاقة الذكية تحمي السويتش من الحمل الزائد، وPoE Auto Recovery تعيد تشغيل الكاميرا المتوقفة تلقائياً.\n\nبهيكل معدني بعرض 440 ملم يركب في كابينة راك 19 إنش (الأذرع مرفقة)، بمصدر طاقة داخلي ومروحتين للتبريد. يحتاج إلى NVR وراوتر لإكمال النظام.",
+  "description_en": "TL-SG1218MPE is a TP-Link Easy Smart switch that pairs a large PoE budget with simple management. It has 16 gigabit PoE+ ports, 2 gigabit non-PoE ports and 2 gigabit combo SFP slots, with up to 250 W shared across the PoE ports, a fit for camera systems in companies, warehouses, buildings and schools.\n\nUnlike unmanaged switches, you can configure it from a web page or the Easy Smart Configuration Utility: up to 32 VLANs to keep cameras apart from staff devices, QoS, IGMP Snooping for video, static link aggregation, port mirroring, cable diagnostics and loop prevention.\n\nPort Priority keeps power flowing to key cameras, intelligent power management protects against overload, and PoE Auto Recovery reboots a stalled camera.\n\nThe 440 mm metal chassis mounts in a 19-inch rack (kit included), with an internal power supply and two cooling fans. Add an NVR and router to complete the system.",
+  "highlights_ar": [
+    "16 منفذ PoE+ جيجابت بطاقة كلية 250 واط",
+    "منفذان جيجابت إضافيان ومنفذا SFP Combo",
+    "إدارة Easy Smart: VLAN وQoS وIGMP Snooping",
+    "أولوية المنافذ وPoE Auto Recovery",
+    "راك 19 إنش بهيكل معدني",
+    "فحص الكيبلات ومنع الحلقات"
+  ],
+  "highlights_en": [
+    "16 gigabit PoE+ ports, 250 W total",
+    "2 extra gigabit ports plus 2 combo SFP",
+    "Easy Smart management: VLAN, QoS, IGMP Snooping",
+    "Port Priority and PoE Auto Recovery",
+    "19-inch rackmount metal chassis",
+    "Cable diagnostics and loop prevention"
+  ],
+  "specs": {
+    "ports_total": 18,
+    "port_speed": "1g",
+    "poe_ports": 16,
+    "poe_budget_w": 250,
+    "sfp_ports": 2,
+    "management": "easy_smart",
+    "form_factor": "rackmount",
+    "housing": "metal"
+  },
+  "faq": [
+    {
+      "question_ar": "كم كاميرا يشغل؟",
+      "answer_ar": "حتى 16 كاميرا على منافذ PoE+، بشرط ألا يتجاوز الاستهلاك الكلي 250 واط.",
+      "question_en": "How many cameras can it power?",
+      "answer_en": "Up to 16 on the PoE+ ports, within a 250 W total budget."
+    },
+    {
+      "question_ar": "ما معنى Easy Smart؟",
+      "answer_ar": "إدارة مبسطة عبر الويب تتيح VLAN وQoS وIGMP Snooping وتجميع المنافذ، بدون تعقيد السويتشات المُدارة الكاملة.",
+      "question_en": "What does Easy Smart mean?",
+      "answer_en": "Simple web management with VLAN, QoS, IGMP Snooping and link aggregation, without the complexity of fully managed switches."
+    },
+    {
+      "question_ar": "هل هو صامت؟",
+      "answer_ar": "لا، فيه مروحتان للتبريد، لذلك يفضل تركيبه في كابينة راك أو غرفة شبكة.",
+      "question_en": "Is it silent?",
+      "answer_en": "No, it has two fans, so a rack or network room is the best place for it."
+    }
+  ],
+  "seo_title_ar": "سويتش TP-Link TL-SG1218MPE بـ16 منفذ PoE+ و250 واط",
+  "seo_title_en": "TP-Link TL-SG1218MPE 16-Port PoE+ Easy Smart",
+  "seo_description_ar": "سويتش TP-Link TL-SG1218MPE من فئة Easy Smart بـ16 منفذ PoE+ وطاقة 250 واط ومنفذي SFP، يدعم VLAN وQoS ويركب في راك 19 إنش.",
+  "seo_description_en": "TP-Link TL-SG1218MPE Easy Smart switch: 16 gigabit PoE+ ports, 250 W budget, 2 SFP combo, VLAN, QoS and IGMP Snooping in a 19-inch rack chassis.",
+  "mpn": "TL-SG1218MPE",
+  "source_url": "https://www.tp-link.com/ae/business-networking/easy-smart-switch/tl-sg1218mpe/",
+  "sources": [
+    "https://www.tp-link.com/ae/business-networking/easy-smart-switch/tl-sg1218mpe/"
+  ],
+  "notes": "ports_total 18 = 16 PoE+ RJ45 + 2 non-PoE RJ45; the 2 SFP are combo slots (shared). Official page lists packet forwarding rate as '26.78 Mbps' (likely Mpps typo); not used. Brand null in store input; product is TP-Link."
+}

@@ -1,0 +1,69 @@
+{
+  "handle": "ax3000-wi-fi-6-bluetooth-50-pcie-adapter-archer-tx50e",
+  "title_ar": "كرت واي فاي 6 وبلوتوث 5.0 PCIe بسرعة AX3000 من TP-Link موديل Archer TX50E",
+  "title_en": "TP-Link Archer TX50E AX3000 Wi-Fi 6 Bluetooth 5.0 PCIe Adapter",
+  "subtitle_ar": "شريحة Intel لواي فاي 6 حتى 2402 ميجابت على 5 جيجا مع بلوتوث 5.0 ومبرد حراري",
+  "subtitle_en": "Intel Wi-Fi 6 chipset up to 2402 Mbps on 5 GHz, Bluetooth 5.0 and a heatsink",
+  "description_ar": "TP-Link Archer TX50E كرت داخلي للكمبيوتر المكتبي يركب في منفذ PCIe، ويعتمد على شريحة Intel لواي فاي 6. موجه لأجهزة الألعاب وأجهزة العمل التي تحتاج سرعة عالية وزمن تأخير منخفض، خاصة مع الراوترات وأنظمة الميش الحديثة في البيوت والفلل.\n\nيصل إلى 2402 ميجابت في الثانية على 5 جيجاهرتز و574 ميجابت على 2.4 جيجاهرتز، مع دعم 1024-QAM. تذكر TP-Link أنه يقلل التأخير بنسبة تصل إلى 75% لألعاب ومكالمات فيديو أكثر سلاسة. يأتي بهوائيين خارجيين عاليي الكسب بقوة 5 dBi لتغطية أوسع، ومبرد حراري وطلاء ذهبي للحفاظ على الثبات عند ارتفاع الحرارة.\n\nيضيف بلوتوث 5.0 لتوصيل السماعات واليدات والملحقات، عبر كيبل Bluetooth Header المرفق إلى منفذ USB داخلي في اللوحة الأم. في العلبة حامل Low-Profile. يدعم تشفير WPA3. النظام المدعوم رسمياً على الصفحة Windows 10 بنسخة 64 بت فقط، وتحتاج راوتر واي فاي 6 للاستفادة من السرعة الكاملة.",
+  "description_en": "The TP-Link Archer TX50E is an internal PCIe card for desktops built on an Intel Wi-Fi 6 chipset. It targets gaming and work PCs that need high speed and low latency, especially with modern routers and mesh systems.\n\nIt reaches up to 2402 Mbps on 5 GHz and 574 Mbps on 2.4 GHz with 1024-QAM. TP-Link quotes up to 75% lower latency for smoother gaming and video calls. Two external 5 dBi high-gain antennas widen coverage, and a heatsink with gold plating keeps it stable when the case runs hot.\n\nBluetooth 5.0 handles headsets, controllers and accessories through the included Bluetooth header cable to an internal USB header. A low-profile bracket is included and WPA3 is supported. The official page lists Windows 10 64-bit only. A Wi-Fi 6 router is needed for full speed.",
+  "highlights_ar": [
+    "شريحة Intel لواي فاي 6",
+    "حتى 2402 ميجابت على 5 جيجا و574 على 2.4 جيجا",
+    "بلوتوث 5.0",
+    "هوائيان خارجيان عاليا الكسب 5 dBi",
+    "مبرد حراري وطلاء ذهبي للثبات",
+    "حامل Low-Profile وتشفير WPA3"
+  ],
+  "highlights_en": [
+    "Intel Wi-Fi 6 chipset",
+    "Up to 2402 Mbps (5 GHz) + 574 Mbps (2.4 GHz)",
+    "Bluetooth 5.0",
+    "Two external 5 dBi high-gain antennas",
+    "Heatsink and gold plating",
+    "Low-profile bracket, WPA3"
+  ],
+  "specs": {
+    "interface": "pcie",
+    "wifi_standard": "wifi6",
+    "max_speed_mbps": 2976,
+    "bluetooth": "5.0",
+    "antenna": "high_gain",
+    "os_support": "Windows 10 (64-bit)"
+  },
+  "faq": [
+    {
+      "question_ar": "هل يعمل على Windows 11؟",
+      "answer_ar": "الصفحة الرسمية تذكر Windows 10 بنسخة 64 بت فقط، ولا تذكر Windows 11.",
+      "question_en": "Does it work on Windows 11?",
+      "answer_en": "The official page lists Windows 10 64-bit only and does not mention Windows 11."
+    },
+    {
+      "question_ar": "كيف يعمل البلوتوث؟",
+      "answer_ar": "بعد توصيل كيبل Bluetooth Header المرفق بمنفذ USB داخلي في اللوحة الأم.",
+      "question_en": "How is Bluetooth connected?",
+      "answer_en": "Through the included Bluetooth header cable to an internal USB header on the motherboard."
+    },
+    {
+      "question_ar": "هل يصلح للألعاب؟",
+      "answer_ar": "نعم، يعطي حتى 2402 ميجابت على 5 جيجا وتذكر TP-Link تأخيراً أقل بنسبة تصل إلى 75% مع راوتر واي فاي 6.",
+      "question_en": "Is it good for gaming?",
+      "answer_en": "Yes. It offers up to 2402 Mbps on 5 GHz, and TP-Link quotes up to 75% lower latency with a Wi-Fi 6 router."
+    },
+    {
+      "question_ar": "هل يركب في صندوق صغير؟",
+      "answer_ar": "نعم، حامل Low-Profile مرفق في العلبة.",
+      "question_en": "Will it fit a small case?",
+      "answer_en": "Yes, a low-profile bracket is included."
+    }
+  ],
+  "seo_title_ar": "كرت واي فاي 6 بلوتوث PCIe من TP-Link Archer TX50E",
+  "seo_title_en": "TP-Link Archer TX50E AX3000 Wi-Fi 6 Bluetooth 5.0 PCIe",
+  "seo_description_ar": "TP-Link Archer TX50E كرت PCIe بشريحة Intel: واي فاي 6 حتى 2402 ميجابت على 5 جيجا، بلوتوث 5.0، هوائيان 5 dBi ومبرد حراري وحامل Low-Profile.",
+  "seo_description_en": "TP-Link Archer TX50E PCIe card with Intel chipset: Wi-Fi 6 up to 2402 Mbps on 5 GHz, Bluetooth 5.0, 5 dBi antennas, heatsink and low-profile bracket.",
+  "mpn": "Archer TX50E",
+  "source_url": "https://www.tp-link.com/ae/home-networking/pci-adapter/archer-tx50e/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/pci-adapter/archer-tx50e/"
+  ],
+  "notes": "Official /ae/ spec lists \"Windows 10 (64-bit) only\"; Windows 11 is not stated on this page, so not claimed. max_speed_mbps = 2402 + 574 (marketed AX3000). Bluetooth 5.0/4.2/4.0 per wireless standards row."
+}

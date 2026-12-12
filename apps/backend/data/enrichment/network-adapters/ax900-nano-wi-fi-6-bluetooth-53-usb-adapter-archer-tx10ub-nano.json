@@ -1,0 +1,63 @@
+{
+  "handle": "ax900-nano-wi-fi-6-bluetooth-53-usb-adapter-archer-tx10ub-nano",
+  "title_ar": "وصلة واي فاي 6 وبلوتوث 5.3 USB نانو AX900 من TP-Link موديل Archer TX10UB Nano",
+  "title_en": "TP-Link Archer TX10UB Nano AX900 Nano Wi-Fi 6 Bluetooth 5.3 USB Adapter",
+  "subtitle_ar": "واي فاي 6 ثنائي النطاق وبلوتوث 5.3 في وصلة نانو واحدة للابتوب والكمبيوتر",
+  "subtitle_en": "Dual-band Wi-Fi 6 and Bluetooth 5.3 in a single nano dongle for laptops and PCs",
+  "description_ar": "TP-Link Archer TX10UB Nano وصلة نانو تجمع واي فاي 6 ثنائي النطاق مع بلوتوث 5.3 في منفذ USB واحد. مناسبة للكمبيوتر المكتبي الذي يفتقد الاثنين، أو اللابتوب الذي تريد ترقيته إلى واي فاي 6 وبلوتوث أحدث دون فتح الجهاز.\n\nسرعة الواي فاي تصل إلى 600 ميجابت في الثانية على 5 جيجاهرتز و287 ميجابت على 2.4 جيجاهرتز، مع دعم 1024-QAM والتوافق مع الراوترات الأقدم. أما بلوتوث 5.3 فيوفر اتصالاً أكثر ثباتاً وأماناً مع يدات الألعاب والسماعات ولوحات المفاتيح.\n\nحجمها حوالي 19 × 16 × 7 مم، فيمكن تركها موصولة دائماً في اللابتوب. تدعم تشفير WPA/WPA2/WPA3، والأنظمة المدعومة Windows 11 و10. واجهتها USB 2.0 وهوائيها مدمج، لذلك تعطي أفضل أداء في نفس الغرفة أو الغرف القريبة من الراوتر. إن كانت لديك غرفة بعيدة في فيلا كبيرة ففكر في نظام ميش أو وصلة بهوائي خارجي.",
+  "description_en": "The TP-Link Archer TX10UB Nano combines dual-band Wi-Fi 6 and Bluetooth 5.3 in one nano USB dongle. It suits a desktop missing both, or a laptop you want to move to Wi-Fi 6 and newer Bluetooth without opening it.\n\nWi-Fi runs at up to 600 Mbps on 5 GHz and 287 Mbps on 2.4 GHz with 1024-QAM and compatibility with older routers. Bluetooth 5.3 gives a steadier, more secure link to game controllers, headphones and keyboards.\n\nAt about 19 × 16 × 7 mm it can stay plugged into a laptop. It supports WPA/WPA2/WPA3 on Windows 11 and 10. With USB 2.0 and a built-in antenna, it performs best in the same room as the router or nearby rooms; for a distant room in a large villa, consider a mesh system or an adapter with an external antenna.",
+  "highlights_ar": [
+    "واي فاي 6: حتى 600 ميجابت على 5 جيجا و287 على 2.4 جيجا",
+    "بلوتوث 5.3 في نفس الوصلة",
+    "حجم نانو حوالي 19 × 16 × 7 مم",
+    "تشفير WPA3",
+    "Windows 11 و10",
+    "منفذ USB 2.0"
+  ],
+  "highlights_en": [
+    "Wi-Fi 6: 600 Mbps (5 GHz) + 287 Mbps (2.4 GHz)",
+    "Bluetooth 5.3 in the same dongle",
+    "Nano size, about 19 × 16 × 7 mm",
+    "WPA3 security",
+    "Windows 11/10",
+    "USB 2.0 interface"
+  ],
+  "specs": {
+    "interface": "usb2",
+    "wifi_standard": "wifi6",
+    "max_speed_mbps": 887,
+    "bluetooth": "5.3",
+    "antenna": "internal",
+    "os_support": "Windows 11/10"
+  },
+  "faq": [
+    {
+      "question_ar": "هل تغنيني عن وصلة بلوتوث منفصلة؟",
+      "answer_ar": "نعم، فيها بلوتوث 5.3 مع الواي فاي في منفذ USB واحد.",
+      "question_en": "Does it replace a separate Bluetooth dongle?",
+      "answer_en": "Yes, it includes Bluetooth 5.3 alongside Wi-Fi on one USB port."
+    },
+    {
+      "question_ar": "ما السرعة القصوى؟",
+      "answer_ar": "حتى 600 ميجابت على 5 جيجاهرتز و287 ميجابت على 2.4 جيجاهرتز.",
+      "question_en": "What is the top speed?",
+      "answer_en": "Up to 600 Mbps on 5 GHz and 287 Mbps on 2.4 GHz."
+    },
+    {
+      "question_ar": "هل تعمل على Windows 7 أو Mac؟",
+      "answer_ar": "لا، الأنظمة المدعومة رسمياً Windows 11 و10 فقط.",
+      "question_en": "Does it work on Windows 7 or Mac?",
+      "answer_en": "No. Official support is Windows 11 and 10 only."
+    }
+  ],
+  "seo_title_ar": "وصلة واي فاي 6 وبلوتوث 5.3 نانو TP-Link TX10UB Nano",
+  "seo_title_en": "TP-Link Archer TX10UB Nano AX900 Wi-Fi 6 + Bluetooth 5.3",
+  "seo_description_ar": "TP-Link Archer TX10UB Nano وصلة USB نانو تجمع واي فاي 6 ثنائي النطاق (600 ميجابت على 5 جيجا) وبلوتوث 5.3 مع تشفير WPA3 لنظام Windows 11 و10.",
+  "seo_description_en": "TP-Link Archer TX10UB Nano: nano USB adapter with dual-band Wi-Fi 6 (600 Mbps on 5 GHz + 287 Mbps on 2.4 GHz) and Bluetooth 5.3. Windows 11/10.",
+  "mpn": "Archer TX10UB Nano",
+  "source_url": "https://www.tp-link.com/ae/home-networking/adapter/archer-tx10ub-nano/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/adapter/archer-tx10ub-nano/"
+  ],
+  "notes": "max_speed_mbps = 600 + 287 (marketed AX900). Antenna officially \"Omni Directional\", no external antenna; mapped to \"internal\"."
+}

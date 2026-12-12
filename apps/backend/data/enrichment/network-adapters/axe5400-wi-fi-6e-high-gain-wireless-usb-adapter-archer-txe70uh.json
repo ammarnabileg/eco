@@ -1,0 +1,69 @@
+{
+  "handle": "axe5400-wi-fi-6e-high-gain-wireless-usb-adapter-archer-txe70uh",
+  "title_ar": "وصلة واي فاي 6E USB ثلاثية النطاق AXE5400 عالية الكسب من TP-Link موديل Archer TXE70UH",
+  "title_en": "TP-Link Archer TXE70UH AXE5400 Wi-Fi 6E High Gain Wireless USB Adapter",
+  "subtitle_ar": "حتى 2402 ميجابت على 6 جيجا و5 جيجا في وصلة USB 3.0 بهوائيين عاليي الكسب وقاعدة مكتبية",
+  "subtitle_en": "Up to 2402 Mbps on 6 GHz and 5 GHz from a USB 3.0 adapter with high-gain antennas and a desk cradle",
+  "description_ar": "TP-Link Archer TXE70UH وصلة USB خارجية تضيف واي فاي 6E ثلاثي النطاق لجهاز الكمبيوتر أو اللابتوب دون فتح الصندوق. مناسبة لمن لديه راوتر أو نظام ميش واي فاي 6E ويريد الاستفادة منه على جهاز ألعاب أو جهاز عمل أو لابتوب قديم.\n\nتصل سرعتها إلى 2402 ميجابت في الثانية على 6 جيجاهرتز، و2402 ميجابت على 5 جيجاهرتز، و574 ميجابت على 2.4 جيجاهرتز. نطاق 6 جيجا الجديد أقل ازدحاماً، فيقلل التداخل مع شبكات الجيران. هوائيان عاليا الكسب ثلاثيا النطاق مع Beamforming يحسنان التغطية، وOFDMA وMU-MIMO يقللان التأخير مع الراوترات الداعمة.\n\nتعمل بمنفذ USB 3.0، وتأتي معها قاعدة USB 3.0 بكيبل طوله 1.2 متر لوضعها على المكتب في مكان استقبال أفضل. تدعم تشفير WPA3، والأنظمة المدعومة Windows 10 و11. لنطاق 6 جيجاهرتز تحتاج راوتر يدعم واي فاي 6E.",
+  "description_en": "The TP-Link Archer TXE70UH is an external USB adapter that adds tri-band Wi-Fi 6E to a desktop or laptop without opening the case. It suits anyone with a Wi-Fi 6E router or mesh system who wants to use it on a gaming PC, work PC or older laptop.\n\nIt reaches up to 2402 Mbps on 6 GHz, 2402 Mbps on 5 GHz and 574 Mbps on 2.4 GHz. The new 6 GHz band is less crowded, reducing interference from neighbouring networks. Two tri-band high-gain antennas with beamforming improve coverage, and OFDMA plus MU-MIMO cut latency with supporting routers.\n\nIt uses USB 3.0 and comes with a USB 3.0 cradle on a 1.2 m cable so you can place it on the desk where reception is best. It supports WPA3 on Windows 10 and 11. The 6 GHz band requires a Wi-Fi 6E router.",
+  "highlights_ar": [
+    "واي فاي 6E ثلاثي النطاق",
+    "حتى 2402 ميجابت على 6 جيجا و2402 على 5 جيجا و574 على 2.4 جيجا",
+    "هوائيان عاليا الكسب مع Beamforming",
+    "قاعدة USB 3.0 بكيبل 1.2 متر",
+    "OFDMA وMU-MIMO وتشفير WPA3",
+    "Windows 10 و11"
+  ],
+  "highlights_en": [
+    "Tri-band Wi-Fi 6E",
+    "Up to 2402 Mbps (6 GHz) + 2402 Mbps (5 GHz) + 574 Mbps (2.4 GHz)",
+    "Two high-gain antennas with beamforming",
+    "USB 3.0 cradle with 1.2 m cable",
+    "OFDMA, MU-MIMO, WPA3",
+    "Windows 10/11"
+  ],
+  "specs": {
+    "interface": "usb3",
+    "wifi_standard": "wifi6e",
+    "max_speed_mbps": 5378,
+    "bluetooth": "none",
+    "antenna": "high_gain",
+    "os_support": "Windows 11/10"
+  },
+  "faq": [
+    {
+      "question_ar": "هل تعمل مع راوتر واي فاي 6 عادي؟",
+      "answer_ar": "نعم على 5 و2.4 جيجاهرتز، أما نطاق 6 جيجاهرتز فيتطلب راوتر واي فاي 6E.",
+      "question_en": "Will it work with a regular Wi-Fi 6 router?",
+      "answer_en": "Yes, on 5 and 2.4 GHz. The 6 GHz band needs a Wi-Fi 6E router."
+    },
+    {
+      "question_ar": "هل فيها بلوتوث؟",
+      "answer_ar": "لا، هي وصلة واي فاي فقط.",
+      "question_en": "Does it have Bluetooth?",
+      "answer_en": "No, it is Wi-Fi only."
+    },
+    {
+      "question_ar": "ما طول كيبل القاعدة؟",
+      "answer_ar": "1.2 متر حسب مواصفات TP-Link.",
+      "question_en": "How long is the cradle cable?",
+      "answer_en": "1.2 m, according to TP-Link."
+    },
+    {
+      "question_ar": "هل أوصلها بمنفذ USB 2.0؟",
+      "answer_ar": "يفضل منفذ USB 3.0 لأن سرعات واي فاي 6E تتجاوز قدرة USB 2.0.",
+      "question_en": "Can I use a USB 2.0 port?",
+      "answer_en": "Use USB 3.0; Wi-Fi 6E speeds exceed what USB 2.0 can carry."
+    }
+  ],
+  "seo_title_ar": "وصلة واي فاي 6E USB عالية الكسب TP-Link TXE70UH",
+  "seo_title_en": "TP-Link Archer TXE70UH AXE5400 Wi-Fi 6E USB Adapter",
+  "seo_description_ar": "TP-Link Archer TXE70UH وصلة واي فاي 6E ثلاثية النطاق USB 3.0: حتى 2402 ميجابت على 6 و5 جيجا، هوائيان عاليا الكسب وقاعدة مكتبية بكيبل 1.2 متر.",
+  "seo_description_en": "TP-Link Archer TXE70UH tri-band Wi-Fi 6E USB 3.0 adapter: up to 2402 Mbps on 6 and 5 GHz, two high-gain antennas and a desk cradle with 1.2 m cable.",
+  "mpn": "Archer TXE70UH",
+  "source_url": "https://www.tp-link.com/ae/home-networking/adapter/archer-txe70uh/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/adapter/archer-txe70uh/"
+  ],
+  "notes": "Interface USB 3.0 from the official feature list and package (USB 3.0 Cradle); spec table has no interface row. max_speed_mbps = 2402 + 2402 + 574 (marketed AXE5400)."
+}

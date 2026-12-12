@@ -1,0 +1,69 @@
+{
+  "handle": "axe5400-wi-fi-6e-bluetooth-53-pcie-adapter-archer-txe75e",
+  "title_ar": "كرت واي فاي 6E وبلوتوث 5.3 PCIe بسرعة AXE5400 من TP-Link موديل Archer TXE75E",
+  "title_en": "TP-Link Archer TXE75E AXE5400 Wi-Fi 6E Bluetooth 5.3 PCIe Adapter",
+  "subtitle_ar": "شريحة Intel لواي فاي 6E ثلاثي النطاق حتى 2402 ميجابت مع بلوتوث 5.3 وقاعدة هوائيات مغناطيسية",
+  "subtitle_en": "Intel tri-band Wi-Fi 6E up to 2402 Mbps, Bluetooth 5.3 and a magnetic antenna base",
+  "description_ar": "TP-Link Archer TXE75E كرت PCIe متقدم للكمبيوتر المكتبي، يعتمد على شريحة Intel لواي فاي 6E، ويضيف نطاق 6 جيجاهرتز إلى جانب 5 و2.4 جيجاهرتز، مع بلوتوث 5.3. موجه لأجهزة الألعاب ومحطات العمل التي تستخدم راوتر أو نظام ميش واي فاي 6E.\n\nتصل السرعة إلى 2402 ميجابت في الثانية على 6 جيجاهرتز، و2402 ميجابت على 5 جيجاهرتز، و574 ميجابت على 2.4 جيجاهرتز. نطاق 6 جيجا أقل ازدحاماً فيعطي سرعة أعلى وتأخيراً أقل، وهذا مفيد في البنايات والمجمعات المزدحمة بالشبكات.\n\nبدلاً من تركيب الهوائيات خلف الصندوق، يأتي الكرت بقاعدة هوائيات مغناطيسية مع كيبل بطول متر، يمكن وضعها فوق الصندوق أو على المكتب لاستقبال أفضل. فيه مبرد حراري وطلاء ذهبي للثبات عند ارتفاع حرارة الجهاز. البلوتوث 5.3 يعمل عبر كيبل Bluetooth Header (0.3 متر) المرفق إلى منفذ USB داخلي في اللوحة الأم. في العلبة حامل Low-Profile. يدعم تشفير WPA3، والأنظمة المدعومة Windows 10 و11 بنسخة 64 بت.",
+  "description_en": "The TP-Link Archer TXE75E is a high-end PCIe card built on an Intel Wi-Fi 6E chipset. It adds the 6 GHz band alongside 5 and 2.4 GHz, plus Bluetooth 5.3, and is aimed at gaming PCs and workstations paired with a Wi-Fi 6E router or mesh system.\n\nIt reaches up to 2402 Mbps on 6 GHz, 2402 Mbps on 5 GHz and 574 Mbps on 2.4 GHz. The less crowded 6 GHz band brings higher speed and lower latency, which helps in busy apartment buildings.\n\nInstead of antennas stuck behind the case, it ships with a magnetic antenna base on a 1 m cable that can sit on top of the case or the desk. A heatsink and gold plating keep it stable under heat. Bluetooth 5.3 connects through the included 0.3 m header cable to an internal USB header. A low-profile bracket is included. It supports WPA3 on Windows 10 and 11 64-bit.",
+  "highlights_ar": [
+    "واي فاي 6E ثلاثي النطاق بشريحة Intel",
+    "حتى 2402 ميجابت على 6 جيجا و2402 على 5 جيجا",
+    "بلوتوث 5.3",
+    "قاعدة هوائيات مغناطيسية مع كيبل متر",
+    "مبرد حراري وحامل Low-Profile",
+    "Windows 10 و11 (64 بت)"
+  ],
+  "highlights_en": [
+    "Intel tri-band Wi-Fi 6E",
+    "Up to 2402 Mbps on 6 GHz and 2402 Mbps on 5 GHz",
+    "Bluetooth 5.3",
+    "Magnetic antenna base on a 1 m cable",
+    "Heatsink, low-profile bracket",
+    "Windows 10/11 64-bit"
+  ],
+  "specs": {
+    "interface": "pcie",
+    "wifi_standard": "wifi6e",
+    "max_speed_mbps": 5378,
+    "bluetooth": "5.3",
+    "antenna": "high_gain",
+    "os_support": "Windows 11/10 (64-bit)"
+  },
+  "faq": [
+    {
+      "question_ar": "هل أحتاج راوتر واي فاي 6E؟",
+      "answer_ar": "نعم للاستفادة من نطاق 6 جيجاهرتز، ومع راوتر واي فاي 6 أو 5 يعمل على 5 و2.4 جيجاهرتز.",
+      "question_en": "Do I need a Wi-Fi 6E router?",
+      "answer_en": "Yes, to use 6 GHz. With a Wi-Fi 6 or 5 router it runs on 5 and 2.4 GHz."
+    },
+    {
+      "question_ar": "أين أضع الهوائيات؟",
+      "answer_ar": "على القاعدة المغناطيسية المرفقة بكيبل متر، فوق الصندوق أو على المكتب.",
+      "question_en": "Where do the antennas go?",
+      "answer_en": "On the included magnetic base with a 1 m cable, on top of the case or on the desk."
+    },
+    {
+      "question_ar": "كيف أفعّل البلوتوث؟",
+      "answer_ar": "وصّل كيبل Bluetooth Header المرفق بمنفذ USB داخلي في اللوحة الأم.",
+      "question_en": "How do I enable Bluetooth?",
+      "answer_en": "Connect the included Bluetooth header cable to an internal USB header on the motherboard."
+    },
+    {
+      "question_ar": "هل يدعم Windows 32 بت؟",
+      "answer_ar": "لا، النظام المدعوم Windows 10 و11 بنسخة 64 بت.",
+      "question_en": "Does it support 32-bit Windows?",
+      "answer_en": "No. It supports Windows 10 and 11 64-bit."
+    }
+  ],
+  "seo_title_ar": "كرت واي فاي 6E بلوتوث 5.3 PCIe من TP-Link TXE75E",
+  "seo_title_en": "TP-Link Archer TXE75E AXE5400 Wi-Fi 6E Bluetooth 5.3 PCIe",
+  "seo_description_ar": "TP-Link Archer TXE75E كرت PCIe بشريحة Intel: واي فاي 6E حتى 2402 ميجابت على 6 و5 جيجا، بلوتوث 5.3، قاعدة هوائيات مغناطيسية ومبرد حراري.",
+  "seo_description_en": "TP-Link Archer TXE75E PCIe card with Intel chipset: Wi-Fi 6E up to 2402 Mbps on 6 and 5 GHz, Bluetooth 5.3, magnetic antenna base and heatsink.",
+  "mpn": "Archer TXE75E",
+  "source_url": "https://www.tp-link.com/ae/home-networking/pci-adapter/archer-txe75e/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/pci-adapter/archer-txe75e/"
+  ],
+  "notes": "max_speed_mbps = 2402 + 2402 + 574 (marketed AXE5400). Official spec row has a typo \"Up tp 2402Mbps\" for 6 GHz. Antennas: \"2× High-Gain Tri-Band Antennas\" on a magnetized base."
+}

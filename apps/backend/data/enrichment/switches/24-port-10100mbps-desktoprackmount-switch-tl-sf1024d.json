@@ -1,0 +1,64 @@
+{
+  "handle": "24-port-10100mbps-desktoprackmount-switch-tl-sf1024d",
+  "title_ar": "سويتش شبكة 24 منفذ 10/100 ميجابت مكتبي أو راك TP-Link TL-SF1024D",
+  "title_en": "TP-Link TL-SF1024D 24-Port 10/100 Mbps Desktop/Rackmount Switch",
+  "subtitle_ar": "24 منفذ بسرعة 100 ميجابت لتوزيع الشبكة على أجهزة كثيرة بتكلفة منخفضة",
+  "subtitle_en": "Twenty-four 100 Mbps ports to connect many devices at low cost",
+  "description_ar": "TL-SF1024D سويتش غير مُدار من TP-Link بأربعة وعشرين منفذ RJ45 بسرعة 10/100 ميجابت. انتبه إلى أن منافذه ليست جيجابت، لذلك يناسب الأجهزة التي لا تحتاج سرعة عالية مثل الطابعات وأجهزة نقاط البيع والهواتف الشبكية وأجهزة البصمة وبعض الكاميرات، ولا يناسب نقل ملفات كبيرة أو استغلال كامل سرعة فايبر أعلى من 100 ميجابت.\n\nكل المنافذ تدعم Auto-MDI/MDIX وتعمل مباشرة بدون إعداد. سعة التحويل 4.8 جيجابت/ث وجدول MAC بحجم 8K تسمح لكل المنافذ بالعمل بسرعتها الكاملة.\n\nالهيكل من الحديد بقياس 13 إنش وأبعاد 294 × 180 × 44 ملم، ويوضع على المكتب أو يركب في كابينة راك بالأذرع المرفقة. مصدر الطاقة داخلي 100-240 فولت، وهو بدون مروحة فيعمل بصمت، وتقول TP-Link إن تقنية توفير الطاقة تخفض الاستهلاك حتى 75%، وأقصى استهلاك 3.19 واط. فيه فتحة قفل أمان فيزيائي.\n\nلا يدعم PoE. إذا كانت أجهزتك تحتاج سرعة جيجابت فاختر TL-SG1016D أو TL-SG1048.",
+  "description_en": "TL-SF1024D is a TP-Link unmanaged switch with twenty-four 10/100 Mbps RJ45 ports. Note the ports are not gigabit, so it suits devices that do not need high speed, such as printers, POS terminals, IP phones, attendance devices and some cameras, rather than large file transfers or fibre plans above 100 Mbps.\n\nAll ports support Auto-MDI/MDIX and work without setup. 4.8 Gbps switching capacity and an 8K MAC table let every port run at full speed.\n\nThe 13-inch steel case measures 294 × 180 × 44 mm and sits on a desk or mounts in a rack with the included kit. It has an internal 100-240 V supply, runs fanless and silent, and TP-Link says its energy-saving design cuts power use by up to 75%, with 3.19 W maximum draw. A security lock slot is provided.\n\nNo PoE. For gigabit speeds, choose TL-SG1016D or TL-SG1048.",
+  "highlights_ar": [
+    "24 منفذ 10/100 ميجابت",
+    "مكتبي أو راك مع أذرع التركيب",
+    "هيكل حديد 13 إنش",
+    "مصدر طاقة داخلي وبدون مروحة",
+    "أقصى استهلاك 3.19 واط",
+    "توصيل مباشر بدون إعدادات"
+  ],
+  "highlights_en": [
+    "24 ports at 10/100 Mbps",
+    "Desktop or rackmount, kit included",
+    "13-inch steel case",
+    "Internal power supply, fanless",
+    "3.19 W maximum power",
+    "Plug and play"
+  ],
+  "specs": {
+    "ports_total": 24,
+    "port_speed": "100m",
+    "poe_ports": 0,
+    "sfp_ports": 0,
+    "management": "unmanaged",
+    "form_factor": "desktop_rackmount",
+    "housing": "metal"
+  },
+  "faq": [
+    {
+      "question_ar": "هل منافذه جيجابت؟",
+      "answer_ar": "لا، كل المنافذ 10/100 ميجابت. للجيجابت اختر TL-SG1016D أو TL-SG1048.",
+      "question_en": "Are the ports gigabit?",
+      "answer_en": "No, all ports are 10/100 Mbps. For gigabit, choose TL-SG1016D or TL-SG1048."
+    },
+    {
+      "question_ar": "هل يناسب خط فايبر 500 ميجا؟",
+      "answer_ar": "السويتش يحد سرعة كل جهاز موصول به عند 100 ميجابت/ث، فلن تحصل على كامل السرعة.",
+      "question_en": "Is it OK for a 500 Mbps fibre plan?",
+      "answer_en": "Each connected device is capped at 100 Mbps, so you will not get the full speed."
+    },
+    {
+      "question_ar": "هل يركب في راك؟",
+      "answer_ar": "نعم، أذرع التركيب مرفقة في العلبة.",
+      "question_en": "Is it rack-mountable?",
+      "answer_en": "Yes, the rackmount kit is included."
+    }
+  ],
+  "seo_title_ar": "سويتش TP-Link TL-SF1024D بـ24 منفذ 10/100",
+  "seo_title_en": "TP-Link TL-SF1024D 24-Port 10/100 Switch",
+  "seo_description_ar": "سويتش TP-Link TL-SF1024D بأربعة وعشرين منفذ 10/100 ميجابت، هيكل حديد مكتبي أو راك، بدون مروحة ومصدر طاقة داخلي لنقاط البيع والطابعات.",
+  "seo_description_en": "TP-Link TL-SF1024D 24-port 10/100 Mbps unmanaged switch with steel case for desk or rack, fanless, internal power, ideal for POS, printers and phones.",
+  "mpn": "TL-SF1024D",
+  "source_url": "https://www.tp-link.com/ae/business-networking/unmanaged-switch/tl-sf1024d/",
+  "sources": [
+    "https://www.tp-link.com/ae/business-networking/unmanaged-switch/tl-sf1024d/"
+  ],
+  "notes": "Fast Ethernet only (10/100). Brand null in store input; product is TP-Link."
+}
