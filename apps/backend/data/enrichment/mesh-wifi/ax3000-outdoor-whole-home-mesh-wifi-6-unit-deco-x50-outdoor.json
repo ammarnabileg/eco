@@ -1,0 +1,77 @@
+{
+  "handle": "ax3000-outdoor-whole-home-mesh-wifi-6-unit-deco-x50-outdoor",
+  "title_ar": "وحدة ميش خارجية واي فاي 6 AX3000 مقاومة للماء IP65 TP-Link Deco X50-Outdoor",
+  "title_en": "TP-Link Deco X50-Outdoor AX3000 Outdoor/Indoor Mesh Wi-Fi 6 Unit",
+  "subtitle_ar": "وصّل الواي فاي إلى الحوش والحديقة والمسبح بوحدة IP65 تعمل بـ PoE",
+  "subtitle_en": "Take Wi-Fi to the yard, garden and pool with an IP65 unit powered over PoE",
+  "description_ar": "TP-Link Deco X50-Outdoor وحدة ميش مخصصة للخارج، تمد شبكة Deco الموجودة في البيت إلى الحوش والحديقة والمسبح والديوانية الخارجية والملحق. الهيكل مقاوم للماء والغبار بتصنيف IP65، ويعمل من -30 إلى 60 درجة مئوية، وهذا مهم مع حر الصيف والغبار في الكويت.\n\nالواي فاي 6 بفئة AX3000: 2402 ميجابت على 5 جيجاهرتز و574 على 2.4 جيجاهرتز، ويتحمل أكثر من 150 جهازاً. فيها منفذا جيجابت، ويمكن تشغيلها بكيبل شبكة واحد بتقنية PoE (802.3at) ينقل البيانات والكهرباء معاً، أو بالكهرباء العادية 100-240 فولت.\n\nالتركيب مرن: على عمود أو جدار أو على الطاولة، وطقم التثبيت موجود في العلبة. تعمل مع كل طرازات Deco الأخرى لتكوين شبكة واحدة، ويمكن أيضاً استخدامها كراوتر مستقل.\n\nالإعداد من تطبيق Deco، مع حماية HomeShield والرقابة الأبوية. ملاحظة: هذه وحدة واحدة، وتحتاج غالباً لشبكة Deco داخل البيت أو خط إنترنت.",
+  "description_en": "The TP-Link Deco X50-Outdoor is a mesh unit built for outside, extending your indoor Deco network to the yard, garden, pool, outdoor diwaniya or annex. It is IP65 dust and water resistant and runs from -30 °C to 60 °C, which matters in Gulf summers and dust.\n\nWi-Fi 6 is rated AX3000: 2402 Mbps on 5 GHz and 574 Mbps on 2.4 GHz, for 150+ devices. It has two Gigabit ports and can run from a single Ethernet cable with 802.3at PoE carrying data and power, or from 100-240 V mains.\n\nMounting is flexible: pole, wall or tabletop, with the kit in the box. It works with every other Deco model as one network, or as a standalone router.\n\nSet it up in the Deco app, with HomeShield and parental controls. Note: this is a single unit and normally joins an existing Deco network or internet line.",
+  "highlights_ar": [
+    "مخصصة للخارج بتصنيف IP65، وتعمل من -30 إلى 60°م",
+    "واي فاي 6 AX3000",
+    "تشغيل بكيبل واحد PoE 802.3at أو كهرباء عادية",
+    "تركيب على عمود أو جدار أو طاولة",
+    "أكثر من 150 جهازاً متصلاً",
+    "تعمل مع كل طرازات Deco"
+  ],
+  "highlights_en": [
+    "Outdoor IP65, -30 °C to 60 °C",
+    "AX3000 Wi-Fi 6",
+    "802.3at PoE or AC power",
+    "Pole, wall or tabletop mounting",
+    "150+ connected devices",
+    "Works with every Deco model"
+  ],
+  "specs": {
+    "wifi_standard": "wifi6",
+    "speed_class": "AX3000",
+    "bands": "dual",
+    "max_speed_mbps": 3000,
+    "internet_connection": [
+      "fiber"
+    ],
+    "wan_speed": "1g",
+    "mesh": [
+      "deco"
+    ],
+    "max_devices": 150,
+    "mounting": "outdoor",
+    "poe_powered": true
+  },
+  "faq": [
+    {
+      "question_ar": "هل تتحمل الحر والغبار؟",
+      "answer_ar": "تصنيفها IP65 ضد الغبار والماء، ودرجة التشغيل من -30 إلى 60 درجة مئوية.",
+      "question_en": "Can it handle heat and dust?",
+      "answer_en": "It is IP65 rated and operates from -30 °C to 60 °C."
+    },
+    {
+      "question_ar": "كيف أوصل لها الكهرباء؟",
+      "answer_ar": "بكيبل شبكة واحد من سويتش أو محول PoE بمعيار 802.3at، أو بكيبل الكهرباء المرفق 100-240 فولت.",
+      "question_en": "How is it powered?",
+      "answer_en": "By one Ethernet cable from an 802.3at PoE switch or injector, or with the included 100-240 V AC cord."
+    },
+    {
+      "question_ar": "هل تعمل مع Deco الموجود عندي؟",
+      "answer_ar": "نعم، تعمل مع كل طرازات Deco الأخرى لتكوين شبكة ميش واحدة.",
+      "question_en": "Will it work with my existing Deco?",
+      "answer_en": "Yes, it works with every other Deco model in one mesh network."
+    },
+    {
+      "question_ar": "هل تأتي مع قطعة داخلية؟",
+      "answer_ar": "لا، العلبة فيها وحدة Deco X50-Outdoor واحدة مع طقم التثبيت.",
+      "question_en": "Does it include an indoor unit?",
+      "answer_en": "No, the box contains one Deco X50-Outdoor unit plus the mounting kit."
+    }
+  ],
+  "seo_title_ar": "TP-Link Deco X50-Outdoor ميش خارجي واي فاي 6",
+  "seo_title_en": "TP-Link Deco X50-Outdoor AX3000 Outdoor Mesh Wi-Fi 6",
+  "seo_description_ar": "وحدة ميش خارجية TP-Link Deco X50-Outdoor واي فاي 6 AX3000، تصنيف IP65، تعمل بـ PoE، تركيب على عمود أو جدار، وتعمل مع كل أجهزة Deco.",
+  "seo_description_en": "TP-Link Deco X50-Outdoor: AX3000 Wi-Fi 6 mesh unit for outdoors, IP65, PoE or AC power, pole/wall mounting, works with all Deco models.",
+  "mpn": "Deco X50-Outdoor",
+  "source_url": "https://www.tp-link.com/ae/home-networking/deco/deco-x50-outdoor/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/deco/deco-x50-outdoor/"
+  ],
+  "notes": "Specs from official TP-Link UAE page. internet_connection 'fiber' = Ethernet WAN. lan_ports omitted (2 auto-sensing ports). coverage_sqm not published."
+}

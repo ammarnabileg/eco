@@ -1,0 +1,70 @@
+{
+  "handle": "ax1800-whole-home-mesh-wi-fi-6-system-next-gen-ax1800-whole-home-mesh-wi-fi-6-system-deco-x20",
+  "title_ar": "نظام واي فاي ميش AX1800 واي فاي 6 قطعتان TP-Link Deco X20",
+  "title_en": "TP-Link Deco X20 AX1800 Whole Home Mesh Wi-Fi 6 System (2-Pack)",
+  "subtitle_ar": "قطعتا ميش بواي فاي 6 لبيت 3-4 غرف، لأكثر من 150 جهازاً مع حماية HomeShield",
+  "subtitle_en": "Two-unit Wi-Fi 6 mesh for 3-4 bedroom homes, 150+ devices and HomeShield security",
+  "description_ar": "TP-Link Deco X20 يرفع مستوى الواي فاي 6 في عائلة Deco: سرعة حتى 1800 ميجابت، منها 574 ميجابت على 2.4 جيجاهرتز بمعيار واي فاي 6 أيضاً، وهذا يفيد الأجهزة الذكية والكاميرات التي تعمل غالباً على 2.4 جيجاهرتز، إلى جانب 1201 ميجابت على 5 جيجاهرتز.\n\nهذه العلبة فيها قطعتان، وتصنفهما TP-Link لبيت من 3 إلى 4 غرف نوم، مع اتصال أكثر من 150 جهازاً. كل قطعة فيها منفذا جيجابت يتعرفان تلقائياً على WAN أو LAN، ويمكن ربط القطعتين بكيبل شبكة إن توفر لتحسين السرعة بين الأدوار.\n\nالإضافة المهمة مقارنة بـ Deco X10 هي حماية TP-Link HomeShield: حماية الأجهزة الذكية، وحظر المواقع الضارة، ومنع الاختراق، مع رقابة أبوية تشمل تقييد YouTube والبحث الآمن، وأولوية الأجهزة (QoS).\n\nيوصل بمودم أو راوتر الفايبر، ويُعدّ من تطبيق Deco في دقائق، ويمكن إضافة قطع Deco أخرى لاحقاً.",
+  "description_en": "The TP-Link Deco X20 lifts Deco's Wi-Fi 6 tier: up to 1800 Mbps, including 574 Mbps of Wi-Fi 6 on 2.4 GHz, which helps smart devices and cameras that mostly use 2.4 GHz, plus 1201 Mbps on 5 GHz.\n\nThis box holds two units, rated by TP-Link for 3-4 bedroom homes, with 150+ devices connected. Each unit has two Gigabit auto-sensing WAN/LAN ports, and the units can be wired together to boost speed between floors.\n\nThe key addition over the Deco X10 is TP-Link HomeShield: IoT protection, malicious-site blocking and intrusion prevention, with parental controls including YouTube restriction and SafeSearch, and device QoS.\n\nConnect it to your fibre modem or router, set it up in minutes in the Deco app, and add more Deco units later.",
+  "highlights_ar": [
+    "واي فاي 6 بسرعة حتى 1800 ميجابت على الترددين",
+    "قطعتان لبيت 3-4 غرف نوم",
+    "أكثر من 150 جهازاً متصلاً",
+    "منفذا جيجابت في كل قطعة",
+    "حماية HomeShield ورقابة أبوية متقدمة",
+    "يتوسع بقطع Deco أخرى"
+  ],
+  "highlights_en": [
+    "Wi-Fi 6 up to 1800 Mbps on both bands",
+    "2 units for 3-4 bedroom homes",
+    "150+ connected devices",
+    "2 Gigabit ports per unit",
+    "HomeShield security and advanced parental controls",
+    "Expandable with other Deco units"
+  ],
+  "specs": {
+    "wifi_standard": "wifi6",
+    "speed_class": "AX1800",
+    "bands": "dual",
+    "max_speed_mbps": 1800,
+    "internet_connection": [
+      "fiber"
+    ],
+    "wan_speed": "1g",
+    "mesh": [
+      "deco"
+    ],
+    "max_devices": 150,
+    "mounting": "desktop"
+  },
+  "faq": [
+    {
+      "question_ar": "هل قطعتان تكفيان لبيتي؟",
+      "answer_ar": "تصنف TP-Link القطعتين لبيت من 3 إلى 4 غرف نوم. للفلل الأكبر أو متعددة الأدوار يمكن إضافة قطعة ثالثة.",
+      "question_en": "Are two units enough?",
+      "answer_en": "TP-Link rates the 2-pack for 3-4 bedroom homes. Add a third unit for larger or multi-storey villas."
+    },
+    {
+      "question_ar": "ما الفرق بينه وبين Deco X10؟",
+      "answer_ar": "X20 أسرع على 2.4 جيجاهرتز (574 مقابل 300 ميجابت)، ويتحمل أكثر من 150 جهازاً، ويأتي مع حماية HomeShield.",
+      "question_en": "How does it differ from Deco X10?",
+      "answer_en": "X20 is faster on 2.4 GHz (574 vs 300 Mbps), supports 150+ devices and includes HomeShield."
+    },
+    {
+      "question_ar": "هل يعمل مع الفايبر؟",
+      "answer_ar": "نعم، يوصل بكيبل شبكة إلى راوتر الفايبر ويدعم PPPoE وIP ديناميكي وثابت.",
+      "question_en": "Does it work with fibre?",
+      "answer_en": "Yes, by Ethernet to your fibre router; it supports PPPoE, dynamic and static IP."
+    }
+  ],
+  "seo_title_ar": "ميش واي فاي 6 TP-Link Deco X20 AX1800 قطعتان",
+  "seo_title_en": "TP-Link Deco X20 AX1800 Mesh Wi-Fi 6 (2-Pack)",
+  "seo_description_ar": "TP-Link Deco X20 ميش واي فاي 6 بسرعة 1800 ميجابت، قطعتان لبيت 3-4 غرف، أكثر من 150 جهازاً، حماية HomeShield ورقابة أبوية من تطبيق Deco.",
+  "seo_description_en": "TP-Link Deco X20 AX1800 Wi-Fi 6 mesh 2-pack for 3-4 bedroom homes: 150+ devices, Gigabit ports, HomeShield and parental controls in the Deco app.",
+  "mpn": "Deco X20",
+  "source_url": "https://www.tp-link.com/ae/home-networking/deco/deco-x20/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/deco/deco-x20/"
+  ],
+  "notes": "Store input has no MPN; title says 'Next-Gen AX1800 ... 2-pack', which matches the official Deco X20 page wording ('Next-Gen AX1800 Whole Home Mesh Wi-Fi 6 System'). Official page lists hardware V1-V5; specs from current page. Pack = 2-pack per store title. coverage_sqm not published in m² for X20 (only bedroom ranges), omitted."
+}

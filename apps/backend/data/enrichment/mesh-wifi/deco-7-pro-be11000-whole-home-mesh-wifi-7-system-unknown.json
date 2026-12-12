@@ -30,7 +30,6 @@
     "internet_connection": [
       "fiber"
     ],
-    "wan_speed": "10g",
     "lan_ports": 2,
     "mesh": [
       "deco"
@@ -77,5 +76,5 @@
     "https://www.tp-link.com/us/home-networking/deco/deco-be65-pro/",
     "https://www.tp-link.com/us/home-networking/deco/deco-be65-pro/#specifications"
   ],
-  "notes": "Input had no MPN. TP-Link titles Deco BE65 Pro as 'Deco 7 Pro BE11000 Whole Home Mesh WiFi 7 System', so model = Deco BE65 Pro. No AE/UK page found; source is the US page. Store title says 3-pack; official page gives coverage only for the 1-pack (3,000 ft²), so coverage_sqm is omitted. max_speed_mbps = 5765+4324+688. wan_speed has no 5G option; set to 10g as the nearest bucket above 2.5G (actual port is 5 Gbps), review if the filter should instead use 2_5g. lan_ports=2 = free ports per unit when one is WAN. gaming flag left out."
+  "notes": "Input had no MPN. TP-Link titles Deco BE65 Pro as 'Deco 7 Pro BE11000 Whole Home Mesh WiFi 7 System', so model = Deco BE65 Pro. No AE/UK page found; source is the US page. Store title says 3-pack; official page gives coverage only for the 1-pack (3,000 ft²), so coverage_sqm is omitted. max_speed_mbps = 5765+4324+688. wan_speed has no 5G option; set to 10g as the nearest bucket above 2.5G (actual port is 5 Gbps), review if the filter should instead use 2_5g. lan_ports=2 = free ports per unit when one is WAN. gaming flag left out. wan_speed omitted: 5 Gbps not an option in the filter."
 }

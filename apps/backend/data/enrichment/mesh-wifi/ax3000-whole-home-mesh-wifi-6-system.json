@@ -31,7 +31,6 @@
       "fiber"
     ],
     "wan_speed": "1g",
-    "lan_ports": 2,
     "max_devices": 150,
     "mounting": "desktop"
   },
@@ -64,5 +63,5 @@
   "sources": [
     "https://www.mercusys.com/en/product/details/halo-h80x"
   ],
-  "notes": "Store has no MPN. Mercusys sells two AX3000 Wi-Fi 6 mesh kits: Halo H80X (1/2/3-pack, 650 m² per 3-pack) and Halo H3000X (2/3-pack only, 460 m² per 2-pack). Mapped to H80X because the store offers a 1-pack; wireless/port specs are identical for both. Verify against product photos. lan_ports=2 = 3 auto-sensing ports minus the WAN port on the main unit. coverage_sqm omitted because it depends on pack variant (only the 3-pack 650 m² figure is published). All store variants priced 36 KWD looks like a data error."
+  "notes": "Store has no MPN. Mercusys sells two AX3000 Wi-Fi 6 mesh kits: Halo H80X (1/2/3-pack, 650 m² per 3-pack) and Halo H3000X (2/3-pack only, 460 m² per 2-pack). Mapped to H80X because the store offers a 1-pack; wireless/port specs are identical for both. Verify against product photos. lan_ports omitted (3 auto-sensing WAN/LAN ports per unit). coverage_sqm omitted because it depends on pack variant (only the 3-pack 650 m² figure is published). All store variants priced 36 KWD looks like a data error."
 }

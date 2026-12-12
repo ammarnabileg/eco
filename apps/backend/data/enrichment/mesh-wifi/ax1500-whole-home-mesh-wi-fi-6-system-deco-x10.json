@@ -1,0 +1,70 @@
+{
+  "handle": "ax1500-whole-home-mesh-wi-fi-6-system-deco-x10",
+  "title_ar": "نظام واي فاي ميش AX1500 واي فاي 6 TP-Link Deco X10",
+  "title_en": "TP-Link Deco X10 AX1500 Whole Home Mesh Wi-Fi 6 System",
+  "subtitle_ar": "ميش واي فاي 6 بسيط لشقق وبيوت حتى 5 غرف، يتحمل حتى 120 جهازاً",
+  "subtitle_en": "Simple Wi-Fi 6 mesh for flats and homes up to 5 bedrooms, for up to 120 devices",
+  "description_ar": "TP-Link Deco X10 هو مدخل عائلة Deco إلى الواي فاي 6. سرعته حتى 1500 ميجابت (1201 على 5 جيجاهرتز و300 على 2.4 جيجاهرتز)، وهي كافية لمشاهدة الفيديو بجودة عالية والعمل من البيت ومكالمات الفيديو لعدة أفراد في نفس الوقت.\n\nالتغطية حسب عدد القطع: حتى 2,100 قدم² للقطعة الواحدة (بيت 1-2 غرفة)، و3,900 قدم² للقطعتين (2-4 غرف)، و520 م² تقريباً لثلاث قطع (3-5 غرف). يتحمل حتى 120 جهازاً، وكل قطعة فيها منفذا جيجابت يتعرفان تلقائياً على WAN أو LAN، مع إمكانية ربط القطع بالكيبل.\n\nيوصل بمودم أو راوتر الفايبر ويعمل كراوتر أو كنقطة وصول. لأنه من عائلة Deco، يمكن خلطه مع قطع Deco أخرى لاحقاً لتوسيع الشبكة.\n\nتطبيق Deco يرشدك خطوة بخطوة في الإعداد، ويوفر رقابة أبوية بملفات لكل فرد، وأوقات للنوم، وحظر المواقع غير المناسبة، وشبكة ضيوف، وتحديد أولوية الأجهزة.",
+  "description_en": "The TP-Link Deco X10 is the entry point to Deco Wi-Fi 6. It runs up to 1500 Mbps (1201 Mbps on 5 GHz, 300 Mbps on 2.4 GHz), enough for HD streaming, working from home and several video calls at once.\n\nCoverage scales with units: up to 2,100 ft² for one (1-2 bedrooms), 3,900 ft² for two (2-4 bedrooms) and 5,600 ft² / 520 m² for three (3-5 bedrooms). It handles up to 120 devices, and each unit has two Gigabit auto-sensing WAN/LAN ports with optional Ethernet backhaul.\n\nConnect it to your fibre modem or router as a router or access point. Being a Deco, it can be mixed with other Deco units later to grow the network.\n\nThe Deco app walks you through setup and adds per-person parental-control profiles, bedtime, website blocking, a guest network and device priority.",
+  "highlights_ar": [
+    "واي فاي 6 بسرعة حتى 1500 ميجابت",
+    "تغطية حتى 520 م² بثلاث قطع",
+    "حتى 120 جهازاً متصلاً",
+    "منفذا جيجابت في كل قطعة مع ربط اختياري بالكيبل",
+    "يتوافق مع قطع Deco الأخرى",
+    "رقابة أبوية وشبكة ضيوف من تطبيق Deco"
+  ],
+  "highlights_en": [
+    "Wi-Fi 6 up to 1500 Mbps",
+    "Up to 520 m² with three units",
+    "Up to 120 devices",
+    "2 Gigabit ports per unit, optional wired backhaul",
+    "Works with other Deco units",
+    "Parental controls and guest network in the Deco app"
+  ],
+  "specs": {
+    "wifi_standard": "wifi6",
+    "speed_class": "AX1500",
+    "bands": "dual",
+    "max_speed_mbps": 1500,
+    "internet_connection": [
+      "fiber"
+    ],
+    "wan_speed": "1g",
+    "mesh": [
+      "deco"
+    ],
+    "max_devices": 120,
+    "mounting": "desktop"
+  },
+  "faq": [
+    {
+      "question_ar": "كم قطعة أحتاج؟",
+      "answer_ar": "قطعة واحدة لشقة 1-2 غرفة، قطعتان لبيت 2-4 غرف، وثلاث قطع لبيت 3-5 غرف حسب TP-Link.",
+      "question_en": "How many units do I need?",
+      "answer_en": "Per TP-Link: one for 1-2 bedrooms, two for 2-4, three for 3-5 bedrooms."
+    },
+    {
+      "question_ar": "هل يعمل مع راوتر الفايبر من الشركة؟",
+      "answer_ar": "نعم، يوصل بكيبل شبكة ويمكن تشغيله كراوتر أو نقطة وصول.",
+      "question_en": "Does it work with my ISP's fibre router?",
+      "answer_en": "Yes, connect by Ethernet and run it as a router or access point."
+    },
+    {
+      "question_ar": "كم جهاز يتحمل؟",
+      "answer_ar": "حتى 120 جهازاً حسب TP-Link.",
+      "question_en": "How many devices?",
+      "answer_en": "Up to 120, per TP-Link."
+    }
+  ],
+  "seo_title_ar": "ميش واي فاي 6 TP-Link Deco X10 AX1500",
+  "seo_title_en": "TP-Link Deco X10 AX1500 Mesh Wi-Fi 6 System",
+  "seo_description_ar": "نظام TP-Link Deco X10 ميش واي فاي 6 بسرعة 1500 ميجابت، تغطية حتى 520 م² بثلاث قطع، حتى 120 جهازاً، ومنافذ جيجابت ورقابة أبوية من التطبيق.",
+  "seo_description_en": "TP-Link Deco X10 AX1500 Wi-Fi 6 mesh: up to 1500 Mbps, 520 m² with three units, 120 devices, Gigabit ports and parental controls in the Deco app.",
+  "mpn": "Deco X10",
+  "source_url": "https://www.tp-link.com/ae/home-networking/deco/deco-x10/",
+  "sources": [
+    "https://www.tp-link.com/ae/home-networking/deco/deco-x10/"
+  ],
+  "notes": "Specs from official TP-Link UAE page. Store has a single 'Default' variant; pack size not stated, so coverage_sqm omitted (1-pack 2,100 ft², 2-pack 3,900 ft², 3-pack 5,600 ft²/520 m²). lan_ports omitted (2 auto-sensing ports per unit)."
+}

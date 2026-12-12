@@ -31,7 +31,6 @@
       "fiber"
     ],
     "wan_speed": "2_5g",
-    "lan_ports": 2,
     "max_devices": 150,
     "mounting": "desktop"
   },
@@ -64,5 +63,5 @@
   "sources": [
     "https://www.mercusys.com/en/product/details/halo-h90x"
   ],
-  "notes": "Store has no MPN; mapped to Halo H90X, Mercusys's only AX6000 Wi-Fi 6 mesh (2/3-pack, matching store variants). Coverage 800 m² is the headline figure on the official page without a pack size stated; coverage_sqm omitted because store sells 2- and 3-packs. lan_ports=2 assumes one of the 3 auto-sensing ports is WAN on the main unit."
+  "notes": "Store has no MPN; mapped to Halo H90X, Mercusys's only AX6000 Wi-Fi 6 mesh (2/3-pack, matching store variants). Coverage 800 m² is the headline figure on the official page without a pack size stated; coverage_sqm omitted because store sells 2- and 3-packs. lan_ports omitted (3 auto-sensing WAN/LAN ports per unit)."
 }
