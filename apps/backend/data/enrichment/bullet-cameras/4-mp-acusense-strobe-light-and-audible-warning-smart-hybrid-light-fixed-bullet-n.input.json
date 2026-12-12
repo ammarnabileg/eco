@@ -1,0 +1,323 @@
+{
+ "handle": "4-mp-acusense-strobe-light-and-audible-warning-smart-hybrid-light-fixed-bullet-network-camera-ds-2cd2043g2-li2usl28mm",
+ "current_title": "4 MP Acusense Strobe Light and Audible Warning & Smart Hybrid Light Fixed Bullet Network Camera (DS-2CD2043G2-LI2U/SL(2.8mm))",
+ "category": [
+  "bullet-cameras"
+ ],
+ "brand": "Hikvision",
+ "mpn": "DS-2CD2043G2-LI2U/SL",
+ "series": "Pro Series",
+ "price_on_request": true,
+ "variants": [
+  {
+   "title": "Default",
+   "sku": "DS-2CD2043G2-LI2U/SL",
+   "price_kwd": null
+  }
+ ],
+ "options": [
+  {
+   "title": "Default option",
+   "values": [
+    "Default option value"
+   ]
+  }
+ ],
+ "old_url": "https://brilliant-kw.com/product/4-mp-acusense-strobe-light-and-audible-warning-smart-hybrid-light-fixed-bullet-network-camera-ds-2cd2043g2-li2usl28mm",
+ "spec_fields": [
+  {
+   "key": "resolution_mp",
+   "type": "number",
+   "unit": "MP",
+   "group_ar": "الصورة والعدسة",
+   "group_en": "Image & lens",
+   "label_ar": "الدقة",
+   "label_en": "Resolution",
+   "filterable": true
+  },
+  {
+   "key": "form_factor",
+   "type": "select",
+   "options": [
+    {
+     "value": "bullet",
+     "label_ar": "بولت",
+     "label_en": "Bullet"
+    },
+    {
+     "value": "dome",
+     "label_ar": "دوم",
+     "label_en": "Dome"
+    },
+    {
+     "value": "turret",
+     "label_ar": "تريت",
+     "label_en": "Turret"
+    },
+    {
+     "value": "ptz",
+     "label_ar": "PTZ متحركة",
+     "label_en": "PTZ"
+    },
+    {
+     "value": "panoramic",
+     "label_ar": "بانوراما",
+     "label_en": "Panoramic"
+    },
+    {
+     "value": "fisheye",
+     "label_ar": "عين السمكة",
+     "label_en": "Fisheye"
+    },
+    {
+     "value": "cube",
+     "label_ar": "مكعب",
+     "label_en": "Cube"
+    }
+   ],
+   "group_ar": "الصورة والعدسة",
+   "group_en": "Image & lens",
+   "label_ar": "شكل الكاميرا",
+   "label_en": "Form factor",
+   "filterable": true
+  },
+  {
+   "key": "lens_type",
+   "type": "select",
+   "options": [
+    {
+     "value": "fixed",
+     "label_ar": "ثابتة",
+     "label_en": "Fixed"
+    },
+    {
+     "value": "varifocal_motorized",
+     "label_ar": "متغيرة بمحرك (زووم)",
+     "label_en": "Motorized varifocal"
+    },
+    {
+     "value": "varifocal_manual",
+     "label_ar": "متغيرة يدوية",
+     "label_en": "Manual varifocal"
+    }
+   ],
+   "group_ar": "الصورة والعدسة",
+   "group_en": "Image & lens",
+   "label_ar": "نوع العدسة",
+   "label_en": "Lens type",
+   "filterable": true
+  },
+  {
+   "key": "focal_length",
+   "type": "text",
+   "group_ar": "الصورة والعدسة",
+   "group_en": "Image & lens",
+   "label_ar": "البعد البؤري",
+   "label_en": "Focal length"
+  },
+  {
+   "key": "optical_zoom",
+   "type": "number",
+   "unit": "x",
+   "group_ar": "الصورة والعدسة",
+   "group_en": "Image & lens",
+   "label_ar": "الزووم البصري",
+   "label_en": "Optical zoom"
+  },
+  {
+   "key": "field_of_view",
+   "type": "text",
+   "group_ar": "الصورة والعدسة",
+   "group_en": "Image & lens",
+   "label_ar": "زاوية الرؤية الأفقية",
+   "label_en": "Horizontal field of view"
+  },
+  {
+   "key": "wdr_db",
+   "type": "number",
+   "unit": "dB",
+   "group_ar": "الصورة والعدسة",
+   "group_en": "Image & lens",
+   "label_ar": "WDR",
+   "label_en": "WDR"
+  },
+  {
+   "key": "night_technologies",
+   "type": "multiselect",
+   "options": [
+    {
+     "value": "colorvu",
+     "label_ar": "ملونة ليلًا ColorVu",
+     "label_en": "ColorVu (colour at night)"
+    },
+    {
+     "value": "smart_hybrid",
+     "label_ar": "إضاءة هجينة ذكية",
+     "label_en": "Smart Hybrid Light"
+    },
+    {
+     "value": "darkfighter",
+     "label_ar": "Darkfighter للإضاءة المنخفضة",
+     "label_en": "DarkFighter low light"
+    },
+    {
+     "value": "ir",
+     "label_ar": "أشعة تحت الحمراء IR",
+     "label_en": "Infrared (IR)"
+    }
+   ],
+   "group_ar": "الرؤية الليلية",
+   "group_en": "Night vision",
+   "label_ar": "تقنية الرؤية الليلية",
+   "label_en": "Night vision technology",
+   "filterable": true
+  },
+  {
+   "key": "night_range_m",
+   "type": "number",
+   "unit": "m",
+   "group_ar": "الرؤية الليلية",
+   "group_en": "Night vision",
+   "label_ar": "مدى الرؤية الليلية",
+   "label_en": "Night vision range"
+  },
+  {
+   "key": "ai_features",
+   "type": "multiselect",
+   "options": [
+    {
+     "value": "human_vehicle",
+     "label_ar": "تمييز الإنسان والمركبة AcuSense",
+     "label_en": "Human & vehicle (AcuSense)"
+    },
+    {
+     "value": "perimeter",
+     "label_ar": "حماية المحيط (عبور الخط ودخول المنطقة)",
+     "label_en": "Perimeter protection"
+    },
+    {
+     "value": "face",
+     "label_ar": "التقاط الوجوه",
+     "label_en": "Face capture"
+    },
+    {
+     "value": "people_counting",
+     "label_ar": "عدّ الأشخاص",
+     "label_en": "People counting"
+    },
+    {
+     "value": "auto_tracking",
+     "label_ar": "تتبع تلقائي",
+     "label_en": "Auto tracking"
+    }
+   ],
+   "group_ar": "الذكاء الاصطناعي",
+   "group_en": "Smart features",
+   "label_ar": "التحليل الذكي",
+   "label_en": "AI analytics",
+   "filterable": true
+  },
+  {
+   "key": "audio",
+   "type": "select",
+   "options": [
+    {
+     "value": "none",
+     "label_ar": "بدون",
+     "label_en": "None"
+    },
+    {
+     "value": "mic",
+     "label_ar": "مايك مدمج",
+     "label_en": "Built-in mic"
+    },
+    {
+     "value": "two_way",
+     "label_ar": "صوت باتجاهين",
+     "label_en": "Two-way audio"
+    }
+   ],
+   "group_ar": "الذكاء الاصطناعي",
+   "group_en": "Smart features",
+   "label_ar": "الصوت",
+   "label_en": "Audio",
+   "filterable": true
+  },
+  {
+   "key": "active_deterrence",
+   "type": "boolean",
+   "group_ar": "الذكاء الاصطناعي",
+   "group_en": "Smart features",
+   "label_ar": "ضوء تحذيري وإنذار صوتي",
+   "label_en": "Strobe light & audible warning",
+   "filterable": true
+  },
+  {
+   "key": "power",
+   "type": "multiselect",
+   "options": [
+    {
+     "value": "poe",
+     "label_ar": "PoE عبر كيبل الشبكة",
+     "label_en": "PoE"
+    },
+    {
+     "value": "12v_dc",
+     "label_ar": "12V DC",
+     "label_en": "12 V DC"
+    },
+    {
+     "value": "24v_ac",
+     "label_ar": "24V AC",
+     "label_en": "24 V AC"
+    }
+   ],
+   "group_ar": "الاتصال والطاقة",
+   "group_en": "Connectivity & power",
+   "label_ar": "الطاقة",
+   "label_en": "Power",
+   "filterable": true
+  },
+  {
+   "key": "video_compression",
+   "type": "text",
+   "group_ar": "الاتصال والطاقة",
+   "group_en": "Connectivity & power",
+   "label_ar": "ضغط الفيديو",
+   "label_en": "Video compression"
+  },
+  {
+   "key": "onboard_storage",
+   "type": "text",
+   "group_ar": "التخزين",
+   "group_en": "Storage",
+   "label_ar": "التخزين الداخلي",
+   "label_en": "On-board storage"
+  },
+  {
+   "key": "protection",
+   "type": "text",
+   "group_ar": "التصميم والحماية",
+   "group_en": "Build & protection",
+   "label_ar": "الحماية من الماء والغبار",
+   "label_en": "Ingress protection"
+  },
+  {
+   "key": "vandal_proof",
+   "type": "boolean",
+   "group_ar": "التصميم والحماية",
+   "group_en": "Build & protection",
+   "label_ar": "مقاومة التخريب IK10",
+   "label_en": "Vandal-proof (IK10)",
+   "filterable": false
+  },
+  {
+   "key": "operating_temperature",
+   "type": "text",
+   "group_ar": "التصميم والحماية",
+   "group_en": "Build & protection",
+   "label_ar": "حرارة التشغيل",
+   "label_en": "Operating temperature"
+  }
+ ]
+}
