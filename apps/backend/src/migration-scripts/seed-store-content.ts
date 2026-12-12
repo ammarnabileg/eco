@@ -24,8 +24,8 @@ export default async function seed_store_content({
   })
 
   const badges = [
-    { icon: "shield", title_ar: "ضمان سنتين", title_en: "2-Year Warranty", subtitle_ar: "على جميع المنتجات", subtitle_en: "On every product" },
-    { icon: "ret", title_ar: "إرجاع 30 يوم", title_en: "30-Day Return", subtitle_ar: "استبدال بدون تعقيد", subtitle_en: "Hassle-free exchange" },
+    { icon: "shield", title_ar: "ضمان الوكيل", title_en: "Manufacturer Warranty", subtitle_ar: "حسب كل منتج", subtitle_en: "As stated per product" },
+    { icon: "ret", title_ar: "استبدال وإرجاع 14 يوم", title_en: "14-Day Returns", subtitle_ar: "حسب سياسة الإرجاع", subtitle_en: "Per our return policy" },
     { icon: "truck", title_ar: "توصيل سريع", title_en: "Fast Delivery", subtitle_ar: "لكل محافظات الكويت", subtitle_en: "All Kuwait governorates" },
     { icon: "wallet", title_ar: "دفع آمن", title_en: "Secure Payment", subtitle_ar: "كي نت وبطاقات ائتمان", subtitle_en: "KNET & credit cards" },
     { icon: "headset", title_ar: "دعم فني", title_en: "Expert Support", subtitle_ar: "فنيون جاهزون لخدمتك", subtitle_en: "Technicians on call" },

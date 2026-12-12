@@ -86,5 +86,17 @@ medusaIntegrationTestRunner({
       expect((await fail(api.post("/admin/content/pages/careers", { title_ar: "x" }, admin))).status).toBe(404)
       expect((await fail(api.get("/store/content/pages/terms", store))).status).toBe(404)
     })
+
+    it("refuses to publish a draft with unfilled ⟦…⟧ blanks", async () => {
+      await api.post("/admin/content/pages/shipping-policy", { title_ar: "التوصيل", body_ar: "مجاني فوق ⟦المبلغ⟧ د.ك." }, admin)
+      const blank = await fail(api.post("/admin/content/pages/shipping-policy/publish", {}, admin))
+      expect(blank.status).toBe(400)
+      expect(blank.data?.message).toContain("فراغات")
+      expect((await fail(api.get("/store/content/pages/shipping-policy", store))).status).toBe(404)
+
+      await api.post("/admin/content/pages/shipping-policy", { title_ar: "التوصيل", body_ar: "مجاني فوق 20 د.ك." }, admin)
+      await api.post("/admin/content/pages/shipping-policy/publish", {}, admin)
+      expect((await api.get("/store/content/pages/shipping-policy", store)).data.page.body_ar).toBe("مجاني فوق 20 د.ك.")
+    })
   },
 })

@@ -93,5 +93,6 @@
   "pay_method_samsung_pay": "Samsung Pay",
   "pay_method_taly": "Taly — split it interest-free",
   "pay_method_deema": "Deema — pay in instalments",
-  "pay_method_manual": "Manual payment (testing only)"
+  "pay_method_manual": "Manual payment (testing only)",
+  "no_payment_methods": "Online payment is not available right now. Contact us and we will complete your order with you."
 }

@@ -1,0 +1,67 @@
+{
+  "title_ar": "الأسئلة الشائعة",
+  "title_en": "FAQ",
+  "summary_ar": "إجابات سريعة عن الطلب والتوصيل والإرجاع والتركيب.",
+  "summary_en": "Quick answers about orders, delivery, returns and installation.",
+  "body_ar": "",
+  "body_en": "",
+  "faq": [
+    {
+      "group_ar": "الطلب والدفع",
+      "group_en": "Orders and payment",
+      "q_ar": "إيه طرق الدفع المتاحة؟",
+      "a_ar": "طرق الدفع المتاحة بتظهر في صفحة الدفع، وتشمل كي نت والبطاقات، والتقسيط مع Taly أو Deema للمنتجات المؤهلة.",
+      "q_en": "Which payment methods do you accept?",
+      "a_en": "The available methods are shown at checkout, including KNET and cards, and Taly or Deema instalments for eligible products."
+    },
+    {
+      "group_ar": "الطلب والدفع",
+      "group_en": "Orders and payment",
+      "q_ar": "يعني إيه «السعر عند الطلب»؟",
+      "a_ar": "المنتجات دي سعرها بيعتمد على الكمية أو التركيب. ابعت طلب من صفحة المنتج وفريقنا يبعتلك عرض سعر.",
+      "q_en": "What does “price on request” mean?",
+      "a_en": "The price depends on quantity or installation. Send a request from the product page and our team will send you a quote."
+    },
+    {
+      "group_ar": "التوصيل",
+      "group_en": "Delivery",
+      "q_ar": "بتوصلوا فين وبكام؟",
+      "a_ar": "بنوصل لكل محافظات الكويت. التوصيل مجاني فوق ⟦المبلغ⟧ د.ك. التفاصيل في [سياسة التوصيل](/shipping-policy).",
+      "q_en": "Where do you deliver and what does it cost?",
+      "a_en": "Every governorate in Kuwait, free over KWD ⟦amount⟧. See the [delivery policy](/shipping-policy)."
+    },
+    {
+      "group_ar": "التوصيل",
+      "group_en": "Delivery",
+      "q_ar": "أتابع طلبي إزاي؟",
+      "a_ar": "من صفحة [تتبع الطلب](/track-order)، بكود بيوصلك على واتساب.",
+      "q_en": "How do I track my order?",
+      "a_en": "On the [track order page](/track-order) with a code sent on WhatsApp."
+    },
+    {
+      "group_ar": "الإرجاع والضمان",
+      "group_en": "Returns and warranty",
+      "q_ar": "أقدر أرجّع المنتج؟",
+      "a_ar": "أيوه خلال 14 يوم من الاستلام بشروط [سياسة الإرجاع](/return-policy).",
+      "q_en": "Can I return a product?",
+      "a_en": "Yes, within 14 days of delivery under our [return policy](/return-policy)."
+    },
+    {
+      "group_ar": "الإرجاع والضمان",
+      "group_en": "Returns and warranty",
+      "q_ar": "الضمان كام؟",
+      "a_ar": "ضمان الوكيل، ومدته حسب كل منتج. التفاصيل في [صفحة الضمان](/warranty).",
+      "q_en": "How long is the warranty?",
+      "a_en": "The manufacturer warranty, which depends on the product. See the [warranty page](/warranty)."
+    },
+    {
+      "group_ar": "التركيب",
+      "group_en": "Installation",
+      "q_ar": "بتركّبوا الكاميرات؟",
+      "a_ar": "أيوه، احجز من صفحة [خدمة التركيب](/installation) وهنتواصل معاك نحدد الموعد والتكلفة.",
+      "q_en": "Do you install cameras?",
+      "a_en": "Yes. Book on the [installation page](/installation) and we will confirm the date and cost."
+    }
+  ],
+  "slug": "faq"
+}

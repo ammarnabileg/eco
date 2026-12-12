@@ -93,5 +93,6 @@
   "pay_method_samsung_pay": "Samsung Pay",
   "pay_method_taly": "تالي Taly — قسّمها بدون فوائد",
   "pay_method_deema": "ديما Deema — قسّط مشترياتك",
-  "pay_method_manual": "دفع يدوي (للتجربة فقط)"
+  "pay_method_manual": "دفع يدوي (للتجربة فقط)",
+  "no_payment_methods": "الدفع الإلكتروني غير متاح حالياً. تواصل معنا وسنكمل طلبك معك."
 }

@@ -215,7 +215,16 @@ const Payment = ({
           {otp?.required && !phoneVerified && (
             <WhatsappOtp cartId={cart.id} phone={otp.phone} onVerified={() => setPhoneVerified(true)} />
           )}
-          {!paidByGiftcard && methods?.length && (
+          {!paidByGiftcard && !methods?.length && (
+            <div
+              className="rounded-xl border border-laly-line bg-laly-bg p-4 text-sm text-laly-ink"
+              role="status"
+              data-testid="no-payment-methods"
+            >
+              {t("checkout.no_payment_methods")}
+            </div>
+          )}
+          {!paidByGiftcard && !!methods?.length && (
             <>
               <RadioGroup
                 value={selectedPaymentMethod}

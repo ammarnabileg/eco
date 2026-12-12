@@ -64,6 +64,11 @@ const releasePageStep = createStep(
     if (!page.title_ar.trim() || (!page.body_ar.trim() && !faq.length)) {
       throw new MedusaError(MedusaError.Types.INVALID_DATA, "الصفحة فاضية: اكتب العنوان والمحتوى بالعربي قبل النشر.")
     }
+    // Drafts prepared for the owner mark facts only they can supply as ⟦…⟧.
+    const text = [page.title_ar, page.title_en, page.summary_ar, page.summary_en, page.body_ar, page.body_en, JSON.stringify(page.faq ?? null)].join("\n")
+    if (text.includes("⟦")) {
+      throw new MedusaError(MedusaError.Types.INVALID_DATA, "الصفحة فيها فراغات ⟦…⟧ لسه متملتش. املاها قبل النشر.")
+    }
     const version = page.version + 1
     const revision = await svc.createContentPageRevisions({
       page_id: page.id,
