@@ -1,0 +1,93 @@
+{
+  "handle": "4-mp-colorvu-fixed-bullet-network-camera-ds-2cd2t47g2-l28mmc",
+  "title_ar": "كاميرا بولت 4 ميجا ColorVu عدسة 2.8 مم Hikvision DS-2CD2T47G2-L",
+  "title_en": "Hikvision DS-2CD2T47G2-L 4 MP ColorVu Bullet Camera (2.8 mm)",
+  "subtitle_ar": "دقة 4 ميجا مع صورة ملونة ليلاً حتى 60 متراً وتمييز الإنسان والمركبة",
+  "subtitle_en": "4 MP detail, 24/7 colour with 60 m white light and human/vehicle detection",
+  "description_ar": "كاميرا Hikvision DS-2CD2T47G2-L هي كاميرا بولت شبكية (IP) بدقة 4 ميجابكسل (2688 × 1520)، بمستشعر 1/1.8\" بوصة وعدسة ثابتة 2.8 مم وزاوية رؤية أفقية 112°. تناسب مداخل البيوت والفلل والمحلات والمكاتب في الكويت.\n\nتقنية ColorVu مع فتحة عدسة F1.0 وإضاءة بيضاء دافئة بمدى 60 متراً تعطي صورة ملونة على مدار 24 ساعة بدلاً من الأبيض والأسود. وتقنية WDR بقوة 130 dB توضح الصورة أمام الشمس والإضاءة الخلفية القوية.\n\nتعتمد على AcuSense بالتعلم العميق لتمييز الإنسان والمركبة وتقليل الإنذارات الكاذبة من الحيوانات أو حركة الأشجار، مع عبور الخط والتسلل ودخول المنطقة والخروج منها، والتقاط الوجوه. هذه النسخة بدون ميكروفون مدمج.\n\nالكاميرا مصنفة IP67 ضد الماء والغبار، وتعمل من -30 إلى 60 درجة مئوية. تعمل عبر كيبل شبكة PoE (802.3af) أو محول 12 فولت. اربطها بجهاز NVR من Hikvision يدعم 4 ميجا مع قرص صلب، أو سجّل على بطاقة microSD حتى 512 جيجابايت، وشاهد البث من الجوال عبر تطبيق Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2T47G2-L is a 4 MP (2688 × 1520) bullet network camera with a 1/1.8\" sensor, a fixed 2.8 mm lens and a 112° horizontal view. It suits home and villa entrances, shops and offices.\n\nColorVu, an F1.0 lens and warm white light with a 60 m range give colour images around the clock. 130 dB WDR handles strong backlight.\n\nAcuSense deep learning separates people and vehicles from other motion to cut false alarms, with line crossing and intrusion, region entrance and exit and face capture. This version has no built-in microphone.\n\nThe housing is IP67 rated and runs from -30 °C to 60 °C. Power it by PoE (802.3af) or 12 VDC. Record to a Hikvision NVR that supports 4 MP with a hard drive, or to a microSD card up to 512 GB, and view it on Hik-Connect.",
+  "highlights_ar": [
+    "دقة 4 ميجابكسل (2688 × 1520) مع عدسة ثابتة 2.8 مم",
+    "صورة ملونة ليلاً حتى 60 متراً",
+    "تمييز الإنسان والمركبة AcuSense مع حماية المحيط والتقاط الوجوه",
+    "WDR بقوة 130 dB وضغط H.265+",
+    "IP67 ضد الماء والغبار، PoE أو 12 فولت، microSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "4 MP (2688 × 1520), fixed 2.8 mm lens",
+    "24/7 colour with 60 m white light",
+    "AcuSense human/vehicle detection, perimeter protection, face capture",
+    "130 dB WDR and H.265+",
+    "IP67 rated, PoE or 12 VDC, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "form_factor": "bullet",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "112°",
+    "wdr_db": 130,
+    "night_technologies": [
+      "colorvu"
+    ],
+    "night_range_m": 60,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "none",
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟ وهل الصورة ملونة في الليل؟",
+      "answer_ar": "نعم، تقنية ColorVu تعطي صورة ملونة طوال الليل بالاعتماد على فتحة F1.0 وإضاءة بيضاء بمدى 60 متراً. لا تحتوي على أشعة تحت حمراء.",
+      "question_en": "What is the night range, and is the picture in colour at night?",
+      "answer_en": "Yes. ColorVu gives colour all night using an F1.0 lens and white light with a 60 m range. It has no IR."
+    },
+    {
+      "question_ar": "هل تعمل بدون جهاز تسجيل NVR؟",
+      "answer_ar": "نعم، فيها منفذ بطاقة microSD حتى 512 جيجابايت للتسجيل داخل الكاميرا، وتُشاهد عبر تطبيق Hik-Connect. لعدة كاميرات أو حفظ أطول يُنصح بجهاز NVR يدعم 4 ميجا مع قرص صلب.",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Yes. It records to a microSD card up to 512 GB and works with Hik-Connect. For several cameras or longer retention, use an NVR that supports 4 MP with a hard drive."
+    },
+    {
+      "question_ar": "هل تحتاج إلى محول كهرباء؟",
+      "answer_ar": "لا يلزم مع سويتش أو NVR يدعم PoE (802.3af)، فكيبل الشبكة يوصل الكهرباء والبيانات. وتقبل أيضاً محول 12 فولت DC.",
+      "question_en": "Do I need a power adapter?",
+      "answer_en": "Not with an 802.3af PoE switch or NVR; one network cable carries power and data. It also accepts 12 VDC."
+    },
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "لا، لا يوجد ميكروفون مدمج في هذه الكاميرا.",
+      "question_en": "Does it record audio?",
+      "answer_en": "No, this camera has no built-in microphone."
+    },
+    {
+      "question_ar": "هل تصلح للتركيب الخارجي؟",
+      "answer_ar": "نعم، مصنفة IP67 ضد الماء والغبار وتعمل من -30 إلى 60 درجة مئوية.",
+      "question_en": "Is it suitable outdoors?",
+      "answer_en": "Yes. It is IP67 rated and works from -30 °C to 60 °C."
+    }
+  ],
+  "seo_title_ar": "كاميرا بولت 4 ميجا هيكفيجن DS-2CD2T47G2-L",
+  "seo_title_en": "Hikvision DS-2CD2T47G2-L 4 MP Bullet Camera",
+  "seo_description_ar": "كاميرا مراقبة 4 ميجا من Hikvision مع صورة ملونة ليلاً حتى 60 متراً، تمييز الإنسان والمركبة، WDR 130 dB، حماية IP67، تعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD2T47G2-L 4 MP bullet camera: 24/7 colour with 60 m white light, human/vehicle detection, 130 dB WDR, IP67, PoE.",
+  "mpn": "DS-2CD2T47G2-L",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000058339/DS-2CD2T47G2-L-C_Datasheet_V5.5.112_20230418.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000058339/DS-2CD2T47G2-L-C_Datasheet_V5.5.112_20230418.pdf",
+    "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2t47g2-l/"
+  ],
+  "notes": "Specs from the official DS-2CD2T47G2-L (C) datasheet V5.5.112 dated 2023-04-18. Hikvision's global page marks this model as discontinued. No microphone listed, so audio = none. White light only (no IR). Operating temperature, compression and power from the same sheet."
+}

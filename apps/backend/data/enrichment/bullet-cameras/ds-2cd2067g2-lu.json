@@ -1,0 +1,52 @@
+{
+  "handle": "ds-2cd2067g2-lu",
+  "title_ar": "كاميرا مراقبة ميني بولت 6 ميجا Hikvision DS-2CD2067G2-LU",
+  "title_en": "Hikvision DS-2CD2067G2-LU 6 MP Mini Bullet Network Camera",
+  "subtitle_ar": "كاميرا مراقبة شبكية 6 ميجا للتركيب الخارجي، المواصفات التفصيلية عند الطلب",
+  "subtitle_en": "6 MP outdoor network camera; detailed specs on request",
+  "description_ar": "كاميرا Hikvision DS-2CD2067G2-LU هي كاميرا مراقبة ميني بولت شبكية (IP) بدقة 6 ميجابكسل حسب اسم المنتج، مخصصة للتركيب الخارجي حول البيوت والفلل والمحلات والمكاتب ومواقف السيارات في الكويت.\n\nتتصل بالشبكة بكيبل واحد، ويمكن ربطها بجهاز تسجيل NVR مع قرص صلب ومشاهدتها من الجوال عبر تطبيق Hik-Connect.\n\nلم نتمكن بعد من التحقق من المواصفات التفصيلية لهذا الموديل من نشرة الشركة المصنعة الرسمية، لذلك لا نعرض أرقاماً مثل مدى الرؤية الليلية أو زاوية الرؤية أو استهلاك الطاقة حتى تتأكد. للحصول على المواصفات الدقيقة تواصل معنا وسنرسل لك النشرة الرسمية للموديل قبل الشراء، مع اقتراح جهاز التسجيل والسويتش المناسبين لعدد الكاميرات لديك ومساحة التخزين المطلوبة لمدة الحفظ التي تريدها. ويمكننا أيضاً مساعدتك في اختيار مكان التركيب المناسب لتغطية المدخل أو الحوش أو موقف السيارات.",
+  "description_en": "The Hikvision DS-2CD2067G2-LU is a 6 MP mini bullet network (IP) camera, going by the product name, for outdoor use around homes, villas, shops, offices and car parks.\n\nIt connects with one network cable and works with an NVR and hard drive, with live view on your phone through the Hik-Connect app.\n\nWe have not yet verified this model's detailed specifications against an official manufacturer datasheet, so we do not list figures such as night range, field of view or power draw. Contact us for the official datasheet before you buy, and we will suggest the right recorder, PoE switch and storage for your setup.",
+  "highlights_ar": [
+    "كاميرا مراقبة شبكية IP بدقة 6 ميجا",
+    "شكل ميني بولت للتركيب الخارجي",
+    "تعمل مع جهاز تسجيل NVR",
+    "مشاهدة من الجوال عبر التطبيق"
+  ],
+  "highlights_en": [
+    "6 MP IP network camera",
+    "Mini bullet form for outdoor installation",
+    "Works with an NVR",
+    "Mobile viewing via app"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "هل تعمل مع جهاز تسجيل NVR؟",
+      "answer_ar": "نعم، هي كاميرا شبكية IP تُربط بجهاز NVR مع قرص صلب. تواصل معنا لنقترح الجهاز المناسب لعدد الكاميرات.",
+      "question_en": "Does it work with an NVR?",
+      "answer_en": "Yes, it is an IP camera for use with an NVR and hard drive. Contact us and we will suggest a suitable recorder."
+    },
+    {
+      "question_ar": "أين أجد المواصفات الكاملة؟",
+      "answer_ar": "لم نتحقق بعد من المواصفات من النشرة الرسمية، تواصل معنا وسنرسلها لك قبل الشراء.",
+      "question_en": "Where can I get the full specifications?",
+      "answer_en": "We have not yet verified them against the official datasheet; contact us and we will send it before you buy."
+    },
+    {
+      "question_ar": "هل يمكن مشاهدتها من الجوال؟",
+      "answer_ar": "نعم، عبر تطبيق Hik-Connect عند ربطها بالإنترنت.",
+      "question_en": "Can I view it on my phone?",
+      "answer_en": "Yes, through the Hik-Connect app when it is online."
+    }
+  ],
+  "seo_title_ar": "كاميرا مراقبة 6 ميجا DS-2CD2067G2-LU",
+  "seo_title_en": "Hikvision DS-2CD2067G2-LU 6MP Bullet Camera",
+  "seo_description_ar": "كاميرا مراقبة شبكية Hikvision DS-2CD2067G2-LU بدقة 6 ميجا للتركيب الخارجي، تعمل مع جهاز NVR ومشاهدة من الجوال. تواصل معنا للمواصفات الرسمية.",
+  "seo_description_en": "Hikvision DS-2CD2067G2-LU 6MP outdoor IP bullet camera for homes, villas and shops in Kuwait. Works with an NVR and mobile app. Ask us for the official dat",
+  "mpn": "DS-2CD2067G2-LU",
+  "source_url": "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2067g2-l-u-/",
+  "sources": [
+    "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2067g2-l-u-/"
+  ],
+  "notes": "No readable official datasheet for DS-2CD2067G2-L(U): the official product page (which marks the model discontinued) rendered empty to WebFetch and no PDF URL was found on assets.hikvision.com. The DS-2CD2067G2H-LIU/SL sheet is a different camera, so it was not used. Specs left empty."
+}

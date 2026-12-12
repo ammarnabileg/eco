@@ -1,0 +1,90 @@
+{
+  "handle": "12mp-acusense-smart-hybrid-light-fixed-bullet-network-camera-ds-2cd20123g2-liuy28mm",
+  "title_ar": "كاميرا مراقبة بولت 12 ميجا AcuSense بإضاءة هجينة ذكية عدسة 2.8 مم Hikvision DS-2CD20123G2-LIUY",
+  "title_en": "Hikvision DS-2CD20123G2-LIUY 12 MP AcuSense Smart Hybrid Light Fixed Bullet Camera (2.8 mm)",
+  "subtitle_ar": "دقة 12 ميجا مع إضاءة هجينة (IR وضوء أبيض) حتى 40 متراً وميكروفون مدمج",
+  "subtitle_en": "12 MP detail, Smart Hybrid Light up to 40 m and a built-in microphone",
+  "description_ar": "كاميرا Hikvision DS-2CD20123G2-LIUY هي كاميرا بولت شبكية (IP) بدقة 12 ميجابكسل (4608 × 2592) من سلسلة Pro، بعدسة ثابتة 2.8 مم وزاوية رؤية أفقية 94.2 درجة. تناسب مداخل البيوت والفلل وواجهات المحلات والمكاتب ومواقف السيارات في الكويت عندما تحتاج تفاصيل أوضح من كاميرات 4 و8 ميجا.\n\nتجمع الإضاءة الهجينة الذكية بين الأشعة تحت الحمراء والضوء الأبيض بمدى يصل إلى 40 متراً، مع ثلاثة أوضاع إضاءة: يمكن أن تبقى الصورة بالأبيض والأسود بهدوء، أو تتحول إلى صورة ملونة بالضوء الأبيض عند رصد شخص أو مركبة. تقنية WDR بقوة 120 dB تساعد أمام الإضاءة الخلفية القوية.\n\nتقنية AcuSense بالتعلم العميق تميز الإنسان والمركبة وتقلل الإنذارات الكاذبة، مع عبور الخط والتسلل ودخول المنطقة والخروج منها والتقاط الوجوه. فيها ميكروفون مدمج لتسجيل الصوت مع الفيديو. الهيكل معدني مصنف IP67 مع تصميم مقاوم للتآكل بمعيار NEMA 4X، ويعمل من -30 إلى 60 درجة مئوية.\n\nتعمل بكيبل شبكة PoE أو محول 12 فولت، وتسجل على جهاز NVR من Hikvision يدعم 12 ميجا مع قرص صلب أو على بطاقة microSD حتى 512 جيجابايت، وتُشاهد من الجوال عبر تطبيق Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD20123G2-LIUY is a 12 MP (4608 × 2592) Pro Series bullet network camera with a fixed 2.8 mm lens and a 94.2° horizontal view. It suits home and villa entrances, shop fronts, offices and car parks where you want more detail than 4 or 8 MP gives.\n\nSmart Hybrid Light combines IR and white light with a range of up to 40 m and three lighting modes, so the camera can stay in discreet black and white and switch to colour with white light when a person or vehicle appears. 120 dB WDR handles strong backlight.\n\nAcuSense deep learning separates humans and vehicles from other motion, with line crossing, intrusion, region entrance/exit and face capture. A built-in microphone records audio with the video. The metal housing is IP67 rated with an anti-corrosion design to NEMA 4X, and works from -30 °C to 60 °C.\n\nPower it by PoE or 12 VDC, record to a 12 MP-capable Hikvision NVR or a microSD card up to 512 GB, and view it in Hik-Connect.",
+  "highlights_ar": [
+    "دقة 12 ميجابكسل (4608 × 2592) بعدسة ثابتة 2.8 مم وزاوية 94.2°",
+    "إضاءة هجينة ذكية (IR وضوء أبيض) حتى 40 متراً",
+    "تمييز الإنسان والمركبة AcuSense مع حماية المحيط والتقاط الوجوه",
+    "ميكروفون مدمج لتسجيل الصوت",
+    "هيكل معدني IP67 ومقاوم للتآكل NEMA 4X",
+    "PoE أو 12 فولت، وmicroSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "12 MP (4608 × 2592), fixed 2.8 mm lens, 94.2° view",
+    "Smart Hybrid Light (IR + white) up to 40 m",
+    "AcuSense human/vehicle detection, perimeter protection, face capture",
+    "Built-in microphone",
+    "Metal IP67 housing, NEMA 4X anti-corrosion",
+    "PoE or 12 VDC, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 12,
+    "form_factor": "bullet",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "94.2°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "smart_hybrid",
+      "ir"
+    ],
+    "night_range_m": 40,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "mic",
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, NEMA 4X",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل الصورة ملونة في الليل؟",
+      "answer_ar": "نعم عند الحاجة، فالإضاءة الهجينة تشغّل الضوء الأبيض لصورة ملونة حتى 40 متراً، ويمكن ضبطها لتبقى بالأشعة تحت الحمراء (أبيض وأسود) وتتحول للون عند رصد شخص أو مركبة.",
+      "question_en": "Is the picture in colour at night?",
+      "answer_en": "Yes when needed: Smart Hybrid Light uses white light for colour up to 40 m, or stays on IR (black and white) and switches to colour when a person or vehicle is detected."
+    },
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "نعم، فيها ميكروفون مدمج واحد. لا يوجد سماعة، لذا لا تدعم التحدث عبر الكاميرا.",
+      "question_en": "Does it record audio?",
+      "answer_en": "Yes, it has one built-in microphone. There is no speaker, so it does not do two-way talk."
+    },
+    {
+      "question_ar": "هل تعمل بدون جهاز تسجيل NVR؟",
+      "answer_ar": "نعم، تسجل على بطاقة microSD حتى 512 جيجابايت وتُشاهد عبر Hik-Connect. لعدة كاميرات أو حفظ أطول يُفضّل جهاز NVR يدعم 12 ميجا.",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Yes. It records to a microSD card up to 512 GB and works with Hik-Connect. For several cameras or longer retention use a 12 MP-capable NVR."
+    },
+    {
+      "question_ar": "هل تحتاج إلى محول كهرباء؟",
+      "answer_ar": "لا مع سويتش أو NVR يدعم PoE (802.3af)، فكيبل الشبكة يوصل الكهرباء والبيانات. وتقبل أيضاً محول 12 فولت.",
+      "question_en": "Do I need a power adapter?",
+      "answer_en": "Not with an 802.3af PoE switch or NVR. It also accepts 12 VDC."
+    }
+  ],
+  "seo_title_ar": "كاميرا بولت 12 ميجا هيكفيجن DS-2CD20123G2-LIUY",
+  "seo_title_en": "Hikvision DS-2CD20123G2-LIUY 12MP Hybrid Light Bullet",
+  "seo_description_ar": "كاميرا مراقبة بولت 12 ميجا من Hikvision بإضاءة هجينة حتى 40 م، تمييز الإنسان والمركبة، ميكروفون مدمج، IP67، تعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD20123G2-LIUY 12MP bullet: Smart Hybrid Light up to 40 m, AcuSense human/vehicle detection, built-in mic, IP67, PoE.",
+  "mpn": "DS-2CD20123G2-LIUY",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/m000170405/DS-2CD20123G2-LIUY_Datasheet_20260105.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/m000170405/DS-2CD20123G2-LIUY_Datasheet_20260105.pdf",
+    "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd20123g2-li-u-y/"
+  ],
+  "notes": "Specs from the official DS-2CD20123G2-LI(U)Y family datasheet dated 2026-01-05 (WebFetch + pdftotext); the 2026-01-28 copy (sm000108308) returned 403. FOV is for the 2.8 mm lens. Audio 'mic': the sheet gives -U versions a built-in single microphone and no speaker. Min. illumination: colour 0.005 lux @ F1.6. No IK rating in the sheet, so vandal_proof left out."
+}

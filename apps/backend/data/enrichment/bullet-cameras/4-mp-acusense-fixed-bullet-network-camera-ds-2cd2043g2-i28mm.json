@@ -1,0 +1,94 @@
+{
+  "handle": "4-mp-acusense-fixed-bullet-network-camera-ds-2cd2043g2-i28mm",
+  "title_ar": "كاميرا مراقبة بولت 4 ميجا AcuSense Hikvision DS-2CD2043G2-I",
+  "title_en": "Hikvision DS-2CD2043G2-I 4 MP AcuSense Bullet Network Camera (2.8 mm)",
+  "subtitle_ar": "دقة 4 ميجا مع رؤية ليلية حتى 40 متراً وتمييز الإنسان والمركبة",
+  "subtitle_en": "4 MP detail, night range up to 40 m, human/vehicle detection",
+  "description_ar": "كاميرا Hikvision DS-2CD2043G2-I هي كاميرا مراقبة بولت شبكية (IP) بدقة 4 ميجابكسل (2688 × 1520) ومستشعر 1/3\"، مع عدسة 2.8 مم وزاوية رؤية أفقية 103°. تناسب مداخل البيوت والفلل ومحيطها، والمحلات والمكاتب والمستودعات ومواقف السيارات في الكويت.\n\nتعطي صورة ملونة حتى 0.005 لوكس، وفي الظلام التام تعمل الأشعة تحت الحمراء بمدى يصل إلى 40 متراً. تقنية WDR بقوة 120 dB توضح الصورة أمام الإضاءة الخلفية القوية مثل المداخل المواجهة للشمس.\n\nتعتمد على AcuSense بالتعلم العميق لتمييز الإنسان والمركبة، فتقل الإنذارات الكاذبة من الحيوانات وحركة الأشجار والظلال، مع عبور الخط والتسلل، والتعرف على الوجوه. هذه النسخة بدون ميكروفون. مصنفة IP67 لمقاومة الماء والغبار، وتعمل من -30 إلى 60 درجة مئوية.\n\nتعمل عبر كيبل شبكة PoE ‏(802.3af) أو محول 12 فولت DC. يمكن ربطها بجهاز تسجيل NVR من Hikvision يدعم دقة 4 ميجا مع قرص صلب، أو التسجيل على بطاقة microSD حتى 512 جيجابايت، والمشاهدة من الجوال عبر تطبيق Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2043G2-I is a 4 MP (2688 × 1520) bullet network camera with a 1/3\" sensor, a fixed 2.8 mm lens and a 103° horizontal field of view. It suits home and villa entrances and perimeters, shops, offices, warehouses and car parks.\n\nColour down to 0.005 lux, and IR up to 40 m in total darkness. 120 dB WDR handles strong backlight such as sun-facing entrances.\n\nAcuSense deep learning separates humans and vehicles from other motion to cut false alarms, with line crossing and intrusion detection and face capture. This version has no microphone. Rated IP67; operates from -30 °C to 60 °C.\n\nPower it by PoE (802.3af) or 12 VDC. Record to a 4 MP-capable Hikvision NVR with a hard drive or to a microSD card up to 512 GB, and view on your phone with Hik-Connect.",
+  "highlights_ar": [
+    "دقة 4 ميجابكسل (2688 × 1520) مع عدسة 2.8 مم وزاوية 103°",
+    "أشعة IR حتى 40 متراً",
+    "تمييز الإنسان والمركبة AcuSense مع عبور الخط والتسلل",
+    "WDR بقوة 120 dB وضغط H.265+",
+    "هيكل مصنف IP67 لمقاومة الماء والغبار",
+    "تعمل بكيبل PoE ‏(802.3af) أو محول 12 فولت، وتدعم microSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "4 MP (2688 × 1520), fixed 2.8 mm lens, 103° view",
+    "IR, up to 40 m",
+    "AcuSense human/vehicle detection, line crossing, intrusion",
+    "120 dB WDR and H.265+",
+    "Rated IP67",
+    "PoE (802.3af) or 12 VDC, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "form_factor": "bullet",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "103°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "ir"
+    ],
+    "night_range_m": 40,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "none",
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟ وهل الصورة ملونة في الليل؟",
+      "answer_ar": "تعطي صورة ملونة حتى 0.005 لوكس، وفي الظلام التام تعمل الأشعة تحت الحمراء بمدى يصل إلى 40 متراً.",
+      "question_en": "What is the night range, and is the picture in colour at night?",
+      "answer_en": "Colour down to 0.005 lux, and IR up to 40 m in total darkness."
+    },
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "هذه النسخة بدون ميكروفون.",
+      "question_en": "Does it record audio?",
+      "answer_en": "This version has no microphone."
+    },
+    {
+      "question_ar": "هل تعمل بدون جهاز تسجيل NVR؟",
+      "answer_ar": "نعم، فيها منفذ بطاقة microSD حتى 512 جيجابايت للتسجيل داخل الكاميرا، وتُشاهد عبر تطبيق Hik-Connect. لعدة كاميرات أو حفظ أطول يُنصح بجهاز NVR مع قرص صلب.",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Yes. It records to a microSD card up to 512 GB and works with Hik-Connect. For several cameras or longer retention, use an NVR with a hard drive."
+    },
+    {
+      "question_ar": "هل تحتاج إلى محول كهرباء؟",
+      "answer_ar": "لا يلزم مع سويتش أو NVR يدعم PoE ‏(802.3af)، فكيبل الشبكة يوصل الكهرباء والبيانات. وتقبل أيضاً محول 12 فولت DC.",
+      "question_en": "Do I need a power adapter?",
+      "answer_en": "Not with a PoE (802.3af) switch or NVR; one network cable carries power and data. It also accepts 12 VDC."
+    },
+    {
+      "question_ar": "هل تصلح للتركيب الخارجي؟",
+      "answer_ar": "نعم، مصنفة IP67 لمقاومة الماء والغبار، وتعمل من -30 إلى 60 درجة مئوية.",
+      "question_en": "Is it suitable outdoors?",
+      "answer_en": "Yes. Rated IP67; operates from -30 °C to 60 °C."
+    }
+  ],
+  "seo_title_ar": "كاميرا بولت 4 ميجا هيكفيجن DS-2CD2043G2-I",
+  "seo_title_en": "Hikvision DS-2CD2043G2-I 4MP AcuSense Bullet Camera",
+  "seo_description_ar": "كاميرا مراقبة بولت 4 ميجا من Hikvision، رؤية ليلية حتى 40 م، WDR 120 dB، IP67، تعمل بكيبل PoE وتدعم microSD.",
+  "seo_description_en": "Hikvision DS-2CD2043G2-I 4MP bullet: night range up to 40 m, 120 dB WDR, IP67, PoE power, microSD recording.",
+  "mpn": "DS-2CD2043G2-I",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/sm000058907/DS-2CD2043G2-IU_Datasheet_V5.5.113_20230303.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000058907/DS-2CD2043G2-IU_Datasheet_V5.5.113_20230303.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2043G2-I(U) family datasheet V5.5.113 (2023-03-03); plain -I values used: no microphone (mic only on -U). FOV for the 2.8 mm lens. Smart events: line crossing and intrusion with human/vehicle classification, plus face detection. The sheet classes it as no specific anti-corrosion protection. Fetched via WebFetch, read with pdftotext."
+}

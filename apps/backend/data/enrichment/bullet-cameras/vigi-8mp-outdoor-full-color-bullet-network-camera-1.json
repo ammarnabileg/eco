@@ -1,0 +1,94 @@
+{
+  "handle": "vigi-8mp-outdoor-full-color-bullet-network-camera-1",
+  "title_ar": "كاميرا مراقبة بولت خارجية 8 ميجا VIGI S385",
+  "title_en": "VIGI S385 8 MP Outdoor Full-Color Bullet Network Camera",
+  "subtitle_ar": "دقة 8 ميجا، إضاءة IR وضوء أبيض حتى 30 متراً للرؤية الليلية الملونة، وتمييز الإنسان والمركبة",
+  "subtitle_en": "8 MP detail, iR + white light up to 30 m for colour night video, human/vehicle detection",
+  "description_ar": "كاميرا VIGI S385 هي كاميرا مراقبة شبكية (IP) من نوع بولت بدقة 8 ميجابكسل (3840 × 2160)، مع عدسة ثابتة 4 مم وزاوية رؤية أفقية 91.5°. تناسب البيوت والفلل والمحلات والمكاتب ومواقف السيارات في الكويت.\n\nمزودة بمصباحين للأشعة تحت الحمراء ومصباحين للضوء الأبيض بمدى يقارب 30 متراً، فتعطي صورة ملونة ليلاً عند تشغيل الضوء الأبيض أو صورة بالأبيض والأسود بالأشعة تحت الحمراء. تقنية WDR بقوة 120 dB توضح الصورة أمام الإضاءة الخلفية القوية.\n\nتميّز الأشخاص والمركبات بالذكاء الاصطناعي لتقليل الإنذارات الكاذبة، مع عبور الخط والتسلل. فيها ميكروفون وسماعة مدمجان للتحدث في الاتجاهين، مع الدفاع النشط (إنذار صوتي ووميض الضوء الأبيض) لردع المتسللين. الهيكل معدني ومصنف IP67، ويعمل من -30 إلى 60 درجة مئوية.\n\nتعمل عبر كيبل شبكة PoE (802.3af/at) أو محول 12 فولت. يمكن ربطها بجهاز NVR من VIGI يدعم 8 ميجا مع قرص صلب، أو التسجيل على بطاقة microSD حتى 512 جيجابايت، والمشاهدة من الجوال عبر تطبيق VIGI.",
+  "description_en": "The VIGI S385 is a 8 MP (3840 × 2160) outdoor full-color bullet network camera, a fixed 4 mm lens and a 91.5° horizontal field of view. It suits homes, villas, shops, offices and car parks.\n\nTwo IR LEDs and two white LEDs reach about 30 m, giving full-colour night video with white light or black-and-white video with IR. 120 dB WDR handles strong backlight.\n\nAI people and vehicle classification cuts false alarms, with line crossing and intrusion detection. A built-in microphone and speaker give two-way audio, and Active Defense (audible warning and flashing white light) helps deter intruders. The metal housing is rated IP67, and it runs from -30 °C to 60 °C.\n\nPower it by PoE (802.3af/at) or 12 VDC. Record to a 8 MP-capable VIGI NVR with a hard drive or to a microSD card up to 512 GB, and view on your phone with the VIGI app.",
+  "highlights_ar": [
+    "دقة 8 ميجابكسل (3840 × 2160) مع عدسة ثابتة 4 مم وزاوية رؤية أفقية 91.5°",
+    "إضاءة IR وضوء أبيض حتى 30 متراً للرؤية الليلية الملونة",
+    "تمييز الإنسان والمركبة مع حماية المحيط",
+    "WDR بقوة 120 dB وضغط H.265+",
+    "ميكروفون وسماعة مدمجان مع إنذار صوتي ووميض ضوئي",
+    "IP67، تعمل بكيبل PoE أو 12 فولت، وmicroSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "8 MP (3840 × 2160), fixed 4 mm lens, 91.5° view",
+    "IR + white light up to 30 m for colour night video",
+    "Human/vehicle detection, perimeter protection",
+    "120 dB WDR and H.265+",
+    "Built-in mic and speaker, audible warning and flashing light",
+    "IP67, PoE or 12 VDC, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 8,
+    "form_factor": "bullet",
+    "lens_type": "fixed",
+    "focal_length": "4 mm",
+    "field_of_view": "91.5°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter"
+    ],
+    "audio": "two_way",
+    "active_deterrence": true,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "مزودة بمصباحين للأشعة تحت الحمراء ومصباحين للضوء الأبيض بمدى يقارب 30 متراً، فتعطي صورة ملونة ليلاً عند تشغيل الضوء الأبيض أو صورة بالأبيض والأسود بالأشعة تحت الحمراء.",
+      "question_en": "What is the night range?",
+      "answer_en": "Two IR LEDs and two white LEDs reach about 30 m, giving full-colour night video with white light or black-and-white video with IR."
+    },
+    {
+      "question_ar": "هل تعمل بدون جهاز تسجيل NVR؟",
+      "answer_ar": "نعم، فيها منفذ بطاقة microSD حتى 512 جيجابايت للتسجيل داخل الكاميرا، وتُشاهد عبر تطبيق VIGI. لعدة كاميرات أو حفظ أطول يُنصح بجهاز NVR من VIGI يدعم 8 ميجا مع قرص صلب.",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Yes. It records to a microSD card up to 512 GB and works with the VIGI app. For several cameras or longer retention, use a 8 MP-capable VIGI NVR with a hard drive."
+    },
+    {
+      "question_ar": "هل تحتاج إلى محول كهرباء؟",
+      "answer_ar": "لا يلزم مع سويتش أو NVR يدعم PoE (802.3af/at)، فكيبل الشبكة يوصل الكهرباء والبيانات. وتقبل أيضاً محول 12 فولت DC.",
+      "question_en": "Do I need a power adapter?",
+      "answer_en": "Not with a PoE (802.3af/at) switch or NVR; one network cable carries power and data. It also accepts 12 VDC."
+    },
+    {
+      "question_ar": "هل يمكن التحدث مع الشخص عند الباب؟",
+      "answer_ar": "نعم، فيها ميكروفون وسماعة مدمجان للتحدث في الاتجاهين، ويمكن تفعيل إنذار صوتي وضوء وامض عند رصد شخص.",
+      "question_en": "Can I talk to someone at the gate?",
+      "answer_en": "Yes. The built-in microphone and speaker allow two-way audio, and an audible warning and flashing light can be triggered on detection."
+    },
+    {
+      "question_ar": "هل تصلح للتركيب الخارجي؟",
+      "answer_ar": "نعم، الهيكل معدني ومصنف IP67، ويعمل من -30 إلى 60 درجة مئوية.",
+      "question_en": "Is it suitable for outdoor installation?",
+      "answer_en": "Yes. The metal housing is rated IP67, and it runs from -30 °C to 60 °C."
+    }
+  ],
+  "seo_title_ar": "كاميرا بولت 8 ميجا VIGI VIGI S385",
+  "seo_title_en": "VIGI VIGI S385 8MP Bullet Camera",
+  "seo_description_ar": "كاميرا مراقبة بولت 8 ميجا من VIGI موديل VIGI S385، IR حتى 30 م، تمييز الإنسان والمركبة، WDR 120 dB، IP67، تعمل بكيبل PoE.",
+  "seo_description_en": "VIGI VIGI S385 8MP bullet camera: IR, night range up to 30 m, human/vehicle detection, 120 dB WDR, IP67, PoE, two-way audio, microSD.",
+  "mpn": "VIGI S385",
+  "source_url": "https://www.vigi.com/us/business-networking/vigi-network-camera/insight-s385/",
+  "sources": [
+    "https://www.vigi.com/us/business-networking/vigi-network-camera/insight-s385/",
+    "https://www.tp-link.com/us/business-networking/vigi-network-camera/insight-s385/"
+  ],
+  "notes": "Specs from the official VIGI (TP-Link) InSight S385 product page (US), which lists a 4 mm F1.6 lens (HFOV 91.5°). Some regional VIGI pages also list a 2.8 mm version; the store listing does not say which lens, so confirm before sale. Light: 2 IR LEDs + 2 white LEDs, about 30 m; night_technologies 'ir' only (ColorVu/Smart Hybrid are Hikvision names). WDR 120 dB (DWDR only with analytics on). Active Defense: audible warning and white-light flashing. PoE 802.3af/at class 0, max 11.5 W."
+}

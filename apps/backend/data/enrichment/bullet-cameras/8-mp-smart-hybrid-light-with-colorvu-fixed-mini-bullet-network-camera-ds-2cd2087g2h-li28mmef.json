@@ -1,0 +1,96 @@
+{
+  "handle": "8-mp-smart-hybrid-light-with-colorvu-fixed-mini-bullet-network-camera-ds-2cd2087g2h-li28mmef",
+  "title_ar": "كاميرا مراقبة ميني بولت 4K (8 ميجا) ColorVu Hikvision DS-2CD2087G2H-LI",
+  "title_en": "Hikvision DS-2CD2087G2H-LI 4K (8 MP) ColorVu Mini Bullet Network Camera (2.8 mm)",
+  "subtitle_ar": "دقة 8 ميجا مع رؤية ليلية حتى 40 متراً وتمييز الإنسان والمركبة",
+  "subtitle_en": "8 MP detail, night range up to 40 m, human/vehicle detection",
+  "description_ar": "كاميرا Hikvision DS-2CD2087G2H-LI هي كاميرا مراقبة ميني بولت شبكية (IP) بدقة 8 ميجابكسل (3840 × 2160) ومستشعر 1/1.8\"، مع عدسة 2.8 مم وزاوية رؤية أفقية 105.1°. تناسب مداخل البيوت والفلل ومحيطها، والمحلات والمكاتب والمستودعات ومواقف السيارات في الكويت.\n\nتقنية ColorVu مع عدسة بفتحة كبيرة تعطي صورة ملونة في الإضاءة الضعيفة جداً حتى 0.0005 لوكس، ومع الإضاءة الهجينة الذكية تعمل الكاميرا بالأشعة تحت الحمراء ويمكن تفعيل الضوء الأبيض للحصول على صورة ملونة ليلاً، بمدى يصل إلى 40 متراً. تقنية WDR بقوة 130 dB توضح الصورة أمام الإضاءة الخلفية القوية مثل المداخل المواجهة للشمس.\n\nتعتمد على AcuSense بالتعلم العميق لتمييز الإنسان والمركبة، فتقل الإنذارات الكاذبة من الحيوانات وحركة الأشجار والظلال، مع عبور الخط والتسلل، والتعرف على الوجوه. هذه النسخة بدون ميكروفون. مصنفة IP67 لمقاومة الماء والغبار، وتعمل من -30 إلى 60 درجة مئوية.\n\nتعمل عبر كيبل شبكة PoE ‏(802.3af) أو محول 12 فولت DC. يمكن ربطها بجهاز تسجيل NVR من Hikvision يدعم دقة 8 ميجا مع قرص صلب، أو التسجيل على بطاقة microSD حتى 512 جيجابايت، والمشاهدة من الجوال عبر تطبيق Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2087G2H-LI is a 8 MP (3840 × 2160) mini bullet network camera with a 1/1.8\" sensor, a fixed 2.8 mm lens and a 105.1° horizontal field of view. It suits home and villa entrances and perimeters, shops, offices, warehouses and car parks.\n\nColorVu with a wide-aperture lens keeps colour down to 0.0005 lux, and Smart Hybrid Light switches between IR and white light for colour at night, with a range of up to 40 m. 130 dB WDR handles strong backlight such as sun-facing entrances.\n\nAcuSense deep learning separates humans and vehicles from other motion to cut false alarms, with line crossing and intrusion detection and face capture. This version has no microphone. Rated IP67; operates from -30 °C to 60 °C.\n\nPower it by PoE (802.3af) or 12 VDC. Record to a 8 MP-capable Hikvision NVR with a hard drive or to a microSD card up to 512 GB, and view on your phone with Hik-Connect.",
+  "highlights_ar": [
+    "دقة 8 ميجابكسل (3840 × 2160) مع عدسة 2.8 مم وزاوية 105.1°",
+    "رؤية ليلية ملونة ColorVu مع إضاءة هجينة ذكية حتى 40 متراً",
+    "تمييز الإنسان والمركبة AcuSense مع عبور الخط والتسلل",
+    "WDR بقوة 130 dB وضغط H.265+",
+    "هيكل مصنف IP67 لمقاومة الماء والغبار",
+    "تعمل بكيبل PoE ‏(802.3af) أو محول 12 فولت، وتدعم microSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "8 MP (3840 × 2160), fixed 2.8 mm lens, 105.1° view",
+    "ColorVu colour night vision with Smart Hybrid Light, up to 40 m",
+    "AcuSense human/vehicle detection, line crossing, intrusion",
+    "130 dB WDR and H.265+",
+    "Rated IP67",
+    "PoE (802.3af) or 12 VDC, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 8,
+    "form_factor": "bullet",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "105.1°",
+    "wdr_db": 130,
+    "night_technologies": [
+      "colorvu",
+      "smart_hybrid",
+      "ir"
+    ],
+    "night_range_m": 40,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "none",
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟ وهل الصورة ملونة في الليل؟",
+      "answer_ar": "تقنية ColorVu مع عدسة بفتحة كبيرة تعطي صورة ملونة في الإضاءة الضعيفة جداً حتى 0.0005 لوكس، ومع الإضاءة الهجينة الذكية تعمل الكاميرا بالأشعة تحت الحمراء ويمكن تفعيل الضوء الأبيض للحصول على صورة ملونة ليلاً، بمدى يصل إلى 40 متراً.",
+      "question_en": "What is the night range, and is the picture in colour at night?",
+      "answer_en": "ColorVu with a wide-aperture lens keeps colour down to 0.0005 lux, and Smart Hybrid Light switches between IR and white light for colour at night, with a range of up to 40 m."
+    },
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "هذه النسخة بدون ميكروفون.",
+      "question_en": "Does it record audio?",
+      "answer_en": "This version has no microphone."
+    },
+    {
+      "question_ar": "هل تعمل بدون جهاز تسجيل NVR؟",
+      "answer_ar": "نعم، فيها منفذ بطاقة microSD حتى 512 جيجابايت للتسجيل داخل الكاميرا، وتُشاهد عبر تطبيق Hik-Connect. لعدة كاميرات أو حفظ أطول يُنصح بجهاز NVR مع قرص صلب.",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Yes. It records to a microSD card up to 512 GB and works with Hik-Connect. For several cameras or longer retention, use an NVR with a hard drive."
+    },
+    {
+      "question_ar": "هل تحتاج إلى محول كهرباء؟",
+      "answer_ar": "لا يلزم مع سويتش أو NVR يدعم PoE ‏(802.3af)، فكيبل الشبكة يوصل الكهرباء والبيانات. وتقبل أيضاً محول 12 فولت DC.",
+      "question_en": "Do I need a power adapter?",
+      "answer_en": "Not with a PoE (802.3af) switch or NVR; one network cable carries power and data. It also accepts 12 VDC."
+    },
+    {
+      "question_ar": "هل تصلح للتركيب الخارجي؟",
+      "answer_ar": "نعم، مصنفة IP67 لمقاومة الماء والغبار، وتعمل من -30 إلى 60 درجة مئوية.",
+      "question_en": "Is it suitable outdoors?",
+      "answer_en": "Yes. Rated IP67; operates from -30 °C to 60 °C."
+    }
+  ],
+  "seo_title_ar": "كاميرا ميني بولت 8 ميجا هيكفيجن DS-2CD2087G2H-LI",
+  "seo_title_en": "Hikvision DS-2CD2087G2H-LI 8MP ColorVu Mini Bullet Camera",
+  "seo_description_ar": "كاميرا مراقبة ميني بولت 8 ميجا من Hikvision، رؤية ليلية حتى 40 م، WDR 130 dB، IP67، تعمل بكيبل PoE وتدعم microSD.",
+  "seo_description_en": "Hikvision DS-2CD2087G2H-LI 8MP mini bullet: night range up to 40 m, 130 dB WDR, IP67, PoE power, microSD recording.",
+  "mpn": "DS-2CD2087G2H-LI",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/sm000051123/DS-2CD2087G2H-LIU_Datasheet_20260105.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000051123/DS-2CD2087G2H-LIU_Datasheet_20260105.pdf"
+  ],
+  "notes": "No separate sheet for the plain -LI was found; specs from the official DS-2CD2087G2H-LIU datasheet (2026-01-05), the same camera with a built-in microphone. Audio set to 'none' because -LI has no 'U' (microphone) suffix; all other values are shared. FOV for the 2.8 mm lens (F1.0). IR + white light up to 40 m. Fetched via WebFetch, read with pdftotext."
+}

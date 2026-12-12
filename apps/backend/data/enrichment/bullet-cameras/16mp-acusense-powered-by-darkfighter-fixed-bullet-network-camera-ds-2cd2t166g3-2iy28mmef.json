@@ -1,0 +1,52 @@
+{
+  "handle": "16mp-acusense-powered-by-darkfighter-fixed-bullet-network-camera-ds-2cd2t166g3-2iy28mmef",
+  "title_ar": "كاميرا مراقبة بولت 16 ميجا AcuSense DarkFighter Hikvision DS-2CD2T166G3-2IY",
+  "title_en": "Hikvision DS-2CD2T166G3-2IY 16 MP AcuSense DarkFighter Fixed Bullet Network Camera",
+  "subtitle_ar": "كاميرا مراقبة شبكية 16 ميجا من Hikvision للتركيب الخارجي",
+  "subtitle_en": "16 MP Hikvision outdoor network camera",
+  "description_ar": "كاميرا مراقبة بولت 16 ميجا AcuSense DarkFighter من Hikvision DS-2CD2T166G3-2IY، بدقة 16 ميجابكسل. كاميرا شبكية (IP) للتركيب الخارجي تناسب مداخل البيوت والفلل ومحيطها، والمحلات والمكاتب ومواقف السيارات في الكويت.\n\nتُربط بجهاز تسجيل NVR من Hikvision يدعم دقتها مع قرص صلب، وتُشاهد من الجوال عبر تطبيق Hik-Connect. تُوصل عادةً بكيبل شبكة إلى سويتش أو NVR.\n\nالمواصفات التفصيلية لهذا الموديل قيد التحقق من النشرة الرسمية للشركة المصنعة، وسيتم تحديثها قريباً. للاستفسار عن مدى الرؤية الليلية أو طريقة التشغيل تواصل معنا قبل الشراء.",
+  "description_en": "Hikvision DS-2CD2T166G3-2IY 16 MP AcuSense DarkFighter Fixed Bullet Network Camera, 16 MP. An outdoor IP camera for home and villa entrances and perimeters, shops, offices and car parks.\n\nPair it with a Hikvision NVR that supports its resolution and a hard drive, and view it on your phone with Hik-Connect. It normally connects by network cable to a switch or NVR.\n\nDetailed specifications for this model are being verified against the manufacturer's official datasheet and will be added. Contact us before buying for night range or setup questions.",
+  "highlights_ar": [
+    "دقة 16 ميجابكسل",
+    "كاميرا شبكية IP من Hikvision",
+    "تعمل مع أجهزة NVR من Hikvision",
+    "مشاهدة من الجوال عبر Hik-Connect"
+  ],
+  "highlights_en": [
+    "16 MP resolution",
+    "Hikvision IP network camera",
+    "Works with Hikvision NVRs",
+    "Mobile viewing with Hik-Connect"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "هل أستطيع مشاهدتها من الجوال؟",
+      "answer_ar": "نعم، كاميرات Hikvision الشبكية تُشاهد عبر تطبيق Hik-Connect عند ربطها بجهاز NVR أو مباشرة بالشبكة.",
+      "question_en": "Can I view it on my phone?",
+      "answer_en": "Yes. Hikvision network cameras work with the Hik-Connect app, through an NVR or directly on the network."
+    },
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "نتحقق حالياً من المواصفة الرسمية لهذا الموديل. تواصل معنا وسنؤكد لك المدى قبل الشراء.",
+      "question_en": "What is the night range?",
+      "answer_en": "We are verifying the official figure for this model. Contact us and we will confirm it before you buy."
+    },
+    {
+      "question_ar": "هل تحتاج إلى جهاز تسجيل؟",
+      "answer_ar": "يُنصح بجهاز NVR من Hikvision مع قرص صلب للتسجيل المستمر وحفظ التسجيلات لفترة أطول.",
+      "question_en": "Do I need a recorder?",
+      "answer_en": "A Hikvision NVR with a hard drive is recommended for continuous recording and longer retention."
+    }
+  ],
+  "seo_title_ar": "كاميرا 16 ميجا هيكفيجن DS-2CD2T166G3-2IY",
+  "seo_title_en": "Hikvision DS-2CD2T166G3-2IY 16MP Network Camera",
+  "seo_description_ar": "كاميرا مراقبة بولت 16 ميجا AcuSense DarkFighter من Hikvision DS-2CD2T166G3-2IY بدقة 16 ميجابكسل، كاميرا شبكية للتركيب الخارجي تعمل مع أجهزة NVR وتطبيق Hik-Connect.",
+  "seo_description_en": "Hikvision DS-2CD2T166G3-2IY 16 MP AcuSense DarkFighter Fixed Bullet Network Camera: 16 MP outdoor IP camera for homes, villas and shops, works with Hikvision NVRs and the Hik-Connect app.",
+  "mpn": "DS-2CD2T166G3-2IY",
+  "source_url": "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2t166g3-2i-2u-y-4i-2u-y/",
+  "sources": [
+    "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2t166g3-2i-2u-y-4i-2u-y/"
+  ],
+  "notes": "No official datasheet for DS-2CD2T166G3-2IY could be read: searches only returned the product page (renders empty through WebFetch) and sheets for sibling models (DS-2CD20166G3-I(U)Y, DS-2CD2T166G3-IS2UY/S(L)(RB)), which have different housings and IR ranges. Firmware release notes confirm the model exists as DS-2CD2T166G3-2IY(2.8mm)(eF). Specs left empty rather than guessed; copy uses only what the store title states. Re-run once the 2I(2U)Y/4I(2U)Y datasheet PDF is reachable."
+}

@@ -1,0 +1,89 @@
+{
+  "handle": "4-mp-acusense-motorized-varifocal-bullet-network-camera-ds-2cd2646g2t-izs28-12mmc",
+  "title_ar": "كاميرا مراقبة بولت بعدسة متغيرة بمحرك 4 ميجا Hikvision DS-2CD2646G2T-IZS",
+  "title_en": "Hikvision DS-2CD2646G2T-IZS 4 MP AcuSense DarkFighter Motorized Varifocal Bullet Camera",
+  "subtitle_ar": "دقة 4 ميجا، DarkFighter للإضاءة المنخفضة وأشعة IR حتى 60 متراً، وتمييز الإنسان والمركبة",
+  "subtitle_en": "4 MP detail, darkFighter low light, smart IR up to 60 m, human/vehicle detection",
+  "description_ar": "كاميرا Hikvision DS-2CD2646G2T-IZS هي كاميرا مراقبة شبكية (IP) من نوع بولت بدقة 4 ميجابكسل (2688 × 1520)، بتقنية AcuSense وDarkFighter، مع عدسة متغيرة بمحرك 2.8 إلى 12 مم وزاوية رؤية أفقية 108°–30°. تناسب البيوت والفلل والمحلات والمكاتب ومواقف السيارات في الكويت. تسمح العدسة بالتقريب والتبعيد وضبط التركيز من التطبيق أو المتصفح دون الصعود إلى الكاميرا.\n\nتقنية DarkFighter تحسّن الصورة في الإضاءة الضعيفة، وفي الظلام التام تعمل الأشعة تحت الحمراء الذكية بمدى يصل إلى 60 متراً بصورة أبيض وأسود. تقنية WDR بقوة 120 dB توضح الصورة أمام الإضاءة الخلفية القوية.\n\nتعتمد على AcuSense بالتعلم العميق لتمييز الإنسان والمركبة وتقليل الإنذارات الكاذبة، مع عبور الخط والتسلل والتقاط الوجوه. فيها منافذ لإدخال وإخراج الصوت والإنذار لتوصيل ميكروفون أو سماعة خارجية، ولا يوجد ميكروفون مدمج. الهيكل معدني ومصنف IP67 وIK10 (مقاوم للصدمات والتخريب)، ويعمل من -30 إلى 60 درجة مئوية.\n\nتعمل عبر كيبل شبكة PoE (802.3at) أو محول 12 فولت. يمكن ربطها بجهاز NVR من Hikvision يدعم 4 ميجا مع قرص صلب، أو التسجيل على بطاقة microSD حتى 512 جيجابايت، والمشاهدة من الجوال عبر تطبيق Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2646G2T-IZS is a 4 MP (2688 × 1520) motorized varifocal bullet network camera with AcuSense DarkFighter, a 2.8–12 mm motorized varifocal lens and a 108°–30° horizontal field of view. It suits homes, villas, shops, offices and car parks. The motorized lens lets you zoom and focus remotely, without climbing to the camera.\n\nDarkFighter improves low-light imaging, and smart IR covers up to 60 m in total darkness (black and white). 120 dB WDR handles strong backlight.\n\nAcuSense deep learning separates humans and vehicles from other motion to cut false alarms, with line crossing and intrusion detection and face capture. It has audio in/out and alarm terminals for an external microphone or speaker; there is no built-in microphone. The metal housing is rated IP67, IK10 (impact and vandal resistant), and it runs from -30 °C to 60 °C.\n\nPower it by PoE (802.3at) or 12 VDC. Record to a 4 MP-capable Hikvision NVR with a hard drive or to a microSD card up to 512 GB, and view on your phone with the Hik-Connect app.",
+  "highlights_ar": [
+    "دقة 4 ميجابكسل (2688 × 1520) مع عدسة متغيرة بمحرك 2.8 إلى 12 مم وزاوية رؤية أفقية 108°–30°",
+    "DarkFighter للإضاءة المنخفضة وأشعة IR حتى 60 متراً",
+    "تمييز الإنسان والمركبة AcuSense مع حماية المحيط",
+    "WDR بقوة 120 dB وضغط H.265+",
+    "منافذ صوت وإنذار لتوصيل أجهزة خارجية",
+    "IP67, IK10، تعمل بكيبل PoE أو 12 فولت، وmicroSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "4 MP (2688 × 1520), 2.8–12 mm motorized varifocal lens, 108°–30° view",
+    "DarkFighter low light, smart IR up to 60 m",
+    "AcuSense human/vehicle detection, perimeter protection",
+    "120 dB WDR and H.265+",
+    "Audio and alarm in/out terminals",
+    "IP67, IK10, PoE or 12 VDC, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "form_factor": "bullet",
+    "lens_type": "varifocal_motorized",
+    "focal_length": "2.8–12 mm",
+    "field_of_view": "108°–30°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "darkfighter",
+      "ir"
+    ],
+    "night_range_m": 60,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, IK10",
+    "vandal_proof": true,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "تقنية DarkFighter تحسّن الصورة في الإضاءة الضعيفة، وفي الظلام التام تعمل الأشعة تحت الحمراء الذكية بمدى يصل إلى 60 متراً بصورة أبيض وأسود.",
+      "question_en": "What is the night range?",
+      "answer_en": "DarkFighter improves low-light imaging, and smart IR covers up to 60 m in total darkness (black and white)."
+    },
+    {
+      "question_ar": "هل تعمل بدون جهاز تسجيل NVR؟",
+      "answer_ar": "نعم، فيها منفذ بطاقة microSD حتى 512 جيجابايت للتسجيل داخل الكاميرا، وتُشاهد عبر تطبيق Hik-Connect. لعدة كاميرات أو حفظ أطول يُنصح بجهاز NVR من Hikvision يدعم 4 ميجا مع قرص صلب.",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Yes. It records to a microSD card up to 512 GB and works with the Hik-Connect app. For several cameras or longer retention, use a 4 MP-capable Hikvision NVR with a hard drive."
+    },
+    {
+      "question_ar": "هل تحتاج إلى محول كهرباء؟",
+      "answer_ar": "لا يلزم مع سويتش أو NVR يدعم PoE (802.3at)، فكيبل الشبكة يوصل الكهرباء والبيانات. وتقبل أيضاً محول 12 فولت DC.",
+      "question_en": "Do I need a power adapter?",
+      "answer_en": "Not with a PoE (802.3at) switch or NVR; one network cable carries power and data. It also accepts 12 VDC."
+    },
+    {
+      "question_ar": "هل تصلح للتركيب الخارجي؟",
+      "answer_ar": "نعم، الهيكل معدني ومصنف IP67 وIK10 (مقاوم للصدمات والتخريب)، ويعمل من -30 إلى 60 درجة مئوية.",
+      "question_en": "Is it suitable for outdoor installation?",
+      "answer_en": "Yes. The metal housing is rated IP67, IK10 (impact and vandal resistant), and it runs from -30 °C to 60 °C."
+    }
+  ],
+  "seo_title_ar": "كاميرا بولت 4 ميجا Hikvision DS-2CD2646G2T-IZS",
+  "seo_title_en": "Hikvision DS-2CD2646G2T-IZS 4MP Bullet Camera",
+  "seo_description_ar": "كاميرا مراقبة بولت 4 ميجا من Hikvision موديل DS-2CD2646G2T-IZS، DarkFighter حتى 60 م، تمييز الإنسان والمركبة، WDR 120 dB، IP67، تعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD2646G2T-IZS 4MP bullet camera: DarkFighter, night range up to 60 m, human/vehicle detection, 120 dB WDR, IP67, PoE.",
+  "mpn": "DS-2CD2646G2T-IZS",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000059082/DS-2CD2646G2T-IZS-C_Datasheet_20231116.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000059082/DS-2CD2646G2T-IZS-C_Datasheet_20231116.pdf",
+    "https://www.hikvision.com/europe/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2646g2t-izs/"
+  ],
+  "notes": "Specs read from the official DS-2CD2646G2T-IZS (C) datasheet dated 2023-11-16. Audio line in/out and alarm I/O interfaces, no built-in mic or speaker, so 'audio' and 'active_deterrence' are left out. No NEMA 4X on this version (that is the -IZSY). optical_zoom not stated; omitted."
+}

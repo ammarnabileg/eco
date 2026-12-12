@@ -1,0 +1,95 @@
+{
+  "handle": "2-mp-acusense-fixed-bullet-network-camera-ds-2cd2t26g2-2i28mmd",
+  "title_ar": "كاميرا مراقبة بولت 2 ميجا AcuSense Hikvision DS-2CD2T26G2-2I",
+  "title_en": "Hikvision DS-2CD2T26G2-2I 2 MP AcuSense Bullet Network Camera (2.8 mm)",
+  "subtitle_ar": "دقة 2 ميجا مع رؤية ليلية حتى 60 متراً وتمييز الإنسان والمركبة",
+  "subtitle_en": "2 MP detail, night range up to 60 m, human/vehicle detection",
+  "description_ar": "كاميرا Hikvision DS-2CD2T26G2-2I هي كاميرا مراقبة بولت شبكية (IP) بدقة 2 ميجابكسل (1920 × 1080) ومستشعر 1/2.8\"، مع عدسة 2.8 مم وزاوية رؤية أفقية 107°. تناسب مداخل البيوت والفلل ومحيطها، والمحلات والمكاتب والمستودعات ومواقف السيارات في الكويت.\n\nتقنية DarkFighter تحافظ على صورة ملونة واضحة في الإضاءة الخافتة حتى 0.002 لوكس، وفي الظلام التام تعمل الأشعة تحت الحمراء بمدى يصل إلى 60 متراً. تقنية WDR بقوة 120 dB توضح الصورة أمام الإضاءة الخلفية القوية مثل المداخل المواجهة للشمس.\n\nتعتمد على AcuSense بالتعلم العميق لتمييز الإنسان والمركبة، فتقل الإنذارات الكاذبة من الحيوانات وحركة الأشجار والظلال، مع عبور الخط والتسلل، والتعرف على الوجوه. هذه النسخة بدون ميكروفون. مصنفة IP67 لمقاومة الماء والغبار، وتعمل من -30 إلى 60 درجة مئوية.\n\nتعمل عبر كيبل شبكة PoE ‏(802.3af) أو محول 12 فولت DC. يمكن ربطها بجهاز تسجيل NVR من Hikvision يدعم دقة 2 ميجا مع قرص صلب، أو التسجيل على بطاقة microSD حتى 256 جيجابايت، والمشاهدة من الجوال عبر تطبيق Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2T26G2-2I is a 2 MP (1920 × 1080) bullet network camera with a 1/2.8\" sensor, a fixed 2.8 mm lens and a 107° horizontal field of view. It suits home and villa entrances and perimeters, shops, offices, warehouses and car parks.\n\nDarkFighter keeps colour in dim light down to 0.002 lux, and IR covers up to 60 m in total darkness. 120 dB WDR handles strong backlight such as sun-facing entrances.\n\nAcuSense deep learning separates humans and vehicles from other motion to cut false alarms, with line crossing and intrusion detection and face capture. This version has no microphone. Rated IP67; operates from -30 °C to 60 °C.\n\nPower it by PoE (802.3af) or 12 VDC. Record to a 2 MP-capable Hikvision NVR with a hard drive or to a microSD card up to 256 GB, and view on your phone with Hik-Connect.",
+  "highlights_ar": [
+    "دقة 2 ميجابكسل (1920 × 1080) مع عدسة 2.8 مم وزاوية 107°",
+    "DarkFighter للإضاءة المنخفضة مع أشعة IR حتى 60 متراً",
+    "تمييز الإنسان والمركبة AcuSense مع عبور الخط والتسلل",
+    "WDR بقوة 120 dB وضغط H.265+",
+    "هيكل مصنف IP67 لمقاومة الماء والغبار",
+    "تعمل بكيبل PoE ‏(802.3af) أو محول 12 فولت، وتدعم microSD حتى 256 جيجابايت"
+  ],
+  "highlights_en": [
+    "2 MP (1920 × 1080), fixed 2.8 mm lens, 107° view",
+    "DarkFighter low light with IR, up to 60 m",
+    "AcuSense human/vehicle detection, line crossing, intrusion",
+    "120 dB WDR and H.265+",
+    "Rated IP67",
+    "PoE (802.3af) or 12 VDC, microSD up to 256 GB"
+  ],
+  "specs": {
+    "resolution_mp": 2,
+    "form_factor": "bullet",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "107°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "darkfighter",
+      "ir"
+    ],
+    "night_range_m": 60,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "none",
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 256 GB",
+    "protection": "IP67",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟ وهل الصورة ملونة في الليل؟",
+      "answer_ar": "تقنية DarkFighter تحافظ على صورة ملونة واضحة في الإضاءة الخافتة حتى 0.002 لوكس، وفي الظلام التام تعمل الأشعة تحت الحمراء بمدى يصل إلى 60 متراً.",
+      "question_en": "What is the night range, and is the picture in colour at night?",
+      "answer_en": "DarkFighter keeps colour in dim light down to 0.002 lux, and IR covers up to 60 m in total darkness."
+    },
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "هذه النسخة بدون ميكروفون.",
+      "question_en": "Does it record audio?",
+      "answer_en": "This version has no microphone."
+    },
+    {
+      "question_ar": "هل تعمل بدون جهاز تسجيل NVR؟",
+      "answer_ar": "نعم، فيها منفذ بطاقة microSD حتى 256 جيجابايت للتسجيل داخل الكاميرا، وتُشاهد عبر تطبيق Hik-Connect. لعدة كاميرات أو حفظ أطول يُنصح بجهاز NVR مع قرص صلب.",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Yes. It records to a microSD card up to 256 GB and works with Hik-Connect. For several cameras or longer retention, use an NVR with a hard drive."
+    },
+    {
+      "question_ar": "هل تحتاج إلى محول كهرباء؟",
+      "answer_ar": "لا يلزم مع سويتش أو NVR يدعم PoE ‏(802.3af)، فكيبل الشبكة يوصل الكهرباء والبيانات. وتقبل أيضاً محول 12 فولت DC.",
+      "question_en": "Do I need a power adapter?",
+      "answer_en": "Not with a PoE (802.3af) switch or NVR; one network cable carries power and data. It also accepts 12 VDC."
+    },
+    {
+      "question_ar": "هل تصلح للتركيب الخارجي؟",
+      "answer_ar": "نعم، مصنفة IP67 لمقاومة الماء والغبار، وتعمل من -30 إلى 60 درجة مئوية.",
+      "question_en": "Is it suitable outdoors?",
+      "answer_en": "Yes. Rated IP67; operates from -30 °C to 60 °C."
+    }
+  ],
+  "seo_title_ar": "كاميرا بولت 2 ميجا هيكفيجن DS-2CD2T26G2-2I",
+  "seo_title_en": "Hikvision DS-2CD2T26G2-2I 2MP AcuSense Bullet Camera",
+  "seo_description_ar": "كاميرا مراقبة بولت 2 ميجا من Hikvision، رؤية ليلية حتى 60 م، WDR 120 dB، IP67، تعمل بكيبل PoE وتدعم microSD.",
+  "seo_description_en": "Hikvision DS-2CD2T26G2-2I 2MP bullet: night range up to 60 m, 120 dB WDR, IP67, PoE power, microSD recording.",
+  "mpn": "DS-2CD2T26G2-2I",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000059069/DS-2CD2T26G2-2I_4I-D_Datasheet_V5.7.0_20220609.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000059069/DS-2CD2T26G2-2I_4I-D_Datasheet_V5.7.0_20220609.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2T26G2-2I/4I family datasheet V5.7.0 (2022-06-09); 2I values used (IR up to 60 m; the 4I has 80 m). FOV for the 2.8 mm lens. No built-in microphone listed. Hikvision's global product page marks DS-2CD2T26G2-2I as discontinued. Store suffix '(D)' is a hardware revision code, not a spec difference. Fetched via WebFetch, read with pdftotext."
+}

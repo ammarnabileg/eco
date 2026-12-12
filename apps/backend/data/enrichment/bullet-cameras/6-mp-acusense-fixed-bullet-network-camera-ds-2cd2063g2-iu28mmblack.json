@@ -1,0 +1,94 @@
+{
+  "handle": "6-mp-acusense-fixed-bullet-network-camera-ds-2cd2063g2-iu28mmblack",
+  "title_ar": "كاميرا مراقبة بولت بعدسة ثابتة 6 ميجا Hikvision DS-2CD2063G2-IU",
+  "title_en": "Hikvision DS-2CD2063G2-IU 6 MP AcuSense Fixed Bullet Camera",
+  "subtitle_ar": "دقة 6 ميجا، رؤية ليلية بالأشعة تحت الحمراء حتى 40 متراً، وتمييز الإنسان والمركبة",
+  "subtitle_en": "6 MP detail, smart IR night vision up to 40 m, human/vehicle detection",
+  "description_ar": "كاميرا Hikvision DS-2CD2063G2-IU هي كاميرا مراقبة شبكية (IP) من نوع بولت بدقة 6 ميجابكسل (3200 × 1800)، بتقنية AcuSense، مع عدسة ثابتة 2.8 مم وزاوية رؤية أفقية 105°. تناسب البيوت والفلل والمحلات والمكاتب ومواقف السيارات في الكويت.\n\nالأشعة تحت الحمراء الذكية توفر رؤية ليلية بالأبيض والأسود بمدى يصل إلى 40 متراً. تقنية WDR بقوة 120 dB توضح الصورة أمام الإضاءة الخلفية القوية.\n\nتعتمد على AcuSense بالتعلم العميق لتمييز الإنسان والمركبة وتقليل الإنذارات الكاذبة، مع عبور الخط والتسلل. فيها ميكروفون مدمج لتسجيل الصوت مع الفيديو. الهيكل معدني ومصنف IP67، ويعمل من -30 إلى 60 درجة مئوية.\n\nتعمل عبر كيبل شبكة PoE (802.3af) أو محول 12 فولت. يمكن ربطها بجهاز NVR من Hikvision يدعم 6 ميجا مع قرص صلب، أو التسجيل على بطاقة microSD حتى 512 جيجابايت، والمشاهدة من الجوال عبر تطبيق Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2063G2-IU is a 6 MP (3200 × 1800) fixed bullet network camera with AcuSense, a fixed 2.8 mm lens and a 105° horizontal field of view. It suits homes, villas, shops, offices and car parks.\n\nSmart IR gives black-and-white night vision up to 40 m. 120 dB WDR handles strong backlight.\n\nAcuSense deep learning separates humans and vehicles from other motion to cut false alarms, with line crossing and intrusion detection. A built-in microphone records audio with the video. The metal housing is rated IP67, and it runs from -30 °C to 60 °C.\n\nPower it by PoE (802.3af) or 12 VDC. Record to a 6 MP-capable Hikvision NVR with a hard drive or to a microSD card up to 512 GB, and view on your phone with the Hik-Connect app.",
+  "highlights_ar": [
+    "دقة 6 ميجابكسل (3200 × 1800) مع عدسة ثابتة 2.8 مم وزاوية رؤية أفقية 105°",
+    "رؤية ليلية بالأشعة تحت الحمراء حتى 40 متراً",
+    "تمييز الإنسان والمركبة AcuSense مع حماية المحيط",
+    "WDR بقوة 120 dB وضغط H.265+",
+    "ميكروفون مدمج لتسجيل الصوت",
+    "IP67، تعمل بكيبل PoE أو 12 فولت، وmicroSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "6 MP (3200 × 1800), fixed 2.8 mm lens, 105° view",
+    "Smart IR night vision up to 40 m",
+    "AcuSense human/vehicle detection, perimeter protection",
+    "120 dB WDR and H.265+",
+    "Built-in microphone",
+    "IP67, PoE or 12 VDC, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 6,
+    "form_factor": "bullet",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "105°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "ir"
+    ],
+    "night_range_m": 40,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter"
+    ],
+    "audio": "mic",
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "الأشعة تحت الحمراء الذكية توفر رؤية ليلية بالأبيض والأسود بمدى يصل إلى 40 متراً.",
+      "question_en": "What is the night range?",
+      "answer_en": "Smart IR gives black-and-white night vision up to 40 m."
+    },
+    {
+      "question_ar": "هل تعمل بدون جهاز تسجيل NVR؟",
+      "answer_ar": "نعم، فيها منفذ بطاقة microSD حتى 512 جيجابايت للتسجيل داخل الكاميرا، وتُشاهد عبر تطبيق Hik-Connect. لعدة كاميرات أو حفظ أطول يُنصح بجهاز NVR من Hikvision يدعم 6 ميجا مع قرص صلب.",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Yes. It records to a microSD card up to 512 GB and works with the Hik-Connect app. For several cameras or longer retention, use a 6 MP-capable Hikvision NVR with a hard drive."
+    },
+    {
+      "question_ar": "هل تحتاج إلى محول كهرباء؟",
+      "answer_ar": "لا يلزم مع سويتش أو NVR يدعم PoE (802.3af)، فكيبل الشبكة يوصل الكهرباء والبيانات. وتقبل أيضاً محول 12 فولت DC.",
+      "question_en": "Do I need a power adapter?",
+      "answer_en": "Not with a PoE (802.3af) switch or NVR; one network cable carries power and data. It also accepts 12 VDC."
+    },
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "نعم، فيها ميكروفون مدمج، لكن لا توجد سماعة للتحدث.",
+      "question_en": "Does it record audio?",
+      "answer_en": "Yes, it has a built-in microphone, but no speaker for talk-back."
+    },
+    {
+      "question_ar": "هل تصلح للتركيب الخارجي؟",
+      "answer_ar": "نعم، الهيكل معدني ومصنف IP67، ويعمل من -30 إلى 60 درجة مئوية.",
+      "question_en": "Is it suitable for outdoor installation?",
+      "answer_en": "Yes. The metal housing is rated IP67, and it runs from -30 °C to 60 °C."
+    }
+  ],
+  "seo_title_ar": "كاميرا بولت 6 ميجا Hikvision DS-2CD2063G2-IU",
+  "seo_title_en": "Hikvision DS-2CD2063G2-IU 6MP Bullet Camera",
+  "seo_description_ar": "كاميرا مراقبة بولت 6 ميجا من Hikvision موديل DS-2CD2063G2-IU، IR حتى 40 م، تمييز الإنسان والمركبة، WDR 120 dB، IP67، تعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD2063G2-IU 6MP bullet camera: IR, night range up to 40 m, human/vehicle detection, 120 dB WDR, IP67, PoE.",
+  "mpn": "DS-2CD2063G2-IU",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000058846/DS-2CD2063G2-IU_Datasheet_V5.7.11_20230202.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000058846/DS-2CD2063G2-IU_Datasheet_V5.7.11_20230202.pdf",
+    "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2063g2-i-u-/"
+  ],
+  "notes": "Specs read from the official DS-2CD2063G2-I(U) family datasheet V5.7.11 (2023-02-02); values for the -IU (built-in mic). Store variant 2.8 mm Black; Hikvision's product page marks the Black -IU variant as discontinued. Sheet lists face detection, not face capture, so 'face' is not set. No IK rating; vandal_proof omitted."
+}

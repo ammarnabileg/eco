@@ -1,0 +1,89 @@
+{
+  "handle": "4-mp-colorvu-motorized-varifocal-bullet-network-camera-ds-2cd2647g2t-lzs28-12mmc",
+  "title_ar": "كاميرا بولت 4 ميجا ColorVu بعدسة متغيرة آلية 2.8-12 مم Hikvision DS-2CD2647G2T-LZS",
+  "title_en": "Hikvision DS-2CD2647G2T-LZS 4 MP ColorVu Motorized Varifocal Bullet Camera (2.8-12 mm)",
+  "subtitle_ar": "صورة ملونة ليلاً ونهاراً بفتحة F1.0 وضوء أبيض حتى 60 متراً مع زوم آلي",
+  "subtitle_en": "24/7 colour with an F1.0 lens, white light up to 60 m and motorized zoom",
+  "description_ar": "كاميرا Hikvision DS-2CD2647G2T-LZS هي كاميرا بولت شبكية بدقة 4 ميجابكسل (2688 × 1520) بتقنية ColorVu وعدسة متغيرة آلية من 2.8 إلى 12 مم. زاوية الرؤية الأفقية من 105.4 إلى 56.4 درجة، ويُضبط الزوم والتركيز عن بُعد، فتناسب مواقف السيارات والأسوار والساحات ومداخل الفلل والمحلات في الكويت.\n\nتقنية ColorVu تجمع بين فتحة عدسة F1.0 ومستشعر 1/1.8 بوصة لتعطي صورة ملونة حتى 0.0005 لوكس، ومع الضوء الأبيض المدمج بمدى يصل إلى 60 متراً تبقى الصورة ملونة في الظلام، وهذا يساعد على تمييز لون الملابس والسيارات. تقنية WDR بقوة 130 dB توضح الصورة أمام الإضاءة الخلفية القوية.\n\nتميز الإنسان والمركبة بالتعلم العميق مع عبور الخط والتسلل ودخول المنطقة والخروج منها والتقاط الوجوه. فيها منافذ صوت وإنذار خارجية، لكن بدون ميكروفون مدمج. الهيكل مصنف IP67 ومقاوم للصدمات IK10، ويعمل من -30 إلى 60 درجة مئوية.\n\nتحتاج كيبل PoE من نوع 802.3at أو محول 12 فولت، وتسجل على NVR أو بطاقة microSD حتى 512 جيجابايت، مع تطبيق Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2647G2T-LZS is a 4 MP (2688 × 1520) ColorVu bullet network camera with a motorized 2.8-12 mm lens. The horizontal view runs from 105.4° to 56.4°, and zoom and focus are set remotely, which suits car parks, fences, yards and villa or shop entrances.\n\nColorVu pairs an F1.0 lens with a 1/1.8\" sensor for colour down to 0.0005 lux, and the built-in white light reaches up to 60 m, so the picture stays in colour in the dark and you can tell clothing and car colours apart. 130 dB WDR handles strong backlight.\n\nDeep learning separates humans and vehicles, with line crossing, intrusion, region entrance/exit and face capture. It has audio and alarm I/O but no built-in microphone. The housing is IP67 and IK10 rated for -30 °C to 60 °C.\n\nIt needs 802.3at PoE or 12 VDC, records to an NVR or a microSD card up to 512 GB, and works with Hik-Connect.",
+  "highlights_ar": [
+    "دقة 4 ميجابكسل بعدسة آلية 2.8-12 مم",
+    "ColorVu: صورة ملونة 24/7 بفتحة F1.0",
+    "ضوء أبيض حتى 60 متراً",
+    "WDR بقوة 130 dB",
+    "تمييز الإنسان والمركبة مع حماية المحيط والتقاط الوجوه",
+    "هيكل IP67 ومقاوم للصدمات IK10"
+  ],
+  "highlights_en": [
+    "4 MP with motorized 2.8-12 mm lens",
+    "ColorVu 24/7 colour, F1.0 aperture",
+    "White light up to 60 m",
+    "130 dB WDR",
+    "Human/vehicle detection, perimeter protection, face capture",
+    "IP67 and IK10 housing"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "form_factor": "bullet",
+    "lens_type": "varifocal_motorized",
+    "focal_length": "2.8-12 mm",
+    "field_of_view": "105.4° to 56.4°",
+    "wdr_db": 130,
+    "night_technologies": [
+      "colorvu"
+    ],
+    "night_range_m": 60,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "none",
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, IK10",
+    "vandal_proof": true,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل الصورة ملونة في الظلام التام؟",
+      "answer_ar": "نعم، تقنية ColorVu مع الضوء الأبيض المدمج تعطي صورة ملونة حتى 60 متراً.",
+      "question_en": "Is it in colour in total darkness?",
+      "answer_en": "Yes. ColorVu with the built-in white light gives colour up to 60 m."
+    },
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "لا يوجد ميكروفون مدمج، لكن فيها منفذ صوت يمكن توصيل ميكروفون خارجي به.",
+      "question_en": "Does it record audio?",
+      "answer_en": "There is no built-in microphone, but an external one can be connected to its audio input."
+    },
+    {
+      "question_ar": "هل أستطيع تغيير الزوم بعد التركيب؟",
+      "answer_ar": "نعم، العدسة آلية 2.8-12 مم ويُضبط الزوم والتركيز عن بُعد.",
+      "question_en": "Can I change the zoom after installation?",
+      "answer_en": "Yes. The motorized 2.8-12 mm lens is adjusted remotely."
+    },
+    {
+      "question_ar": "هل تحتاج إلى محول كهرباء؟",
+      "answer_ar": "تحتاج سويتش أو NVR يدعم PoE من نوع 802.3at، أو محول 12 فولت.",
+      "question_en": "Do I need a power adapter?",
+      "answer_en": "It needs 802.3at PoE or a 12 VDC adapter."
+    }
+  ],
+  "seo_title_ar": "كاميرا ColorVu بولت 4 ميجا زوم DS-2CD2647G2T-LZS",
+  "seo_title_en": "Hikvision DS-2CD2647G2T-LZS 4MP ColorVu Varifocal",
+  "seo_description_ar": "كاميرا هيكفيجن ColorVu بولت 4 ميجا بعدسة آلية 2.8-12 مم وصورة ملونة ليلاً حتى 60 م، WDR 130 dB، IP67 وIK10، تعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD2647G2T-LZS 4MP ColorVu bullet, motorized 2.8-12 mm, colour night view up to 60 m, 130 dB WDR, IP67, IK10, PoE.",
+  "mpn": "DS-2CD2647G2T-LZS",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/sm000058409/DS-2CD2647G2T-LZS-C_Datasheet_20230912.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000058409/DS-2CD2647G2T-LZS-C_Datasheet_20230912.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2647G2T-LZS (C) datasheet dated 2023-09-12 (lists DS-2CD2647G2T-LZS(2.8-12mm)(C), the store variant). Audio 'none': no built-in microphone in the sheet, only audio line in/out. optical_zoom not stated in the sheet, so left out."
+}

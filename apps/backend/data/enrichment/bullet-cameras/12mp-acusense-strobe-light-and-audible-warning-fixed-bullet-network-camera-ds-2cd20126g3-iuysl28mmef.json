@@ -1,0 +1,95 @@
+{
+  "handle": "12mp-acusense-strobe-light-and-audible-warning-fixed-bullet-network-camera-ds-2cd20126g3-iuysl28mmef",
+  "title_ar": "كاميرا مراقبة بولت 12 ميجا AcuSense وإنذار ضوئي وصوتي Hikvision DS-2CD20126G3-IUY/SL",
+  "title_en": "Hikvision DS-2CD20126G3-IUY/SL 12 MP AcuSense Bullet Camera (2.8 mm)",
+  "subtitle_ar": "دقة 12 ميجا مع رؤية ليلية حتى 40 متراً وتمييز الإنسان والمركبة وإنذار ضوئي وصوتي",
+  "subtitle_en": "12 MP detail, night range up to 40 m, human/vehicle detection, strobe and audible warning",
+  "description_ar": "كاميرا Hikvision DS-2CD20126G3-IUY/SL هي كاميرا مراقبة بولت شبكية (IP) بدقة 12 ميجابكسل (4608 × 2592) ومستشعر 1/1.8\"، مع عدسة 2.8 مم وزاوية رؤية أفقية 94.2°. تناسب مداخل البيوت والفلل ومحيطها، والمحلات والمكاتب والمستودعات ومواقف السيارات في الكويت.\n\nتقنية DarkFighter تحافظ على صورة ملونة واضحة في الإضاءة الخافتة حتى 0.0008 لوكس، وفي الظلام التام تعمل الأشعة تحت الحمراء بمدى يصل إلى 40 متراً. تقنية WDR بقوة 130 dB توضح الصورة أمام الإضاءة الخلفية القوية مثل المداخل المواجهة للشمس.\n\nتعتمد على AcuSense بالتعلم العميق لتمييز الإنسان والمركبة، فتقل الإنذارات الكاذبة من الحيوانات وحركة الأشجار والظلال، مع عبور الخط والتسلل، والتعرف على الوجوه. وعند اكتشاف متسلل يمكنها تشغيل ضوء وامض وإنذار صوتي لإبعاده قبل وقوع الضرر. فيها ميكروفون وسماعة مدمجة للتحدث مع الزائر أو تحذير المتسلل بصوت عبر التطبيق. مصنفة IP67, NEMA 4X لمقاومة الماء والغبار، ومقاومة للتآكل بمعيار NEMA 4X المناسب للمناطق الساحلية، وتعمل من -30 إلى 60 درجة مئوية.\n\nتعمل عبر كيبل شبكة PoE+ ‏(802.3at) أو محول 12 فولت DC. يمكن ربطها بجهاز تسجيل NVR من Hikvision يدعم دقة 12 ميجا مع قرص صلب، أو التسجيل على بطاقة microSD حتى 512 جيجابايت، والمشاهدة من الجوال عبر تطبيق Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD20126G3-IUY/SL is a 12 MP (4608 × 2592) bullet network camera with a 1/1.8\" sensor, a fixed 2.8 mm lens and a 94.2° horizontal field of view. It suits home and villa entrances and perimeters, shops, offices, warehouses and car parks.\n\nDarkFighter keeps colour in dim light down to 0.0008 lux, and IR covers up to 40 m in total darkness. 130 dB WDR handles strong backlight such as sun-facing entrances.\n\nAcuSense deep learning separates humans and vehicles from other motion to cut false alarms, with line crossing and intrusion detection and face capture. On a detection it can fire a flashing light and an audible warning to deter intruders. A built-in microphone and speaker allow talk-back and voice warnings from the app. Rated IP67, NEMA 4X anti-corrosion for coastal sites; operates from -30 °C to 60 °C.\n\nPower it by PoE+ (802.3at) or 12 VDC. Record to a 12 MP-capable Hikvision NVR with a hard drive or to a microSD card up to 512 GB, and view on your phone with Hik-Connect.",
+  "highlights_ar": [
+    "دقة 12 ميجابكسل (4608 × 2592) مع عدسة 2.8 مم وزاوية 94.2°",
+    "DarkFighter للإضاءة المنخفضة مع أشعة IR حتى 40 متراً",
+    "تمييز الإنسان والمركبة AcuSense مع عبور الخط والتسلل",
+    "ضوء وامض وإنذار صوتي لردع المتسللين مع صوت ثنائي الاتجاه",
+    "هيكل مصنف IP67, NEMA 4X لمقاومة الماء والغبار، ومقاومة للتآكل بمعيار NEMA 4X المناسب للمناطق الساحلية",
+    "تعمل بكيبل PoE+ ‏(802.3at) أو محول 12 فولت، وتدعم microSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "12 MP (4608 × 2592), fixed 2.8 mm lens, 94.2° view",
+    "DarkFighter low light with IR, up to 40 m",
+    "AcuSense human/vehicle detection, line crossing, intrusion",
+    "Strobe light and audible warning, two-way audio",
+    "Rated IP67, NEMA 4X anti-corrosion for coastal sites",
+    "PoE+ (802.3at) or 12 VDC, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 12,
+    "form_factor": "bullet",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "94.2°",
+    "wdr_db": 130,
+    "night_technologies": [
+      "darkfighter",
+      "ir"
+    ],
+    "night_range_m": 40,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "two_way",
+    "active_deterrence": true,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, NEMA 4X",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟ وهل الصورة ملونة في الليل؟",
+      "answer_ar": "تقنية DarkFighter تحافظ على صورة ملونة واضحة في الإضاءة الخافتة حتى 0.0008 لوكس، وفي الظلام التام تعمل الأشعة تحت الحمراء بمدى يصل إلى 40 متراً.",
+      "question_en": "What is the night range, and is the picture in colour at night?",
+      "answer_en": "DarkFighter keeps colour in dim light down to 0.0008 lux, and IR covers up to 40 m in total darkness."
+    },
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "فيها ميكروفون وسماعة مدمجة للتحدث مع الزائر أو تحذير المتسلل بصوت عبر التطبيق.",
+      "question_en": "Does it record audio?",
+      "answer_en": "A built-in microphone and speaker allow talk-back and voice warnings from the app."
+    },
+    {
+      "question_ar": "هل تعمل بدون جهاز تسجيل NVR؟",
+      "answer_ar": "نعم، فيها منفذ بطاقة microSD حتى 512 جيجابايت للتسجيل داخل الكاميرا، وتُشاهد عبر تطبيق Hik-Connect. لعدة كاميرات أو حفظ أطول يُنصح بجهاز NVR مع قرص صلب.",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Yes. It records to a microSD card up to 512 GB and works with Hik-Connect. For several cameras or longer retention, use an NVR with a hard drive."
+    },
+    {
+      "question_ar": "هل تحتاج إلى محول كهرباء؟",
+      "answer_ar": "لا يلزم مع سويتش أو NVR يدعم PoE+ ‏(802.3at)، فكيبل الشبكة يوصل الكهرباء والبيانات. وتقبل أيضاً محول 12 فولت DC.",
+      "question_en": "Do I need a power adapter?",
+      "answer_en": "Not with a PoE+ (802.3at) switch or NVR; one network cable carries power and data. It also accepts 12 VDC."
+    },
+    {
+      "question_ar": "هل تصلح للتركيب الخارجي؟",
+      "answer_ar": "نعم، مصنفة IP67, NEMA 4X لمقاومة الماء والغبار، ومقاومة للتآكل بمعيار NEMA 4X المناسب للمناطق الساحلية، وتعمل من -30 إلى 60 درجة مئوية.",
+      "question_en": "Is it suitable outdoors?",
+      "answer_en": "Yes. Rated IP67, NEMA 4X anti-corrosion for coastal sites; operates from -30 °C to 60 °C."
+    }
+  ],
+  "seo_title_ar": "كاميرا بولت 12 ميجا هيكفيجن DS-2CD20126G3-IUY/SL",
+  "seo_title_en": "Hikvision DS-2CD20126G3-IUY/SL 12MP AcuSense Bullet Camera",
+  "seo_description_ar": "كاميرا مراقبة بولت 12 ميجا من Hikvision، رؤية ليلية حتى 40 م، WDR 130 dB، IP67، تعمل بكيبل PoE وتدعم microSD.",
+  "seo_description_en": "Hikvision DS-2CD20126G3-IUY/SL 12MP bullet: night range up to 40 m, 130 dB WDR, IP67, PoE power, microSD recording.",
+  "mpn": "DS-2CD20126G3-IUY/SL",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/sm000106811/DS-2CD20126G3-IUY_SL_Datasheet_20260128.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000106811/DS-2CD20126G3-IUY_SL_Datasheet_20260128.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD20126G3-IUY/SL datasheet dated 2026-01-28. FOV is for the 2.8 mm lens (store variant). Strobe is white light (/SL). Audio: single built-in microphone plus built-in speaker (110 dB @ 10 cm), so 'two_way'. PoE is 802.3at Class 4 (max 19 W), so a PoE+ port is needed. Main stream is 20 fps at full 4608 x 2592. No IK rating in the sheet, so vandal_proof is left out. Fetched via WebFetch, read with pdftotext."
+}

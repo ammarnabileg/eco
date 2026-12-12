@@ -1,0 +1,95 @@
+{
+  "handle": "4-mp-colorvu-strobe-light-and-audible-warning-fixed-mini-bullet-network-camera-ds-2cd2047g2-lusl28mmc",
+  "title_ar": "كاميرا مراقبة بولت صغيرة بعدسة ثابتة 4 ميجا Hikvision DS-2CD2047G2-LU/SL",
+  "title_en": "Hikvision DS-2CD2047G2-LU/SL 4 MP ColorVu Strobe Light and Audible Warning Bullet Camera",
+  "subtitle_ar": "دقة 4 ميجا، ColorVu: صورة ملونة ليلاً بضوء أبيض حتى 40 متراً، وتمييز الإنسان والمركبة",
+  "subtitle_en": "4 MP detail, colorVu 24/7 colour, white light up to 40 m, human/vehicle detection",
+  "description_ar": "كاميرا Hikvision DS-2CD2047G2-LU/SL هي كاميرا مراقبة شبكية (IP) من نوع بولت بدقة 4 ميجابكسل (2688 × 1520)، بتقنية ColorVu مع ضوء وامض وإنذار صوتي، مع عدسة ثابتة 2.8 مم وزاوية رؤية أفقية 111.9°. تناسب البيوت والفلل والمحلات والمكاتب ومواقف السيارات في الكويت.\n\nتقنية ColorVu بعدسة F1.0 وضوء أبيض بمدى يصل إلى 40 متراً تعطي صورة ملونة على مدار 24 ساعة حتى في الليل. تقنية WDR بقوة 130 dB توضح الصورة أمام الإضاءة الخلفية القوية.\n\nتعتمد على AcuSense بالتعلم العميق لتمييز الإنسان والمركبة وتقليل الإنذارات الكاذبة، مع عبور الخط والتسلل والتقاط الوجوه. فيها ميكروفون وسماعة مدمجان للتحدث في الاتجاهين، مع ضوء وامض وإنذار صوتي لردع المتسللين. الهيكل معدني ومصنف IP67، ويعمل من -30 إلى 60 درجة مئوية.\n\nتعمل عبر كيبل شبكة PoE (802.3af) أو محول 12 فولت. يمكن ربطها بجهاز NVR من Hikvision يدعم 4 ميجا مع قرص صلب، أو التسجيل على بطاقة microSD حتى 512 جيجابايت، والمشاهدة من الجوال عبر تطبيق Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2047G2-LU/SL is a 4 MP (2688 × 1520) fixed mini bullet network camera with ColorVu Strobe Light and Audible Warning, a fixed 2.8 mm lens and a 111.9° horizontal field of view. It suits homes, villas, shops, offices and car parks.\n\nColorVu, with an F1.0 lens and white light up to 40 m, keeps the picture in colour 24/7. 130 dB WDR handles strong backlight.\n\nAcuSense deep learning separates humans and vehicles from other motion to cut false alarms, with line crossing and intrusion detection and face capture. A built-in microphone and speaker give two-way audio, and the strobe light and audible warning help deter intruders. The metal housing is rated IP67, and it runs from -30 °C to 60 °C.\n\nPower it by PoE (802.3af) or 12 VDC. Record to a 4 MP-capable Hikvision NVR with a hard drive or to a microSD card up to 512 GB, and view on your phone with the Hik-Connect app.",
+  "highlights_ar": [
+    "دقة 4 ميجابكسل (2688 × 1520) مع عدسة ثابتة 2.8 مم وزاوية رؤية أفقية 111.9°",
+    "ColorVu: صورة ملونة ليلاً بضوء أبيض حتى 40 متراً",
+    "تمييز الإنسان والمركبة AcuSense مع حماية المحيط",
+    "WDR بقوة 130 dB وضغط H.265+",
+    "ميكروفون وسماعة مدمجان مع ضوء وامض وإنذار صوتي",
+    "IP67، تعمل بكيبل PoE أو 12 فولت، وmicroSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "4 MP (2688 × 1520), fixed 2.8 mm lens, 111.9° view",
+    "ColorVu 24/7 colour, white light up to 40 m",
+    "AcuSense human/vehicle detection, perimeter protection",
+    "130 dB WDR and H.265+",
+    "Built-in mic and speaker, strobe light and audible warning",
+    "IP67, PoE or 12 VDC, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "form_factor": "bullet",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "111.9°",
+    "wdr_db": 130,
+    "night_technologies": [
+      "colorvu"
+    ],
+    "night_range_m": 40,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "two_way",
+    "active_deterrence": true,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "تقنية ColorVu بعدسة F1.0 وضوء أبيض بمدى يصل إلى 40 متراً تعطي صورة ملونة على مدار 24 ساعة حتى في الليل.",
+      "question_en": "What is the night range?",
+      "answer_en": "ColorVu, with an F1.0 lens and white light up to 40 m, keeps the picture in colour 24/7."
+    },
+    {
+      "question_ar": "هل تعمل بدون جهاز تسجيل NVR؟",
+      "answer_ar": "نعم، فيها منفذ بطاقة microSD حتى 512 جيجابايت للتسجيل داخل الكاميرا، وتُشاهد عبر تطبيق Hik-Connect. لعدة كاميرات أو حفظ أطول يُنصح بجهاز NVR من Hikvision يدعم 4 ميجا مع قرص صلب.",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Yes. It records to a microSD card up to 512 GB and works with the Hik-Connect app. For several cameras or longer retention, use a 4 MP-capable Hikvision NVR with a hard drive."
+    },
+    {
+      "question_ar": "هل تحتاج إلى محول كهرباء؟",
+      "answer_ar": "لا يلزم مع سويتش أو NVR يدعم PoE (802.3af)، فكيبل الشبكة يوصل الكهرباء والبيانات. وتقبل أيضاً محول 12 فولت DC.",
+      "question_en": "Do I need a power adapter?",
+      "answer_en": "Not with a PoE (802.3af) switch or NVR; one network cable carries power and data. It also accepts 12 VDC."
+    },
+    {
+      "question_ar": "هل يمكن التحدث مع الشخص عند الباب؟",
+      "answer_ar": "نعم، فيها ميكروفون وسماعة مدمجان للتحدث في الاتجاهين، ويمكن تفعيل إنذار صوتي وضوء وامض عند رصد شخص.",
+      "question_en": "Can I talk to someone at the gate?",
+      "answer_en": "Yes. The built-in microphone and speaker allow two-way audio, and an audible warning and flashing light can be triggered on detection."
+    },
+    {
+      "question_ar": "هل تصلح للتركيب الخارجي؟",
+      "answer_ar": "نعم، الهيكل معدني ومصنف IP67، ويعمل من -30 إلى 60 درجة مئوية.",
+      "question_en": "Is it suitable for outdoor installation?",
+      "answer_en": "Yes. The metal housing is rated IP67, and it runs from -30 °C to 60 °C."
+    }
+  ],
+  "seo_title_ar": "كاميرا بولت 4 ميجا Hikvision DS-2CD2047G2-LU/SL",
+  "seo_title_en": "Hikvision DS-2CD2047G2-LU/SL 4MP Bullet Camera",
+  "seo_description_ar": "كاميرا مراقبة بولت 4 ميجا من Hikvision موديل DS-2CD2047G2-LU/SL، ColorVu حتى 40 م، تمييز الإنسان والمركبة، WDR 130 dB، IP67، تعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD2047G2-LU/SL 4MP bullet camera: ColorVu, night range up to 40 m, human/vehicle detection, 130 dB WDR, IP67, PoE.",
+  "mpn": "DS-2CD2047G2-LU/SL",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/sm000058370/DS-2CD2047G2-LU_SL-C_Datasheet_20260105.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000058370/DS-2CD2047G2-LU_SL-C_Datasheet_20260105.pdf",
+    "https://www.hikvision.com/mena-en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2047g2-lu-sl/"
+  ],
+  "notes": "Specs read from the official DS-2CD2047G2-LU/SL (C) datasheet dated 2026-01-05. Store variant is 2.8 mm (C); FOV is for 2.8 mm. ColorVu: F1.0 lens and white light up to 40 m, colour 24/7 (no IR). Built-in mic and speaker (95 dB at 10 cm), strobe and audible warning. No IK rating; vandal_proof omitted."
+}

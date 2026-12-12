@@ -1,0 +1,94 @@
+{
+  "handle": "4mp-acusense-strobe-light-and-audible-warning-fixed-bullet-network-camera-ds-2cd2046g2h-i2usl28mmef",
+  "title_ar": "كاميرا مراقبة بولت 4 ميجا AcuSense ستروب وإنذار Hikvision DS-2CD2046G2H-I2U/SL",
+  "title_en": "Hikvision DS-2CD2046G2H-I2U/SL 4 MP AcuSense Strobe Bullet Network Camera (2.8 mm)",
+  "subtitle_ar": "دقة 4 ميجا مع أشعة IR حتى 40 متراً وتمييز الإنسان والمركبة وردع بالضوء والصوت",
+  "subtitle_en": "4 MP detail, IR up to 40 m and human/vehicle detection with strobe and siren deterrence",
+  "description_ar": "كاميرا Hikvision DS-2CD2046G2H-I2U/SL هي كاميرا مراقبة بولت شبكية (IP) بدقة 4 ميجابكسل (2688 × 1520)، من سلسلة Pro، مع عدسة ثابتة 2.8 مم وزاوية رؤية أفقية 100°. تناسب البيوت والفلل ومداخل المحلات والمكاتب ومواقف السيارات في الكويت.\n\nمستشعر 1/3 بوصة وفتحة F1.0 يعطيان صورة ملونة حتى 0.001 لوكس، وفي الظلام التام تعمل الأشعة تحت الحمراء الذكية بمدى يصل إلى 40 متراً بصورة أبيض وأسود. تقنية WDR بقوة 120 dB توضح الصورة أمام الشمس والإضاءة الخلفية القوية.\n\nتعتمد على AcuSense بالتعلم العميق لتمييز الإنسان والمركبة وتقليل الإنذارات الكاذبة من الحيوانات أو حركة الأشجار، مع عبور الخط والتسلل ودخول المنطقة والخروج منها، والتقاط الوجوه. وعند اكتشاف متسلل تُطلق ضوءاً وامضاً (Strobe) وإنذاراً صوتياً لردعه ويمكن التحدث معه عبر الصوت ثنائي الاتجاه. الهيكل معدني مصنف IP67، ويعمل من -30 إلى 60 درجة مئوية.\n\nتعمل عبر كيبل شبكة PoE (802.3at) أو محول 12 فولت. يمكن ربطها بجهاز NVR من Hikvision مع قرص صلب، أو التسجيل على بطاقة microSD حتى 512 جيجابايت، والمشاهدة من الجوال عبر تطبيق Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2046G2H-I2U/SL is a 4 MP (2688 × 1520) Pro Series bullet network camera with a fixed 2.8 mm lens and a 100° horizontal field of view. It suits homes, villas, shop entrances, offices and car parks.\n\nA 1/3\" sensor and F1.0 lens give colour down to 0.001 lux, and smart IR covers up to 40 m in black and white in total darkness. 120 dB WDR handles strong backlight.\n\nAcuSense deep learning separates humans and vehicles from other motion to cut false alarms, with line crossing, intrusion and region entrance/exit, plus face capture. On detection it fires a strobe light and an audible warning to deter intruders, and two-way audio lets you talk to visitors. The metal housing is IP67 and runs from -30 °C to 60 °C.\n\nPower it by PoE (802.3at) or 12 VDC. Record to a Hikvision NVR with a hard drive or to a microSD card up to 512 GB, and view with Hik-Connect.",
+  "highlights_ar": [
+    "دقة 4 ميجابكسل (2688 × 1520) مع عدسة ثابتة 2.8 مم وزاوية 100°",
+    "أشعة IR حتى 40 متراً",
+    "تمييز الإنسان والمركبة AcuSense مع حماية المحيط والتقاط الوجوه",
+    "ضوء وامض وإنذار صوتي لردع المتسللين مع صوت ثنائي الاتجاه",
+    "هيكل معدني مصنف IP67",
+    "تعمل بكيبل PoE أو محول 12 فولت، وتدعم microSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "4 MP (2688 × 1520), fixed 2.8 mm lens, 100° view",
+    "IR up to 40 m",
+    "AcuSense human/vehicle detection, perimeter protection, face capture",
+    "Strobe light and audible warning, two-way audio",
+    "Metal IP67 housing",
+    "PoE or 12 VDC power, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "form_factor": "bullet",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "100°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "ir"
+    ],
+    "night_range_m": 40,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67",
+    "operating_temperature": "-30 °C to 60 °C",
+    "audio": "two_way",
+    "active_deterrence": true
+  },
+  "faq": [
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟ وهل الصورة ملونة في الليل؟",
+      "answer_ar": "تعطي صورة ملونة في الإضاءة الخافتة حتى 0.001 لوكس، وفي الظلام التام تتحول إلى الأبيض والأسود بالأشعة تحت الحمراء بمدى يصل إلى 40 متراً.",
+      "question_en": "What is the night range, and is the picture in colour at night?",
+      "answer_en": "It keeps colour down to 0.001 lux; in total darkness it switches to black and white with IR up to 40 m."
+    },
+    {
+      "question_ar": "هل يمكن التحدث عبر الكاميرا؟",
+      "answer_ar": "نعم، فيها ميكروفون وسماعة مدمجان للصوت ثنائي الاتجاه عبر تطبيق Hik-Connect، والسماعة نفسها تُطلق الإنذار الصوتي.",
+      "question_en": "Can I talk through the camera?",
+      "answer_en": "Yes. It has a built-in microphone and speaker for two-way audio in Hik-Connect, and the speaker also sounds the audible warning."
+    },
+    {
+      "question_ar": "هل تعمل بدون جهاز تسجيل NVR؟",
+      "answer_ar": "نعم، فيها منفذ بطاقة microSD حتى 512 جيجابايت للتسجيل داخل الكاميرا، وتُشاهد عبر تطبيق Hik-Connect. لعدة كاميرات أو حفظ أطول يُنصح بجهاز NVR مع قرص صلب.",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Yes. It records to a microSD card up to 512 GB and works with Hik-Connect. For several cameras or longer retention, use an NVR with a hard drive."
+    },
+    {
+      "question_ar": "هل تحتاج إلى محول كهرباء؟",
+      "answer_ar": "لا يلزم مع سويتش أو NVR يدعم PoE (802.3at)، فكيبل الشبكة يوصل الكهرباء والبيانات. وتقبل أيضاً محول 12 فولت DC.",
+      "question_en": "Do I need a power adapter?",
+      "answer_en": "Not with a PoE (802.3at) switch or NVR; one network cable carries power and data. It also accepts 12 VDC."
+    },
+    {
+      "question_ar": "هل تصلح للتركيب الخارجي؟",
+      "answer_ar": "نعم، مصنفة IP67 ضد الماء والغبار وتعمل من -30 إلى 60 درجة مئوية.",
+      "question_en": "Is it suitable outdoors?",
+      "answer_en": "Yes. It is IP67 rated and works from -30 °C to 60 °C."
+    }
+  ],
+  "seo_title_ar": "كاميرا بولت 4 ميجا هيكفيجن DS-2CD2046G2H-I2U/SL",
+  "seo_title_en": "Hikvision DS-2CD2046G2H-I2U/SL 4MP Bullet Camera",
+  "seo_description_ar": "كاميرا مراقبة بولت 4 ميجا من Hikvision مع أشعة IR حتى 40 متراً، تمييز الإنسان والمركبة، WDR 120 dB، IP67، تعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD2046G2H-I2U/SL 4MP bullet: IR up to 40 m, human/vehicle detection, 120 dB WDR, IP67, PoE, microSD up to 512 GB.",
+  "mpn": "DS-2CD2046G2H-I2U/SL",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/sm000070199/DS-2CD2046G2H-I2U_SL_Datasheet_20260105.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000070199/DS-2CD2046G2H-I2U_SL_Datasheet_20260105.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2046G2H-I2U/SL datasheet dated 2026-01-05. 2 built-in microphones and a 2 W speaker (110 dB at 10 cm). The sheet does not use the word DarkFighter for this model, so only IR is tagged even though colour sensitivity is 0.001 lux at F1.0. FOV for 2.8 mm. No IK rating."
+}

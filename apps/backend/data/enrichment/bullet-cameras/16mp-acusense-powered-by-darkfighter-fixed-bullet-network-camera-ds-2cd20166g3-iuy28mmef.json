@@ -1,0 +1,96 @@
+{
+  "handle": "16mp-acusense-powered-by-darkfighter-fixed-bullet-network-camera-ds-2cd20166g3-iuy28mmef",
+  "title_ar": "كاميرا مراقبة بولت بعدسة ثابتة 16 ميجا Hikvision DS-2CD20166G3-IUY",
+  "title_en": "Hikvision DS-2CD20166G3-IUY 16 MP AcuSense DarkFighter Fixed Bullet Camera",
+  "subtitle_ar": "دقة 16 ميجا، DarkFighter للإضاءة المنخفضة وأشعة IR حتى 40 متراً، وتمييز الإنسان والمركبة",
+  "subtitle_en": "16 MP detail, darkFighter low light, smart IR up to 40 m, human/vehicle detection",
+  "description_ar": "كاميرا Hikvision DS-2CD20166G3-IUY هي كاميرا مراقبة شبكية (IP) من نوع بولت بدقة 16 ميجابكسل (4608 × 3456)، بتقنية AcuSense وDarkFighter، مع عدسة ثابتة 2.8 مم وزاوية رؤية أفقية 94.5°. تناسب البيوت والفلل والمحلات والمكاتب ومواقف السيارات في الكويت.\n\nتقنية DarkFighter تحسّن الصورة في الإضاءة الضعيفة، وفي الظلام التام تعمل الأشعة تحت الحمراء الذكية بمدى يصل إلى 40 متراً بصورة أبيض وأسود. تقنية WDR بقوة 130 dB توضح الصورة أمام الإضاءة الخلفية القوية.\n\nتعتمد على AcuSense بالتعلم العميق لتمييز الإنسان والمركبة وتقليل الإنذارات الكاذبة، مع عبور الخط والتسلل والتقاط الوجوه. فيها ميكروفون مدمج لتسجيل الصوت مع الفيديو. الهيكل معدني ومصنف IP67 وNEMA 4X مع تصميم مقاوم للتآكل يناسب المناطق القريبة من البحر، ويعمل من -30 إلى 60 درجة مئوية.\n\nتعمل عبر كيبل شبكة PoE (802.3af) أو محول 12 فولت. يمكن ربطها بجهاز NVR من Hikvision يدعم 16 ميجا مع قرص صلب، أو التسجيل على بطاقة microSD حتى 512 جيجابايت، والمشاهدة من الجوال عبر تطبيق Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD20166G3-IUY is a 16 MP (4608 × 3456) fixed bullet network camera with AcuSense DarkFighter, a fixed 2.8 mm lens and a 94.5° horizontal field of view. It suits homes, villas, shops, offices and car parks.\n\nDarkFighter improves low-light imaging, and smart IR covers up to 40 m in total darkness (black and white). 130 dB WDR handles strong backlight.\n\nAcuSense deep learning separates humans and vehicles from other motion to cut false alarms, with line crossing and intrusion detection and face capture. A built-in microphone records audio with the video. The metal housing is rated IP67, NEMA 4X, with an anti-corrosion design for coastal areas, and it runs from -30 °C to 60 °C.\n\nPower it by PoE (802.3af) or 12 VDC. Record to a 16 MP-capable Hikvision NVR with a hard drive or to a microSD card up to 512 GB, and view on your phone with the Hik-Connect app.",
+  "highlights_ar": [
+    "دقة 16 ميجابكسل (4608 × 3456) مع عدسة ثابتة 2.8 مم وزاوية رؤية أفقية 94.5°",
+    "DarkFighter للإضاءة المنخفضة وأشعة IR حتى 40 متراً",
+    "تمييز الإنسان والمركبة AcuSense مع حماية المحيط",
+    "WDR بقوة 130 dB وضغط H.265+",
+    "ميكروفون مدمج لتسجيل الصوت",
+    "IP67, NEMA 4X، تعمل بكيبل PoE أو 12 فولت، وmicroSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "16 MP (4608 × 3456), fixed 2.8 mm lens, 94.5° view",
+    "DarkFighter low light, smart IR up to 40 m",
+    "AcuSense human/vehicle detection, perimeter protection",
+    "130 dB WDR and H.265+",
+    "Built-in microphone",
+    "IP67, NEMA 4X, PoE or 12 VDC, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 16,
+    "form_factor": "bullet",
+    "lens_type": "fixed",
+    "focal_length": "2.8 mm",
+    "field_of_view": "94.5°",
+    "wdr_db": 130,
+    "night_technologies": [
+      "darkfighter",
+      "ir"
+    ],
+    "night_range_m": 40,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "mic",
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, NEMA 4X",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "تقنية DarkFighter تحسّن الصورة في الإضاءة الضعيفة، وفي الظلام التام تعمل الأشعة تحت الحمراء الذكية بمدى يصل إلى 40 متراً بصورة أبيض وأسود.",
+      "question_en": "What is the night range?",
+      "answer_en": "DarkFighter improves low-light imaging, and smart IR covers up to 40 m in total darkness (black and white)."
+    },
+    {
+      "question_ar": "هل تعمل بدون جهاز تسجيل NVR؟",
+      "answer_ar": "نعم، فيها منفذ بطاقة microSD حتى 512 جيجابايت للتسجيل داخل الكاميرا، وتُشاهد عبر تطبيق Hik-Connect. لعدة كاميرات أو حفظ أطول يُنصح بجهاز NVR من Hikvision يدعم 16 ميجا مع قرص صلب.",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Yes. It records to a microSD card up to 512 GB and works with the Hik-Connect app. For several cameras or longer retention, use a 16 MP-capable Hikvision NVR with a hard drive."
+    },
+    {
+      "question_ar": "هل تحتاج إلى محول كهرباء؟",
+      "answer_ar": "لا يلزم مع سويتش أو NVR يدعم PoE (802.3af)، فكيبل الشبكة يوصل الكهرباء والبيانات. وتقبل أيضاً محول 12 فولت DC.",
+      "question_en": "Do I need a power adapter?",
+      "answer_en": "Not with a PoE (802.3af) switch or NVR; one network cable carries power and data. It also accepts 12 VDC."
+    },
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "نعم، فيها ميكروفون مدمج، لكن لا توجد سماعة للتحدث.",
+      "question_en": "Does it record audio?",
+      "answer_en": "Yes, it has a built-in microphone, but no speaker for talk-back."
+    },
+    {
+      "question_ar": "هل تصلح للتركيب الخارجي؟",
+      "answer_ar": "نعم، الهيكل معدني ومصنف IP67 وNEMA 4X مع تصميم مقاوم للتآكل يناسب المناطق القريبة من البحر، ويعمل من -30 إلى 60 درجة مئوية.",
+      "question_en": "Is it suitable for outdoor installation?",
+      "answer_en": "Yes. The metal housing is rated IP67, NEMA 4X, with an anti-corrosion design for coastal areas, and it runs from -30 °C to 60 °C."
+    }
+  ],
+  "seo_title_ar": "كاميرا بولت 16 ميجا Hikvision DS-2CD20166G3-IUY",
+  "seo_title_en": "Hikvision DS-2CD20166G3-IUY 16MP Bullet Camera",
+  "seo_description_ar": "كاميرا مراقبة بولت 16 ميجا من Hikvision موديل DS-2CD20166G3-IUY، DarkFighter حتى 40 م، تمييز الإنسان والمركبة، WDR 130 dB، IP67، تعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD20166G3-IUY 16MP bullet camera: DarkFighter, night range up to 40 m, human/vehicle detection, 130 dB WDR, IP67, PoE.",
+  "mpn": "DS-2CD20166G3-IUY",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/sm000106830/DS-2CD20166G3-IUY-Black_Datasheet_20260105.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/sm000106830/DS-2CD20166G3-IUY-Black_Datasheet_20260105.pdf",
+    "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd20166g3-i-u-y/"
+  ],
+  "notes": "Specs read from the official DS-2CD20166G3-IUY (Black) datasheet dated 2026-01-05; the family sheet DS-2CD20166G3-I(U)Y returned 403. Store variant is the 2.8 mm (eF) version; FOV is for 2.8 mm. 'U' = built-in single microphone, no speaker. No IK rating in the sheet, so vandal_proof is left out."
+}

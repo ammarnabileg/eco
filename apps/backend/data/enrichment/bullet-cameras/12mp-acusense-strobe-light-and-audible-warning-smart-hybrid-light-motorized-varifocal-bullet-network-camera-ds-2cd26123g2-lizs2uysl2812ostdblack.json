@@ -1,0 +1,91 @@
+{
+  "handle": "12mp-acusense-strobe-light-and-audible-warning-smart-hybrid-light-motorized-varifocal-bullet-network-camera-ds-2cd26123g2-lizs2uysl2812ostdblack",
+  "title_ar": "كاميرا بولت 12 ميجا بعدسة متغيرة آلية 2.8-12 مم وضوء تحذيري وصافرة Hikvision DS-2CD26123G2-LIZS2UY/SL",
+  "title_en": "Hikvision DS-2CD26123G2-LIZS2UY/SL 12 MP Strobe & Audible Warning Motorized Varifocal Bullet",
+  "subtitle_ar": "12 ميجا مع زوم آلي 2.8-12 مم وإضاءة هجينة حتى 60 متراً وضوء وامض وإنذار صوتي يردع المتسللين",
+  "subtitle_en": "12 MP, motorized 2.8-12 mm lens, hybrid light up to 60 m, strobe light and audible warning",
+  "description_ar": "كاميرا Hikvision DS-2CD26123G2-LIZS2UY/SL هي كاميرا بولت شبكية بدقة 12 ميجابكسل (4608 × 2592) بعدسة متغيرة آلية من 2.8 إلى 12 مم، تتيح ضبط الزوم والتركيز من التطبيق أو المتصفح بعد التركيب. زاوية الرؤية الأفقية من 102 درجة في الوضع العريض إلى 44 درجة في الوضع المقرب، لذا تناسب الأسوار الطويلة ومواقف السيارات ومداخل الفلل والمستودعات في الكويت.\n\nالإضاءة الهجينة الذكية تجمع الأشعة تحت الحمراء والضوء الأبيض بمدى يصل إلى 60 متراً، وفتحة العدسة F1.2 تجمع ضوءاً أكثر في الإضاءة الضعيفة. عند رصد شخص أو مركبة بتقنية AcuSense تستطيع الكاميرا تشغيل ضوء أبيض وامض وإنذار صوتي عبر سماعة مدمجة لإبعاد المتسلل قبل أن يقترب.\n\nفيها ميكروفونان مدمجان وسماعة للتحدث في الاتجاهين، ومنفذ إنذار ومنفذ صوت خارجي. تقنية WDR بقوة 120 dB، وهيكل من الألمنيوم مصنف IP67 ومقاوم للصدمات IK10. تعمل بكيبل PoE من نوع 802.3at أو محول 12 فولت، وتسجل على NVR يدعم 12 ميجا أو بطاقة microSD حتى 512 جيجابايت، مع تطبيق Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD26123G2-LIZS2UY/SL is a 12 MP (4608 × 2592) bullet network camera with a motorized 2.8-12 mm lens, so zoom and focus can be set remotely after mounting. The horizontal view runs from 102° wide to 44° tele, which suits long fences, car parks, villa entrances and warehouses.\n\nSmart Hybrid Light combines IR and white light up to 60 m, and the F1.2 lens gathers more light at night. When AcuSense detects a person or vehicle, the camera can trigger a white strobe light and an audible warning from its built-in speaker to deter intruders.\n\nTwo built-in microphones and a speaker give two-way audio, plus alarm and audio I/O. It has 120 dB WDR and an aluminium IP67, IK10 housing. Power it with 802.3at PoE or 12 VDC, record to a 12 MP-capable NVR or a microSD card up to 512 GB, and use Hik-Connect.",
+  "highlights_ar": [
+    "دقة 12 ميجابكسل بعدسة متغيرة آلية 2.8-12 مم",
+    "إضاءة هجينة (IR وضوء أبيض) حتى 60 متراً",
+    "ضوء أبيض وامض وإنذار صوتي عند رصد شخص أو مركبة",
+    "صوت باتجاهين: ميكروفونان وسماعة مدمجة",
+    "WDR بقوة 120 dB وفتحة F1.2",
+    "هيكل IP67 ومقاوم للصدمات IK10، PoE 802.3at أو 12 فولت"
+  ],
+  "highlights_en": [
+    "12 MP with motorized 2.8-12 mm lens",
+    "Smart Hybrid Light (IR + white) up to 60 m",
+    "White strobe light and audible warning on human/vehicle detection",
+    "Two-way audio: dual mics and built-in speaker",
+    "120 dB WDR, F1.2 aperture",
+    "IP67 and IK10 housing, 802.3at PoE or 12 VDC"
+  ],
+  "specs": {
+    "resolution_mp": 12,
+    "form_factor": "bullet",
+    "lens_type": "varifocal_motorized",
+    "focal_length": "2.8-12 mm",
+    "field_of_view": "102° to 44°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "smart_hybrid",
+      "ir"
+    ],
+    "night_range_m": 60,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "two_way",
+    "active_deterrence": true,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, IK10, NEMA 4X",
+    "vandal_proof": true,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "ما فائدة الضوء الوامض والصافرة؟",
+      "answer_ar": "عند رصد شخص أو مركبة في المنطقة المحددة تشغّل الكاميرا ضوءاً أبيض وامضاً وإنذاراً صوتياً من السماعة المدمجة لتنبيه المتسلل وإبعاده.",
+      "question_en": "What do the strobe light and siren do?",
+      "answer_en": "When a person or vehicle is detected in the set zone, the camera flashes a white strobe and plays an audible warning from its speaker to deter the intruder."
+    },
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "الإضاءة الهجينة تصل حتى 60 متراً، بالأشعة تحت الحمراء أو بالضوء الأبيض لصورة ملونة.",
+      "question_en": "What is the night range?",
+      "answer_en": "Up to 60 m with IR or white light for colour."
+    },
+    {
+      "question_ar": "هل أستطيع تغيير الزوم بعد التركيب؟",
+      "answer_ar": "نعم، العدسة آلية 2.8-12 مم ويُضبط الزوم والتركيز عن بُعد من المتصفح أو البرنامج.",
+      "question_en": "Can I change the zoom after installation?",
+      "answer_en": "Yes. The 2.8-12 mm lens is motorized, so zoom and focus are set remotely."
+    },
+    {
+      "question_ar": "هل تحتاج إلى محول كهرباء؟",
+      "answer_ar": "تحتاج سويتش أو NVR يدعم PoE من نوع 802.3at (Class 4)، أو محول 12 فولت.",
+      "question_en": "Do I need a power adapter?",
+      "answer_en": "It needs an 802.3at (Class 4) PoE switch or NVR, or a 12 VDC adapter."
+    }
+  ],
+  "seo_title_ar": "كاميرا بولت 12 ميجا زوم آلي DS-2CD26123G2-LIZS2UY/SL",
+  "seo_title_en": "Hikvision DS-2CD26123G2-LIZS2UY/SL 12MP Varifocal Bullet",
+  "seo_description_ar": "كاميرا هيكفيجن بولت 12 ميجا بعدسة آلية 2.8-12 مم، إضاءة هجينة حتى 60 م، ضوء وامض وإنذار صوتي، صوت باتجاهين، IP67 وIK10.",
+  "seo_description_en": "Hikvision 12MP bullet with motorized 2.8-12 mm lens, hybrid light up to 60 m, strobe and audible warning, two-way audio, IP67, IK10, PoE.",
+  "mpn": "DS-2CD26123G2-LIZS2UY/SL",
+  "source_url": "https://assets.hikvision.com/prd/normal/all/doc/m000170412/DS-2CD26123G2-LIZS2U_SLRBY_Datasheet_20251027.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/normal/all/doc/m000170412/DS-2CD26123G2-LIZS2U_SLRBY_Datasheet_20251027.pdf",
+    "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd26123g2-lizs2uy/"
+  ],
+  "notes": "Specs from the official DS-2CD26123G2-LIZS2U/S(L)(RB)Y family datasheet dated 2025-10-27, which lists DS-2CD26123G2-LIZS2UY/SL(2812)OSTDBLACK (the store's black variant) among available models. Audio type in the sheet is labelled for '-2U' versions (this model is -2UY). Protection field lists NEMA 4X as the sheet states, but the same sheet's anti-corrosion table says 'NO SPECIFIC PROTECTION', so the copy does not promise sea-front use. Colour min. illumination 0.005 lux @ F1.2."
+}

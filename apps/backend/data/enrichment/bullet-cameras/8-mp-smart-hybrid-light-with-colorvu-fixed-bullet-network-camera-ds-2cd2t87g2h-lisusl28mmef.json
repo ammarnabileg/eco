@@ -1,0 +1,50 @@
+{
+  "handle": "8-mp-smart-hybrid-light-with-colorvu-fixed-bullet-network-camera-ds-2cd2t87g2h-lisusl28mmef",
+  "title_ar": "كاميرا مراقبة بولت شبكية Hikvision DS-2CD2T87G2H-LISU/SL",
+  "title_en": "Hikvision DS-2CD2T87G2H-LISU/SL Bullet Network Camera",
+  "subtitle_ar": "كاميرا مراقبة شبكية خارجية من Hikvision، المواصفات قيد التحقق من المصدر الرسمي",
+  "subtitle_en": "Hikvision outdoor network bullet camera; specifications pending verification from the official datasheet",
+  "description_ar": "كاميرا Hikvision DS-2CD2T87G2H-LISU/SL هي كاميرا مراقبة شبكية (IP) من نوع بولت للتركيب الخارجي، تناسب البيوت والفلل والمحلات والمكاتب في الكويت.\n\nتُربط بجهاز تسجيل NVR من Hikvision عبر كيبل شبكة، وتُشاهد من الجوال عبر تطبيق Hik-Connect.\n\nلم نتمكن بعد من قراءة النشرة الفنية الرسمية لهذا الموديل، لذلك لا نعرض أرقام المواصفات هنا حتى يتم التحقق منها. تواصل معنا لتأكيد الدقة والعدسة والرؤية الليلية قبل الطلب.",
+  "description_en": "The Hikvision DS-2CD2T87G2H-LISU/SL is an outdoor IP bullet camera for homes, villas, shops and offices.\n\nIt connects to a Hikvision NVR over a network cable and can be viewed on your phone with Hik-Connect.\n\nWe could not yet read the official datasheet for this model, so specification figures are not shown until they are verified. Contact us to confirm resolution, lens and night vision before ordering.",
+  "highlights_ar": [
+    "كاميرا بولت شبكية IP للتركيب الخارجي",
+    "تعمل مع أجهزة NVR من Hikvision",
+    "مشاهدة من الجوال عبر تطبيق Hik-Connect",
+    "المواصفات الرقمية قيد التحقق من النشرة الرسمية"
+  ],
+  "highlights_en": [
+    "Outdoor IP bullet camera",
+    "Works with Hikvision NVRs",
+    "Mobile viewing with Hik-Connect",
+    "Spec figures pending verification from the official datasheet"
+  ],
+  "specs": {},
+  "faq": [
+    {
+      "question_ar": "هل تعمل مع تطبيق الجوال؟",
+      "answer_ar": "نعم، كاميرات Hikvision الشبكية تُشاهد عبر تطبيق Hik-Connect عند ربطها بجهاز NVR أو بالإنترنت.",
+      "question_en": "Does it work with a phone app?",
+      "answer_en": "Yes. Hikvision network cameras are viewed with the Hik-Connect app through an NVR or directly online."
+    },
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "نؤكد هذا الرقم بعد التحقق من النشرة الفنية الرسمية للموديل. تواصل معنا قبل الطلب.",
+      "question_en": "What is the night range?",
+      "answer_en": "We will confirm this once the official datasheet is verified. Please contact us before ordering."
+    },
+    {
+      "question_ar": "هل أحتاج إلى جهاز تسجيل؟",
+      "answer_ar": "يُنصح بجهاز NVR من Hikvision مع قرص صلب للتسجيل المستمر وربط عدة كاميرات.",
+      "question_en": "Do I need a recorder?",
+      "answer_en": "A Hikvision NVR with a hard drive is recommended for continuous recording and multiple cameras."
+    }
+  ],
+  "seo_title_ar": "كاميرا بولت هيكفيجن DS-2CD2T87G2H-LISU/SL",
+  "seo_title_en": "Hikvision DS-2CD2T87G2H-LISU/SL Bullet Network Camera",
+  "seo_description_ar": "كاميرا مراقبة بولت شبكية من Hikvision موديل DS-2CD2T87G2H-LISU/SL للتركيب الخارجي، تعمل مع أجهزة NVR وتطبيق Hik-Connect للمشاهدة من الجوال في الكويت.",
+  "seo_description_en": "Hikvision DS-2CD2T87G2H-LISU/SL outdoor IP bullet camera for homes, villas and shops in Kuwait. Works with Hikvision NVRs and the Hik-Connect mobile app.",
+  "mpn": "DS-2CD2T87G2H-LISU/SL",
+  "source_url": "",
+  "sources": [],
+  "notes": "specs left empty: no official Hikvision datasheet for DS-2CD2T87G2H-LISU/SL could be read (searches on hikvision.com / assets.hikvision.com found no readable PDF; product pages render empty to WebFetch). A sheet exists at hikvision.com/content/dam/... (DS-2CD2T87G2H-LISU_SL_Datasheet_20230907.pdf) but WebFetch returned empty; the -LI sheet is a different variant (no mic/speaker/strobe) and was not used. Store title claims: '8 MP Smart Hybrid Light with ColorVu Fixed Bullet Network Camera (DS-2CD2T87G2H-LISU/SL(2.8mm)(eF))' — unverified. Copy deliberately avoids spec figures."
+}

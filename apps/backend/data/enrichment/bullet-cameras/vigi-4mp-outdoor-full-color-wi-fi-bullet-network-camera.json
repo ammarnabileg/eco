@@ -1,0 +1,86 @@
+{
+  "handle": "vigi-4mp-outdoor-full-color-wi-fi-bullet-network-camera",
+  "title_ar": "كاميرا مراقبة بولت واي فاي 4 ميجا ملونة ليلاً TP-Link VIGI C340-W عدسة 4 مم",
+  "title_en": "TP-Link VIGI C340-W 4 MP Outdoor Full-Colour Wi-Fi Bullet Network Camera (4 mm)",
+  "subtitle_ar": "دقة 4 ميجا عبر الواي فاي أو الكيبل، رؤية ليلية ملونة حتى 30 متراً وصوت ثنائي الاتجاه",
+  "subtitle_en": "4 MP over Wi-Fi or cable, colour night vision up to 30 m and two-way audio",
+  "description_ar": "كاميرا TP-Link VIGI C340-W هي كاميرا مراقبة بولت خارجية بدقة 4 ميجابكسل (2560 × 1440) تتصل بالراوتر لاسلكياً عبر واي فاي 2.4 GHz أو بكيبل شبكة. عدستها ثابتة 4 مم وزاوية رؤيتها الأفقية 76.3 درجة، وتناسب مداخل البيوت والفلل والمحلات الصغيرة والمكاتب في الكويت، خاصة الأماكن التي يصعب تمديد كيبل شبكة إليها.\n\nفيها مصباحان للأشعة تحت الحمراء ومصباحان للضوء الأبيض بمدى 30 متراً، فتعطي صورة ملونة ليلاً عند تشغيل الضوء الأبيض، أو صورة أبيض وأسود بالأشعة تحت الحمراء. تميّز الإنسان والمركبة وتدعم عبور الخط والتسلل ودخول المنطقة والخروج منها، وعند الإنذار يمكنها تشغيل إنذار صوتي ووميض بالضوء الأبيض.\n\nفيها ميكروفون وسماعة مدمجة للتحدث عبر تطبيق VIGI، ومنفذ microSD حتى 512 جيجابايت للتسجيل داخل الكاميرا. هيكلها مصنف IP66 وتعمل من -30 إلى 60 درجة مئوية.\n\nتحتاج إلى محول كهرباء 9 إلى 12 فولت DC، لأن هذه النسخة لا تعمل بتقنية PoE. يمكن ربطها بجهاز VIGI NVR أو استخدامها وحدها مع بطاقة الذاكرة وتطبيق VIGI.",
+  "description_en": "The TP-Link VIGI C340-W is a 4 MP (2560 × 1440) outdoor bullet camera that joins your router over 2.4 GHz Wi-Fi or a network cable. It has a fixed 4 mm lens with a 76.3° horizontal view and suits homes, villas, small shops and offices, especially where running a cable is hard.\n\nTwo IR LEDs and two white LEDs reach 30 m, giving colour video at night with white light or black-and-white with IR. It classifies humans and vehicles and supports line crossing, intrusion and region entry/exit, and an alarm can trigger an audible warning and white-light flashing.\n\nA built-in microphone and speaker give two-way audio through the VIGI app, and a microSD slot takes cards up to 512 GB. The housing is IP66 rated and runs from -30 °C to 60 °C.\n\nIt needs a 9–12 V DC adapter; this model has no PoE. Use it with a VIGI NVR or on its own with a memory card and the VIGI app.",
+  "highlights_ar": [
+    "دقة 4 ميجابكسل (2560 × 1440) بعدسة 4 مم وزاوية 76.3°",
+    "اتصال واي فاي 2.4 GHz أو كيبل شبكة",
+    "رؤية ليلية ملونة بالضوء الأبيض أو IR حتى 30 متراً",
+    "تمييز الإنسان والمركبة مع إنذار صوتي ووميض ضوئي",
+    "صوت ثنائي الاتجاه ومنفذ microSD حتى 512 جيجابايت",
+    "هيكل خارجي IP66 من -30 إلى 60 درجة"
+  ],
+  "highlights_en": [
+    "4 MP (2560 × 1440), 4 mm lens, 76.3° view",
+    "2.4 GHz Wi-Fi or wired Ethernet",
+    "Colour night vision with white light, or IR, up to 30 m",
+    "Human/vehicle detection with audible warning and light flashing",
+    "Two-way audio, microSD up to 512 GB",
+    "IP66 outdoor housing, -30 °C to 60 °C"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "form_factor": "bullet",
+    "lens_type": "fixed",
+    "focal_length": "4 mm",
+    "field_of_view": "76.3°",
+    "night_technologies": [
+      "ir"
+    ],
+    "night_range_m": 30,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter"
+    ],
+    "audio": "two_way",
+    "active_deterrence": true,
+    "power": [
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP66",
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "هل تعمل بالواي فاي فقط أم بالكيبل أيضاً؟",
+      "answer_ar": "تعمل بالطريقتين: واي فاي 2.4 GHz (802.11b/g/n) أو منفذ شبكة RJ45. لكنها تحتاج دائماً إلى محول كهرباء.",
+      "question_en": "Wi-Fi only, or cable too?",
+      "answer_en": "Both: 2.4 GHz Wi-Fi (802.11b/g/n) or an RJ45 port. It always needs a power adapter."
+    },
+    {
+      "question_ar": "هل تعمل بكيبل PoE؟",
+      "answer_ar": "لا، هذه النسخة تعمل بمحول 9 إلى 12 فولت DC فقط.",
+      "question_en": "Does it support PoE?",
+      "answer_en": "No. It is powered by a 9–12 V DC adapter only."
+    },
+    {
+      "question_ar": "هل الصورة ملونة في الليل؟",
+      "answer_ar": "نعم عند تشغيل الضوء الأبيض بمدى 30 متراً، ويمكن اختيار الأشعة تحت الحمراء لصورة أبيض وأسود بنفس المدى.",
+      "question_en": "Is the night picture in colour?",
+      "answer_en": "Yes with the white LEDs on, up to 30 m; IR gives black-and-white over the same range."
+    },
+    {
+      "question_ar": "هل تعمل بدون جهاز تسجيل NVR؟",
+      "answer_ar": "نعم، تسجل على بطاقة microSD حتى 512 جيجابايت وتُشاهد عبر تطبيق VIGI. البطاقة غير مرفقة.",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Yes. It records to a microSD card up to 512 GB (not included) and works with the VIGI app."
+    }
+  ],
+  "seo_title_ar": "كاميرا واي فاي خارجية 4 ميجا TP-Link VIGI C340-W",
+  "seo_title_en": "TP-Link VIGI C340-W 4MP Wi-Fi Full-Colour Bullet Camera",
+  "seo_description_ar": "كاميرا بولت خارجية واي فاي 4 ميجا من TP-Link VIGI C340-W، رؤية ليلية ملونة حتى 30 م، صوت ثنائي، تمييز الإنسان والمركبة، IP66.",
+  "seo_description_en": "TP-Link VIGI C340-W 4MP Wi-Fi bullet: colour night vision up to 30 m, two-way audio, human/vehicle detection, microSD up to 512 GB, IP66.",
+  "mpn": "VIGI C340-W",
+  "source_url": "https://static.tp-link.com/upload/document-and-bulletins/2025/202507/20250725/VIGI%20C340-W(4mm)%202.20%20Datasheet.pdf",
+  "sources": [
+    "https://static.tp-link.com/upload/document-and-bulletins/2025/202507/20250725/VIGI%20C340-W(4mm)%202.20%20Datasheet.pdf",
+    "https://www.tp-link.com/nordic/business-networking/vigi-network-camera/vigi-c340-w/"
+  ],
+  "notes": "Specs from the official TP-Link datasheet 'VIGI C340-W(4mm) 2.20' (static.tp-link.com, file dated 2025-07; PDF internal date 2024). Store title says 'VIGI C340-W' with no lens/version; this is the 4 mm hardware version 2.20. Older V1 sheets list a different FOV (80°) and 12 V/1 A power, so check the unit label. Night tech set to 'ir' only: the camera has IR + white LEDs but 'colorvu' is a Hikvision term. WDR is digital (DWDR) with no dB figure, so wdr_db is left out. Power: 9-12 V DC, no PoE. Sheet also lists loitering, abnormal sound and object abandoned/removal events. Fetched via WebFetch, read with pdftotext."
+}

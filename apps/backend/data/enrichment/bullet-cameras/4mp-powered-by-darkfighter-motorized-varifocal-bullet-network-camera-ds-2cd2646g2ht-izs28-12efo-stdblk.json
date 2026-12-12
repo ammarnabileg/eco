@@ -1,0 +1,90 @@
+{
+  "handle": "4mp-powered-by-darkfighter-motorized-varifocal-bullet-network-camera-ds-2cd2646g2ht-izs28-12efo-stdblk",
+  "title_ar": "كاميرا بولت 4 ميجا DarkFighter بعدسة متغيرة آلية 2.8-12 مم Hikvision DS-2CD2646G2HT-IZS",
+  "title_en": "Hikvision DS-2CD2646G2HT-IZS 4 MP DarkFighter Motorized Varifocal Bullet Camera (2.8-12 mm)",
+  "subtitle_ar": "فتحة F1.0 للإضاءة المنخفضة وأشعة IR حتى 60 متراً مع زوم آلي وتمييز الإنسان والمركبة",
+  "subtitle_en": "F1.0 low-light lens, IR up to 60 m, motorized zoom and human/vehicle detection",
+  "description_ar": "كاميرا Hikvision DS-2CD2646G2HT-IZS هي كاميرا بولت شبكية بدقة 4 ميجابكسل (2688 × 1520) بتقنية Powered-by-DarkFighter وعدسة متغيرة آلية من 2.8 إلى 12 مم بفتحة F1.0. زاوية الرؤية الأفقية من 105.4 إلى 34.3 درجة، ويُضبط الزوم والتركيز عن بُعد، فتناسب الأسوار الطويلة ومواقف السيارات والمستودعات ومداخل الفلل في الكويت.\n\nفتحة F1.0 تجمع ضوءاً أكثر لتعطي صورة ملونة حتى 0.001 لوكس، وفي الظلام التام تعمل الأشعة تحت الحمراء بمدى يصل إلى 60 متراً. تقنية WDR بقوة 120 dB تساعد أمام الإضاءة الخلفية.\n\nتقنية AcuSense تميز الإنسان والمركبة وتقلل الإنذارات الكاذبة، مع عبور الخط والتسلل ودخول المنطقة والخروج منها والتقاط الوجوه. فيها منافذ صوت وإنذار خارجية بدون ميكروفون مدمج. الهيكل معدني مصنف IP67 ومقاوم للصدمات IK10، ويعمل من -30 إلى 60 درجة مئوية.\n\nتحتاج كيبل PoE من نوع 802.3at أو محول 12 فولت، وتسجل على NVR أو بطاقة microSD حتى 512 جيجابايت، مع تطبيق Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2646G2HT-IZS is a 4 MP (2688 × 1520) Powered-by-DarkFighter bullet network camera with a motorized 2.8-12 mm F1.0 lens. The horizontal view runs from 105.4° to 34.3° and zoom and focus are set remotely, which suits long fences, car parks, warehouses and villa entrances.\n\nThe F1.0 aperture keeps colour down to 0.001 lux, and IR covers up to 60 m in total darkness. 120 dB WDR handles backlight.\n\nAcuSense separates humans and vehicles from other motion, with line crossing, intrusion, region entrance/exit and face capture. It has audio and alarm I/O but no built-in microphone. The metal housing is IP67 and IK10 rated for -30 °C to 60 °C.\n\nIt needs 802.3at PoE or 12 VDC, records to an NVR or a microSD card up to 512 GB, and works with Hik-Connect.",
+  "highlights_ar": [
+    "دقة 4 ميجابكسل بعدسة آلية 2.8-12 مم",
+    "Powered-by-DarkFighter وفتحة F1.0",
+    "أشعة IR حتى 60 متراً",
+    "تمييز الإنسان والمركبة AcuSense مع التقاط الوجوه",
+    "WDR بقوة 120 dB",
+    "هيكل معدني IP67 ومقاوم للصدمات IK10"
+  ],
+  "highlights_en": [
+    "4 MP with motorized 2.8-12 mm lens",
+    "Powered-by-DarkFighter, F1.0 aperture",
+    "IR up to 60 m",
+    "AcuSense human/vehicle detection and face capture",
+    "120 dB WDR",
+    "Metal IP67 and IK10 housing"
+  ],
+  "specs": {
+    "resolution_mp": 4,
+    "form_factor": "bullet",
+    "lens_type": "varifocal_motorized",
+    "focal_length": "2.8-12 mm",
+    "field_of_view": "105.4° to 34.3°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "darkfighter",
+      "ir"
+    ],
+    "night_range_m": 60,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter",
+      "face"
+    ],
+    "audio": "none",
+    "active_deterrence": false,
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, IK10",
+    "vandal_proof": true,
+    "operating_temperature": "-30 °C to 60 °C"
+  },
+  "faq": [
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟",
+      "answer_ar": "صورة ملونة في الإضاءة الخافتة حتى 0.001 لوكس، وفي الظلام التام أبيض وأسود بالأشعة تحت الحمراء حتى 60 متراً.",
+      "question_en": "What is the night range?",
+      "answer_en": "Colour down to 0.001 lux; in total darkness black and white with IR up to 60 m."
+    },
+    {
+      "question_ar": "هل تسجل الصوت؟",
+      "answer_ar": "لا يوجد ميكروفون مدمج، لكن يمكن توصيل ميكروفون خارجي بمنفذ الصوت.",
+      "question_en": "Does it record audio?",
+      "answer_en": "No built-in microphone; an external one can be connected to the audio input."
+    },
+    {
+      "question_ar": "هل أستطيع تغيير الزوم بعد التركيب؟",
+      "answer_ar": "نعم، العدسة آلية 2.8-12 مم ويُضبط الزوم والتركيز عن بُعد.",
+      "question_en": "Can I change the zoom after installation?",
+      "answer_en": "Yes, the motorized lens is adjusted remotely."
+    },
+    {
+      "question_ar": "هل تحتاج إلى محول كهرباء؟",
+      "answer_ar": "تحتاج سويتش أو NVR يدعم PoE من نوع 802.3at، أو محول 12 فولت.",
+      "question_en": "Do I need a power adapter?",
+      "answer_en": "It needs 802.3at PoE or a 12 VDC adapter."
+    }
+  ],
+  "seo_title_ar": "كاميرا بولت 4 ميجا زوم آلي DS-2CD2646G2HT-IZS",
+  "seo_title_en": "Hikvision DS-2CD2646G2HT-IZS 4MP Varifocal Bullet",
+  "seo_description_ar": "كاميرا هيكفيجن بولت 4 ميجا DarkFighter بعدسة آلية 2.8-12 مم F1.0، أشعة IR حتى 60 م، تمييز الإنسان والمركبة، IP67 وIK10، PoE.",
+  "seo_description_en": "Hikvision DS-2CD2646G2HT-IZS 4MP DarkFighter bullet, motorized 2.8-12 mm F1.0, IR up to 60 m, human/vehicle detection, IP67, IK10.",
+  "mpn": "DS-2CD2646G2HT-IZS",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000059143/DS-2CD2646G2HT-IZS_Datasheet_20230720.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000059143/DS-2CD2646G2HT-IZS_Datasheet_20230720.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2646G2HT-IZS datasheet dated 2023-07-20; it lists DS-2CD2646G2HT-IZS(2.8-12)/eF/Black. The store SKU ends /eF/O-STD/BLK (regional packaging suffix). Audio 'none': audio line in/out only, no built-in mic or speaker; the sheet's linkage mentions 'audible warning' but there is no built-in speaker, so active_deterrence is false."
+}

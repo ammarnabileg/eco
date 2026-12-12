@@ -1,0 +1,87 @@
+{
+  "handle": "2-mp-acusense-motorized-varifocal-bullet-network-camera-ds-2cd2623g2-izs28-12mmd",
+  "title_ar": "كاميرا مراقبة بولت 2 ميجا AcuSense عدسة متغيرة Hikvision DS-2CD2623G2-IZS",
+  "title_en": "Hikvision DS-2CD2623G2-IZS 2 MP AcuSense Bullet Network Camera (2.8-12 mm)",
+  "subtitle_ar": "دقة 2 ميجا مع أشعة IR حتى 60 متراً وتمييز الإنسان والمركبة",
+  "subtitle_en": "2 MP detail, IR up to 60 m and human/vehicle detection",
+  "description_ar": "كاميرا Hikvision DS-2CD2623G2-IZS هي كاميرا مراقبة بولت شبكية (IP) بدقة 2 ميجابكسل (1920 × 1080)، من سلسلة Pro، مع عدسة متغيرة بمحرك 2.8-12 مم وزاوية رؤية أفقية 107° إلى 32°. تناسب البيوت والفلل ومداخل المحلات والمكاتب ومواقف السيارات في الكويت. العدسة بمحرك تُضبط عن بُعد من التطبيق أو المتصفح بين الزاوية العريضة والتقريب دون الصعود إلى الكاميرا.\n\nمستشعر 1/2.8 بوصة وفتحة F1.6 يعطيان صورة ملونة حتى 0.005 لوكس، وفي الظلام التام تعمل الأشعة تحت الحمراء الذكية بمدى يصل إلى 60 متراً بصورة أبيض وأسود. تقنية WDR بقوة 120 dB توضح الصورة أمام الشمس والإضاءة الخلفية القوية.\n\nتعتمد على AcuSense بالتعلم العميق لتمييز الإنسان والمركبة وتقليل الإنذارات الكاذبة من الحيوانات أو حركة الأشجار، مع عبور الخط والتسلل ودخول المنطقة والخروج منها. الهيكل معدني مصنف IP67 ومقاوم للتخريب IK10، ويعمل من -30 إلى 60 درجة مئوية.\n\nتعمل عبر كيبل شبكة PoE (802.3at) أو محول 12 فولت. يمكن ربطها بجهاز NVR من Hikvision مع قرص صلب، أو التسجيل على بطاقة microSD حتى 512 جيجابايت، والمشاهدة من الجوال عبر تطبيق Hik-Connect.",
+  "description_en": "The Hikvision DS-2CD2623G2-IZS is a 2 MP (1920 × 1080) Pro Series bullet network camera with a motorized varifocal 2.8-12 mm lens and a 107° to 32° horizontal field of view. It suits homes, villas, shop entrances, offices and car parks. The motorized lens is zoomed and focused remotely from the app or browser.\n\nA 1/2.8\" sensor and F1.6 lens give colour down to 0.005 lux, and smart IR covers up to 60 m in black and white in total darkness. 120 dB WDR handles strong backlight.\n\nAcuSense deep learning separates humans and vehicles from other motion to cut false alarms, with line crossing, intrusion and region entrance/exit. The metal housing is IP67 and IK10 vandal-resistant and runs from -30 °C to 60 °C.\n\nPower it by PoE (802.3at) or 12 VDC. Record to a Hikvision NVR with a hard drive or to a microSD card up to 512 GB, and view with Hik-Connect.",
+  "highlights_ar": [
+    "دقة 2 ميجابكسل (1920 × 1080) مع عدسة متغيرة بمحرك 2.8-12 مم وزاوية 107° إلى 32°",
+    "أشعة IR حتى 60 متراً",
+    "تمييز الإنسان والمركبة AcuSense مع حماية المحيط",
+    "WDR بقوة 120 dB وضغط H.265+",
+    "هيكل معدني مصنف IP67 ومقاوم للتخريب IK10",
+    "تعمل بكيبل PoE أو محول 12 فولت، وتدعم microSD حتى 512 جيجابايت"
+  ],
+  "highlights_en": [
+    "2 MP (1920 × 1080), motorized varifocal 2.8-12 mm lens, 107° to 32° view",
+    "IR up to 60 m",
+    "AcuSense human/vehicle detection, perimeter protection",
+    "120 dB WDR and H.265+",
+    "Metal IP67 and IK10 vandal-resistant housing",
+    "PoE or 12 VDC power, microSD up to 512 GB"
+  ],
+  "specs": {
+    "resolution_mp": 2,
+    "form_factor": "bullet",
+    "lens_type": "varifocal_motorized",
+    "focal_length": "2.8-12 mm",
+    "field_of_view": "107° to 32°",
+    "wdr_db": 120,
+    "night_technologies": [
+      "ir"
+    ],
+    "night_range_m": 60,
+    "ai_features": [
+      "human_vehicle",
+      "perimeter"
+    ],
+    "power": [
+      "poe",
+      "12v_dc"
+    ],
+    "video_compression": "H.265+, H.265, H.264+, H.264",
+    "onboard_storage": "microSD up to 512 GB",
+    "protection": "IP67, IK10",
+    "operating_temperature": "-30 °C to 60 °C",
+    "active_deterrence": false,
+    "vandal_proof": true
+  },
+  "faq": [
+    {
+      "question_ar": "ما مدى الرؤية الليلية؟ وهل الصورة ملونة في الليل؟",
+      "answer_ar": "تعطي صورة ملونة في الإضاءة الخافتة حتى 0.005 لوكس، وفي الظلام التام تتحول إلى الأبيض والأسود بالأشعة تحت الحمراء بمدى يصل إلى 60 متراً.",
+      "question_en": "What is the night range, and is the picture in colour at night?",
+      "answer_en": "It keeps colour down to 0.005 lux; in total darkness it switches to black and white with IR up to 60 m."
+    },
+    {
+      "question_ar": "هل تعمل بدون جهاز تسجيل NVR؟",
+      "answer_ar": "نعم، فيها منفذ بطاقة microSD حتى 512 جيجابايت للتسجيل داخل الكاميرا، وتُشاهد عبر تطبيق Hik-Connect. لعدة كاميرات أو حفظ أطول يُنصح بجهاز NVR مع قرص صلب.",
+      "question_en": "Does it work without an NVR?",
+      "answer_en": "Yes. It records to a microSD card up to 512 GB and works with Hik-Connect. For several cameras or longer retention, use an NVR with a hard drive."
+    },
+    {
+      "question_ar": "هل تحتاج إلى محول كهرباء؟",
+      "answer_ar": "لا يلزم مع سويتش أو NVR يدعم PoE (802.3at)، فكيبل الشبكة يوصل الكهرباء والبيانات. وتقبل أيضاً محول 12 فولت DC.",
+      "question_en": "Do I need a power adapter?",
+      "answer_en": "Not with a PoE (802.3at) switch or NVR; one network cable carries power and data. It also accepts 12 VDC."
+    },
+    {
+      "question_ar": "هل يمكن تقريب الصورة بعد التركيب؟",
+      "answer_ar": "نعم، العدسة بمحرك من 2.8-12 مم، تُضبط عن بُعد من التطبيق أو المتصفح، والزاوية الأفقية من 107° إلى 32°.",
+      "question_en": "Can I zoom after installation?",
+      "answer_en": "Yes. The 2.8-12 mm motorized lens is adjusted remotely from the app or browser, horizontal view 107° to 32°."
+    }
+  ],
+  "seo_title_ar": "كاميرا بولت 2 ميجا هيكفيجن DS-2CD2623G2-IZS",
+  "seo_title_en": "Hikvision DS-2CD2623G2-IZS 2MP Bullet Camera",
+  "seo_description_ar": "كاميرا مراقبة بولت 2 ميجا من Hikvision مع أشعة IR حتى 60 متراً، تمييز الإنسان والمركبة، WDR 120 dB، IP67 ومقاوم للتخريب IK10، تعمل بكيبل PoE.",
+  "seo_description_en": "Hikvision DS-2CD2623G2-IZS 2MP bullet: IR up to 60 m, human/vehicle detection, 120 dB WDR, IP67/IK10, PoE, microSD up to 512 GB.",
+  "mpn": "DS-2CD2623G2-IZS",
+  "source_url": "https://assets.hikvision.com/prd/public/all/doc/sm000058955/DS-2CD2623G2-IZS-D_Datasheet_20240724.pdf",
+  "sources": [
+    "https://assets.hikvision.com/prd/public/all/doc/sm000058955/DS-2CD2623G2-IZS-D_Datasheet_20240724.pdf"
+  ],
+  "notes": "Specs from the official DS-2CD2623G2-IZS (D) datasheet dated 2024-07-24, matching the store's (D) variant. Hikvision lists this model as discontinued. The camera has an audio line-in/line-out terminal and 1 alarm in/out but no built-in microphone, so the audio key is left out rather than guessed. optical_zoom is not stated in the sheet and is left out. FOV is horizontal, wide to tele."
+}
